@@ -65,6 +65,7 @@ public final class ReportImporter {
             }
             reader = new BufferedReader(new InputStreamReader(is, "UTF-8"));
             SQLiteDatabase db = c.h1(context).getWritableDatabase();
+            fixExistingCategories(db);
 
             String line;
             boolean useTab = false;
@@ -153,7 +154,7 @@ public final class ReportImporter {
                 cv.put("flags", Integer.valueOf(flags));
                 cv.put("accountId", Long.valueOf(accountId));
                 if (!category.isEmpty()) {
-                    cv.put("categories", category);
+                    cv.put("categories", mapCategory(category));
                 }
                 if (!tags.isEmpty()) {
                     cv.put("txnTags", tags);
@@ -183,6 +184,59 @@ public final class ReportImporter {
         } finally {
             try { if (reader != null) reader.close(); } catch (Exception ignored) {}
             try { if (is != null) is.close(); } catch (Exception ignored) {}
+        }
+    }
+
+    private static String mapCategory(String raw) {
+        if (raw == null) return "";
+        String key = raw.trim().toUpperCase(Locale.US);
+        if (key.isEmpty()) return "";
+        if (key.startsWith("WALNUT_")) return key.toLowerCase(Locale.US);
+        if (key.contains("FOOD") || key.contains("DRINK")) return "walnut_fooddrink";
+        if (key.equals("BILLS") || key.equals("BILL")) return "walnut_bills";
+        if (key.equals("SHOPPING")) return "walnut_shopping";
+        if (key.equals("TRAVEL")) return "walnut_travel";
+        if (key.equals("GROCERIES") || key.equals("GROCERY")) return "walnut_groceries";
+        if (key.equals("FUEL")) return "walnut_fuel";
+        if (key.equals("ENTERTAINMENT")) return "walnut_entertainment";
+        if (key.equals("HEALTH") || key.equals("MEDICAL")) return "walnut_health";
+        if (key.equals("INVESTMENT") || key.equals("INVESTMENTS")) return "walnut_investment";
+        if (key.equals("TRANSFER")) return "walnut_transfer";
+        if (key.equals("EMI")) return "walnut_emi";
+        if (key.equals("ONLINE")) return "walnut_online";
+        if (key.equals("SALARY") || key.equals("INCOME") || key.equals("CREDIT")) return "walnut_credit";
+        if (key.equals("REFUND")) return "walnut_refund";
+        if (key.equals("OTHER") || key.equals("UNKNOWN") || key.equals("-")) return "walnut_other";
+        return raw.trim();
+    }
+
+    private static void fixExistingCategories(SQLiteDatabase db) {
+        try {
+            String[][] pairs = new String[][]{
+                {"FOOD & DRINKS", "walnut_fooddrink"},
+                {"BILLS", "walnut_bills"},
+                {"SHOPPING", "walnut_shopping"},
+                {"TRAVEL", "walnut_travel"},
+                {"GROCERIES", "walnut_groceries"},
+                {"FUEL", "walnut_fuel"},
+                {"ENTERTAINMENT", "walnut_entertainment"},
+                {"HEALTH", "walnut_health"},
+                {"INVESTMENT", "walnut_investment"},
+                {"TRANSFER", "walnut_transfer"},
+                {"EMI", "walnut_emi"},
+                {"ONLINE", "walnut_online"},
+                {"SALARY", "walnut_credit"},
+                {"INCOME", "walnut_credit"},
+                {"REFUND", "walnut_refund"},
+                {"OTHER", "walnut_other"},
+                {"UNKNOWN", "walnut_other"}
+            };
+            for (String[] p : pairs) {
+                ContentValues cv = new ContentValues();
+                cv.put("categories", p[1]);
+                db.update("walnutTransactions", cv, "UPPER(categories) = ?", new String[]{p[0]});
+            }
+        } catch (Exception ignored) {
         }
     }
 
@@ -236,7 +290,7 @@ public final class ReportImporter {
 
     private static double parseAmount(String s) {
         try {
-            String cleaned = s.replace(",", "").replace("₹", "").replace("Rs.", "").replace("Rs", "").trim();
+            String cleaned = s.replace(",", "").replace("\u20B9", "").replace("Rs.", "").replace("Rs", "").trim();
             return Double.parseDouble(cleaned);
         } catch (Exception e) {
             return 0.0;

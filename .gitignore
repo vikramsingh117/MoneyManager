@@ -1,6 +1,10 @@
 # Decompiled read-only reference (huge)
 walnut_jadx/
 
+# Apktool intermediate build outputs
+walnut_unpacked/build/
+walnut_unpacked/dist/
+
 # Build & signing outputs
 walnut_rebuilt.apk
 walnut_signed/

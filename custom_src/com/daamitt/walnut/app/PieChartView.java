@@ -1,6 +1,7 @@
 package com.daamitt.walnut.app;
 
 import android.content.Context;
+import android.content.Intent;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.graphics.Canvas;
@@ -8,8 +9,10 @@ import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.RectF;
 import android.util.AttributeSet;
+import android.view.MotionEvent;
 import android.view.View;
 import com.daamitt.walnut.app.database.c;
+import com.daamitt.walnut.app.pfm.CategoryTxnListActivity;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
@@ -28,11 +31,17 @@ public class PieChartView extends View {
     };
 
     private static final class Slice {
+        final String rawCategory;
         final String label;
         final double amount;
-        Slice(String label, double amount) {
+        final int count;
+        float startDeg;
+        float sweepDeg;
+        Slice(String rawCategory, String label, double amount, int count) {
+            this.rawCategory = rawCategory;
             this.label = label;
             this.amount = amount;
+            this.count = count;
         }
     }
 
@@ -43,6 +52,10 @@ public class PieChartView extends View {
     private final Paint textPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint subTextPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final RectF arcRect = new RectF();
+
+    private float pieCx, pieCy, pieRadius;
+    private float legendX, legendStartY, legendLineH;
+    private float downX, downY;
 
     public PieChartView(Context context) {
         super(context);
@@ -68,6 +81,16 @@ public class PieChartView extends View {
         refresh();
     }
 
+    @Override
+    protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
+        int widthMode = MeasureSpec.getMode(widthMeasureSpec);
+        int width = widthMode == MeasureSpec.UNSPECIFIED
+            ? getResources().getDisplayMetrics().widthPixels
+            : MeasureSpec.getSize(widthMeasureSpec);
+        int height = MeasureSpec.getSize(heightMeasureSpec);
+        setMeasuredDimension(width, height);
+    }
+
     public void refresh() {
         slices.clear();
         totalAmount = 0.0;
@@ -82,7 +105,7 @@ public class PieChartView extends View {
 
             SQLiteDatabase db = c.h1(getContext()).getWritableDatabase();
             cursor = db.rawQuery(
-                "SELECT COALESCE(NULLIF(categories, ''), 'Other') AS cat, SUM(amount) AS total " +
+                "SELECT COALESCE(NULLIF(categories, ''), 'Other') AS cat, SUM(amount) AS total, COUNT(*) AS cnt " +
                 "FROM walnutTransactions " +
                 "WHERE txnDate >= ? AND flags & 16 = 0 AND flags & 8 = 0 AND flags & 128 = 0 AND flags & 32 = 0 AND type != 17 " +
                 "GROUP BY cat ORDER BY total DESC",
@@ -90,21 +113,24 @@ public class PieChartView extends View {
             );
             if (cursor != null) {
                 double otherSum = 0.0;
-                int count = 0;
+                int otherCount = 0;
+                int idx = 0;
                 while (cursor.moveToNext()) {
                     String cat = cursor.getString(0);
                     double amt = cursor.getDouble(1);
+                    int cnt = cursor.getInt(2);
                     if (amt <= 0.0) continue;
                     totalAmount += amt;
-                    if (count < 5) {
-                        slices.add(new Slice(formatCategory(cat), amt));
+                    if (idx < 5) {
+                        slices.add(new Slice(cat, formatCategory(cat), amt, cnt));
                     } else {
                         otherSum += amt;
+                        otherCount += cnt;
                     }
-                    count++;
+                    idx++;
                 }
                 if (otherSum > 0.0) {
-                    slices.add(new Slice("Other", otherSum));
+                    slices.add(new Slice(null, "Other", otherSum, otherCount));
                 }
             }
         } catch (Exception ignored) {
@@ -116,9 +142,25 @@ public class PieChartView extends View {
 
     private static String formatCategory(String raw) {
         if (raw == null || raw.isEmpty()) return "Other";
+        String lower = raw.toLowerCase(Locale.US).trim();
+        if ("walnut_fooddrink".equals(lower)) return "Food & Drinks";
+        if ("walnut_bills".equals(lower)) return "Bills";
+        if ("walnut_shopping".equals(lower)) return "Shopping";
+        if ("walnut_travel".equals(lower)) return "Travel";
+        if ("walnut_health".equals(lower)) return "Health";
+        if ("walnut_investment".equals(lower)) return "Investment";
+        if ("walnut_entertainment".equals(lower)) return "Entertainment";
+        if ("walnut_transfer".equals(lower)) return "Transfer";
+        if ("walnut_groceries".equals(lower)) return "Groceries";
+        if ("walnut_fuel".equals(lower)) return "Fuel";
+        if ("walnut_emi".equals(lower)) return "EMI";
+        if ("walnut_online".equals(lower)) return "Online";
+        if ("walnut_credit".equals(lower)) return "Credit";
+        if ("walnut_refund".equals(lower)) return "Refund";
+        if ("walnut_other".equals(lower) || "other".equals(lower)) return "Other";
         String clean = raw.replace("walnut_", "").replace("_", " ").trim();
-        if (clean.length() > 14) {
-            return clean.substring(0, 13) + "…";
+        if (clean.length() > 12) {
+            return clean.substring(0, 11) + "\u2026";
         }
         return clean;
     }
@@ -130,49 +172,122 @@ public class PieChartView extends View {
         float h = getHeight();
         float density = getResources().getDisplayMetrics().density;
 
-        textPaint.setTextSize(12f * density);
-        subTextPaint.setTextSize(11f * density);
+        textPaint.setTextSize(11.5f * density);
+        subTextPaint.setTextSize(10.5f * density);
 
         if (slices.isEmpty() || totalAmount <= 0.0) {
-            textPaint.setTextAlign(Paint.Align.CENTER);
+            subTextPaint.setTextAlign(Paint.Align.CENTER);
             canvas.drawText("No expenses this month", w / 2f, h / 2f, subTextPaint);
             return;
         }
 
         float pad = 12f * density;
-        float diameter = Math.min(h - pad * 2f, w * 0.44f);
-        float cx = pad + diameter / 2f;
-        float cy = h / 2f;
-        arcRect.set(cx - diameter / 2f, cy - diameter / 2f, cx + diameter / 2f, cy + diameter / 2f);
+        float diameter = Math.min(h - pad * 2f, w * 0.40f);
+        pieRadius = diameter / 2f;
+        pieCx = pad + pieRadius;
+        pieCy = h / 2f;
+        arcRect.set(pieCx - pieRadius, pieCy - pieRadius, pieCx + pieRadius, pieCy + pieRadius);
 
         float startAngle = -90f;
+        float angleFromTop = 0f;
         for (int i = 0; i < slices.size(); i++) {
             Slice s = slices.get(i);
             float sweep = (float) ((s.amount / totalAmount) * 360.0);
+            s.startDeg = angleFromTop;
+            s.sweepDeg = sweep;
             arcPaint.setColor(PALETTE[i % PALETTE.length]);
             canvas.drawArc(arcRect, startAngle, sweep, true, arcPaint);
             startAngle += sweep;
+            angleFromTop += sweep;
         }
 
-        // Donut hole
-        canvas.drawCircle(cx, cy, diameter * 0.28f, holePaint);
+        canvas.drawCircle(pieCx, pieCy, diameter * 0.28f, holePaint);
 
-        // Legend on the right
-        float legendX = cx + diameter / 2f + 16f * density;
-        float lineH = 22f * density;
-        float startY = cy - ((slices.size() - 1) * lineH) / 2f;
+        legendX = pieCx + pieRadius + 14f * density;
+        legendLineH = 22f * density;
+        legendStartY = pieCy - ((slices.size() - 1) * legendLineH) / 2f;
         textPaint.setTextAlign(Paint.Align.LEFT);
         subTextPaint.setTextAlign(Paint.Align.RIGHT);
 
         for (int i = 0; i < slices.size(); i++) {
             Slice s = slices.get(i);
-            float y = startY + i * lineH;
+            float y = legendStartY + i * legendLineH;
             arcPaint.setColor(PALETTE[i % PALETTE.length]);
             canvas.drawCircle(legendX + 4f * density, y - 4f * density, 4.5f * density, arcPaint);
-            canvas.drawText(s.label, legendX + 14f * density, y, textPaint);
+            canvas.drawText(s.label + " (x" + s.count + ")", legendX + 13f * density, y, textPaint);
             int pct = (int) Math.round((s.amount / totalAmount) * 100.0);
-            String val = String.format(Locale.US, "₹%.0f (%d%%)", s.amount, pct);
+            String val = String.format(Locale.US, "\u20B9%.0f (%d%%)", s.amount, pct);
             canvas.drawText(val, w - pad, y, subTextPaint);
+        }
+    }
+
+    @Override
+    public boolean onTouchEvent(MotionEvent event) {
+        if (slices.isEmpty()) {
+            return super.onTouchEvent(event);
+        }
+        int action = event.getActionMasked();
+        if (action == MotionEvent.ACTION_DOWN) {
+            downX = event.getX();
+            downY = event.getY();
+            return true;
+        }
+        if (action == MotionEvent.ACTION_UP) {
+            float x = event.getX();
+            float y = event.getY();
+            float density = getResources().getDisplayMetrics().density;
+            if (Math.hypot(x - downX, y - downY) < 12f * density) {
+                Slice hit = findSliceAt(x, y);
+                if (hit != null && hit.rawCategory != null) {
+                    openCategoryDetail(hit.rawCategory);
+                }
+            }
+            return true;
+        }
+        return super.onTouchEvent(event);
+    }
+
+    private Slice findSliceAt(float x, float y) {
+        float dx = x - pieCx;
+        float dy = y - pieCy;
+        double dist = Math.hypot(dx, dy);
+        if (dist <= pieRadius && dist >= pieRadius * 0.25) {
+            double deg = (Math.toDegrees(Math.atan2(dy, dx)) + 90.0 + 360.0) % 360.0;
+            for (Slice s : slices) {
+                if (deg >= s.startDeg && deg <= s.startDeg + s.sweepDeg) {
+                    return s;
+                }
+            }
+        }
+        if (x >= legendX && legendLineH > 0f) {
+            int idx = (int) Math.floor((y - (legendStartY - legendLineH * 0.7f)) / legendLineH);
+            if (idx >= 0 && idx < slices.size()) {
+                return slices.get(idx);
+            }
+        }
+        return null;
+    }
+
+    private void openCategoryDetail(String rawCategory) {
+        try {
+            Calendar start = Calendar.getInstance();
+            start.set(Calendar.DAY_OF_MONTH, 1);
+            start.set(Calendar.HOUR_OF_DAY, 0);
+            start.set(Calendar.MINUTE, 0);
+            start.set(Calendar.SECOND, 0);
+            start.set(Calendar.MILLISECOND, 0);
+            String monthTitle = start.getDisplayName(Calendar.MONTH, Calendar.LONG, Locale.ENGLISH);
+            Intent intent = CategoryTxnListActivity.c0(
+                getContext(),
+                start.getTimeInMillis(),
+                System.currentTimeMillis(),
+                monthTitle,
+                rawCategory
+            );
+            if (intent != null) {
+                getContext().startActivity(intent);
+            }
+        } catch (Exception ignored) {
         }
     }
 }
