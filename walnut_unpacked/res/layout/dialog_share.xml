@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/DSScrollView" android:layout_width="match_parent" android:layout_height="200.0dp" android:overScrollMode="never">
+        <ImageView android:id="@id/bannerImage" android:padding="-1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+    </ScrollView>
+    <EditText android:textSize="@dimen/MedText" android:layout_gravity="center" android:id="@id/shareMsgET" android:paddingLeft="12.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Share your experience" android:minLines="3" android:scrollHorizontally="false" android:privateImeOptions="nm" android:imeOptions="actionDone" android:imeActionLabel="DONE" android:imeActionId="6" />
+    <GridView android:scrollbarStyle="outsideOverlay" android:id="@id/resolver_grid" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:columnWidth="128.0dp" android:numColumns="3" />
+</LinearLayout>

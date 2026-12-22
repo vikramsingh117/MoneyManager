@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/screen_background_primary" android:fitsSystemWindows="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/home_layout_top" android:layout_width="match_parent" android:layout_height="56.0dp">
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@id/AMTLBack" android:background="@drawable/ripple_white" android:layout_width="48.0dp" android:layout_height="48.0dp" android:tint="@color/white" app:srcCompat="@drawable/ic_arrow_back" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/AMTLIcon" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:scaleType="fitXY" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/LargeText" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/AMTLTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+            <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/white" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/AMTLSubTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ImageView android:id="@id/AMTLGraph" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_action_home" android:scaleType="center" android:tint="@color/white" />
+        <ImageView android:id="@id/AMTLDownload" android:padding="14.0dp" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_action_download" android:scaleType="fitXY" android:tint="@color/white" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/AMTLSelectorContainer" android:background="@color/home_layout_top" android:paddingBottom="8.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="208.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/AMTLSpendsList" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

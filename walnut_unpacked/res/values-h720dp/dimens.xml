@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_alert_dialog_button_bar_height">54.0dp</dimen>
+    <dimen name="half_padding">8.0dp</dimen>
+    <dimen name="padding">16.0dp</dimen>
+</resources>

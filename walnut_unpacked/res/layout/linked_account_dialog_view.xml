@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@drawable/selectable_background_walnut" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/LADVVerticalLineTop" android:background="@color/greybb" android:layout_width="1.0dp" android:layout_height="25.0dp" android:layout_alignParentLeft="true" />
+    <View android:id="@id/LADVVerticalLineBottom" android:background="@color/greybb" android:layout_width="1.0dp" android:layout_height="25.0dp" android:layout_below="@id/LADVVerticalLineTop" android:layout_alignParentLeft="true" />
+    <View android:id="@id/LADVhorizontalLine" android:background="@color/greybb" android:layout_width="25.0dp" android:layout_height="1.0dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/LADVAccountImage" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="5.0dp" android:src="@drawable/ic_action_card_dark" android:layout_toRightOf="@id/LADVhorizontalLine" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/LADVTextName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_toRightOf="@id/LADVAccountImage" android:textAllCaps="true" />
+    <TextView android:textSize="@dimen/SmallText" android:gravity="center_vertical" android:id="@id/LADVTextPan" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/LADVAccountImage" android:layout_below="@id/LADVTextName" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/LADVLinkCheckBox" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

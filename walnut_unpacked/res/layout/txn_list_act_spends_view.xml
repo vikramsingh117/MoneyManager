@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.daamitt.walnut.app.customviews.ScrollRecyclerView android:orientation="vertical" android:id="@id/TLASVRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/ATLBottomContainer" android:background="@color/bottom_bill_alert" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <View android:background="@drawable/bar_shadow_reverse" android:layout_width="match_parent" android:layout_height="2.0dp" />
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textColor="@color/secondary_text_color" android:id="@id/ATLNewBillTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pending Bill" style="@style/TextStyle_Regular_17_Inter" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textColor="@color/primary_text_color" android:id="@id/ATLNewBillAmountTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" style="@style/TextStyle_Bold_20_Inter" />
+                        <TextView android:textColor="@color/secondary_text_color" android:layout_gravity="center_vertical" android:id="@id/ATLNewBillMinAmountTV" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextStyle_Regular_10_Inter" />
+                    </LinearLayout>
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/ATLMarkAsPaid" android:background="@drawable/circle_border_accent" android:padding="7.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/ic_action_done_dark" android:scaleType="fitXY" android:tint="@color/appprimary" android:backgroundTint="@color/appprimary" />
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/ATLPayBill" android:background="@drawable/circle_border_accent" android:padding="8.0dp" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/ic_action_rupee_dark" android:scaleType="fitXY" android:tint="@color/appprimary" />
+            </LinearLayout>
+        </FrameLayout>
+    </RelativeLayout>
+    <com.daamitt.walnut.app.customviews.WalnutEmptyState android:id="@id/TLASVEmptyState" android:paddingTop="140.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:empty_state_background="@drawable/empty_state_bg" app:empty_state_icon="@drawable/ic_action_expense_account_dark" />
+</FrameLayout>

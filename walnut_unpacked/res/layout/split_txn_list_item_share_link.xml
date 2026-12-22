@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/STLIContainer" android:background="@drawable/split_txn_server_comment_list_item_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="4.0dp">
+        <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/STLIShareLink" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/share_link_to_axio" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center_vertical" android:id="@id/STLIWhatsAppShare" android:background="@drawable/ripple" android:padding="5.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        <ImageButton android:layout_gravity="center_vertical" android:id="@id/STLIShare" android:background="@drawable/ripple" android:padding="10.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_pending" android:scaleType="fitXY" android:tint="@color/icon_tint" />
+    </LinearLayout>
+</FrameLayout>

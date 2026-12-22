@@ -1,0 +1,2 @@
+.class public interface abstract Lt9/b;
+.super Ljava/lang/Object;

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/rounded_corner_16r_border_filled" android:padding="16.0dp" android:layout_width="204.0dp" android:layout_height="130.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/LAVIcon" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textColor="@color/secondary_text_color" android:gravity="center_vertical" android:id="@id/LAVPan" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="@id/LAVIcon" app:layout_constraintStart_toEndOf="@id/LAVIcon" app:layout_constraintTop_toTopOf="@id/LAVIcon" style="@style/TextStyle_Regular_14_Inter" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/frGoToDetails" android:background="@drawable/circle" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="8.0dp" android:backgroundTint="@color/arrow_see_all_background" app:layout_constraintEnd_toStartOf="@id/frGoToDetails" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/LAVIcon">
+        <ImageView android:layout_gravity="center" android:id="@id/ivTxnSeeAllIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow_front" />
+    </FrameLayout>
+    <TextView android:textColor="@color/primary_text_color" android:id="@id/LAVBalanceDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/see_all" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TextStyle_Regular_12_Inter" />
+</androidx.constraintlayout.widget.ConstraintLayout>

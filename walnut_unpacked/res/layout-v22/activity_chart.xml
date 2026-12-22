@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:fitsSystemWindows="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:background="@color/home_layout_top" android:layout_width="match_parent" android:layout_height="56.0dp">
+            <androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="center_vertical" android:id="@id/ibBack" android:background="@drawable/ripple_white" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="center" android:tint="@color/white" app:srcCompat="@drawable/ic_arrow_back" />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trends" style="@style/TextStyle_Regular_17_Inter" />
+                <TextView android:textColor="@color/text_color_white_60_trans" android:layout_gravity="center_vertical" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextStyle_Regular_10_Inter" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatSpinner android:gravity="center_vertical" android:id="@id/sDistributionSpinner" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="2.0dp" app:backgroundTint="@color/white" />
+            <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/ivFilter" android:background="@drawable/ripple_white_inset" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_filter" android:scaleType="center" />
+        </LinearLayout>
+        <androidx.drawerlayout.widget.DrawerLayout android:id="@id/dlDrawerLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:background="@color/card_background" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:minWidth="80.0dp" android:layout_weight="1.0">
+                            <TextView android:textColor="@color/secondary_text_color" android:gravity="bottom" android:layout_gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/period" style="@style/TextStyle_Regular_14_Inter" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="bottom" android:layout_gravity="bottom" android:id="@id/tvSelectedPeriod" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="@style/TextStyle_Regular_18_Inter" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/llIncomeContainer" android:background="@drawable/rounded_corner_blacktransparent_4r" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:minWidth="90.0dp" android:layout_weight="1.5" android:backgroundTint="@color/greyA8">
+                            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <TextView android:textColor="@color/secondary_text_color" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/income_plain" style="@style/TextStyle_Regular_14_Inter" />
+                                <ImageView android:id="@id/ivIncomeLocked" android:padding="4.0dp" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_action_lock" android:scaleType="fitXY" android:layout_marginStart="16.0dp" app:tint="@color/icon_tint" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <TextView android:textSize="@dimen/MedText" android:textColor="@color/chart_income_selected" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/currency" android:includeFontPadding="false" />
+                                <TextView android:textColor="@color/chart_income_selected" android:layout_gravity="bottom" android:id="@id/tvIncome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="@style/TextStyle_Regular_18_Inter" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/llSpendsContainer" android:background="@drawable/rounded_corner_blacktransparent_4r" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:minWidth="90.0dp" android:layout_weight="1.5" android:backgroundTint="@color/greyA8">
+                            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <TextView android:textColor="@color/secondary_text_color" android:layout_gravity="left|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/spends" style="@style/TextStyle_Regular_14_Inter" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <TextView android:textSize="@dimen/MedText" android:textColor="@color/chart_spends_selected" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/currency" android:includeFontPadding="false" />
+                                <TextView android:textColor="@color/chart_spends_selected" android:layout_gravity="bottom" android:id="@id/tvSpends" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="@style/TextStyle_Regular_18_Inter" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.github.mikephil.charting.charts.BarChart android:id="@id/bcBarChart" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                    <Button android:layout_gravity="center_horizontal" android:id="@id/tvReview" android:layout_marginTop="16.0dp" android:text="@string/review" android:drawablePadding="16.0dp" android:drawableEnd="@drawable/ic_arrow_front" android:drawableTint="@color/secondary_button_color" style="@style/ButtonStyle_Regular_17_Inter_Wrap_Content" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.google.android.material.navigation.NavigationView android:layout_gravity="end" android:id="@id/ACSliderLeftView" android:background="@color/screen_background_primary" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="-65.0dp" android:layout_marginStart="-65.0dp">
+                <include android:id="@id/chart_filter_layout" layout="@layout/activity_chart_filter_layout" />
+            </com.google.android.material.navigation.NavigationView>
+        </androidx.drawerlayout.widget.DrawerLayout>
+    </LinearLayout>
+</FrameLayout>

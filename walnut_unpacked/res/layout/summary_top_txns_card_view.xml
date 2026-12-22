@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:map="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/ASLTopTxnCV" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" map:cardBackgroundColor="@color/card_background" map:cardCornerRadius="2.0dp" map:cardElevation="1.5dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:gravity="center_vertical" android:paddingLeft="24.0dp" android:paddingTop="10.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/top_spends" />
+            <RelativeLayout android:gravity="center_horizontal" android:id="@id/ASLMapLayout" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="150.0dp" android:animateLayoutChanges="true">
+                <com.google.android.gms.maps.MapView android:id="@id/ASLMapView" android:padding="5.0dp" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" map:liteMode="true" map:mapType="normal" />
+                <androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:id="@id/CTMShowMap" android:background="@drawable/ripple_masked" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" map:cardBackgroundColor="@color/trans_green" map:cardCornerRadius="1.0dp" map:cardElevation="1.0dp">
+                    <LinearLayout android:background="@drawable/rounded_corner_white_transp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/SmallestText" android:textStyle="bold" android:textColor="@color/notify_text" android:gravity="center" android:layout_gravity="center_vertical" android:paddingLeft="14.0dp" android:paddingTop="8.0dp" android:paddingRight="14.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_map" android:textAllCaps="true" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </RelativeLayout>
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/ASLTopTxnList" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:id="@id/ASLNoTxnTV" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginBottom="8.0dp" android:text="@string/no_spends_this_week" />
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/appprimary" android:gravity="right|center" android:id="@id/ASLTxnSeeAll" android:background="@drawable/ripple_masked" android:paddingRight="18.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/see_all" android:textAllCaps="false" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

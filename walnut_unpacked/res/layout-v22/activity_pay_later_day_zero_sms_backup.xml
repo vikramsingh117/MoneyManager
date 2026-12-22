@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clMainContainer" android:background="@drawable/main_background" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/animationView" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/flActionContainer" android:background="@drawable/rounded_corner_24r" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="16.0dp" android:backgroundTint="@color/greyA8" android:layout_marginHorizontal="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+            <TextView android:textStyle="bold" android:textColor="@color/axio_button_color" android:gravity="center" android:id="@id/tvMainAction" android:background="@drawable/background_fill" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:backgroundTint="@color/btn_background_color" android:paddingVertical="8.0dp" style="@style/TextStyle_Bold_17_Inter" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.daamitt.walnut.app.standalone.ErrorImageView android:id="@id/eivErrorView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

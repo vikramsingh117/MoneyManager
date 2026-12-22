@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="top" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/icon" android:background="@color/l_blue" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_action_movie" />
+    </FrameLayout>
+    <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="@dimen/SmallText" android:textColor="@android:color/tertiary_text_dark" android:ellipsize="end" android:id="@id/textLocation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toLeftOf="@id/textInfo" android:layout_below="@id/textName" android:layout_alignParentLeft="true" android:layout_toStartOf="@id/textInfo" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/textInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:singleLine="true" android:layout_below="@id/textName" android:layout_alignParentRight="true" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:gravity="left" android:id="@id/textName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/textPnr" android:layout_alignParentLeft="true" android:textAllCaps="true" android:layout_toStartOf="@id/textPnr" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/textPnr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/textName" android:layout_alignParentRight="true" android:textAllCaps="true" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:id="@id/textDueDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/textLocation" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+</LinearLayout>

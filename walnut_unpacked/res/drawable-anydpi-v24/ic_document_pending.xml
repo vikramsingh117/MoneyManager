@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="53.0dp" android:width="39.0dp" android:viewportWidth="39.0" android:viewportHeight="53.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#fff" android:pathData="M6.041,1.208L32.958,1.208A4.833,4.833 0,0 1,37.791 6.041L37.791,46.958A4.833,4.833 0,0 1,32.958 51.791L6.041,51.791A4.833,4.833 0,0 1,1.208 46.958L1.208,6.041A4.833,4.833 0,0 1,6.041 1.208z" android:strokeColor="#3d6870" android:strokeWidth="2.417" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_document_pending__0" android:pathData="M8.5,36C10.433,36 12,37.567 12,39.5C12,41.433 10.433,43 8.5,43C6.7371,43 5.2786,41.6966 5.0356,40.0009L6.0501,40.0004C6.2819,41.1413 7.2907,42 8.5,42C9.8807,42 11,40.8807 11,39.5C11,38.1193 9.8807,37 8.5,37C8.3286,37 8.1613,37.0172 7.9996,37.0501L7.9997,36.0355C8.1631,36.0121 8.3301,36 8.5,36Z" android:fillType="evenOdd" />
+    <path android:fillColor="#fba906" android:pathData="M6.208,7L10.792,7A1.208,1.208 0,0 1,12 8.208L12,12.792A1.208,1.208 0,0 1,10.792 14L6.208,14A1.208,1.208 0,0 1,5 12.792L5,8.208A1.208,1.208 0,0 1,6.208 7z" android:fillType="evenOdd" />
+    <path android:fillColor="#fba906" android:pathData="M6.208,22L10.792,22A1.208,1.208 0,0 1,12 23.208L12,27.792A1.208,1.208 0,0 1,10.792 29L6.208,29A1.208,1.208 0,0 1,5 27.792L5,23.208A1.208,1.208 0,0 1,6.208 22z" android:fillType="evenOdd" />
+    <path android:fillColor="#b7b7b7" android:pathData="M15,7L30,7A1,1 0,0 1,31 8L31,8A1,1 0,0 1,30 9L15,9A1,1 0,0 1,14 8L14,8A1,1 0,0 1,15 7z" android:fillType="evenOdd" />
+    <path android:fillColor="#b7b7b7" android:pathData="M15,22L30,22A1,1 0,0 1,31 23L31,23A1,1 0,0 1,30 24L15,24A1,1 0,0 1,14 23L14,23A1,1 0,0 1,15 22z" android:fillType="evenOdd" />
+    <path android:fillColor="#b7b7b7" android:pathData="M15,12L26,12A1,1 0,0 1,27 13L27,13A1,1 0,0 1,26 14L15,14A1,1 0,0 1,14 13L14,13A1,1 0,0 1,15 12z" android:fillType="evenOdd" />
+    <path android:fillColor="#b7b7b7" android:pathData="M15,26L26,26A1,1 0,0 1,27 27L27,27A1,1 0,0 1,26 28L15,28A1,1 0,0 1,14 27L14,27A1,1 0,0 1,15 26z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_document_pending__1" android:pathData="M15,36L30,36A1,1 0,0 1,31 37L31,37A1,1 0,0 1,30 38L15,38A1,1 0,0 1,14 37L14,37A1,1 0,0 1,15 36z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_document_pending__2" android:pathData="M15,41L26,41A1,1 0,0 1,27 42L27,42A1,1 0,0 1,26 43L15,43A1,1 0,0 1,14 42L14,42A1,1 0,0 1,15 41z" android:fillType="evenOdd" />
+</vector>

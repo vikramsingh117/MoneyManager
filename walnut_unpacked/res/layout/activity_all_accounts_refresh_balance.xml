@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/screen_background_primary" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/home_layout_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:contentInsetStart="0.0dp">
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@id/ivBack" android:background="@drawable/ripple_masked" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginLeft="8.0dp" android:tint="@color/white" app:srcCompat="@drawable/ic_arrow_back" />
+    </androidx.appcompat.widget.Toolbar>
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:background="@drawable/home_bg" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="98.0dp">
+        <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/HugeText" android:textColor="@color/secondary_text_color" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="@string/add_a_bank_account" />
+    </LinearLayout>
+    <com.daamitt.walnut.app.customviews.NonSwipeableViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

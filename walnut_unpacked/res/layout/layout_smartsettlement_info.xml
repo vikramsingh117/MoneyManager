@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/LargeText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/smart_settlements" />
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="200.0dp" android:src="@drawable/walnut_smartsettle_solo" />
+    <TextView android:textSize="@dimen/TinySmallestText" android:gravity="center_horizontal" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settlement_example_text_1" />
+    <TextView android:textSize="@dimen/SmallestText" android:textStyle="bold" android:gravity="center_horizontal" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settlement_example_text_2" />
+</LinearLayout>

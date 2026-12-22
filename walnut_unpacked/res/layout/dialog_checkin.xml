@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/parentLL" android:layout_width="match_parent" android:layout_height="400.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/checkinHeaderLL" android:background="@drawable/home_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/posNameLL" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/LargeText" android:textColor="@color/secondary_text_color" android:layout_gravity="bottom" android:id="@id/textPos" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Test Text" android:layout_weight="1.0" android:textAllCaps="true" />
+            <TextView android:textSize="@dimen/LargeText" android:textColor="@color/secondary_text_color" android:layout_gravity="end" android:id="@id/textAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 500.00 ₹" android:textAllCaps="true" />
+        </LinearLayout>
+        <ProgressBar android:layout_gravity="center" android:id="@id/progress" android:layout_width="match_parent" android:layout_height="4.0dp" android:indeterminate="true" android:indeterminateOnly="true" android:indeterminateTint="@color/white" style="?android:progressBarStyleHorizontal" />
+        <FrameLayout android:id="@id/statusLL" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_color" android:layout_gravity="left" android:id="@id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fetching_checkins" />
+            <EditText android:textColor="@color/secondary_text_color" android:layout_gravity="left" android:id="@id/search_box" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:inputType="textCapWords" />
+        </FrameLayout>
+    </LinearLayout>
+    <ListView android:id="@id/searchList" android:layout_width="match_parent" android:layout_height="0.0dp" android:choiceMode="singleChoice" android:layout_weight="1.0" />
+</LinearLayout>

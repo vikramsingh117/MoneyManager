@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-cache-path name="cache" path="." />
+    <external-path name="WalnutDbg1" path="WalnutDbg1" />
+    <external-path name="WalnutDbg" path="WalnutDbg" />
+    <external-path name="Walnut" path="Walnut" />
+    <external-files-path name="LogFiles" path="LogFiles" />
+    <external-files-path name="ScreenShots" path="ScreenShots" />
+    <cache-path name="cache2" path="." />
+    <external-files-path name="receipts" path="Receipts" />
+</paths>

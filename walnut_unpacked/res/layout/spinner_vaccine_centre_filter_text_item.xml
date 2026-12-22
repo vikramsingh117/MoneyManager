@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:ellipsize="marquee" android:id="@android:id/text1" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minWidth="48.0dp" android:singleLine="true" style="?android:spinnerItemStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/LBADLoanLogoIV" android:layout_width="wrap_content" android:layout_height="22.0dp" android:layout_marginLeft="24.0dp" android:layout_marginTop="24.0dp" android:src="@drawable/walnutprime_logo_orange" android:adjustViewBounds="true" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/snackbarBlackDark" android:id="@id/LBADMessageTV" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="24.0dp" android:layout_marginBottom="8.0dp" android:text="@string/axio_needs_to_backup_your_transactions" />
+</LinearLayout>

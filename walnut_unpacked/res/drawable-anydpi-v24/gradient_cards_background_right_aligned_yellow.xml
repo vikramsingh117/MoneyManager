@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="109.0dp" android:width="176.0dp" android:viewportWidth="352.0" android:viewportHeight="218.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#1e1e1e" android:pathData="M12,0.5h339.5v217H12C5.65,217.5 0.5,212.35 0.5,206V12C0.5,5.65 5.65,0.5 12,0.5Z" />
+    <path android:fillColor="@drawable/$gradient_cards_background_right_aligned_yellow__0" android:pathData="M12,0.5h339.5v217H12C5.65,217.5 0.5,212.35 0.5,206V12C0.5,5.65 5.65,0.5 12,0.5Z" />
+    <path android:pathData="M12,0.5h339.5v217H12C5.65,217.5 0.5,212.35 0.5,206V12C0.5,5.65 5.65,0.5 12,0.5Z" android:strokeColor="#24000000" android:strokeWidth="1.0" />
+</vector>

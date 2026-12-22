@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="112.0dp" android:layout_height="132.0dp" app:cardBackgroundColor="@color/pfm_cards_background_color" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/rounded_corner_8r_border" android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center" android:id="@id/LFLGroupIcon" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_group" app:tint="@color/icon_tint" />
+            <TextView android:textColor="@color/secondary_text_color" android:id="@id/LFLGroupMemberCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="4.0dp" style="@style/TextStyle_Regular_10_Inter" />
+            <ProgressBar android:gravity="center" android:layout_gravity="center" android:id="@id/LFLGroupProgress" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:indeterminate="true" android:indeterminateDuration="800" style="?android:progressBarStyle" />
+        </LinearLayout>
+        <TextView android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/LFLGroupName" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_marginTop="4.0dp" android:maxLines="2" android:includeFontPadding="false" style="@style/TextStyle_Regular_12_Inter" />
+        <View android:background="@color/greyA8" android:layout_width="64.0dp" android:layout_height="1.0dp" android:layout_marginTop="8.0dp" />
+        <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+            <TextView android:textColor="@color/quaternary_text_color" android:gravity="center_vertical" android:id="@id/LFLTextGroupStatus" android:layout_width="wrap_content" android:layout_height="16.0dp" style="@style/TextStyle_Regular_10_Inter" />
+            <ImageView android:id="@id/LFLOweGetIcon" android:background="@drawable/circle_grey" android:padding="2.0dp" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginRight="4.0dp" android:src="@drawable/ic_debit_txn" android:layout_marginStart="4.0dp" android:backgroundTint="@color/background_color_level_new_2" app:tint="@color/you_owe_color" />
+        </LinearLayout>
+        <TextView android:textColor="@color/primary_text_color" android:id="@id/LFLGroupAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" style="@style/TextStyle_Regular_12_Inter" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

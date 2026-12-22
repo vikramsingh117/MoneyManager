@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.daamitt.walnut.app.customviews.CustomInsetLinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/AGCLToolbar" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:popupTheme="@style/PopupMenuTheme" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="20.0sp" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/AGCLToolbarTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/AGCLToolbarSubTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="right|center" android:orientation="horizontal" android:id="@id/AGCLDone" android:background="@drawable/ripple_white_masked" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <View android:gravity="center" android:layout_gravity="center_vertical" android:background="@color/whitelighttransp" android:layout_width="0.5dp" android:layout_height="40.0dp" />
+                <TextView android:textSize="@dimen/BigText" android:textColor="@color/secondary_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:paddingLeft="16.0dp" android:paddingRight="24.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DONE" android:maxLines="1" android:drawableLeft="@drawable/ic_accept" android:drawablePadding="5.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:background="@drawable/bar_shadow" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <ScrollView android:id="@id/STCLScrollContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:isScrollContainer="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/AGCLInfoContainerLL" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+                <LinearLayout android:orientation="vertical" android:id="@id/AGCLGroupNameLL" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="2.0dp" android:text="GROUP NAME" />
+                    <EditText android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_light_color" android:textColorHint="@color/hint_text_color" android:layout_gravity="center_vertical" android:id="@id/AGCLGroupName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginRight="16.0dp" android:minHeight="40.0dp" android:hint="@string/group_name_hint" android:maxLines="1" android:scrollHorizontally="false" android:inputType="textCapWords" android:imeOptions="actionDone" android:imeActionLabel="Done" android:imeActionId="6" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="2.0dp" android:text="GROUP TYPE" />
+                <RelativeLayout android:id="@id/AGCLRadioSharedGroupRL" android:background="@drawable/ripple_masked" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="10.0dp" android:animateLayoutChanges="true">
+                    <RadioButton android:id="@id/AGCLRadioSharedGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:checked="true" android:text="" android:onClick="onRadioButtonClicked" />
+                    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/AGCLGroupSharedTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:text="Shared Group" android:layout_toRightOf="@id/AGCLRadioSharedGroup" />
+                    <TextView android:textSize="@dimen/SmallestText" android:id="@id/AGCLGroupSharedInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:layout_marginBottom="4.0dp" android:text="Group members can see this group" android:layout_toRightOf="@id/AGCLRadioSharedGroup" android:layout_below="@id/AGCLGroupSharedTitle" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/AGCLRadioPrivateGroupRL" android:background="@drawable/ripple_masked" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="16.0dp" android:animateLayoutChanges="true">
+                    <RadioButton android:id="@id/AGCLRadioPrivateGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:text="" android:onClick="onRadioButtonClicked" />
+                    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/AGCLGroupPrivateTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" android:text="Private Group" android:layout_toRightOf="@id/AGCLRadioPrivateGroup" />
+                    <TextView android:textSize="@dimen/SmallestText" android:id="@id/AGCLGroupPrivateInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:layout_marginBottom="4.0dp" android:text="Split expenses privately, only you can see this group" android:layout_toRightOf="@id/AGCLRadioPrivateGroup" android:layout_below="@id/AGCLGroupPrivateTitle" />
+                    <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="4.0dp" android:src="@drawable/ic_action_private_dark" android:tint="@color/icon_tint" android:layout_toRightOf="@id/AGCLGroupPrivateTitle" android:layout_alignBottom="@id/AGCLGroupPrivateTitle" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:id="@id/AGCLMembersCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="12.0dp" android:layout_marginBottom="2.0dp" />
+                    <HorizontalScrollView android:id="@id/AGCLSelectedContactSV" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/AGCLSelectedMemberLL" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                </LinearLayout>
+                <include layout="@layout/layout_smartsettlement_info" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</com.daamitt.walnut.app.customviews.CustomInsetLinearLayout>

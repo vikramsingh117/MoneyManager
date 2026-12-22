@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bottom_sheet_background" android:paddingLeft="24.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:focusableInTouchMode="true" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mark_as_transfer_amount" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@android:color/tertiary_text_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/netbanking_and_upi_transaction_above_bank_transfer" />
+    <RadioGroup android:orientation="vertical" android:id="@id/PDUNLRadioGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp">
+        <RadioButton android:id="@id/PDUNLFiveK" android:tag="5000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹ 5000" />
+        <RadioButton android:id="@id/PDUNLTenK" android:tag="10000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="14.0dp" android:text="₹ 10000 (Default)" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <RadioButton android:id="@id/PDUNLCustom" android:tag="0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/custom" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/PDUNLValueLL" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp">
+                <TextView android:textColor="@color/primary_text_color" android:id="@id/tvRupee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" ₹" />
+                <EditText android:enabled="false" android:textSize="@dimen/MedText" android:layout_gravity="center_vertical" android:id="@id/PDUNLValueET" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="65.0dp" android:singleLine="true" android:includeFontPadding="false" android:maxLength="6" android:digits="0123456789" android:inputType="number" />
+            </LinearLayout>
+        </LinearLayout>
+        <RadioButton android:id="@id/PDUNLZero" android:tag="0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mark_all_transfer_not_expense" />
+    </RadioGroup>
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/appprimary" android:layout_gravity="right" android:id="@id/PDUNLDone" android:background="@drawable/ripple_masked" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/done" />
+</LinearLayout>

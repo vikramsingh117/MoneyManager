@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/AIContainer" android:background="@color/screen_lighter_grey_background" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/inbox_bg" android:layout_width="match_parent" android:layout_height="@dimen/main_parallax_top_height" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/AILoadingProgress" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginTop="65.0dp" android:indeterminate="true" android:progressTint="@color/inboxPrimary" android:progressBackgroundTint="@color/inboxPrimary" style="?android:progressBarStyle" />
+    <com.daamitt.walnut.app.customviews.WalnutEmptyState android:layout_gravity="center" android:id="@id/AINoBizSmsWES" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="65.0dp" app:empty_state_background="@drawable/empty_state_bg" app:empty_state_icon="@drawable/ic_action_sms_es_dark" app:empty_state_message="No Business Messages" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/AIToolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:popupTheme="@style/PopupMenuTheme" />
+        <com.daamitt.walnut.app.customviews.ScrollRecyclerView android:orientation="vertical" android:id="@id/AIList" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    </LinearLayout>
+</FrameLayout>

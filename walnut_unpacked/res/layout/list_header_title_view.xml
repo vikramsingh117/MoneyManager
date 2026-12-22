@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/list_header" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/SmallText" android:textColor="@color/tertiary_text_color" android:gravity="left" android:layout_gravity="left" android:id="@id/LHTVHeaderText" android:paddingLeft="15.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textAllCaps="true" />
+        <TextView android:textSize="@dimen/SmallText" android:textColor="@android:color/tertiary_text_light" android:gravity="center" android:layout_gravity="left" android:id="@id/LHTVHeaderText1" android:paddingLeft="5.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_weight="1.0" android:layout_toLeftOf="@id/LHTVHeaderText2" android:layout_toRightOf="@id/LHTVHeaderText" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/SmallText" android:textColor="@color/tertiary_text_color" android:gravity="left" android:layout_gravity="center_vertical" android:id="@id/LHTVHeaderText2" android:paddingLeft="5.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="@color/txn_list_divider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="@dimen/list_side_padding_minus_5dp" android:layout_marginTop="6.0dp" android:layout_marginRight="@dimen/list_side_padding_minus_5dp" android:layout_marginBottom="6.0dp" />
+</LinearLayout>

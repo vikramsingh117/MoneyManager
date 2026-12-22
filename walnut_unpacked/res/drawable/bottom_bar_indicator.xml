@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <layer-list>
+            <item android:gravity="center|top">
+                <shape android:shape="rectangle">
+                    <size android:height="3.0dp" />
+                    <gradient android:startColor="@color/bottom_bar_indicator_color" android:endColor="@color/bottom_bar_indicator_color" android:angle="180.0" android:centerColor="@color/axio_green" />
+                </shape>
+            </item>
+            <item>
+                <ripple android:color="?android:colorControlHighlight" />
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_checked="false">
+        <layer-list>
+            <item android:gravity="center|top">
+                <shape android:shape="rectangle">
+                    <size android:height="3.0dp" />
+                    <solid android:color="@color/bottom_bar_indicator_color" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

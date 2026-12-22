@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/textIcon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:scaleType="center" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:layout_gravity="center" android:id="@id/textPlaceName" android:paddingLeft="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="XYZ" android:layout_weight="1.0" />
+    <ImageView android:id="@id/imageSelected" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_margin="5.0dp" android:tint="@color/icon_tint" app:srcCompat="@drawable/ic_accept" />
+</LinearLayout>

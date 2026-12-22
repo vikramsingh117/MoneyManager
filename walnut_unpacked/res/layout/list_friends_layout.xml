@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/ripple_lighter_gray" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="16.0dp">
+        <FrameLayout android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginLeft="6.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="14.0dp" android:layout_marginBottom="4.0dp">
+            <ImageView android:layout_gravity="center" android:id="@id/LFLGroupIcon" android:background="@drawable/circle" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+            <ProgressBar android:gravity="center" android:layout_gravity="center" android:id="@id/LFLGroupProgress" android:visibility="gone" android:layout_width="52.0dp" android:layout_height="52.0dp" android:indeterminate="true" android:indeterminateDuration="800" style="?android:progressBarStyle" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/LFLContainer" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+                <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:layout_gravity="center_vertical" android:id="@id/LFLGroupName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/LFLHighlighterIcon" android:background="@drawable/circle" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="4.0dp" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/LFLPrivateGroupIcon" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/ic_action_private_dark" android:tint="@color/icon_tint" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:id="@id/LFLGroupMessage" android:paddingTop="2.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right|center" android:orientation="vertical" android:id="@id/LFLInfoContainer" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp">
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:id="@id/LFLTextGroupStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_color" android:id="@id/LFLGroupAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/LFLDivider" android:background="@color/txn_list_divider" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="88.0dp" />
+    <com.linearlistview.LinearListView android:orientation="vertical" android:id="@id/LFLGroupSettlementInfo" android:background="@drawable/rounded_corner_lighter_grey" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="66.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="10.0dp" />
+</LinearLayout>

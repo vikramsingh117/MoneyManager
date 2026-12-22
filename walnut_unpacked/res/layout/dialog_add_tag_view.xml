@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="25.0dp" android:paddingRight="25.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="@dimen/MedText" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/etTag" android:paddingTop="5.0dp" android:paddingRight="10.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="60.0dp" android:hint="Tag name" android:scrollHorizontally="false" android:singleLine="true" android:inputType="textCapWords|textImeMultiLine" android:imeOptions="actionDone" android:imeActionId="6" />
+    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/upi_error_text" android:id="@id/tvError" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

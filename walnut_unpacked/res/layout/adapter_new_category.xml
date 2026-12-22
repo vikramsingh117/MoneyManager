@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.daamitt.walnut.app.customviews.CircleInImageView android:id="@id/civBudgetIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tvBudget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_category" android:maxLines="1" android:layout_marginStart="8.0dp" style="@style/TextStyle_Bold_14_Inter" />
+</LinearLayout>

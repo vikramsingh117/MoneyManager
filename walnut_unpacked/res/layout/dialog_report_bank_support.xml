@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="It seems we currently do not support your bank. Kindly give us name of the bank so we can add support sooner." />
+    <EditText android:textSize="@dimen/SmallText" android:id="@id/etBankName" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:hint="Name of the bank" android:inputType="textFilter" />
+    <Button android:layout_gravity="right" android:id="@id/btnSubmit" android:text="Submit" style="@style/Walnut.accentButtonStyle" />
+</LinearLayout>

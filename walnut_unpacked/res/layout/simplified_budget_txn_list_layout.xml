@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@color/txn_top_background" android:layout_width="match_parent" android:layout_height="140.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_weight="4.0">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent">
+            <com.daamitt.walnut.app.customviews.ArcProgressBar android:layout_gravity="center_vertical" android:id="@id/BTLLBudgetProgressBar" android:layout_width="110.0dp" android:layout_height="110.0dp" android:layout_marginTop="8.0dp" android:layout_marginEnd="4.0dp" app:arc_finished_color="@color/primary_text_color" app:arc_stroke_width="6.0dp" app:arc_suffix_text_size="0.0dp" app:arc_text_color="@color/primary_text_color" app:arc_text_size="0.0dp" app:arc_unfinished_color="@color/secondary_text_color" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/BTLLSafeToSpendContainer" android:layout_width="100.0dp" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/primary_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/safe_to_spend" style="@style/TextStyle_Regular_10_Inter_Fixed_Size" />
+                <TextView android:textColor="@color/primary_text_color" android:id="@id/BTLLSafeToSpend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="@style/TextStyle_Regular_24_Inter" />
+                <TextView android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/per_day" android:includeFontPadding="false" style="@style/TextStyle_Regular_10_Inter_Fixed_Size" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/primary_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/BTLLSetBudget" android:padding="6.0dp" android:visibility="gone" android:layout_width="100.0dp" android:layout_height="wrap_content" android:text="@string/set_budget_action" style="@style/TextStyle_Regular_12_Inter" />
+        </FrameLayout>
+        <RelativeLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/BTLLTotalSpentContainer" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textColor="@color/primary_text_color" android:id="@id/BTLLSpentTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerInParent="true" style="@style/TextStyle_Bold_17_Inter" />
+            <TextView android:textColor="@color/secondary_text_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/total_spent" android:layout_above="@id/BTLLSpentTotal" android:layout_alignStart="@id/BTLLSpentTotal" style="@style/TextStyle_Regular_12_Inter" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/BTLLTotalIncomeContainer" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textColor="@color/primary_text_color" android:id="@id/BTLLTotalIncome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_marginStart="16.0dp" style="@style/TextStyle_Bold_17_Inter" />
+            <TextView android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/total_income" android:layout_above="@id/BTLLTotalIncome" android:layout_alignStart="@id/BTLLTotalIncome" style="@style/TextStyle_Regular_12_Inter" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llSpendToBudgetComparison" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="4.0dp" android:layout_weight="1.0">
+        <TextView android:textColor="@color/secondary_text_color" android:layout_gravity="center_vertical" android:id="@id/BTLLMessage" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="0.0dp" android:text="@string/users_who_set_budget" android:layout_weight="1.0" style="@style/TextStyle_Regular_12_Inter" />
+        <ImageView android:id="@id/BTLLEdit" android:visibility="visible" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/ic_action_edit_dark" android:scaleType="center" app:tint="@color/secondary_text_color" />
+    </LinearLayout>
+</LinearLayout>

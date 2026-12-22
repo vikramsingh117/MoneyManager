@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.daamitt.walnut.app.customviews.CustomInsetLinearLayout android:orientation="vertical" android:id="@id/llParentContainer" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:popupTheme="@style/PopupMenuTheme" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0sp" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tvToolbarTitle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+            <LinearLayout android:layout_gravity="end|center" android:orientation="horizontal" android:id="@id/llDone" android:background="@drawable/ripple_white_masked" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <View android:gravity="center" android:layout_gravity="center_vertical" android:background="@color/whitelighttransp" android:layout_width="0.5dp" android:layout_height="40.0dp" />
+                <TextView android:textSize="@dimen/BigText" android:textColor="@color/secondary_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/done" android:singleLine="true" android:drawablePadding="5.0dp" android:drawableStart="@drawable/ic_accept" android:paddingStart="16.0dp" android:paddingEnd="24.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/bar_shadow" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <include android:id="@id/edit_group_contact_layout" layout="@layout/edit_group_contact_layout" />
+    </FrameLayout>
+</com.daamitt.walnut.app.customviews.CustomInsetLinearLayout>

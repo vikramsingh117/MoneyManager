@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ILIntroContainer" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="80.0dp" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:src="@drawable/ic_action_protection_alert" android:adjustViewBounds="true" />
+    <TextView android:textSize="@dimen/LargeText" android:textColor="@color/primary_text_color" android:layout_gravity="center" android:id="@id/IILHeading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/grey68" android:gravity="center" android:layout_gravity="center" android:id="@id/IILText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" />
+    <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="center" android:id="@id/IILSubText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="16.0dp" />
+    <androidx.cardview.widget.CardView android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="24.0dp" app:cardBackgroundColor="@color/inboxPrimary" app:cardCornerRadius="4.0dp" app:cardElevation="0.0dp">
+        <TextView android:textSize="@dimen/MedText" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/IILStart" android:background="@drawable/ripple_white" android:paddingLeft="36.0dp" android:paddingRight="36.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/enable_now" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

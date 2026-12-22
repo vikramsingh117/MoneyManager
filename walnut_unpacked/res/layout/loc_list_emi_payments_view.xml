@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/ripple_lighter_gray" android:paddingLeft="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/LLEPVEmiDone" android:background="@drawable/circle_loc_border" android:padding="3.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_action_done_dark" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/LLEPVEmiConnector" android:background="@color/loc_accent" android:layout_width="1.0dp" android:layout_height="48.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:paddingLeft="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/LLEPVEmiNumberTV" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/LLEPVEmiAmountTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="center_vertical" android:id="@id/LLEPVEmiDateTV" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/SmallestText" android:textStyle="italic" android:textColor="@color/secondary_text_color" android:id="@id/LLEPVEmiPaymentMessageTV" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/SmallestText" android:layout_gravity="center_vertical" android:id="@id/LLEPVEmiDuesMessageTV" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

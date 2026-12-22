@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingLeft="16.0dp" android:paddingTop="6.0dp" android:paddingRight="4.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:background="@drawable/split_txn_list_item_self_bg" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="10.0sp" android:textStyle="bold" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/STLITxnOwner" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="10.0sp" android:gravity="right" android:layout_gravity="right" android:id="@id/STLIDate" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:layout_gravity="bottom" android:id="@id/STLIPos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="10.0sp" android:gravity="right" android:layout_gravity="right|bottom" android:id="@id/STLICrossGroupSettlementInfo" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/cross_group_settlement" android:layout_weight="1.0" />
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center_vertical" android:background="@drawable/rounded_corner_grey" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="10.0sp" android:textColor="@color/secondary_text_color" android:gravity="center_vertical" android:id="@id/STLIAmountTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/amount" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:id="@id/STLIAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/STLIAmountTitle" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/STLIStatusProgress" android:padding="5.0dp" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/TinySmallestText" android:gravity="center_vertical" android:id="@id/STLIClickToAccept" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="-4.0dp" android:layout_marginBottom="-4.0dp" android:text="@string/click_to_accept_money" android:maxLines="1" android:layout_below="@id/STLIAmount" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/STLICardDetails" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:layout_marginBottom="-4.0dp" android:layout_below="@id/STLIAmount">
+                <TextView android:textSize="@dimen/TinySmallestText" android:gravity="center_vertical" android:id="@id/STLISenderCard" android:layout_width="wrap_content" android:layout_height="20.0dp" android:maxLines="1" />
+                <ImageView android:layout_gravity="center" android:id="@id/STLIBankArrow" android:padding="2.0dp" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/ic_action_send_money" />
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ImageView android:layout_gravity="center" android:id="@id/STLIFastFundImg" android:padding="2.0dp" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_action_fast_fund_yellow" />
+                    <TextView android:textSize="@dimen/TinySmallestText" android:ellipsize="end" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/STLIReceiverCard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:maxLines="1" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/TinySmallestText" android:layout_gravity="center_vertical" android:id="@id/STLIReceiverCardLastDigits" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:minEms="2" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <FrameLayout android:layout_width="60.0dp" android:layout_height="60.0dp">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/STLIOwnerImg" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <ProgressBar android:gravity="center" android:layout_gravity="center" android:id="@id/STLISendProgress" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:indeterminate="true" android:indeterminateDuration="800" style="?android:progressBarStyle" />
+        <ImageView android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/STLIRetry" android:background="@color/whitelighttransp" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_action_retry_dark" />
+    </FrameLayout>
+</LinearLayout>

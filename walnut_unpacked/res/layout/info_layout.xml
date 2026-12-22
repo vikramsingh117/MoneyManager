@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:paddingLeft="30.0dp" android:paddingRight="30.0dp" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ILIcon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:maxWidth="120.0dp" android:minWidth="48.0dp" android:minHeight="48.0dp" />
+    <TextView android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/ILTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:includeFontPadding="false" style="@style/TextStyle_Bold_20_Inter" />
+    <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/ILMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:includeFontPadding="false" style="@style/TextStyle_Regular_14_Inter" />
+    <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/ILSubMessage" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:includeFontPadding="false" style="@style/TextStyle_Regular_10_Inter" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ILActionContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/ILAction2" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="8.0dp" android:text="@string/ok" android:textAllCaps="false" style="@style/Walnut.simpleButtonStyle" />
+        <Button android:id="@id/ILAction" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:text="@string/ok" style="@style/Walnut.accentButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/LEOVBullet" android:background="@drawable/circle_loc_filled" android:padding="3.0dp" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="6.0dp" />
+            <RadioButton android:theme="@style/LOCTextTheme" android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:id="@id/LEOVMonth" android:clickable="false" android:layout_width="wrap_content" android:layout_height="match_parent" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:paddingTop="8.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:layout_gravity="right|center" android:id="@id/LEOVEmi" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="end" android:id="@id/LEOVTotalPayable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:textAlignment="viewEnd" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="left" android:id="@id/LEOVMessage" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" />
+    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/LEOVFirstEMITitle" android:background="@color/loc_emi_highlight" android:padding="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="16.0dp" />
+</LinearLayout>

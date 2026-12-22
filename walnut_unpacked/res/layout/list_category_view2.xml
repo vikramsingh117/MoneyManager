@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/screen_background_primary" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/LCVCat" android:background="@drawable/cat_background" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="24.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="24.0dp" android:layout_marginBottom="8.0dp" android:scaleType="center" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp">
+        <LinearLayout android:orientation="horizontal" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_color" android:layout_gravity="center" android:id="@id/LCVName" android:layout_width="0.0dp" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_toLeftOf="@id/STVAccName" />
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="center" android:id="@id/LCVCnt" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="2.0dp">
+            <TextView android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:layout_gravity="center_vertical" android:id="@id/LCVAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="center" android:id="@id/LCVArrow" android:background="@drawable/ripple_gray" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/ic_action_send_up_dark" android:scaleType="fitXY" app:tint="@color/grey63" />
+            <View android:id="@id/view" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/tertiary_text_color" android:layout_gravity="bottom" android:id="@id/tvBudgetAmt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

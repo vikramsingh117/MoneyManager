@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/details_background_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.daamitt.walnut.app.customviews.ScrollRecyclerView android:id="@id/TLASVRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" app:layoutManager="androidx.recyclerview.widget.StaggeredGridLayoutManager" app:spanCount="2" />
+    <com.daamitt.walnut.app.customviews.WalnutEmptyState android:id="@id/TLASVEmptyState" android:paddingTop="140.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:empty_state_background="@drawable/empty_state_bg" app:empty_state_icon="@drawable/ic_action_expense_account_dark" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:background="@drawable/rounded_corner_hollow_grey" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="36.0dp" android:layout_margin="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatSpinner android:textSize="@dimen/SmallText" android:layout_gravity="center" android:id="@id/spinnerFilter" android:background="@null" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:popupBackground="@color/spinner_item_background" android:dropDownWidth="wrap_content" android:spinnerMode="dropdown" android:overlapAnchor="false" />
+    <ImageView android:layout_gravity="end|center" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_action_navigation_arrow_drop_down" android:tint="@color/gray_light" />
+</FrameLayout>

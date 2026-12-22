@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="bill">
+        <item quantity="one">Bill</item>
+        <item quantity="other">Bills</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="days_to_go">
+        <item quantity="one">day to go</item>
+        <item quantity="other">days to go</item>
+    </plurals>
+    <plurals name="group_member">
+        <item quantity="one">%d Group Member</item>
+        <item quantity="other">%d Group Members</item>
+    </plurals>
+    <plurals name="income_reminder">
+        <item quantity="one">Income reminder</item>
+        <item quantity="other">Income reminders</item>
+    </plurals>
+    <plurals name="month">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="refund_linked_transaction">
+        <item quantity="one">%1$d Refund Transaction (%2$s)</item>
+        <item quantity="other">%1$d Refund Transactions (%2$s)</item>
+    </plurals>
+    <plurals name="spend">
+        <item quantity="one">Spend</item>
+        <item quantity="other">Spends</item>
+    </plurals>
+    <plurals name="visits">
+        <item quantity="one">%d visit</item>
+        <item quantity="other">%d visits</item>
+    </plurals>
+    <plurals name="waiting_for_otp">
+        <item quantity="one">…Waiting for OTP %d second</item>
+        <item quantity="other">…Waiting for OTP %d seconds</item>
+    </plurals>
+</resources>

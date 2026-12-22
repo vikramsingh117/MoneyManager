@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tvTitle_repaymentsView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    <View android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tvAmount_repaymentsView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/AITopLayout" android:layout_width="match_parent" android:layout_height="@dimen/inbox_activity_top_container" layout="@layout/inbox_top_layout" />
+    <include android:id="@id/AIIntroContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/inbox_intro_layout" />
+</LinearLayout>

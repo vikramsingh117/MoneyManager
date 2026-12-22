@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="@string/transaction_preference_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:persistent="false" android:title="@string/pref_category_title" android:key="@string/pref_category" android:summary="@string/pref_category_summary" app:iconSpaceReserved="false" app:layout="@layout/custom_preference" />
+    <Preference android:persistent="false" android:title="@string/pref_credit_category" android:key="@string/pref_credit_category" android:summary="@string/pref_credit_category_summary" app:iconSpaceReserved="false" app:layout="@layout/custom_preference" />
+    <Preference android:persistent="false" android:title="@string/pref_tags" android:key="@string/pref_tags" android:summary="@string/pref_tags_summary" app:iconSpaceReserved="false" app:layout="@layout/custom_preference" />
+    <Preference android:persistent="true" android:title="@string/pref_upi_netbanking_limit_title" android:key="@string/pref_upi_netbanking_limit_key" app:iconSpaceReserved="false" app:layout="@layout/custom_preference" />
+</PreferenceScreen>

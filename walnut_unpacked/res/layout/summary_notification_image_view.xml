@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/frontImage" android:layout_width="96.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:adjustViewBounds="true" android:layout_toLeftOf="@id/ASLSpendsHeaderLL" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ASLSpendsHeaderLL" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/search_hint_color" android:id="@id/ASLSpendsHeaderTV" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/LargeText" android:textColor="@color/light_voilet" android:layout_gravity="bottom" android:id="@id/ASLRupee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="@string/currency" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/ExtraHugeText" android:textColor="@color/light_voilet" android:id="@id/ASLTransactionTotalTV" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/search_hint_color" android:id="@id/ASLThisMonthTV" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/rlSearchContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatEditText android:textColor="@color/search_text_color" android:textColorHint="@color/search_hint_color" android:id="@id/etSearch" android:background="@drawable/rounded_corner_24r" android:paddingLeft="48.0dp" android:paddingRight="48.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp" android:maxLines="1" android:inputType="text" android:textCursorDrawable="@null" android:backgroundTint="@color/search_background_color" android:paddingHorizontal="48.0dp" style="@style/TextStyle_Bold_14_Inter" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivLeft" android:padding="14.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:tint="@color/search_back_color" android:layout_alignParentStart="true" app:srcCompat="@drawable/ic_search_white_24dp" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivRight" android:padding="12.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_close_24dp" app:tint="@color/search_text_color" />
+</merge>

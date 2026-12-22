@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/cvPayLaterSummaryContainer" android:background="@drawable/home_card_paylater_background" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="24.0dp" android:layout_marginStart="-16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintDimensionRatio="H,360:210" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cvActivatePayLaterLineContainer"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="24.0dp" android:layout_marginStart="30.0dp" android:layout_marginEnd="24.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llPayLaterSummaryLabelContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <ImageView android:layout_width="19.0dp" android:layout_height="19.0dp" app:srcCompat="@drawable/ic_rupee_circle_outline" app:tint="@color/secondary_text_color" />
+            <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pay_later" android:layout_marginStart="6.0dp" style="@style/TextStyle_Bold_12_Publica" />
+            <View android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <FrameLayout android:layout_width="24.0dp" android:layout_height="24.0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="match_parent" app:srcCompat="@drawable/circle_bg" app:tint="@color/background_arrow" />
+                <ImageView android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent" app:srcCompat="@drawable/ic_arrow_right_gradient" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lvAvailableContainer" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="12.0dp" android:layout_below="@id/llPayLaterSummaryLabelContainer" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/ivColorDropIcon" android:layout_width="16.0dp" android:layout_height="16.0dp" app:srcCompat="@drawable/ic_water_drop" app:tint="@color/axio_green" />
+            <TextView android:textColor="@color/axio_green" android:id="@id/tvAvailable" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/available" android:layout_marginStart="4.0dp" style="@style/TextStyle_Bold_14_Inter" />
+        </LinearLayout>
+        <TextView android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/tvAvailableAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/lvAvailableContainer" android:layout_marginStart="16.0dp" style="@style/TextStyle_Bold_24_Inter" />
+        <TextView android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:id="@id/tvAvailableRupeeIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rupee_symbol" android:layout_alignTop="@id/tvAvailableAmount" android:layout_alignBottom="@id/tvAvailableAmount" style="@style/TextStyle_Bold_22_Inter" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llTotalContainer" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="16.0dp" android:layout_below="@id/tvAvailableAmount" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/ivGrayDropIcon" android:layout_width="16.0dp" android:layout_height="16.0dp" app:srcCompat="@drawable/ic_water_drop" />
+            <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/total" android:layout_marginStart="4.0dp" style="@style/TextStyle_Bold_14_Inter" />
+        </LinearLayout>
+        <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/tvTotalAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/llTotalContainer" android:layout_marginStart="16.0dp" style="@style/TextStyle_Regular_24_Inter" />
+        <TextView android:textColor="@color/secondary_text_color" android:gravity="center_vertical" android:id="@id/tvTotalRupeeIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rupee_symbol" android:layout_alignTop="@id/tvTotalAmount" android:layout_alignBottom="@id/tvTotalAmount" style="@style/TextStyle_Regular_22_Inter" />
+    </RelativeLayout>
+    <FrameLayout android:layout_gravity="end|top" android:id="@id/flProgressBig" android:layout_width="126.0dp" android:layout_height="142.0dp" android:layout_marginTop="60.0dp" android:layout_marginEnd="40.0dp">
+        <ImageView android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="27.0dp" android:src="@drawable/globe_shadow" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="128.0dp">
+            <com.daamitt.walnut.app.customviews.WaveView android:id="@id/waveProgress" android:layout_width="match_parent" android:layout_height="match_parent" app:borderColor="@color/transparent" app:borderWidth="3.0dp" app:wave1Color="@color/wave_color" app:wave2Color="@color/transparent" />
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/globe_progress_front" android:scaleType="fitXY" />
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/globe_progress_top" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

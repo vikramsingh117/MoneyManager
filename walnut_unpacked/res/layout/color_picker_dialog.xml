@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="20.0dp" android:paddingTop="16.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/LargeText" android:textColor="@color/primary_text_color" android:id="@id/tvLabel" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_color" />
+    <ScrollView android:layout_gravity="center_horizontal" android:id="@id/container_scroll_view" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <GridLayout android:layout_gravity="center_horizontal" android:id="@id/CPDGridLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:columnCount="3" />
+    </ScrollView>
+    <LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:id="@id/llButtonContainer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <Button android:textSize="@dimen/MedText" android:textColor="@color/appprimary" android:id="@id/CPDCancel" android:background="@drawable/ripple_masked" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="48.0dp" android:text="@string/cancel" />
+        <Button android:textSize="@dimen/MedText" android:textColor="@color/appprimary" android:id="@id/CPDSave" android:background="@drawable/ripple_masked" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="48.0dp" android:text="@string/save" />
+    </LinearLayout>
+</LinearLayout>

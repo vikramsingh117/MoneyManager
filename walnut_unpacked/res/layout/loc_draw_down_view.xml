@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:focusableInTouchMode="true" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center|top" android:layout_width="wrap_content" android:layout_height="28.0dp" android:src="@drawable/walnutprime_logo_white" android:scaleType="fitXY" android:adjustViewBounds="true" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/LDDVTitleTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/credit_line_is_due" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/LDDVDummyView" android:layout_width="match_parent" android:layout_height="60.0dp" />
+            <androidx.cardview.widget.CardView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:layout_marginBottom="72.0dp" android:layout_weight="1.0" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="6.0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:gravity="center" android:paddingLeft="20.0dp" android:paddingTop="12.0dp" android:paddingRight="20.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/select_a_purpose_for_withdrawal" />
+                    <LinearLayout android:orientation="horizontal" android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVGoShoppingLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVGoShoppingIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/phone_gadget" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVGoOnTripLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVGoOnTripIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/travel" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVPayBillsLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVPayBillsIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pay_bill" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVBikeLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVBikeIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/bike" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVHomeLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVHomeIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/home" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVBusinessLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVBusinessIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/business" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVEmergencyFundLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVEmergencyFundIV" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="fitXY" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/emergency" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/LDDVOtherLL" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <ImageView android:id="@id/LDDVOtherIV" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:gravity="center" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/other" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/LDDVTopupNameContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+                        <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/LDDVPurposeTitle" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/LDDVTopupNameLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <EditText android:theme="@style/LOCTextTheme" android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:textColorHint="@color/secondary_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/LDDVTopupName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp" android:singleLine="true" android:inputType="textCapWords|textNoSuggestions" android:privateImeOptions="nm" android:imeOptions="actionDone" android:imeActionLabel="Done" android:imeActionId="6" android:backgroundTint="@color/loc_divider" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <View android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/LDDVLoanTnC" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/loan_screen_tnc" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

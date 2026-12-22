@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="24.0dp" android:paddingTop="8.0dp" android:paddingRight="24.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textColor="@color/primary_text_color" android:gravity="top" android:id="@id/etIssue" android:background="@drawable/rounded_corner_hollow_grey_boundary" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="96.0dp" android:hint="@string/please_enter_your_message_max_160_characters" android:maxLength="160" android:inputType="textMultiLine" style="@style/TextStyle_Regular_14_Inter" />
+    <EditText android:textColor="@color/primary_text_color" android:id="@id/etEmail" android:background="@drawable/rounded_corner_hollow_grey_boundary" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:hint="@string/please_enter_your_email_address_optional" android:inputType="textEmailAddress" style="@style/TextStyle_Regular_14_Inter" />
+</LinearLayout>

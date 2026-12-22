@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="95.0dp" android:layout_margin="8.0dp" android:elevation="0.0dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="2.0dp" app:cardPreventCornerOverlap="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/internal_list_sms_event_view" />
+</androidx.cardview.widget.CardView>

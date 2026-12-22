@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/home_tab_selector" android:id="@id/tab_home" android:title="@string/home" />
+    <item android:icon="@drawable/pfm_tab_selector" android:id="@id/tab_pfm" android:title="@string/money_manager" />
+    <item android:icon="@drawable/shop_tab_selector" android:id="@id/tab_catalogue" android:title="@string/shop" android:visible="false" />
+    <item android:icon="@drawable/credit_tab_selector" android:id="@id/tab_loan" android:title="@string/credit" android:visible="false" />
+</menu>

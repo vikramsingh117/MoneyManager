@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/screen_background_primary" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ALIToolbar" android:background="@color/loc_layout_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize">
+        <androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="center_vertical" android:id="@id/ALIHome" android:background="@drawable/ripple" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginLeft="4.0dp" android:tint="@color/primary_text_color" app:srcCompat="@drawable/ic_arrow_back" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="left" android:id="@id/ALITitle" android:layout_width="match_parent" android:layout_height="70.0dp" android:layout_marginRight="48.0dp" android:text="@string/loc_faq_title" style="@style/TextStyle_Bold_17_Publica" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <View android:background="@drawable/loc_primary_gradient" android:layout_width="match_parent" android:layout_height="80.0dp" />
+        <androidx.cardview.widget.CardView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="16.0dp" android:elevation="4.0dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="6.0dp">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <WebView android:id="@id/ALIWebView" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/ALIWebProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:indeterminateOnly="true" android:indeterminateTint="@color/loc_primary" style="?android:progressBarStyleHorizontal" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+</LinearLayout>

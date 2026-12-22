@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="push_command" />
+        <EditText android:id="@id/etPushCommand" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="notification_title" />
+        <EditText android:id="@id/etNotificationTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="notification_msg" />
+        <EditText android:id="@id/etNotificationMsg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="intents" />
+        <EditText android:id="@id/etIntents" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

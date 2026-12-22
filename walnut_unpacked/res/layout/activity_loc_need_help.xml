@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ALNHRootLayout" android:background="@color/screen_background_primary" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/ALNHTopLayout" android:background="@drawable/loc_primary_gradient" android:paddingTop="@dimen/tool_bar_top_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:layout_width="match_parent" android:layout_height="136.0dp" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="top" android:id="@id/ALNHBgIV" android:layout_width="match_parent" android:layout_height="170.0dp" android:layout_marginLeft="32.0dp" android:layout_marginRight="32.0dp" android:src="@drawable/prime_bg" android:scaleType="fitCenter" android:adjustViewBounds="true" android:tint="@color/loc_buildings_background_tint" android:alpha="0.7" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ALNHMainLayout" android:paddingTop="@dimen/tool_bar_top_padding" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ALWAToolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize">
+            <androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="center_vertical" android:id="@id/ALWAHome" android:background="@drawable/ripple" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginLeft="4.0dp" android:tint="@color/loc_toolbar_icon_tint" app:srcCompat="@drawable/ic_arrow_back" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/ALWAFrameContainer" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <com.daamitt.walnut.app.customviews.CustomInsetLinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.daamitt.walnut.app.customviews.PagerContainer android:id="@id/ALWAPagerContainer" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.daamitt.walnut.app.customviews.NonSwipeableViewPager android:id="@id/ALWAViewPager" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+                </com.daamitt.walnut.app.customviews.PagerContainer>
+            </com.daamitt.walnut.app.customviews.CustomInsetLinearLayout>
+            <Button android:textColor="@color/loc_button_text_color" android:layout_gravity="center|bottom" android:id="@id/ALWABottomActionBtn" android:layout_marginBottom="16.0dp" android:minWidth="150.0dp" android:text="@string/submit" android:backgroundTint="@color/loc_button_normal" style="@style/Walnut.accentButtonStyle" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

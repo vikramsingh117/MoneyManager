@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="16.0dp">
+        <TextView android:textSize="@dimen/LargeText" android:id="@id/BOCLTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/not_getting_notifications" />
+        <TextView android:textSize="@dimen/SmallText" android:id="@id/BOCLSubTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginRight="8.0dp" android:text="@string/battery_opt_subtext" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="center" android:layout_width="300.0dp" android:layout_height="66.0dp" android:layout_marginTop="16.0dp">
+        <ImageView android:id="@id/BOCLDemoImage" android:layout_width="300.0dp" android:layout_height="66.0dp" android:src="@drawable/battery_optimisation3" />
+        <ImageView android:id="@id/BOCLDemoTouch" android:visibility="invisible" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="54.0dp" android:layout_marginTop="18.0dp" android:src="@drawable/circle_white" android:tint="@color/appprimary" android:alpha="0.5" />
+        <View android:id="@id/BOCLDemoRipple" android:background="@color/darkgray" android:visibility="invisible" android:layout_width="300.0dp" android:layout_height="54.0dp" android:layout_marginTop="6.0dp" android:alpha="0.3" />
+    </FrameLayout>
+</LinearLayout>

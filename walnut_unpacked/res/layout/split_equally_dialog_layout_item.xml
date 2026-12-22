@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="5.0dp" android:paddingTop="5.0dp" android:paddingRight="8.0dp" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/SEDLIName" android:paddingLeft="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:layout_gravity="bottom" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="shares" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="bottom" android:id="@id/SEDLIShareContainer" android:paddingLeft="8.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:background="@drawable/rounded_corner_grey_color" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/SEDLISubtractShare" android:background="@drawable/ripple" android:padding="4.0dp" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/ic_action_subtract_share" />
+                <TextView android:textSize="@dimen/MedText" android:id="@id/SEDLIShare" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:singleLine="true" android:includeFontPadding="false" />
+                <ImageView android:id="@id/SEDLIAddShare" android:background="@drawable/ripple" android:padding="4.0dp" android:layout_width="30.0dp" android:layout_height="30.0dp" app:srcCompat="@drawable/ic_add" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:layout_gravity="bottom" android:id="@id/textView2" android:paddingLeft="2.0dp" android:paddingBottom="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="2.0dp" android:text="shares" android:maxLines="1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right|center" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/MedText" android:layout_gravity="bottom" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:text="@string/currency" android:singleLine="true" android:includeFontPadding="false" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/SEDLInputLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-5.0dp">
+                <EditText android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:id="@id/SEDLIAmount" android:background="@drawable/dotted_underline" android:paddingLeft="5.0dp" android:paddingTop="5.0dp" android:paddingRight="5.0dp" android:paddingBottom="27.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="90.0dp" android:singleLine="true" android:includeFontPadding="false" android:digits="0123456789.+-()/*" android:inputType="phone" android:imeOptions="actionNext" android:imeActionLabel="NEXT" android:imeActionId="5" android:layerType="software" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

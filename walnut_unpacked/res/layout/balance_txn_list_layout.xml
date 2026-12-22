@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="140.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="16.0dp">
+        <ImageView android:id="@id/BTLLAddExpense" android:background="@drawable/circle_border_accent" android:padding="6.0dp" android:visibility="invisible" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="16.0dp" android:scaleType="fitXY" android:tint="@color/white" android:backgroundTint="@color/white" app:srcCompat="@drawable/ic_add" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/BTLLCalendar" android:background="@drawable/circle_border_accent" android:padding="8.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_action_calendar_dark" android:scaleType="fitXY" android:tint="@color/white" app:backgroundTint="@color/white" />
+        <ImageView android:id="@id/BTLLPay" android:background="@drawable/circle_border_accent" android:padding="8.0dp" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="16.0dp" android:src="@drawable/ic_action_rupee_dark" android:scaleType="fitXY" android:tint="@color/white" android:backgroundTint="@color/white" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/BTLLSpendContainer" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/whitelight" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Spends" />
+            <TextView android:textSize="@dimen/HugeText" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/BTLLSpends" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/whitelight" android:layout_gravity="center_horizontal" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/BTLLBalanceContainer" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <View android:id="@id/BTLLBalanceSeparator" android:background="@color/whitelighttransp2" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/whitelight" android:layout_gravity="center_horizontal" android:id="@id/BTLLBalanceTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Credit Available" />
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/HugeText" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/BTLLBalance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/BTLLBalanceLock" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/ic_action_lock_dark" />
+                    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/BTLLRefreshBtn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_marginLeft="4.0dp">
+                        <ImageView android:layout_gravity="center" android:padding="8.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_action_retry_blue" android:scaleType="fitXY" android:tint="@color/white" android:backgroundTint="@color/white" />
+                        <TextView android:textSize="@dimen/SmallText" android:textColor="@color/white" android:gravity="center" android:id="@id/BTLLRefreshText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_marginLeft="8.0dp" android:text="Needs Refresh" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/whitelight" android:layout_gravity="center_horizontal" android:id="@id/BTLLBalanceTime" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/BTLLAvailableCreditLL" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/whitelight" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Available Credit : " />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/whitelight" android:layout_gravity="center_vertical" android:id="@id/BTLLAvailableCredit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/BTLLAvailableCreditLock" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/ic_action_lock_dark" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

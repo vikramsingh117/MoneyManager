@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.daamitt.walnut.app.customviews.CustomInsetLinearLayout android:orientation="vertical" android:id="@id/llParentContainer" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/ARGLToolbar" android:background="@drawable/home_bg" android:paddingTop="@dimen/tool_bar_top_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:popupTheme="@style/PopupMenuTheme" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0sp" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/ARGLToolbarTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/bar_shadow" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <com.daamitt.walnut.app.customviews.Info android:id="@id/ARGLNoGroupInfo" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" app:info_action="@string/friends_tab_info_action" app:info_icon="@drawable/no_groups_empty_state" app:info_message="@string/no_recent_groups_info_message" app:info_title="@string/no_recent_groups_info_title" />
+        <include layout="@layout/split_txn_recent_layout" />
+    </FrameLayout>
+</com.daamitt.walnut.app.customviews.CustomInsetLinearLayout>

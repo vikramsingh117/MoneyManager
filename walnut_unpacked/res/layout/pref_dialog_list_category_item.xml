@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivIcon" android:background="@drawable/cat_background" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="16.0dp" android:scaleType="center" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="left|center" android:id="@id/tvName" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_margin="10.0dp" android:maxLines="2" android:layout_toLeftOf="@id/llAction" android:layout_toRightOf="@id/ivIcon" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llAction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="6.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <ImageView android:id="@id/ivDelete" android:visibility="invisible" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_action_delete_dark" android:scaleType="center" android:tint="@color/icon_tint" />
+        <ImageView android:id="@id/ivChangeCategoryColor" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_action_change_color_dark" android:scaleType="center" android:tint="@color/icon_tint" />
+        <ImageView android:id="@id/ivEdit" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_action_edit_dark" android:scaleType="center" android:tint="@color/icon_tint" />
+    </LinearLayout>
+    <View android:background="@color/txn_list_divider" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+</RelativeLayout>

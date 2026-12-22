@@ -1,0 +1,14 @@
+.class public interface abstract Lb3/j$d;
+.super Ljava/lang/Object;
+.source "DecodeJob.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lb3/j;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "d"
+.end annotation

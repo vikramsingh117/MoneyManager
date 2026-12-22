@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/tvTitle" android:paddingLeft="24.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Linked Refund Transactions" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/txnList" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.daamitt.walnut.app.customviews.CustomInsetLinearLayout android:orientation="vertical" android:id="@id/ASGMParentContainer" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/ASGMToolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:popupTheme="@style/PopupMenuTheme" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="20.0sp" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/ASGMToolbarTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/ASGMToolbarSubTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+                </LinearLayout>
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/ASGMToolbarSearchIV" android:background="@drawable/ripple" android:padding="12.0dp" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_search_white_24dp" />
+            </LinearLayout>
+        </androidx.appcompat.widget.Toolbar>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ASGMSearchBar" android:background="@drawable/rounded_corner_white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="6.0dp" android:layout_marginRight="8.0dp" android:layout_marginBottom="6.0dp">
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/ASGMHomeIB" android:background="@drawable/ripple" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_navigation_arrow_back_bluegray" android:tint="@color/pay_contact_search_view_tint" />
+            <EditText android:textSize="@dimen/MedText" android:id="@id/ASGMSearchET" android:background="@null" android:paddingLeft="16.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="@string/search_contact" android:singleLine="true" android:layout_weight="1.0" android:inputType="textPersonName|textCapWords" />
+            <ImageButton android:layout_gravity="center_vertical" android:id="@id/ASGMCancelIV" android:background="@drawable/ripple" android:visibility="invisible" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_navigation_cancel" android:tint="@color/pay_contact_search_view_tint" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/ASGMSearchView" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/ASGMSelectedContactLL" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <HorizontalScrollView android:id="@id/ASGMSelectedContactSV" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ASGMSelectedContactContainerLL" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </HorizontalScrollView>
+                <View android:background="@color/darkgray" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:layout_marginBottom="1.0dp" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="@dimen/LargeText" android:layout_gravity="center_horizontal" android:id="@id/ASGMNoContactTV" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/no_contacts_found" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/ASGMProgress" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:indeterminate="true" style="?android:progressBarStyle" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/ASGMAllContactRV" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ASGMSearchResultLL" android:background="@color/screen_background_primary" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/ASGMSearchContactRV" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <FrameLayout android:id="@id/ASGMFabParentContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="12.0dp" android:layout_marginBottom="8.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+            <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/ASGMNextFab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow_forward_dark" android:tint="@color/icon_reverse_tint" app:backgroundTint="@color/home_fab" app:elevation="4.0dp" app:fabSize="normal" app:rippleColor="@color/appprimary" app:useCompatPadding="true" />
+        </FrameLayout>
+        <View android:background="@drawable/bar_shadow" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    </RelativeLayout>
+</com.daamitt.walnut.app.customviews.CustomInsetLinearLayout>

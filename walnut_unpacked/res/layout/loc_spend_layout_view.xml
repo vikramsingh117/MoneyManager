@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/LSLVIntroContainer" android:paddingTop="8.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+            <ImageView android:layout_gravity="center" android:id="@id/LSLVIntroImage" android:layout_width="64.0dp" android:layout_height="64.0dp" android:layout_marginLeft="4.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="-10.0dp" android:layout_marginBottom="4.0dp" android:src="@drawable/loc_phone_icon" />
+            <com.daamitt.walnut.app.customviews.ArcProgressBar android:layout_gravity="center" android:id="@id/LSLVArcProgressBar" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="16.0dp" app:arc_angle="360.0" app:arc_finished_color="@color/loc_primary" app:arc_progress="0" app:arc_start_angle="-90.0" app:arc_stroke_width="3.0dp" app:arc_suffix_text_size="0.0dp" app:arc_text_color="@color/secondary_text_color" app:arc_text_size="@dimen/TinySmallestText" app:arc_unfinished_color="@color/lighter_gray_f2" />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="16.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/LSLVAWalnutLogoIV" android:layout_width="wrap_content" android:layout_height="20.0dp" android:src="@drawable/walnutprime_logo_orange" android:adjustViewBounds="true" />
+                    <TextView android:textSize="@dimen/SmallestText" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/LSLVApplicationStatus" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <ProgressBar android:layout_gravity="top" android:id="@id/LSLVStateChanged" android:visibility="invisible" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="2.0dp" android:indeterminate="true" style="?android:progressBarStyle" />
+                    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:ellipsize="end" android:layout_gravity="left|center" android:id="@id/LSLVShortTitle" android:paddingRight="34.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:maxLines="1" android:singleLine="true" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="left" android:id="@id/LSLVTitle" android:paddingLeft="16.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageButton android:gravity="right" android:layout_gravity="right" android:id="@id/LSLVOptout" android:background="@drawable/ripple" android:padding="6.0dp" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="6.0dp" android:src="@drawable/ic_action_cancel" android:scaleType="fitXY" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/LSLVParentContainer" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/LSLVAmountStatusContainer" android:background="@color/loc_slider_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="-8.0dp" android:layout_marginBottom="8.0dp">
+            <View android:layout_gravity="center_vertical" android:id="@id/LSLVSlider" android:background="@drawable/circle_loc_gradient" android:layout_width="118.0dp" android:layout_height="102.0dp" android:layout_marginLeft="100.0dp" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <TextView android:textSize="@dimen/HugeText" android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/LSLVAmount" android:background="@color/card_background" android:paddingLeft="16.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                <View android:background="@color/card_background" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+                <LinearLayout android:orientation="vertical" android:id="@id/LSLVLoadingContainer" android:layout_width="142.0dp" android:layout_height="match_parent">
+                    <View android:background="@color/card_background" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                    <ImageView android:layout_width="142.0dp" android:layout_height="28.0dp" android:src="@drawable/loc_loading" android:scaleType="fitXY" app:tint="@color/card_background" />
+                    <View android:background="@color/card_background" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                </LinearLayout>
+                <View android:background="@color/card_background" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+                <FrameLayout android:background="@color/card_background" android:paddingRight="12.0dp" android:layout_width="60.0dp" android:layout_height="match_parent">
+                    <ImageView android:layout_gravity="center" android:id="@id/LSLBank" android:padding="8.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_action_bank_trim" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/LSLVPrimeDaysLeftLL" android:paddingBottom="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp">
+                <com.daamitt.walnut.app.customviews.ArcProgressBar android:layout_gravity="center" android:id="@id/LSLVArcDaysProgressBar" android:layout_width="40.0dp" android:layout_height="40.0dp" app:arc_angle="360.0" app:arc_finished_color="@color/loc_primary" app:arc_progress="0" app:arc_start_angle="-90.0" app:arc_stroke_width="3.0dp" app:arc_suffix_text_size="0.0dp" app:arc_text_color="@color/tertiary_text_color" app:arc_text_size="@dimen/TinySmallestText" app:arc_unfinished_color="@color/lighter_gray_f2" />
+                <TextView android:textSize="@dimen/TinySmallestText" android:id="@id/LSLVDaysLeftTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Days to go" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/loc_grey" android:id="@id/LSLVPrimeDaysLeftTV" android:paddingLeft="16.0dp" android:paddingTop="10.0dp" android:paddingRight="16.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/l_red" android:id="@id/LSLVStatusMessage" android:paddingLeft="16.0dp" android:paddingRight="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/LSLVDocumentStatusContainer" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="10.0dp" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/rounded_corner_loc" android:layout_width="48.0dp" android:layout_height="58.0dp" android:layout_marginRight="8.0dp">
+                <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/LSLVAppointmentDay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" />
+                <TextView android:textSize="@dimen/SmallText" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/LSLVAppointmentDate" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/LSLVAppointmentMonth" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/LSLVAppointmentMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Visit scheduled" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/loc_appointment_text_color" android:id="@id/LSLVAppointmentTimeSlot" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/a_red" android:gravity="center_vertical" android:id="@id/LSLVAppointmentNotConfirmed" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="(Not confirmed yet)" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/LSLVOfflineDocumentContainer" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_gravity="center" android:id="@id/docVerifyImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp">
+                <ImageView android:layout_width="44.0dp" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:src="@drawable/ic_document_pending" android:adjustViewBounds="true" />
+            </FrameLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_gravity="left|center" android:id="@id/LSLVOfflineDocTitle" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/axio_prime_will_be_activated" android:maxLines="1" android:singleLine="true" />
+                <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:layout_gravity="left" android:id="@id/LSLVOfflineDocMsg" android:paddingLeft="12.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Awaiting document verification" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/LSLVAutoDebitContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@color/manual_screen_divider" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="6.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/auto_debit_info_message" android:layout_weight="1.0" />
+                <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="center_vertical" android:id="@id/LOEVFloatBtn" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="4.0dp" android:src="@drawable/ic_arrow_right" android:scaleType="center" android:tint="@color/icon_tint" app:backgroundTint="@color/fab_background" app:elevation="2.0dp" app:fabSize="mini" app:rippleColor="@color/gray_light" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@id/LSLVOfferContainerLL" android:background="@color/loc_light_accent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:id="@id/LSLVOfferTitle" android:paddingLeft="16.0dp" android:paddingTop="10.0dp" android:paddingRight="16.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/LSLVTopUpContainerLL" android:paddingTop="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@color/loc_divider" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" />
+            <LinearLayout android:orientation="vertical" android:id="@id/LSLVOngoingTopupLL" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

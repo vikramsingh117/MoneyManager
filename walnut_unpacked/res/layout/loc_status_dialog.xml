@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/LSDLoanLogoIV" android:layout_width="wrap_content" android:layout_height="16.0dp" android:layout_marginLeft="24.0dp" android:layout_marginTop="24.0dp" android:src="@drawable/walnutprime_logo_orange" android:adjustViewBounds="true" />
+    <TextView android:textSize="@dimen/BigText" android:textColor="@color/black" android:id="@id/LSDTitleTV" android:paddingTop="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp" android:layout_marginBottom="20.0dp" />
+    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:id="@id/LSDMessageTV" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="24.0dp" android:layout_marginBottom="8.0dp" />
+    <Button android:textSize="17.0sp" android:textColor="@color/loc_primary" android:layout_gravity="right" android:id="@id/LSDNeutralButton" android:background="@drawable/ripple_masked" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:layout_marginBottom="8.0dp" android:text="@string/ok" android:layout_alignParentRight="true" android:textAllCaps="true" />
+</LinearLayout>

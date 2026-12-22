@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/ASLTopMerchantCV" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="2.0dp" app:cardElevation="1.5dp">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/ripple_masked" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:gravity="center_vertical" android:id="@id/ASLTopVisitCardTitleTV" android:paddingLeft="24.0dp" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/top_visit" />
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="24.0dp" android:paddingTop="10.0dp" android:paddingRight="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/LMIMedalBgRL" android:layout_width="40.0dp" android:layout_height="40.0dp">
+                    <ImageView android:id="@id/LMIMerchantMedalIV" android:background="@drawable/cat_background" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_action_category" android:scaleType="center" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:paddingLeft="24.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/BigText" android:textColor="@color/primary_text_color" android:layout_gravity="center_vertical" android:id="@id/LMIMerchantTV" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:layout_gravity="center_vertical" android:id="@id/LMIMerchantVisitCountTV" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/SMVUserExperienceRL" android:background="@drawable/ripple_masked" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp">
+                        <ImageView android:id="@id/SMVUserExperienceIV" android:padding="4.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:layout_gravity="center_vertical" android:id="@id/LMIMerchantSpendsVisitTV" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/SMVExperienceLL" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="86.0dp" android:layout_marginTop="2.0dp">
+                <ImageView android:id="@id/SMVLoveIV" android:padding="4.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/experience_love_unselected" />
+                <View android:background="@color/lighter_gray_f2" android:layout_width="2.0px" android:layout_height="40.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" />
+                <ImageView android:id="@id/SMVHappyIV" android:padding="4.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/experience_happy_unselected" />
+                <View android:background="@color/lighter_gray_f2" android:layout_width="2.0px" android:layout_height="40.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" />
+                <ImageView android:id="@id/SMVSadIV" android:padding="4.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/experience_sad_unselected" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="10.0dp" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ASLTopMerchantFooter" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:background="@color/darker_gray" android:layout_width="match_parent" android:layout_height="1.0px" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <Button android:textSize="@dimen/SmallText" android:textColor="@color/appprimary" android:layout_gravity="right" android:id="@id/ASLTopMerchantStats" android:background="@drawable/ripple_masked" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/stats" android:drawableLeft="@drawable/ic_action_graph_dark" android:drawablePadding="5.0dp" android:layout_centerInParent="true" android:textAllCaps="false" android:paddingEnd="10.0dp" />
+                    <Button android:textSize="@dimen/SmallText" android:textColor="@color/appprimary" android:layout_gravity="right" android:id="@id/ASLTopMerchantShare" android:background="@drawable/ripple_masked" android:paddingRight="18.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/action_share" android:drawableLeft="@drawable/ic_action_share_dark" android:drawablePadding="5.0dp" android:layout_alignParentRight="true" android:textAllCaps="false" android:paddingEnd="18.0dp" />
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

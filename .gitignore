@@ -1,0 +1,14 @@
+# Decompiled read-only reference (huge)
+walnut_jadx/
+
+# Build & signing outputs
+walnut_rebuilt.apk
+walnut_signed/
+custom_build/
+*.apk
+*.idsig
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+desktop.ini

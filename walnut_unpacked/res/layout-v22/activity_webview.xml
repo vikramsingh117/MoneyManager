@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/rootLayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/toolbar" android:background="@color/appprimary" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:layout_collapseMode="pin" app:popupTheme="@style/PopupMenuTheme" app:theme="@style/ToolBarStyleTextAppearance" />
+    <ProgressBar android:id="@id/progressBusy" android:background="@color/appprimary" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/appbar_progress_bar_top_padding" style="?android:progressBarStyleHorizontal" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/AWVSwipeRefresh" android:layout_width="match_parent" android:layout_height="match_parent">
+            <WebView android:id="@id/webView" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/webProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:indeterminateOnly="true" style="?android:progressBarStyleHorizontal" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/llError" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/ic_error_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_no_internet" />
+            <TextView android:textColor="@color/whats_new_color" android:gravity="center_horizontal" android:id="@id/tvInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="@string/unable_to_connect" style="@style/TextStyle_Bold_17_Inter" />
+            <TextView android:textColor="@color/wave_color" android:layout_gravity="center_horizontal" android:id="@id/tvAction" android:background="@drawable/ripple_masked" android:paddingLeft="8.0dp" android:paddingTop="4.0dp" android:paddingRight="8.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:tint="@color/wave_color" android:text="@string/retry" android:paddingHorizontal="8.0dp" android:paddingVertical="4.0dp" style="@style/TextStyle_Bold_14_Inter" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

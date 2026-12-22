@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvLoanTranches" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="8.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/primary_text_color" android:id="@id/tvEmpty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/empty" style="@style/TextStyle_Bold_14_Inter" />
+        <TextView android:textColor="@color/secondary_text_color" android:id="@id/tvThatsAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/thats_all" style="@style/TextStyle_Bold_12_Inter" />
+        <TextView android:textColor="@color/secondary_text_color" android:id="@id/tvMessage" android:paddingTop="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextStyle_Bold_12_Inter" />
+    </LinearLayout>
+</LinearLayout>
