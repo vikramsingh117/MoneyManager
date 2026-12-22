@@ -1389,7 +1389,7 @@
 
     const-string v2, "pfmLayoutBinding.HLCreditCardsContainerCV"
 
-    if-eqz v1, :cond_16
+    goto :cond_16
 
     .line 185
     invoke-virtual {v0}, Lc6/e0;->d()Ly5/u0;
@@ -1421,7 +1421,7 @@
 
     const-string v2, "pfmLayoutBinding.accountsContainerCV"
 
-    if-eqz v1, :cond_17
+    goto :goto_f
 
     .line 187
     invoke-virtual {v0}, Lc6/e0;->d()Ly5/u0;
@@ -1449,9 +1449,7 @@
 
     .line 188
     :goto_f
-    iget-boolean p1, p1, Lc6/j1;->m:Z
-
-    if-eqz p1, :cond_18
+    goto :cond_18
 
     .line 189
     invoke-virtual {v0}, Lc6/e0;->c()Lcom/daamitt/walnut/app/groups/j;

@@ -264,7 +264,7 @@
     :cond_9
     iget-object v2, p1, Lcom/daamitt/walnut/app/MainActivity;->T:Ll7/f0;
 
-    instance-of v2, v2, Lt7/m;
+    instance-of v2, v2, Lcom/daamitt/walnut/app/ProfileFragment;
 
     if-nez v2, :cond_a
 
@@ -284,7 +284,7 @@
     .line 35
     invoke-virtual {v3, v2}, Landroidx/fragment/app/b;->p(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/j0;
 
-    iget-object v2, p1, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object v2, p1, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     .line 36
     invoke-virtual {v3, v2}, Landroidx/fragment/app/b;->s(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/j0;
@@ -297,7 +297,7 @@
     iput v4, p1, Lcom/daamitt/walnut/app/MainActivity;->S:I
 
     .line 39
-    iget-object v2, p1, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object v2, p1, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     iput-object v2, p1, Lcom/daamitt/walnut/app/MainActivity;->T:Ll7/f0;
 

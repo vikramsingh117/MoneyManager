@@ -39,7 +39,7 @@
 
 .field public W:Ll6/d;
 
-.field public X:Lt7/m;
+.field public X:Lcom/daamitt/walnut/app/ProfileFragment;
 
 .field public Y:Lm7/a;
 
@@ -2716,19 +2716,19 @@
     if-eqz v0, :cond_2
 
     .line 12
-    check-cast v0, Lt7/m;
+    check-cast v0, Lcom/daamitt/walnut/app/ProfileFragment;
 
-    iput-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iput-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     goto :goto_2
 
     .line 13
     :cond_2
-    new-instance v0, Lt7/m;
+    new-instance v0, Lcom/daamitt/walnut/app/ProfileFragment;
 
-    invoke-direct {v0}, Lt7/m;-><init>()V
+    invoke-direct {v0}, Lcom/daamitt/walnut/app/ProfileFragment;-><init>()V
 
-    iput-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iput-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     .line 14
     :goto_2
@@ -2811,7 +2811,7 @@
 
     .line 23
     :cond_5
-    iget-object v6, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object v6, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     iput-object v6, p0, Lcom/daamitt/walnut/app/MainActivity;->T:Ll7/f0;
 
@@ -2937,7 +2937,7 @@
 
     .line 42
     :cond_a
-    iget-object p1, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object p1, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     invoke-virtual {p1}, Landroidx/fragment/app/Fragment;->D()Z
 
@@ -2946,13 +2946,13 @@
     if-nez p1, :cond_b
 
     .line 43
-    iget-object p1, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object p1, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     .line 44
     invoke-virtual {v0, v6, p1, v3, v5}, Landroidx/fragment/app/b;->g(ILandroidx/fragment/app/Fragment;Ljava/lang/String;I)V
 
     .line 45
-    iget-object p1, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object p1, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
     invoke-virtual {v0, p1}, Landroidx/fragment/app/b;->p(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/j0;
 
@@ -5177,9 +5177,9 @@
     if-ne v0, v1, :cond_2
 
     .line 3
-    iget-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lt7/m;
+    iget-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->X:Lcom/daamitt/walnut/app/ProfileFragment;
 
-    invoke-virtual {v0}, Lt7/m;->onSearchClicked()V
+    # onSearchClicked removed for ProfileFragment
 
     goto :goto_0
 

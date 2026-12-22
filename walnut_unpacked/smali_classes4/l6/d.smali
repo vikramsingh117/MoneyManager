@@ -322,44 +322,6 @@
     .line 10
     invoke-static {p1, p2}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "btnReadSms"
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_skip_read_sms
-
-    new-instance v1, Lcom/daamitt/walnut/app/ReadSmsClickListener;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->d0()Landroidx/fragment/app/q;
-
-    move-result-object p2
-
-    invoke-direct {v1, p2}, Lcom/daamitt/walnut/app/ReadSmsClickListener;-><init>(Landroid/app/Activity;)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    :cond_skip_read_sms
-    const-string v0, "btnImportCsv"
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_skip_import_csv
-
-    new-instance v1, Lcom/daamitt/walnut/app/ReportImporter$ImportClickListener;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->d0()Landroidx/fragment/app/q;
-
-    move-result-object p2
-
-    invoke-direct {v1, p2}, Lcom/daamitt/walnut/app/ReportImporter$ImportClickListener;-><init>(Landroid/app/Activity;)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    :cond_skip_import_csv
     return-object p1
 .end method
 

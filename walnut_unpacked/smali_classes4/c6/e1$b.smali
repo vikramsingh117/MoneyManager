@@ -293,7 +293,7 @@
 
     const/4 v15, 0x0
 
-    const/16 v16, 0x5
+    const/16 v16, 0x1e
 
     const/16 v17, 0x0
 
