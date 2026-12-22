@@ -1,6 +1,8 @@
 package com.daamitt.walnut.app;
 
+import android.app.AlertDialog;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
@@ -11,12 +13,18 @@ import android.graphics.RectF;
 import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.view.View;
+import android.widget.TextView;
 import com.daamitt.walnut.app.database.c;
 import com.daamitt.walnut.app.pfm.CategoryTxnListActivity;
+import java.lang.ref.WeakReference;
+import java.text.NumberFormat;
+import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Calendar;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 
 public class PieChartView extends View {
 
@@ -45,6 +53,22 @@ public class PieChartView extends View {
         }
     }
 
+    private static final class MonthEntry {
+        final int year;
+        final int month;
+        final String label;
+        double total;
+        int count;
+        MonthEntry(int year, int month, String label) {
+            this.year = year;
+            this.month = month;
+            this.label = label;
+        }
+    }
+
+    private static int sSelectedYear = -1;
+    private static int sSelectedMonth = -1;
+
     private final List<Slice> slices = new ArrayList<Slice>();
     private double totalAmount = 0.0;
     private final Paint arcPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
@@ -52,6 +76,9 @@ public class PieChartView extends View {
     private final Paint textPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint subTextPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final RectF arcRect = new RectF();
+
+    private WeakReference<TextView> monthLabelRef = null;
+    private WeakReference<View> nextBtnRef = null;
 
     private float pieCx, pieCy, pieRadius;
     private float legendX, legendStartY, legendLineH;
@@ -73,12 +100,216 @@ public class PieChartView extends View {
     }
 
     private void init() {
+        ensureMonthInitialized();
         arcPaint.setStyle(Paint.Style.FILL);
         holePaint.setStyle(Paint.Style.FILL);
         holePaint.setColor(Color.parseColor("#1E1E1E"));
         textPaint.setColor(Color.WHITE);
         subTextPaint.setColor(Color.parseColor("#AAAAAA"));
         refresh();
+    }
+
+    private static synchronized void ensureMonthInitialized() {
+        if (sSelectedYear < 0 || sSelectedMonth < 0) {
+            Calendar now = Calendar.getInstance();
+            sSelectedYear = now.get(Calendar.YEAR);
+            sSelectedMonth = now.get(Calendar.MONTH);
+        }
+    }
+
+    private static synchronized Calendar getSelectedMonthStart() {
+        ensureMonthInitialized();
+        Calendar c = Calendar.getInstance();
+        c.clear();
+        c.set(Calendar.YEAR, sSelectedYear);
+        c.set(Calendar.MONTH, sSelectedMonth);
+        c.set(Calendar.DAY_OF_MONTH, 1);
+        return c;
+    }
+
+    private static synchronized void setSelectedMonth(int year, int month) {
+        sSelectedYear = year;
+        sSelectedMonth = month;
+    }
+
+    private static synchronized void shiftSelectedMonth(int delta) {
+        Calendar c = getSelectedMonthStart();
+        c.add(Calendar.MONTH, delta);
+        Calendar max = getMaxAllowedMonth();
+        if (delta > 0 && c.after(max)) {
+            c = max;
+        }
+        sSelectedYear = c.get(Calendar.YEAR);
+        sSelectedMonth = c.get(Calendar.MONTH);
+    }
+
+    private static Calendar getMaxAllowedMonth() {
+        Calendar now = Calendar.getInstance();
+        now.set(Calendar.DAY_OF_MONTH, 1);
+        now.set(Calendar.HOUR_OF_DAY, 0);
+        now.set(Calendar.MINUTE, 0);
+        now.set(Calendar.SECOND, 0);
+        now.set(Calendar.MILLISECOND, 0);
+        return now;
+    }
+
+    public static void attachControls(View root) {
+        if (root == null) {
+            return;
+        }
+        View chartView = root.findViewWithTag("pieChartView");
+        if (!(chartView instanceof PieChartView)) {
+            return;
+        }
+        final PieChartView pie = (PieChartView) chartView;
+        View tvObj = root.findViewWithTag("tvPieMonth");
+        View prevBtn = root.findViewWithTag("btnPrevMonth");
+        View nextBtn = root.findViewWithTag("btnNextMonth");
+
+        if (tvObj instanceof TextView) {
+            pie.monthLabelRef = new WeakReference<TextView>((TextView) tvObj);
+            tvObj.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    pie.showMonthPickerDialog();
+                }
+            });
+        }
+        if (nextBtn != null) {
+            pie.nextBtnRef = new WeakReference<View>(nextBtn);
+            nextBtn.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    shiftSelectedMonth(1);
+                    pie.refresh();
+                }
+            });
+        }
+        if (prevBtn != null) {
+            prevBtn.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    shiftSelectedMonth(-1);
+                    pie.refresh();
+                }
+            });
+        }
+        pie.updateHeaderControls();
+    }
+
+    public static void refreshInRoot(View root) {
+        if (root == null) {
+            return;
+        }
+        View chartView = root.findViewWithTag("pieChartView");
+        if (chartView instanceof PieChartView) {
+            PieChartView pie = (PieChartView) chartView;
+            if (pie.monthLabelRef == null || pie.monthLabelRef.get() == null) {
+                attachControls(root);
+            }
+            pie.refresh();
+        }
+    }
+
+    private void showMonthPickerDialog() {
+        final List<MonthEntry> entries = queryAvailableMonths();
+        if (entries.isEmpty()) {
+            return;
+        }
+        NumberFormat nf = NumberFormat.getIntegerInstance(Locale.US);
+        String[] labels = new String[entries.size()];
+        for (int i = 0; i < entries.size(); i++) {
+            MonthEntry m = entries.get(i);
+            if (m.total > 0.0) {
+                labels[i] = m.label + "  \u2022  \u20B9" + nf.format(Math.round(m.total)) + " (" + m.count + ")";
+            } else {
+                labels[i] = m.label;
+            }
+        }
+        new AlertDialog.Builder(getContext())
+            .setTitle("Select Month")
+            .setItems(labels, new DialogInterface.OnClickListener() {
+                @Override
+                public void onClick(DialogInterface dialog, int which) {
+                    MonthEntry chosen = entries.get(which);
+                    setSelectedMonth(chosen.year, chosen.month);
+                    refresh();
+                }
+            })
+            .setNegativeButton("Cancel", null)
+            .show();
+    }
+
+    private List<MonthEntry> queryAvailableMonths() {
+        LinkedHashMap<String, MonthEntry> map = new LinkedHashMap<String, MonthEntry>();
+        Calendar now = getMaxAllowedMonth();
+        SimpleDateFormat fmt = new SimpleDateFormat("MMMM yyyy", Locale.ENGLISH);
+        String nowKey = now.get(Calendar.YEAR) + "-" + now.get(Calendar.MONTH);
+        map.put(nowKey, new MonthEntry(now.get(Calendar.YEAR), now.get(Calendar.MONTH), fmt.format(now.getTime())));
+
+        Cursor cursor = null;
+        try {
+            SQLiteDatabase db = c.h1(getContext()).getWritableDatabase();
+            cursor = db.rawQuery(
+                "SELECT txnDate, amount FROM walnutTransactions " +
+                "WHERE flags & 16 = 0 AND flags & 8 = 0 AND flags & 128 = 0 AND flags & 32 = 0 AND type != 17 " +
+                "ORDER BY txnDate DESC",
+                null
+            );
+            if (cursor != null) {
+                Calendar cal = Calendar.getInstance();
+                while (cursor.moveToNext()) {
+                    long dt = cursor.getLong(0);
+                    double amt = cursor.getDouble(1);
+                    if (amt <= 0.0) continue;
+                    cal.setTimeInMillis(dt);
+                    int y = cal.get(Calendar.YEAR);
+                    int m = cal.get(Calendar.MONTH);
+                    String key = y + "-" + m;
+                    MonthEntry entry = map.get(key);
+                    if (entry == null) {
+                        Calendar disp = Calendar.getInstance();
+                        disp.clear();
+                        disp.set(Calendar.YEAR, y);
+                        disp.set(Calendar.MONTH, m);
+                        disp.set(Calendar.DAY_OF_MONTH, 1);
+                        entry = new MonthEntry(y, m, fmt.format(disp.getTime()));
+                        map.put(key, entry);
+                    }
+                    entry.total += amt;
+                    entry.count += 1;
+                }
+            }
+        } catch (Exception ignored) {
+        } finally {
+            if (cursor != null) cursor.close();
+        }
+        return new ArrayList<MonthEntry>(map.values());
+    }
+
+    private void updateHeaderControls() {
+        Calendar start = getSelectedMonthStart();
+        if (monthLabelRef != null) {
+            TextView tv = monthLabelRef.get();
+            if (tv != null) {
+                String monthName = new SimpleDateFormat("MMMM yyyy", Locale.ENGLISH).format(start.getTime());
+                if (totalAmount > 0.0) {
+                    String amt = NumberFormat.getIntegerInstance(Locale.US).format(Math.round(totalAmount));
+                    tv.setText(monthName + "  \u2022  \u20B9" + amt);
+                } else {
+                    tv.setText(monthName);
+                }
+            }
+        }
+        if (nextBtnRef != null) {
+            View next = nextBtnRef.get();
+            if (next != null) {
+                Calendar max = getMaxAllowedMonth();
+                boolean atCurrent = !start.before(max);
+                next.setEnabled(!atCurrent);
+                next.setAlpha(atCurrent ? 0.3f : 1.0f);
+            }
+        }
     }
 
     @Override
@@ -96,20 +327,17 @@ public class PieChartView extends View {
         totalAmount = 0.0;
         Cursor cursor = null;
         try {
-            Calendar start = Calendar.getInstance();
-            start.set(Calendar.DAY_OF_MONTH, 1);
-            start.set(Calendar.HOUR_OF_DAY, 0);
-            start.set(Calendar.MINUTE, 0);
-            start.set(Calendar.SECOND, 0);
-            start.set(Calendar.MILLISECOND, 0);
+            Calendar start = getSelectedMonthStart();
+            Calendar end = (Calendar) start.clone();
+            end.add(Calendar.MONTH, 1);
 
             SQLiteDatabase db = c.h1(getContext()).getWritableDatabase();
             cursor = db.rawQuery(
                 "SELECT COALESCE(NULLIF(categories, ''), 'Other') AS cat, SUM(amount) AS total, COUNT(*) AS cnt " +
                 "FROM walnutTransactions " +
-                "WHERE txnDate >= ? AND flags & 16 = 0 AND flags & 8 = 0 AND flags & 128 = 0 AND flags & 32 = 0 AND type != 17 " +
+                "WHERE txnDate >= ? AND txnDate < ? AND flags & 16 = 0 AND flags & 8 = 0 AND flags & 128 = 0 AND flags & 32 = 0 AND type != 17 " +
                 "GROUP BY cat ORDER BY total DESC",
-                new String[]{String.valueOf(start.getTimeInMillis())}
+                new String[]{String.valueOf(start.getTimeInMillis()), String.valueOf(end.getTimeInMillis())}
             );
             if (cursor != null) {
                 double otherSum = 0.0;
@@ -137,6 +365,7 @@ public class PieChartView extends View {
         } finally {
             if (cursor != null) cursor.close();
         }
+        updateHeaderControls();
         invalidate();
     }
 
@@ -177,7 +406,8 @@ public class PieChartView extends View {
 
         if (slices.isEmpty() || totalAmount <= 0.0) {
             subTextPaint.setTextAlign(Paint.Align.CENTER);
-            canvas.drawText("No expenses this month", w / 2f, h / 2f, subTextPaint);
+            String mLabel = new SimpleDateFormat("MMM yyyy", Locale.ENGLISH).format(getSelectedMonthStart().getTime());
+            canvas.drawText("No expenses in " + mLabel, w / 2f, h / 2f, subTextPaint);
             return;
         }
 
@@ -270,17 +500,14 @@ public class PieChartView extends View {
 
     private void openCategoryDetail(String rawCategory) {
         try {
-            Calendar start = Calendar.getInstance();
-            start.set(Calendar.DAY_OF_MONTH, 1);
-            start.set(Calendar.HOUR_OF_DAY, 0);
-            start.set(Calendar.MINUTE, 0);
-            start.set(Calendar.SECOND, 0);
-            start.set(Calendar.MILLISECOND, 0);
-            String monthTitle = start.getDisplayName(Calendar.MONTH, Calendar.LONG, Locale.ENGLISH);
+            Calendar start = getSelectedMonthStart();
+            Calendar end = (Calendar) start.clone();
+            end.add(Calendar.MONTH, 1);
+            String monthTitle = new SimpleDateFormat("MMM yyyy", Locale.ENGLISH).format(start.getTime());
             Intent intent = CategoryTxnListActivity.c0(
                 getContext(),
                 start.getTimeInMillis(),
-                System.currentTimeMillis(),
+                end.getTimeInMillis() - 1L,
                 monthTitle,
                 rawCategory
             );

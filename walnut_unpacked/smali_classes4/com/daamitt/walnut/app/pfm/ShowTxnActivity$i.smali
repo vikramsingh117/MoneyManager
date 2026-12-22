@@ -195,7 +195,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_4
+    goto :cond_4
 
     .line 17
     iget-object v0, p0, Lcom/daamitt/walnut/app/pfm/ShowTxnActivity$i;->q:Lcom/daamitt/walnut/app/pfm/ShowTxnActivity;

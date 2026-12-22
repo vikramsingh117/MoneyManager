@@ -1849,7 +1849,7 @@
 
     move-result v8
 
-    if-eqz v8, :cond_1c
+    nop
 
     .line 159
     invoke-virtual {v7, v6}, Landroid/view/View;->setVisibility(I)V

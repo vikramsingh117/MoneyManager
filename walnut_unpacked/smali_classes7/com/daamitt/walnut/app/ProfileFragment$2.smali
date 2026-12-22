@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 79
+    .line 83
     iput-object p1, p0, Lcom/daamitt/walnut/app/ProfileFragment$2;->this$0:Lcom/daamitt/walnut/app/ProfileFragment;
 
     iput-object p2, p0, Lcom/daamitt/walnut/app/ProfileFragment$2;->val$act:Landroid/app/Activity;
@@ -45,76 +45,21 @@
 
 # virtual methods
 .method public onClick(Landroid/view/View;)V
-    .registers 6
-
-    .line 82
-    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
-
-    move-result-object p1
-
-    .line 83
-    const/4 v0, 0x5
-
-    const/4 v1, 0x1
-
-    invoke-virtual {p1, v0, v1}, Ljava/util/Calendar;->set(II)V
-
-    .line 84
-    const/16 v0, 0xb
-
-    const/4 v1, 0x0
-
-    invoke-virtual {p1, v0, v1}, Ljava/util/Calendar;->set(II)V
-
-    .line 85
-    const/16 v0, 0xc
-
-    invoke-virtual {p1, v0, v1}, Ljava/util/Calendar;->set(II)V
+    .registers 5
 
     .line 86
-    const/16 v0, 0xd
+    iget-object p1, p0, Lcom/daamitt/walnut/app/ProfileFragment$2;->val$act:Landroid/app/Activity;
 
-    invoke-virtual {p1, v0, v1}, Ljava/util/Calendar;->set(II)V
-
-    .line 87
-    const/16 v0, 0xe
-
-    invoke-virtual {p1, v0, v1}, Ljava/util/Calendar;->set(II)V
-
-    .line 88
     new-instance v0, Landroid/content/Intent;
 
     iget-object v1, p0, Lcom/daamitt/walnut/app/ProfileFragment$2;->val$act:Landroid/app/Activity;
 
-    const-class v2, Lcom/daamitt/walnut/app/pfm/TagsListActivity;
+    const-class v2, Lcom/daamitt/walnut/app/settings/AppSettingsActivity;
 
     invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    .line 89
-    const-string v1, "StartPoint"
+    invoke-virtual {p1, v0}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
 
-    invoke-virtual {p1}, Ljava/util/Calendar;->getTimeInMillis()J
-
-    move-result-wide v2
-
-    invoke-virtual {v0, v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
-
-    .line 90
-    const-string p1, "EndPoint"
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v1
-
-    invoke-virtual {v0, p1, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
-
-    .line 91
-    iget-object p1, p0, Lcom/daamitt/walnut/app/ProfileFragment$2;->val$act:Landroid/app/Activity;
-
-    const/16 v1, 0x11b3
-
-    invoke-virtual {p1, v0, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
-
-    .line 92
+    .line 87
     return-void
 .end method

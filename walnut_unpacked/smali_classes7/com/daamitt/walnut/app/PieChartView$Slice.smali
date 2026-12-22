@@ -32,21 +32,21 @@
 .method constructor <init>(Ljava/lang/String;Ljava/lang/String;DI)V
     .registers 6
 
-    .line 40
+    .line 48
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 41
+    .line 49
     iput-object p1, p0, Lcom/daamitt/walnut/app/PieChartView$Slice;->rawCategory:Ljava/lang/String;
 
-    .line 42
+    .line 50
     iput-object p2, p0, Lcom/daamitt/walnut/app/PieChartView$Slice;->label:Ljava/lang/String;
 
-    .line 43
+    .line 51
     iput-wide p3, p0, Lcom/daamitt/walnut/app/PieChartView$Slice;->amount:D
 
-    .line 44
+    .line 52
     iput p5, p0, Lcom/daamitt/walnut/app/PieChartView$Slice;->count:I
 
-    .line 45
+    .line 53
     return-void
 .end method

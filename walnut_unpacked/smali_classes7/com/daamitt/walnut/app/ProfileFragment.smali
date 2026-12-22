@@ -23,7 +23,7 @@
 .method public constructor <init>()V
     .registers 1
 
-    .line 19
+    .line 17
     invoke-direct {p0}, Ll7/f0;-><init>()V
 
     return-void
@@ -32,7 +32,7 @@
 .method private static hideById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;)V
     .registers 5
 
-    .line 130
+    .line 114
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
@@ -47,23 +47,23 @@
 
     move-result p1
 
-    .line 131
+    .line 115
     if-eqz p1, :cond_1b
 
-    .line 132
+    .line 116
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p0
 
-    .line 133
+    .line 117
     if-eqz p0, :cond_1b
 
-    .line 134
+    .line 118
     const/16 p1, 0x8
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    .line 137
+    .line 121
     :cond_1b
     return-void
 .end method
@@ -71,7 +71,7 @@
 .method private static setTextById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
     .registers 6
 
-    .line 140
+    .line 124
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
@@ -86,25 +86,25 @@
 
     move-result p1
 
-    .line 141
+    .line 125
     if-eqz p1, :cond_1d
 
-    .line 142
+    .line 126
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p0
 
-    .line 143
+    .line 127
     instance-of p1, p0, Landroid/widget/TextView;
 
     if-eqz p1, :cond_1d
 
-    .line 144
+    .line 128
     check-cast p0, Landroid/widget/TextView;
 
     invoke-virtual {p0, p3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 147
+    .line 131
     :cond_1d
     return-void
 .end method
@@ -114,12 +114,12 @@
 .method public M(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
     .registers 8
 
-    .line 23
+    .line 21
     invoke-virtual {p1}, Landroid/view/LayoutInflater;->getContext()Landroid/content/Context;
 
     move-result-object p3
 
-    .line 24
+    .line 22
     invoke-virtual {p3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
@@ -136,14 +136,14 @@
 
     move-result v0
 
-    .line 25
+    .line 23
     const/4 v1, 0x0
 
     invoke-virtual {p1, v0, p2, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
-    .line 28
+    .line 26
     invoke-virtual {p3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p2
@@ -160,15 +160,15 @@
 
     move-result p2
 
-    .line 29
+    .line 27
     if-eqz p2, :cond_44
 
-    .line 30
+    .line 28
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p2
 
-    .line 31
+    .line 29
     if-eqz p2, :cond_44
 
     invoke-virtual {p2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -179,7 +179,7 @@
 
     if-eqz v0, :cond_44
 
-    .line 32
+    .line 30
     invoke-virtual {p2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object p2
@@ -190,67 +190,67 @@
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setVisibility(I)V
 
-    .line 37
+    .line 35
     :cond_44
     const-string p2, "llW369"
 
     invoke-static {p1, p3, p2}, Lcom/daamitt/walnut/app/ProfileFragment;->hideById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 38
+    .line 36
     const-string p2, "llWalnutPrime"
 
     invoke-static {p1, p3, p2}, Lcom/daamitt/walnut/app/ProfileFragment;->hideById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 41
+    .line 39
     const-string p2, "tvName"
 
     const-string v0, "User"
 
     invoke-static {p1, p3, p2, v0}, Lcom/daamitt/walnut/app/ProfileFragment;->setTextById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 42
+    .line 40
     const-string p2, "tvEmail"
 
     const-string v0, "Offline Money Manager"
 
     invoke-static {p1, p3, p2, v0}, Lcom/daamitt/walnut/app/ProfileFragment;->setTextById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 43
+    .line 41
     const-string p2, "tvPhoneNo"
 
     const-string v0, "Local Device"
 
     invoke-static {p1, p3, p2, v0}, Lcom/daamitt/walnut/app/ProfileFragment;->setTextById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 44
+    .line 42
     const-string p2, "ivProfileLogout"
 
     invoke-static {p1, p3, p2}, Lcom/daamitt/walnut/app/ProfileFragment;->hideById(Landroid/view/View;Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 46
+    .line 44
     nop
 
-    .line 47
+    .line 45
     move-object p2, p3
 
-    .line 48
+    .line 46
     :goto_6a
     instance-of v0, p2, Landroid/content/ContextWrapper;
 
     if-eqz v0, :cond_7c
 
-    .line 49
+    .line 47
     instance-of v0, p2, Landroid/app/Activity;
 
     if-eqz v0, :cond_75
 
-    .line 50
+    .line 48
     check-cast p2, Landroid/app/Activity;
 
-    .line 51
+    .line 49
     goto :goto_7d
 
-    .line 53
+    .line 51
     :cond_75
     check-cast p2, Landroid/content/ContextWrapper;
 
@@ -260,89 +260,89 @@
 
     goto :goto_6a
 
-    .line 48
+    .line 46
     :cond_7c
     const/4 p2, 0x0
 
-    .line 55
+    .line 53
     :goto_7d
     nop
 
-    .line 56
+    .line 54
     if-eqz p2, :cond_de
 
-    .line 57
+    .line 55
     const-string v0, "btnImportCsv"
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
 
     move-result-object v0
 
-    .line 58
+    .line 56
     if-eqz v0, :cond_90
 
-    .line 59
+    .line 57
     new-instance v1, Lcom/daamitt/walnut/app/ReportImporter$ImportClickListener;
 
     invoke-direct {v1, p2}, Lcom/daamitt/walnut/app/ReportImporter$ImportClickListener;-><init>(Landroid/app/Activity;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 61
+    .line 59
     :cond_90
+    const-string v0, "btnExportCsv"
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
+
+    move-result-object v0
+
+    .line 60
+    if-eqz v0, :cond_a0
+
+    .line 61
+    new-instance v1, Lcom/daamitt/walnut/app/ReportImporter$ExportClickListener;
+
+    invoke-direct {v1, p2}, Lcom/daamitt/walnut/app/ReportImporter$ExportClickListener;-><init>(Landroid/app/Activity;)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 63
+    :cond_a0
     const-string v0, "btnReadSms"
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
 
     move-result-object v0
 
-    .line 62
-    if-eqz v0, :cond_a0
+    .line 64
+    if-eqz v0, :cond_b0
 
-    .line 63
+    .line 65
     new-instance v1, Lcom/daamitt/walnut/app/ReadSmsClickListener;
 
     invoke-direct {v1, p2}, Lcom/daamitt/walnut/app/ReadSmsClickListener;-><init>(Landroid/app/Activity;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 65
-    :cond_a0
+    .line 67
+    :cond_b0
     const-string v0, "btnProfileAccounts"
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
 
     move-result-object v0
 
-    .line 66
-    if-eqz v0, :cond_b0
+    .line 68
+    if-eqz v0, :cond_c0
 
-    .line 67
+    .line 69
     new-instance v1, Lcom/daamitt/walnut/app/ProfileFragment$1;
 
     invoke-direct {v1, p0, p2}, Lcom/daamitt/walnut/app/ProfileFragment$1;-><init>(Lcom/daamitt/walnut/app/ProfileFragment;Landroid/app/Activity;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 77
-    :cond_b0
-    const-string v0, "btnProfileTags"
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewWithTag(Ljava/lang/Object;)Landroid/view/View;
-
-    move-result-object v0
-
-    .line 78
-    if-eqz v0, :cond_c0
-
     .line 79
-    new-instance v1, Lcom/daamitt/walnut/app/ProfileFragment$2;
-
-    invoke-direct {v1, p0, p2}, Lcom/daamitt/walnut/app/ProfileFragment$2;-><init>(Lcom/daamitt/walnut/app/ProfileFragment;Landroid/app/Activity;)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 95
     :cond_c0
     invoke-virtual {p3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -358,25 +358,25 @@
 
     move-result p3
 
-    .line 96
+    .line 80
     if-eqz p3, :cond_de
 
-    .line 97
+    .line 81
     invoke-virtual {p1, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p3
 
-    .line 98
+    .line 82
     if-eqz p3, :cond_de
 
-    .line 99
-    new-instance v0, Lcom/daamitt/walnut/app/ProfileFragment$3;
+    .line 83
+    new-instance v0, Lcom/daamitt/walnut/app/ProfileFragment$2;
 
-    invoke-direct {v0, p0, p2}, Lcom/daamitt/walnut/app/ProfileFragment$3;-><init>(Lcom/daamitt/walnut/app/ProfileFragment;Landroid/app/Activity;)V
+    invoke-direct {v0, p0, p2}, Lcom/daamitt/walnut/app/ProfileFragment$2;-><init>(Lcom/daamitt/walnut/app/ProfileFragment;Landroid/app/Activity;)V
 
     invoke-virtual {p3, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 108
+    .line 92
     :cond_de
     return-object p1
 .end method
@@ -384,7 +384,7 @@
 .method public Y(Landroid/view/View;Landroid/os/Bundle;)V
     .registers 3
 
-    .line 114
+    .line 98
     return-void
 .end method
 
@@ -401,7 +401,7 @@
         }
     .end annotation
 
-    .line 118
+    .line 102
     const/4 v0, 0x0
 
     return-object v0
@@ -410,13 +410,13 @@
 .method public s0(Ljava/lang/Object;)V
     .registers 2
 
-    .line 123
+    .line 107
     return-void
 .end method
 
 .method public t0(Ljava/lang/Object;)V
     .registers 2
 
-    .line 127
+    .line 111
     return-void
 .end method

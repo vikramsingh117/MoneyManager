@@ -1,8 +1,10 @@
 package com.daamitt.walnut.app;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.ContentValues;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
@@ -11,8 +13,11 @@ import android.view.View;
 import android.widget.Toast;
 import com.daamitt.walnut.app.database.c;
 import java.io.BufferedReader;
+import java.io.BufferedWriter;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.io.OutputStream;
+import java.io.OutputStreamWriter;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
@@ -21,10 +26,30 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
+import l6.d;
 
 public final class ReportImporter {
 
     public static final int REQUEST_CODE_IMPORT_CSV = 9002;
+    public static final int REQUEST_CODE_EXPORT_CSV = 9003;
+
+    public static final class ExportClickListener implements View.OnClickListener {
+        private final Activity activity;
+
+        public ExportClickListener(Activity activity) {
+            this.activity = activity;
+        }
+
+        @Override
+        public void onClick(View v) {
+            Intent intent = new Intent("android.intent.action.CREATE_DOCUMENT");
+            intent.addCategory("android.intent.category.OPENABLE");
+            intent.setType("text/csv");
+            String stamp = new SimpleDateFormat("yyyy-MM", Locale.US).format(new Date());
+            intent.putExtra("android.intent.extra.TITLE", "MoneyManager_Backup_" + stamp + ".csv");
+            activity.startActivityForResult(intent, REQUEST_CODE_EXPORT_CSV);
+        }
+    }
 
     public static final class ImportClickListener implements View.OnClickListener {
         private final Activity activity;
@@ -49,7 +74,40 @@ public final class ReportImporter {
         }
     }
 
+    public static void importWithPrompt(final Activity activity, final Uri uri, final d pfmFragment) {
+        if (uri == null || activity == null) {
+            return;
+        }
+        new AlertDialog.Builder(activity)
+            .setTitle("Import CSV Report")
+            .setMessage("Choose 'Skip Duplicates' to only add new rows, or 'Fresh Import' to replace previously imported CSV transactions.")
+            .setPositiveButton("Skip Duplicates", new DialogInterface.OnClickListener() {
+                @Override
+                public void onClick(DialogInterface dialog, int which) {
+                    importFromUri(activity, uri, false);
+                    if (pfmFragment != null) {
+                        pfmFragment.notifyDataSetChanged();
+                    }
+                }
+            })
+            .setNeutralButton("Fresh Import", new DialogInterface.OnClickListener() {
+                @Override
+                public void onClick(DialogInterface dialog, int which) {
+                    importFromUri(activity, uri, true);
+                    if (pfmFragment != null) {
+                        pfmFragment.notifyDataSetChanged();
+                    }
+                }
+            })
+            .setNegativeButton("Cancel", null)
+            .show();
+    }
+
     public static void importFromUri(Context context, Uri uri) {
+        importFromUri(context, uri, false);
+    }
+
+    public static void importFromUri(Context context, Uri uri, boolean freshImport) {
         if (uri == null) {
             return;
         }
@@ -65,7 +123,11 @@ public final class ReportImporter {
             }
             reader = new BufferedReader(new InputStreamReader(is, "UTF-8"));
             SQLiteDatabase db = c.h1(context).getWritableDatabase();
-            fixExistingCategories(db);
+            if (freshImport) {
+                db.delete("walnutTransactions", "WalnutSmsId = 0", null);
+            } else {
+                fixExistingCategories(db);
+            }
 
             String line;
             boolean useTab = false;
@@ -121,22 +183,22 @@ public final class ReportImporter {
                 String tags = getCol(cols, colMap, "TAGS");
                 String note = getCol(cols, colMap, "NOTE");
 
-                int type = 2; // TXN_TYPE_DEBIT_CARD
-                int flags = 4; // TXN_FLAG_HASACCURATEDATE
+                int type = 2;
+                int flags = 4;
                 if ("CR".equals(drCr)) {
-                    type = 17; // TXN_TYPE_CREDIT
+                    type = 17;
                     if ("YES".equalsIgnoreCase(incomeStr)) {
-                        flags |= 131072; // TXN_FLAG_IS_AN_INCOME
+                        flags |= 131072;
                     } else if (!"YES".equalsIgnoreCase(expenseStr)) {
-                        flags |= 32; // TXN_FLAG_NOT_AN_EXPENSE
+                        flags |= 32;
                     }
                 } else {
                     if (!"YES".equalsIgnoreCase(expenseStr)) {
-                        flags |= 32; // TXN_FLAG_NOT_AN_EXPENSE
+                        flags |= 32;
                     }
                 }
 
-                if (isDuplicate(db, txnDate, amount, place)) {
+                if (!freshImport && isDuplicate(db, txnDate, amount, place)) {
                     skipped++;
                     continue;
                 }
@@ -369,5 +431,115 @@ public final class ReportImporter {
         long id = db.insert("walnutAccounts", null, cv);
         cache.put(accountName, Long.valueOf(id));
         return id;
+    }
+
+    public static void exportToUri(Context context, Uri uri) {
+        if (context == null || uri == null) {
+            return;
+        }
+        OutputStream os = null;
+        BufferedWriter writer = null;
+        Cursor cursor = null;
+        int count = 0;
+        try {
+            os = context.getContentResolver().openOutputStream(uri);
+            if (os == null) {
+                Toast.makeText(context, "Cannot open destination file", Toast.LENGTH_SHORT).show();
+                return;
+            }
+            writer = new BufferedWriter(new OutputStreamWriter(os, "UTF-8"));
+            writer.write("DATE,TIME,PLACE,AMOUNT,DR/CR,ACCOUNT,EXPENSE,INCOME,CATEGORY,TAGS,NOTE");
+            writer.newLine();
+
+            SQLiteDatabase db = c.h1(context).getWritableDatabase();
+            cursor = db.rawQuery(
+                "SELECT t.txnDate, t.placeDisplayName, t.placeName, t.amount, t.type, t.flags, " +
+                "a.displayName, a.name, t.categories, t.txnNote " +
+                "FROM walnutTransactions t LEFT JOIN walnutAccounts a ON t.accountId = a._id " +
+                "WHERE t.flags & 16 = 0 ORDER BY t.txnDate DESC",
+                null
+            );
+
+            SimpleDateFormat dateFmt = new SimpleDateFormat("yyyy-MM-dd", Locale.US);
+            SimpleDateFormat timeFmt = new SimpleDateFormat("h:mm a", Locale.US);
+            while (cursor != null && cursor.moveToNext()) {
+                long txnDate = cursor.getLong(0);
+                String placeDisp = cursor.getString(1);
+                String placeRaw = cursor.getString(2);
+                double amount = cursor.getDouble(3);
+                int type = cursor.getInt(4);
+                int flags = cursor.getInt(5);
+                String accDisp = cursor.getString(6);
+                String accRaw = cursor.getString(7);
+                String catRaw = cursor.getString(8);
+                String note = cursor.getString(9);
+
+                Date d = new Date(txnDate);
+                String place = (placeDisp != null && !placeDisp.isEmpty()) ? placeDisp : (placeRaw == null ? "" : placeRaw);
+                String account = (accDisp != null && !accDisp.isEmpty()) ? accDisp : (accRaw == null ? "" : accRaw);
+                boolean isCr = (type == 17);
+                String drCr = isCr ? "CR" : "DR";
+                String expense = (!isCr && (flags & 32) == 0 && (flags & 128) == 0 && (flags & 8) == 0) ? "Yes" : "-";
+                String income = (isCr && (flags & 131072) != 0) ? "Yes" : "-";
+                String amtStr = (Math.abs(amount - Math.rint(amount)) < 0.005)
+                    ? String.format(Locale.US, "%.0f", amount)
+                    : String.format(Locale.US, "%.2f", amount);
+
+                StringBuilder row = new StringBuilder();
+                row.append(csvCell(dateFmt.format(d))).append(',');
+                row.append(csvCell(timeFmt.format(d))).append(',');
+                row.append(csvCell(place)).append(',');
+                row.append(csvCell(amtStr)).append(',');
+                row.append(drCr).append(',');
+                row.append(csvCell(account)).append(',');
+                row.append(expense).append(',');
+                row.append(income).append(',');
+                row.append(csvCell(formatCategoryForCsv(catRaw))).append(',');
+                row.append(',');
+                row.append(csvCell(note == null ? "" : note));
+                writer.write(row.toString());
+                writer.newLine();
+                count++;
+            }
+            writer.flush();
+            Toast.makeText(context, "Exported " + count + " transactions to CSV", Toast.LENGTH_LONG).show();
+        } catch (Exception e) {
+            Toast.makeText(context, "Export failed: " + e.getMessage(), Toast.LENGTH_LONG).show();
+        } finally {
+            if (cursor != null) cursor.close();
+            try { if (writer != null) writer.close(); } catch (Exception ignored) {}
+            try { if (os != null) os.close(); } catch (Exception ignored) {}
+        }
+    }
+
+    private static String csvCell(String val) {
+        if (val == null || val.isEmpty()) {
+            return "";
+        }
+        if (val.contains(",") || val.contains("\"") || val.contains("\n") || val.contains("\r")) {
+            return "\"" + val.replace("\"", "\"\"") + "\"";
+        }
+        return val;
+    }
+
+    private static String formatCategoryForCsv(String raw) {
+        if (raw == null || raw.isEmpty()) return "OTHER";
+        String lower = raw.toLowerCase(Locale.US).trim();
+        if ("walnut_fooddrink".equals(lower)) return "FOOD & DRINKS";
+        if ("walnut_bills".equals(lower)) return "BILLS";
+        if ("walnut_shopping".equals(lower)) return "SHOPPING";
+        if ("walnut_travel".equals(lower)) return "TRAVEL";
+        if ("walnut_health".equals(lower)) return "HEALTH";
+        if ("walnut_investment".equals(lower)) return "INVESTMENT";
+        if ("walnut_entertainment".equals(lower)) return "ENTERTAINMENT";
+        if ("walnut_transfer".equals(lower)) return "TRANSFER";
+        if ("walnut_groceries".equals(lower)) return "GROCERIES";
+        if ("walnut_fuel".equals(lower)) return "FUEL";
+        if ("walnut_emi".equals(lower)) return "EMI";
+        if ("walnut_online".equals(lower)) return "ONLINE";
+        if ("walnut_credit".equals(lower)) return "SALARY";
+        if ("walnut_refund".equals(lower)) return "REFUND";
+        if ("walnut_other".equals(lower)) return "OTHER";
+        return raw.replace("walnut_", "").replace("_", " ").trim().toUpperCase(Locale.US);
     }
 }

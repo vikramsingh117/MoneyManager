@@ -33,12 +33,14 @@
             <androidx.cardview.widget.CardView android:id="@id/cvFindStoreContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="@color/card_background" app:cardElevation="0.0dp" />
             <androidx.cardview.widget.CardView android:id="@id/HLPreviousDataCV" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="@color/card_background" app:cardElevation="0.0dp" />
             <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="@color/card_background" app:cardElevation="0.0dp">
-                <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
-                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                        <com.daamitt.walnut.app.PieChartView android:tag="pieChartView" android:layout_width="wrap_content" android:layout_height="170.0dp" />
-                        <com.daamitt.walnut.app.BarChartView android:tag="barChartView" android:layout_width="wrap_content" android:layout_height="170.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dp" android:paddingTop="8.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="20.0sp" android:textColor="@color/primary_text_color" android:gravity="center" android:tag="btnPrevMonth" android:background="@drawable/ripple_masked" android:layout_width="40.0dp" android:layout_height="32.0dp" android:text="&#x2039;" style="@style/TextStyle_Bold_14_Publica" />
+                        <TextView android:textColor="@color/primary_text_color" android:gravity="center" android:tag="tvPieMonth" android:background="@drawable/ripple_masked" android:layout_width="0.0dp" android:layout_height="32.0dp" android:text="Expenses" android:layout_weight="1.0" style="@style/TextStyle_Bold_14_Publica" />
+                        <TextView android:textSize="20.0sp" android:textColor="@color/primary_text_color" android:gravity="center" android:tag="btnNextMonth" android:background="@drawable/ripple_masked" android:layout_width="40.0dp" android:layout_height="32.0dp" android:text="&#x203a;" style="@style/TextStyle_Bold_14_Publica" />
                     </LinearLayout>
-                </HorizontalScrollView>
+                    <com.daamitt.walnut.app.PieChartView android:tag="pieChartView" android:layout_width="match_parent" android:layout_height="170.0dp" />
+                </LinearLayout>
             </androidx.cardview.widget.CardView>
             <androidx.cardview.widget.CardView android:id="@id/transactionLayoutCV" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="@color/card_background" app:cardElevation="0.0dp">
                 <LinearLayout android:orientation="vertical" android:id="@id/transactionLayout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">

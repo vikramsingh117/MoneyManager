@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 67
+    .line 69
     iput-object p1, p0, Lcom/daamitt/walnut/app/ProfileFragment$1;->this$0:Lcom/daamitt/walnut/app/ProfileFragment;
 
     iput-object p2, p0, Lcom/daamitt/walnut/app/ProfileFragment$1;->val$act:Landroid/app/Activity;
@@ -47,7 +47,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 4
 
-    .line 70
+    .line 72
     iget-object p1, p0, Lcom/daamitt/walnut/app/ProfileFragment$1;->val$act:Landroid/app/Activity;
 
     const/4 v0, 0x0
@@ -56,17 +56,17 @@
 
     move-result-object p1
 
-    .line 71
+    .line 73
     if-eqz p1, :cond_10
 
-    .line 72
+    .line 74
     iget-object v0, p0, Lcom/daamitt/walnut/app/ProfileFragment$1;->val$act:Landroid/app/Activity;
 
     const/16 v1, 0x11af
 
     invoke-virtual {v0, p1, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
 
-    .line 74
+    .line 76
     :cond_10
     return-void
 .end method

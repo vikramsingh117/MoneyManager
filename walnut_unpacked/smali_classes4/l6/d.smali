@@ -322,6 +322,8 @@
     .line 10
     invoke-static {p1, p2}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
+    invoke-static {p1}, Lcom/daamitt/walnut/app/PieChartView;->attachControls(Landroid/view/View;)V
+
     return-object p1
 .end method
 
@@ -460,6 +462,14 @@
     if-eqz v0, :cond_0
 
     invoke-virtual {v0}, Lc6/e0;->notifyDataSetChanged()Lrh/b;
+
+    invoke-virtual {v0}, Lc6/e0;->d()Ly5/u0;
+
+    move-result-object v0
+
+    iget-object v0, v0, Ly5/u0;->a:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
+    invoke-static {v0}, Lcom/daamitt/walnut/app/PieChartView;->refreshInRoot(Landroid/view/View;)V
 
     :cond_0
     const/4 v0, 0x0

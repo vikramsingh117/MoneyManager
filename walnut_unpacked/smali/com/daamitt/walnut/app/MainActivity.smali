@@ -3399,18 +3399,38 @@
 
     if-eqz v7, :cond_csv_done
 
-    invoke-static {p0, v7}, Lcom/daamitt/walnut/app/ReportImporter;->importFromUri(Landroid/content/Context;Landroid/net/Uri;)V
+    iget-object v0, p0, Lcom/daamitt/walnut/app/MainActivity;->W:Ll6/d;
 
-    iget-object v7, p0, Lcom/daamitt/walnut/app/MainActivity;->W:Ll6/d;
-
-    if-eqz v7, :cond_csv_done
-
-    invoke-virtual {v7}, Ll6/d;->notifyDataSetChanged()Lrh/b;
+    invoke-static {p0, v7, v0}, Lcom/daamitt/walnut/app/ReportImporter;->importWithPrompt(Landroid/app/Activity;Landroid/net/Uri;Ll6/d;)V
 
     :cond_csv_done
     return-void
 
     :cond_after_csv
+    const/16 v7, 0x232b
+
+    if-ne p1, v7, :cond_after_export
+
+    invoke-super {p0, p1, p2, p3}, Landroidx/fragment/app/q;->onActivityResult(IILandroid/content/Intent;)V
+
+    const/4 v7, -0x1
+
+    if-ne p2, v7, :cond_export_done
+
+    if-eqz p3, :cond_export_done
+
+    invoke-virtual {p3}, Landroid/content/Intent;->getData()Landroid/net/Uri;
+
+    move-result-object v7
+
+    if-eqz v7, :cond_export_done
+
+    invoke-static {p0, v7}, Lcom/daamitt/walnut/app/ReportImporter;->exportToUri(Landroid/content/Context;Landroid/net/Uri;)V
+
+    :cond_export_done
+    return-void
+
+    :cond_after_export
     .line 1
     new-instance v0, Ljava/lang/StringBuilder;
 

@@ -14652,7 +14652,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_7f
+    goto :cond_7f
 
     const-string v1, "ShowTxnActivity"
 
@@ -14746,7 +14746,7 @@
 
     invoke-static {v1, v5}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v1}, Lcom/daamitt/walnut/app/pfm/k1;->x(Landroid/view/View;)V
+    invoke-static {v1}, Lcom/daamitt/walnut/app/pfm/k1;->r(Landroid/view/View;)V
 
     .line 272
     iget-object v1, v0, Ly5/y;->b0:Landroid/widget/LinearLayout;
@@ -14870,7 +14870,7 @@
 
     invoke-static {v1, v6}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v1}, Lcom/daamitt/walnut/app/pfm/k1;->x(Landroid/view/View;)V
+    invoke-static {v1}, Lcom/daamitt/walnut/app/pfm/k1;->r(Landroid/view/View;)V
 
     .line 283
     invoke-virtual {p0, v8}, Lcom/daamitt/walnut/app/pfm/ShowTxnActivity;->b0(Z)V
@@ -14935,7 +14935,7 @@
 
     invoke-static {v1, v6}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v1}, Lcom/daamitt/walnut/app/pfm/k1;->x(Landroid/view/View;)V
+    invoke-static {v1}, Lcom/daamitt/walnut/app/pfm/k1;->r(Landroid/view/View;)V
 
     .line 289
     invoke-virtual {p0, v8}, Lcom/daamitt/walnut/app/pfm/ShowTxnActivity;->b0(Z)V

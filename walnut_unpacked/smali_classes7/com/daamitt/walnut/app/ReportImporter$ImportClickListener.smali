@@ -25,13 +25,13 @@
 .method public constructor <init>(Landroid/app/Activity;)V
     .registers 2
 
-    .line 32
+    .line 57
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 33
+    .line 58
     iput-object p1, p0, Lcom/daamitt/walnut/app/ReportImporter$ImportClickListener;->activity:Landroid/app/Activity;
 
-    .line 34
+    .line 59
     return-void
 .end method
 
@@ -40,24 +40,24 @@
 .method public onClick(Landroid/view/View;)V
     .registers 7
 
-    .line 38
+    .line 63
     new-instance p1, Landroid/content/Intent;
 
     const-string v0, "android.intent.action.OPEN_DOCUMENT"
 
     invoke-direct {p1, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 39
+    .line 64
     const-string v0, "android.intent.category.OPENABLE"
 
     invoke-virtual {p1, v0}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 40
+    .line 65
     const-string v0, "*/*"
 
     invoke-virtual {p1, v0}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 41
+    .line 66
     const-string v0, "text/plain"
 
     const-string v1, "application/vnd.ms-excel"
@@ -76,13 +76,13 @@
 
     invoke-virtual {p1, v1, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 48
+    .line 73
     iget-object v0, p0, Lcom/daamitt/walnut/app/ReportImporter$ImportClickListener;->activity:Landroid/app/Activity;
 
     const/16 v1, 0x232a
 
     invoke-virtual {v0, p1, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
 
-    .line 49
+    .line 74
     return-void
 .end method

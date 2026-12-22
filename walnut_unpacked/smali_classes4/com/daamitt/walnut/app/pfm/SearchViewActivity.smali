@@ -1130,6 +1130,10 @@
 
     invoke-virtual {v2, v7}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$e;)V
 
+    iget-object v7, p0, Lcom/daamitt/walnut/app/pfm/SearchViewActivity;->P:Ljava/util/ArrayList;
+
+    invoke-static {v2, v7}, Lcom/daamitt/walnut/app/SearchGroupingHelper;->attach(Landroidx/recyclerview/widget/RecyclerView;Ljava/util/ArrayList;)V
+
     .line 53
     invoke-virtual {p0}, Lcom/daamitt/walnut/app/pfm/SearchViewActivity;->b0()Ljava/util/List;
 
@@ -1146,6 +1150,10 @@
     iget-object v7, p0, Lcom/daamitt/walnut/app/pfm/SearchViewActivity;->S:Lcom/daamitt/walnut/app/adapters/p;
 
     invoke-virtual {v2, v7}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$e;)V
+
+    iget-object v7, p0, Lcom/daamitt/walnut/app/pfm/SearchViewActivity;->P:Ljava/util/ArrayList;
+
+    invoke-static {v2, v7}, Lcom/daamitt/walnut/app/SearchGroupingHelper;->attach(Landroidx/recyclerview/widget/RecyclerView;Ljava/util/ArrayList;)V
 
     .line 54
     invoke-virtual {p0}, Lcom/daamitt/walnut/app/pfm/SearchViewActivity;->b0()Ljava/util/List;

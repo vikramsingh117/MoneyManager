@@ -10,9 +10,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
 import com.daamitt.walnut.app.pfm.AllAccountsActivity;
-import com.daamitt.walnut.app.pfm.TagsListActivity;
 import com.daamitt.walnut.app.settings.AppSettingsActivity;
-import java.util.Calendar;
 import l7.f0;
 import l7.h0;
 
@@ -58,6 +56,10 @@ public final class ProfileFragment extends f0<Object, Object, Object, h0<Object,
             if (importBtn != null) {
                 importBtn.setOnClickListener(new ReportImporter.ImportClickListener(act));
             }
+            View exportBtn = root.findViewWithTag("btnExportCsv");
+            if (exportBtn != null) {
+                exportBtn.setOnClickListener(new ReportImporter.ExportClickListener(act));
+            }
             View readSmsBtn = root.findViewWithTag("btnReadSms");
             if (readSmsBtn != null) {
                 readSmsBtn.setOnClickListener(new ReadSmsClickListener(act));
@@ -71,24 +73,6 @@ public final class ProfileFragment extends f0<Object, Object, Object, h0<Object,
                         if (intent != null) {
                             act.startActivityForResult(intent, 4527);
                         }
-                    }
-                });
-            }
-            View tagsBtn = root.findViewWithTag("btnProfileTags");
-            if (tagsBtn != null) {
-                tagsBtn.setOnClickListener(new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        Calendar start = Calendar.getInstance();
-                        start.set(Calendar.DAY_OF_MONTH, 1);
-                        start.set(Calendar.HOUR_OF_DAY, 0);
-                        start.set(Calendar.MINUTE, 0);
-                        start.set(Calendar.SECOND, 0);
-                        start.set(Calendar.MILLISECOND, 0);
-                        Intent intent = new Intent(act, TagsListActivity.class);
-                        intent.putExtra("StartPoint", start.getTimeInMillis());
-                        intent.putExtra("EndPoint", System.currentTimeMillis());
-                        act.startActivityForResult(intent, 4531);
                     }
                 });
             }

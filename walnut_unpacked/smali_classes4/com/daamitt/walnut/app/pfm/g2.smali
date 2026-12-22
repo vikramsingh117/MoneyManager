@@ -164,7 +164,7 @@
     goto :goto_3
 
     :cond_5
-    const/4 v1, 0x0
+    const/16 v1, 0x8
 
     .line 14
     :goto_3
