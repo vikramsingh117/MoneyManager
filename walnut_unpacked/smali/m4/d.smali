@@ -1,13 +1,3 @@
-.class public final Lm4/d;
-.super Landroidx/fragment/app/s;
-.source "CleverTapResponseHelper.java"
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Landroidx/fragment/app/s;-><init>()V
-
-    return-void
-.end method
+.class public interface abstract Lm4/d;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"

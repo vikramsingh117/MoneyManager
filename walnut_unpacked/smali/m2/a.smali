@@ -1,56 +1,87 @@
-.class public final Lm2/a;
-.super Lm2/m;
-.source "AnimatableColorValue.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lm2/m<",
-        "Ljava/lang/Integer;",
-        "Ljava/lang/Integer;",
-        ">;"
-    }
-.end annotation
+.class public abstract Lm2/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Lt2/a<",
-            "Ljava/lang/Integer;",
-            ">;>;)V"
-        }
-    .end annotation
+.method public static final a(Ljava/lang/String;)V
+    .locals 1
+    .param p0    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
 
-    invoke-direct {p0, p1}, Lm2/m;-><init>(Ljava/util/List;)V
+    .line 1
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    return-void
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    throw v0
 .end method
 
+.method public static final b(Ljava/lang/String;)V
+    .locals 1
+    .param p0    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
 
-# virtual methods
-.method public final a()Lj2/a;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Lj2/a<",
-            "Ljava/lang/Integer;",
-            "Ljava/lang/Integer;",
-            ">;"
-        }
+    .line 1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    throw v0
+.end method
+
+.method public static final c(Ljava/lang/String;)Ljava/lang/Void;
+    .locals 1
+    .param p0    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
     .end annotation
 
-    new-instance v0, Lj2/b;
+    .line 1
+    new-instance v0, Ljava/lang/IllegalStateException;
 
-    iget-object v1, p0, Lm2/m;->a:Ljava/util/List;
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Lj2/b;-><init>(Ljava/util/List;)V
+    .line 4
+    .line 5
+    .line 6
+    throw v0
+.end method
 
-    return-object v0
+.method public static final d(Ljava/lang/String;)V
+    .locals 1
+    .param p0    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    new-instance v0, Ljava/lang/IndexOutOfBoundsException;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    throw v0
 .end method

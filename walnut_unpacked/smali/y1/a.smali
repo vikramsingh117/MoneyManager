@@ -1,64 +1,92 @@
 .class public final Ly1/a;
-.super Ly1/c;
-.source "BatteryChargingController.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ly1/c<",
-        "Ljava/lang/Boolean;",
-        ">;"
-    }
-.end annotation
+# static fields
+.field public static final b:Ly1/a;
+
+
+# instance fields
+.field public final a:[F
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Le2/a;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const/16 v0, 0x9
+
+    .line 2
+    .line 3
+    new-array v0, v0, [F
+
+    .line 4
+    .line 5
+    fill-array-data v0, :array_0
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v1, Ly1/a;
+
+    .line 9
+    .line 10
+    invoke-direct {v1, v0}, Ly1/a;-><init>([F)V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v1, Ly1/a;->b:Ly1/a;
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    nop
+
+    .line 17
+    :array_0
+    .array-data 4
+        0x3f652546    # 0.8951f
+        -0x40bff2e5    # -0.7502f
+        0x3d1f559b    # 0.0389f
+        0x3e886595    # 0.2664f
+        0x3fdb53f8    # 1.7135f
+        -0x4273b646    # -0.0685f
+        -0x41dab9f5    # -0.1614f
+        0x3d1652bd    # 0.0367f
+        0x3f83c9ef    # 1.0296f
+    .end array-data
+.end method
+
+.method public constructor <init>([F)V
     .locals 0
 
     .line 1
-    invoke-static {p1, p2}, Lz1/g;->c(Landroid/content/Context;Le2/a;)Lz1/g;
-
-    move-result-object p1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iget-object p1, p1, Lz1/g;->p:Ljava/lang/Object;
-
-    check-cast p1, Lz1/a;
-
     .line 3
-    invoke-direct {p0, p1}, Ly1/c;-><init>(Lz1/d;)V
+    .line 4
+    iput-object p1, p0, Ly1/a;->a:[F
 
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Lb2/o;)Z
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 1
 
     .line 1
-    iget-object p1, p1, Lb2/o;->j:Ls1/b;
+    const-string v0, "Bradford"
 
     .line 2
-    iget-boolean p1, p1, Ls1/b;->b:Z
-
-    return p1
-.end method
-
-.method public final c(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    check-cast p1, Ljava/lang/Boolean;
-
-    .line 2
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p1
-
-    xor-int/lit8 p1, p1, 0x1
-
-    return p1
+    .line 3
+    return-object v0
 .end method

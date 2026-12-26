@@ -1,24 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="auto_debit_day">
+        <item quantity="one">Auto debit Tomorrow</item>
+        <item quantity="other">Auto debit in %d days</item>
+    </plurals>
     <plurals name="bill">
         <item quantity="one">Bill</item>
         <item quantity="other">Bills</item>
+    </plurals>
+    <plurals name="bill_days_before_due_date">
+        <item quantity="one">%d day before and on the due date</item>
+        <item quantity="other">%d days before and on the due date</item>
+    </plurals>
+    <plurals name="bills_due">
+        <item quantity="one">%d bill due</item>
+        <item quantity="other">%d bills due</item>
+    </plurals>
+    <plurals name="credit">
+        <item quantity="one">%1$d Credit</item>
+        <item quantity="other">%1$d Credits</item>
     </plurals>
     <plurals name="day">
         <item quantity="one">%d day</item>
         <item quantity="other">%d days</item>
     </plurals>
+    <plurals name="days_to_ago">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
     <plurals name="days_to_go">
-        <item quantity="one">day to go</item>
-        <item quantity="other">days to go</item>
+        <item quantity="one">%d day to go</item>
+        <item quantity="other">%d days to go</item>
+    </plurals>
+    <plurals name="due_day">
+        <item quantity="one">due tomorrow</item>
+        <item quantity="other">due in %d days</item>
+    </plurals>
+    <plurals name="fd_count">
+        <item quantity="one">%d FD</item>
+        <item quantity="other">%d FDs</item>
+    </plurals>
+    <plurals name="fixed_deposit">
+        <item quantity="one">Fixed Deposit</item>
+        <item quantity="other">Fixed Deposits</item>
     </plurals>
     <plurals name="group_member">
-        <item quantity="one">%d Group Member</item>
-        <item quantity="other">%d Group Members</item>
+        <item quantity="one">%d Group member</item>
+        <item quantity="other">%d Group members</item>
     </plurals>
     <plurals name="income_reminder">
         <item quantity="one">Income reminder</item>
         <item quantity="other">Income reminders</item>
+    </plurals>
+    <plurals name="messages_count">
+        <item quantity="one">message %s</item>
+        <item quantity="other">messages %s</item>
     </plurals>
     <plurals name="month">
         <item quantity="one">%d month</item>
@@ -28,20 +64,44 @@
         <item quantity="one">%d new notification</item>
         <item quantity="other">%d new notifications</item>
     </plurals>
+    <plurals name="no_day">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="no_hour">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="no_minute">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minute</item>
+    </plurals>
+    <plurals name="overdue_day">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
     <plurals name="refund_linked_transaction">
-        <item quantity="one">%1$d Refund Transaction (%2$s)</item>
-        <item quantity="other">%1$d Refund Transactions (%2$s)</item>
+        <item quantity="one">%1$d Refund Transaction</item>
+        <item quantity="other">%1$d Refund Transactions</item>
+    </plurals>
+    <plurals name="reminders_receivable">
+        <item quantity="one">%d reminder receivable</item>
+        <item quantity="other">%d reminders receivable</item>
     </plurals>
     <plurals name="spend">
-        <item quantity="one">Spend</item>
-        <item quantity="other">Spends</item>
+        <item quantity="one">%1$d Spend</item>
+        <item quantity="other">%1$d Spends</item>
     </plurals>
     <plurals name="visits">
         <item quantity="one">%d visit</item>
         <item quantity="other">%d visits</item>
     </plurals>
     <plurals name="waiting_for_otp">
-        <item quantity="one">…Waiting for OTP %d second</item>
-        <item quantity="other">…Waiting for OTP %d seconds</item>
+        <item quantity="one">Waiting for OTP 1 second</item>
+        <item quantity="other">Waiting for OTP %s seconds…</item>
+    </plurals>
+    <plurals name="we_need_permission">
+        <item quantity="one">We need a permission</item>
+        <item quantity="other">We need a few permissions</item>
     </plurals>
 </resources>

@@ -1,53 +1,31 @@
 .class public final Lq2/m;
 .super Ljava/lang/Object;
-.source "FontCharacterParser.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static final a:Lr2/c$a;
+# instance fields
+.field public final a:Landroidx/lifecycle/a0;
 
-.field public static final b:Lr2/c$a;
+.field public final b:Lv6/e;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 6
-
-    const-string v0, "ch"
-
-    const-string v1, "size"
-
-    const-string v2, "w"
-
-    const-string v3, "style"
-
-    const-string v4, "fFamily"
-
-    const-string v5, "data"
+.method public constructor <init>(Landroidx/lifecycle/a0;Lv6/e;)V
+    .locals 0
 
     .line 1
-    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/m;->a:Lr2/c$a;
-
-    const-string v0, "shapes"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    filled-new-array {v0}, [Ljava/lang/String;
+    .line 3
+    .line 4
+    iput-object p1, p0, Lq2/m;->a:Landroidx/lifecycle/a0;
 
-    move-result-object v0
+    .line 5
+    .line 6
+    iput-object p2, p0, Lq2/m;->b:Lv6/e;
 
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/m;->b:Lr2/c$a;
-
+    .line 7
+    .line 8
     return-void
 .end method

@@ -1,149 +1,263 @@
 .class public final Lg3/b;
-.super Ljava/lang/Object;
-.source "MediaStoreImageThumbLoader.java"
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lf3/n;
+.implements Lkotlin/jvm/functions/Function1;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lg3/b$a;
-    }
-.end annotation
+# static fields
+.field public static final e:Lg3/b;
 
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lf3/n<",
-        "Landroid/net/Uri;",
-        "Ljava/io/InputStream;",
-        ">;"
-    }
-.end annotation
+.field public static final i:Lg3/b;
+
+.field public static final v:Lg3/b;
+
+.field public static final w:Lg3/b;
+
+.field public static final x:Lg3/b;
+
+.field public static final y:Lg3/b;
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
+.field public final synthetic d:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
+.method static synthetic constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lg3/b;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-direct {v0, v1, v2}, Lg3/b;-><init>(II)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lg3/b;->e:Lg3/b;
+
+    .line 9
+    .line 10
+    new-instance v0, Lg3/b;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x1
+
+    .line 13
+    invoke-direct {v0, v1, v2}, Lg3/b;-><init>(II)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, Lg3/b;->i:Lg3/b;
+
+    .line 17
+    .line 18
+    new-instance v0, Lg3/b;
+
+    .line 19
+    .line 20
+    const/4 v2, 0x2
+
+    .line 21
+    invoke-direct {v0, v1, v2}, Lg3/b;-><init>(II)V
+
+    .line 22
+    .line 23
+    .line 24
+    sput-object v0, Lg3/b;->v:Lg3/b;
+
+    .line 25
+    .line 26
+    new-instance v0, Lg3/b;
+
+    .line 27
+    .line 28
+    const/4 v2, 0x3
+
+    .line 29
+    invoke-direct {v0, v1, v2}, Lg3/b;-><init>(II)V
+
+    .line 30
+    .line 31
+    .line 32
+    sput-object v0, Lg3/b;->w:Lg3/b;
+
+    .line 33
+    .line 34
+    new-instance v0, Lg3/b;
+
+    .line 35
+    .line 36
+    const/4 v2, 0x4
+
+    .line 37
+    invoke-direct {v0, v1, v2}, Lg3/b;-><init>(II)V
+
+    .line 38
+    .line 39
+    .line 40
+    sput-object v0, Lg3/b;->x:Lg3/b;
+
+    .line 41
+    .line 42
+    new-instance v0, Lg3/b;
+
+    .line 43
+    .line 44
+    const/4 v2, 0x5
+
+    .line 45
+    invoke-direct {v0, v1, v2}, Lg3/b;-><init>(II)V
+
+    .line 46
+    .line 47
+    .line 48
+    sput-object v0, Lg3/b;->y:Lg3/b;
+
+    .line 49
+    .line 50
+    return-void
+.end method
+
+.method public synthetic constructor <init>(II)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lg3/b;->d:I
 
     .line 2
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    .line 3
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
 
-    move-result-object p1
-
-    iput-object p1, p0, Lg3/b;->a:Landroid/content/Context;
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;IILz2/g;)Lf3/n$a;
-    .locals 2
-
-    .line 1
-    check-cast p1, Landroid/net/Uri;
-
-    const/high16 p4, -0x80000000
-
-    if-eq p2, p4, :cond_0
-
-    if-eq p3, p4, :cond_0
-
-    const/16 p4, 0x200
-
-    if-gt p2, p4, :cond_0
-
-    const/16 p2, 0x180
-
-    if-gt p3, p2, :cond_0
-
-    const/4 p2, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p2, 0x0
-
-    :goto_0
-    if-eqz p2, :cond_1
-
-    .line 2
-    new-instance p2, Lf3/n$a;
-
-    new-instance p3, Lu3/d;
-
-    invoke-direct {p3, p1}, Lu3/d;-><init>(Ljava/lang/Object;)V
-
-    iget-object p4, p0, Lg3/b;->a:Landroid/content/Context;
-
-    .line 3
-    new-instance v0, La3/a$a;
-
-    invoke-virtual {p4}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1}, La3/a$a;-><init>(Landroid/content/ContentResolver;)V
-
-    invoke-static {p4, p1, v0}, La3/a;->c(Landroid/content/Context;Landroid/net/Uri;La3/b;)La3/a;
-
-    move-result-object p1
-
-    .line 4
-    invoke-direct {p2, p3, p1}, Lf3/n$a;-><init>(Lz2/e;Lcom/bumptech/glide/load/data/d;)V
-
-    goto :goto_1
-
-    :cond_1
-    const/4 p2, 0x0
-
-    :goto_1
-    return-object p2
-.end method
-
-.method public final b(Ljava/lang/Object;)Z
+.method public final synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    check-cast p1, Landroid/net/Uri;
+    iget v0, p0, Lg3/b;->d:I
 
     .line 2
-    invoke-static {p1}, Ltc/d;->A(Landroid/net/Uri;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
     .line 3
-    invoke-virtual {p1}, Landroid/net/Uri;->getPathSegments()Ljava/util/List;
+    packed-switch v0, :pswitch_data_0
 
-    move-result-object p1
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Lg3/j;
 
-    const-string v0, "video"
+    .line 7
+    .line 8
+    iget p1, p1, Lg3/j;->a:I
 
-    invoke-interface {p1, v0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    .line 9
+    .line 10
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
 
-    move-result p1
+    .line 11
+    .line 12
+    return-object p1
 
-    if-nez p1, :cond_0
+    .line 13
+    :pswitch_0
+    check-cast p1, Ljava/util/List;
 
-    const/4 p1, 0x1
+    .line 14
+    .line 15
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
 
-    goto :goto_0
+    .line 16
+    .line 17
+    return-object p1
 
-    :cond_0
-    const/4 p1, 0x0
+    .line 18
+    :pswitch_1
+    check-cast p1, Lg3/j;
 
-    :goto_0
-    return p1
+    .line 19
+    .line 20
+    iget p1, p1, Lg3/j;->a:I
+
+    .line 21
+    .line 22
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 23
+    .line 24
+    return-object p1
+
+    .line 25
+    :pswitch_2
+    check-cast p1, Ljava/util/List;
+
+    .line 26
+    .line 27
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 28
+    .line 29
+    return-object p1
+
+    .line 30
+    :pswitch_3
+    check-cast p1, Lx1/b0;
+
+    .line 31
+    .line 32
+    iget-object p1, p1, Lx1/b0;->a:[F
+
+    .line 33
+    .line 34
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 35
+    .line 36
+    return-object p1
+
+    .line 37
+    :pswitch_4
+    check-cast p1, Lx1/b0;
+
+    .line 38
+    .line 39
+    iget-object p1, p1, Lx1/b0;->a:[F
+
+    .line 40
+    .line 41
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 42
+    .line 43
+    return-object p1
+
+    .line 44
+    nop
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout android:id="@id/coordinatorLayout" android:layout_width="match_parent" android:layout_height="match_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ListView android:orientation="vertical" android:id="@id/STRLList" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@color/blacklighttransp" android:dividerHeight="1.0px" android:overScrollMode="never" />
-    <LinearLayout android:id="@id/STRLAddGroupFABLL" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_marginBottom="6.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
-        <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/STRLAddGroupFAB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_action_group_add_dark" android:tint="@color/icon_reverse_tint" app:backgroundTint="@color/home_fab" app:fabSize="normal" app:rippleColor="@color/grey68" app:useCompatPadding="true" />
-    </LinearLayout>
-</RelativeLayout>

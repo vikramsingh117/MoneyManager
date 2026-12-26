@@ -1,23 +1,12 @@
 .class Lcom/google/gson/internal/bind/TypeAdapters$17;
-.super Lcom/google/gson/TypeAdapter;
-.source "TypeAdapters.java"
+.super Lcom/google/gson/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/google/gson/internal/bind/TypeAdapters;
-.end annotation
-
-.annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x1
-    name = null
-.end annotation
-
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lcom/google/gson/TypeAdapter<",
-        "Ljava/math/BigInteger;",
-        ">;"
+        "Lcom/google/gson/v;"
     }
 .end annotation
 
@@ -26,79 +15,142 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ltg/a;)Ljava/lang/Object;
-    .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final b(Lys/a;)Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    invoke-virtual {p1}, Ltg/a;->L()I
-
-    move-result v0
-
-    const/16 v1, 0x9
-
-    if-ne v0, v1, :cond_0
+    invoke-virtual {p1}, Lys/a;->D0()I
 
     .line 2
-    invoke-virtual {p1}, Ltg/a;->u()V
+    .line 3
+    .line 4
+    move-result v0
 
+    .line 5
+    const/16 v1, 0x9
+
+    .line 6
+    .line 7
+    if-ne v0, v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Lys/a;->n0()V
+
+    .line 10
+    .line 11
+    .line 12
     const/4 p1, 0x0
 
-    goto :goto_0
+    .line 13
+    return-object p1
 
-    .line 3
+    .line 14
     :cond_0
+    invoke-virtual {p1}, Lys/a;->u0()Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
     :try_start_0
-    new-instance v0, Ljava/math/BigInteger;
+    invoke-static {v0}, Lcom/google/gson/internal/f;->c(Ljava/lang/String;)V
 
-    invoke-virtual {p1}, Ltg/a;->B()Ljava/lang/String;
+    .line 19
+    .line 20
+    .line 21
+    new-instance v1, Ljava/math/BigInteger;
 
-    move-result-object p1
-
-    invoke-direct {v0, p1}, Ljava/math/BigInteger;-><init>(Ljava/lang/String;)V
+    .line 22
+    .line 23
+    invoke-direct {v1, v0}, Ljava/math/BigInteger;-><init>(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object p1, v0
+    .line 24
+    .line 25
+    .line 26
+    return-object v1
 
-    :goto_0
-    return-object p1
-
+    .line 27
     :catch_0
-    move-exception p1
+    move-exception v1
 
-    .line 4
-    new-instance v0, Lcom/google/gson/JsonSyntaxException;
+    .line 28
+    new-instance v2, Lcom/google/gson/JsonSyntaxException;
 
-    invoke-direct {v0, p1}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/Throwable;)V
+    .line 29
+    .line 30
+    const-string v3, "Failed parsing \'"
 
-    throw v0
+    .line 31
+    .line 32
+    const-string v4, "\' as BigInteger; at path "
+
+    .line 33
+    .line 34
+    invoke-static {v3, v0, v4}, Lcom/google/crypto/tink/shaded/protobuf/q0;->p(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    invoke-virtual {p1}, Lys/a;->v()Ljava/lang/String;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p1
+
+    .line 49
+    invoke-direct {v2, p1, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 50
+    .line 51
+    .line 52
+    throw v2
 .end method
 
-.method public final c(Ltg/b;Ljava/lang/Object;)V
+.method public final c(Lys/b;Ljava/lang/Object;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
     check-cast p2, Ljava/math/BigInteger;
 
     .line 2
-    invoke-virtual {p1, p2}, Ltg/b;->s(Ljava/lang/Number;)Ltg/b;
+    .line 3
+    invoke-virtual {p1, p2}, Lys/b;->M(Ljava/lang/Number;)V
 
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

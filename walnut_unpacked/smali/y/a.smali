@@ -1,392 +1,462 @@
 .class public final Ly/a;
-.super Ljava/lang/Object;
-.source "DrawableCompat.java"
+.super Lfu/i;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Ly/a$c;,
-        Ly/a$b;,
-        Ly/a$a;
-    }
-.end annotation
+# instance fields
+.field public e:Ly/j;
 
+.field public i:Lou/x;
 
-# static fields
-.field public static a:Ljava/lang/reflect/Method;
+.field public v:I
 
-.field public static b:Z
+.field public final synthetic w:Ly/c;
 
-.field public static c:Ljava/lang/reflect/Method;
+.field public final synthetic x:Ljava/lang/Object;
 
-.field public static d:Z
+.field public final synthetic y:Ly/v0;
+
+.field public final synthetic z:J
 
 
 # direct methods
-.method public static a(Landroid/graphics/drawable/Drawable;)V
-    .locals 3
+.method public constructor <init>(Ly/c;Ljava/lang/Object;Ly/v0;JLkotlin/coroutines/Continuation;)V
+    .locals 0
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x17
-
-    if-lt v0, v1, :cond_0
+    iput-object p1, p0, Ly/a;->w:Ly/c;
 
     .line 2
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->clearColorFilter()V
-
-    goto :goto_1
-
     .line 3
-    :cond_0
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->clearColorFilter()V
+    iput-object p2, p0, Ly/a;->x:Ljava/lang/Object;
 
     .line 4
-    instance-of v0, p0, Landroid/graphics/drawable/InsetDrawable;
-
-    if-eqz v0, :cond_1
-
     .line 5
-    check-cast p0, Landroid/graphics/drawable/InsetDrawable;
-
-    invoke-static {p0}, Ly/a$a;->c(Landroid/graphics/drawable/InsetDrawable;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ly/a;->a(Landroid/graphics/drawable/Drawable;)V
-
-    goto :goto_1
+    iput-object p3, p0, Ly/a;->y:Ly/v0;
 
     .line 6
-    :cond_1
-    instance-of v0, p0, Ly/f;
-
-    if-eqz v0, :cond_2
-
     .line 7
-    check-cast p0, Ly/f;
-
-    invoke-interface {p0}, Ly/f;->b()Landroid/graphics/drawable/Drawable;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ly/a;->a(Landroid/graphics/drawable/Drawable;)V
-
-    goto :goto_1
+    iput-wide p4, p0, Ly/a;->z:J
 
     .line 8
-    :cond_2
-    instance-of v0, p0, Landroid/graphics/drawable/DrawableContainer;
-
-    if-eqz v0, :cond_4
-
     .line 9
-    check-cast p0, Landroid/graphics/drawable/DrawableContainer;
+    const/4 p1, 0x1
 
     .line 10
-    invoke-virtual {p0}, Landroid/graphics/drawable/DrawableContainer;->getConstantState()Landroid/graphics/drawable/Drawable$ConstantState;
-
-    move-result-object p0
-
-    check-cast p0, Landroid/graphics/drawable/DrawableContainer$DrawableContainerState;
-
-    if-eqz p0, :cond_4
-
-    const/4 v0, 0x0
+    invoke-direct {p0, p1, p6}, Lfu/i;-><init>(ILkotlin/coroutines/Continuation;)V
 
     .line 11
-    invoke-virtual {p0}, Landroid/graphics/drawable/DrawableContainer$DrawableContainerState;->getChildCount()I
-
-    move-result v1
-
-    :goto_0
-    if-ge v0, v1, :cond_4
-
     .line 12
-    invoke-static {p0, v0}, Ly/a$a;->b(Landroid/graphics/drawable/DrawableContainer$DrawableContainerState;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_3
-
     .line 13
-    invoke-static {v2}, Ly/a;->a(Landroid/graphics/drawable/Drawable;)V
-
-    :cond_3
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    :cond_4
-    :goto_1
     return-void
 .end method
 
-.method public static b(Landroid/graphics/drawable/Drawable;)I
-    .locals 6
 
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x17
-
-    if-lt v0, v1, :cond_0
-
-    .line 2
-    invoke-static {p0}, Ly/a$c;->a(Landroid/graphics/drawable/Drawable;)I
-
-    move-result p0
-
-    return p0
-
-    .line 3
-    :cond_0
-    sget-boolean v0, Ly/a;->d:Z
-
-    const-string v1, "DrawableCompat"
-
-    const/4 v2, 0x0
-
-    if-nez v0, :cond_1
-
-    const/4 v0, 0x1
-
-    .line 4
-    :try_start_0
-    const-class v3, Landroid/graphics/drawable/Drawable;
-
-    const-string v4, "getLayoutDirection"
-
-    new-array v5, v2, [Ljava/lang/Class;
-
-    .line 5
-    invoke-virtual {v3, v4, v5}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v3
-
-    sput-object v3, Ly/a;->c:Ljava/lang/reflect/Method;
-
-    .line 6
-    invoke-virtual {v3, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v3
-
-    const-string v4, "Failed to retrieve getLayoutDirection() method"
-
-    .line 7
-    invoke-static {v1, v4, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 8
-    :goto_0
-    sput-boolean v0, Ly/a;->d:Z
-
-    .line 9
-    :cond_1
-    sget-object v0, Ly/a;->c:Ljava/lang/reflect/Method;
-
-    if-eqz v0, :cond_2
-
-    :try_start_1
-    new-array v3, v2, [Ljava/lang/Object;
-
-    .line 10
-    invoke-virtual {v0, p0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Integer;
-
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
-
-    move-result p0
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
-    return p0
-
-    :catch_1
-    move-exception p0
-
-    const-string v0, "Failed to invoke getLayoutDirection() via reflection"
-
-    .line 11
-    invoke-static {v1, v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    const/4 p0, 0x0
-
-    .line 12
-    sput-object p0, Ly/a;->c:Ljava/lang/reflect/Method;
-
-    :cond_2
-    return v2
-.end method
-
-.method public static c(Landroid/graphics/drawable/Drawable;I)Z
+# virtual methods
+.method public final create(Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
     .locals 7
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x17
-
-    if-lt v0, v1, :cond_0
+    new-instance v0, Ly/a;
 
     .line 2
-    invoke-static {p0, p1}, Ly/a$c;->b(Landroid/graphics/drawable/Drawable;I)Z
-
-    move-result p0
-
-    return p0
-
     .line 3
-    :cond_0
-    sget-boolean v0, Ly/a;->b:Z
-
-    const-string v1, "DrawableCompat"
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
-    if-nez v0, :cond_1
+    iget-object v3, p0, Ly/a;->y:Ly/v0;
 
     .line 4
-    :try_start_0
-    const-class v0, Landroid/graphics/drawable/Drawable;
-
-    const-string v4, "setLayoutDirection"
-
-    new-array v5, v3, [Ljava/lang/Class;
-
-    sget-object v6, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    aput-object v6, v5, v2
-
     .line 5
-    invoke-virtual {v0, v4, v5}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v0
-
-    sput-object v0, Ly/a;->a:Ljava/lang/reflect/Method;
+    iget-wide v4, p0, Ly/a;->z:J
 
     .line 6
-    invoke-virtual {v0, v3}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+    .line 7
+    iget-object v1, p0, Ly/a;->w:Ly/c;
 
+    .line 8
+    .line 9
+    iget-object v2, p0, Ly/a;->x:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    move-object v6, p1
+
+    .line 12
+    invoke-direct/range {v0 .. v6}, Ly/a;-><init>(Ly/c;Ljava/lang/Object;Ly/v0;JLkotlin/coroutines/Continuation;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    check-cast p1, Lkotlin/coroutines/Continuation;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Ly/a;->create(Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    check-cast p1, Ly/a;
+
+    .line 8
+    .line 9
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, v0}, Ly/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 17
+
+    .line 1
+    move-object/from16 v5, p0
+
+    .line 2
+    .line 3
+    iget-object v1, v5, Ly/a;->y:Ly/v0;
+
+    .line 4
+    .line 5
+    sget-object v6, Leu/a;->d:Leu/a;
+
+    .line 6
+    .line 7
+    iget v0, v5, Ly/a;->v:I
+
+    .line 8
+    .line 9
+    const/4 v2, 0x1
+
+    .line 10
+    iget-object v7, v5, Ly/a;->w:Ly/c;
+
+    .line 11
+    .line 12
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    if-ne v0, v2, :cond_0
+
+    .line 15
+    .line 16
+    iget-object v0, v5, Ly/a;->i:Lou/x;
+
+    .line 17
+    .line 18
+    iget-object v1, v5, Ly/a;->e:Ly/j;
+
+    .line 19
+    .line 20
+    :try_start_0
+    invoke-static/range {p1 .. p1}, Lcom/bumptech/glide/f;->P(Ljava/lang/Object;)V
+    :try_end_0
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 21
+    .line 22
+    .line 23
     goto :goto_0
 
+    .line 24
     :catch_0
     move-exception v0
 
-    const-string v4, "Failed to retrieve setLayoutDirection(int) method"
+    .line 25
+    goto/16 :goto_2
 
-    .line 7
-    invoke-static {v1, v4, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    .line 26
+    .line 27
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 8
-    :goto_0
-    sput-boolean v3, Ly/a;->b:Z
+    .line 28
+    .line 29
+    const-string v1, "call to \'resume\' before \'invoke\' with coroutine"
 
-    .line 9
+    .line 30
+    .line 31
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 32
+    .line 33
+    .line 34
+    throw v0
+
+    .line 35
     :cond_1
-    sget-object v0, Ly/a;->a:Ljava/lang/reflect/Method;
+    invoke-static/range {p1 .. p1}, Lcom/bumptech/glide/f;->P(Ljava/lang/Object;)V
 
-    if-eqz v0, :cond_2
-
+    .line 36
+    .line 37
+    .line 38
     :try_start_1
-    new-array v4, v3, [Ljava/lang/Object;
+    iget-object v0, v7, Ly/c;->c:Ly/j;
 
-    .line 10
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    .line 39
+    .line 40
+    iget-object v3, v7, Ly/c;->a:Ly/f1;
 
-    move-result-object p1
+    .line 41
+    .line 42
+    iget-object v3, v3, Ly/f1;->a:Lkotlin/jvm/functions/Function1;
 
-    aput-object p1, v4, v2
+    .line 43
+    .line 44
+    iget-object v4, v5, Ly/a;->x:Ljava/lang/Object;
 
-    invoke-virtual {v0, p0, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+    .line 45
+    .line 46
+    invoke-interface {v3, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    return v3
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v3
 
-    :catch_1
-    move-exception p0
+    .line 50
+    check-cast v3, Ly/o;
 
-    const-string p1, "Failed to invoke setLayoutDirection(int) via reflection"
+    .line 51
+    .line 52
+    iput-object v3, v0, Ly/j;->i:Ly/o;
 
-    .line 11
-    invoke-static {v1, p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    .line 53
+    .line 54
+    iget-object v0, v1, Ly/v0;->c:Ljava/lang/Object;
 
-    const/4 p0, 0x0
+    .line 55
+    .line 56
+    iget-object v3, v7, Ly/c;->e:Le1/w0;
 
-    .line 12
-    sput-object p0, Ly/a;->a:Ljava/lang/reflect/Method;
+    .line 57
+    .line 58
+    check-cast v3, Le1/d2;
 
+    .line 59
+    .line 60
+    invoke-virtual {v3, v0}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 61
+    .line 62
+    .line 63
+    iget-object v0, v7, Ly/c;->d:Le1/w0;
+
+    .line 64
+    .line 65
+    sget-object v3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 66
+    .line 67
+    check-cast v0, Le1/d2;
+
+    .line 68
+    .line 69
+    invoke-virtual {v0, v3}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 70
+    .line 71
+    .line 72
+    iget-object v0, v7, Ly/c;->c:Ly/j;
+
+    .line 73
+    .line 74
+    iget-object v3, v0, Ly/j;->e:Le1/w0;
+
+    .line 75
+    .line 76
+    check-cast v3, Le1/d2;
+
+    .line 77
+    .line 78
+    invoke-virtual {v3}, Le1/d2;->getValue()Ljava/lang/Object;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v10
+
+    .line 82
+    iget-object v3, v0, Ly/j;->i:Ly/o;
+
+    .line 83
+    .line 84
+    invoke-static {v3}, Ly/d;->j(Ly/o;)Ly/o;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v11
+
+    .line 88
+    iget-wide v12, v0, Ly/j;->v:J
+
+    .line 89
+    .line 90
+    iget-boolean v3, v0, Ly/j;->x:Z
+
+    .line 91
+    .line 92
+    new-instance v8, Ly/j;
+
+    .line 93
+    .line 94
+    iget-object v9, v0, Ly/j;->d:Ly/f1;
+
+    .line 95
+    .line 96
+    const-wide/high16 v14, -0x8000000000000000L
+
+    .line 97
+    .line 98
+    move/from16 v16, v3
+
+    .line 99
+    .line 100
+    invoke-direct/range {v8 .. v16}, Ly/j;-><init>(Ly/f1;Ljava/lang/Object;Ly/o;JJZ)V
+
+    .line 101
+    .line 102
+    .line 103
+    move-object v0, v8
+
+    .line 104
+    new-instance v8, Lou/x;
+
+    .line 105
+    .line 106
+    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
+
+    .line 107
+    .line 108
+    .line 109
+    iget-wide v3, v5, Ly/a;->z:J
+
+    .line 110
+    .line 111
+    move-wide v9, v3
+
+    .line 112
+    new-instance v4, Lu0/i;
+
+    .line 113
+    .line 114
+    const/4 v3, 0x6
+
+    .line 115
+    invoke-direct {v4, v7, v0, v8, v3}, Lu0/i;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 116
+    .line 117
+    .line 118
+    iput-object v0, v5, Ly/a;->e:Ly/j;
+
+    .line 119
+    .line 120
+    iput-object v8, v5, Ly/a;->i:Lou/x;
+
+    .line 121
+    .line 122
+    iput v2, v5, Ly/a;->v:I
+
+    .line 123
+    .line 124
+    move-wide v2, v9
+
+    .line 125
+    invoke-static/range {v0 .. v5}, Ly/d;->d(Ly/j;Ly/f;JLkotlin/jvm/functions/Function1;Lfu/c;)Ljava/lang/Object;
+
+    .line 126
+    .line 127
+    .line 128
+    move-result-object v1
+
+    .line 129
+    if-ne v1, v6, :cond_2
+
+    .line 130
+    .line 131
+    return-object v6
+
+    .line 132
     :cond_2
-    return v2
-.end method
+    move-object v1, v0
 
-.method public static d(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Landroid/graphics/drawable/Drawable;",
-            ">(",
-            "Landroid/graphics/drawable/Drawable;",
-            ")TT;"
-        }
-    .end annotation
+    .line 133
+    move-object v0, v8
 
-    .line 1
-    instance-of v0, p0, Ly/f;
+    .line 134
+    :goto_0
+    iget-boolean v0, v0, Lou/x;->d:Z
 
-    if-eqz v0, :cond_0
+    .line 135
+    .line 136
+    if-eqz v0, :cond_3
 
-    .line 2
-    check-cast p0, Ly/f;
+    .line 137
+    .line 138
+    sget-object v0, Ly/g;->d:Ly/g;
 
-    invoke-interface {p0}, Ly/f;->b()Landroid/graphics/drawable/Drawable;
+    .line 139
+    .line 140
+    goto :goto_1
 
-    move-result-object p0
+    .line 141
+    :cond_3
+    sget-object v0, Ly/g;->e:Ly/g;
 
-    :cond_0
-    return-object p0
-.end method
+    .line 142
+    .line 143
+    :goto_1
+    invoke-static {v7}, Ly/c;->b(Ly/c;)V
 
-.method public static e(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
-    .locals 2
+    .line 144
+    .line 145
+    .line 146
+    new-instance v2, Lio/sentry/internal/debugmeta/c;
 
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    .line 147
+    .line 148
+    const/16 v3, 0x1b
 
-    const/16 v1, 0x17
+    .line 149
+    .line 150
+    invoke-direct {v2, v3, v1, v0}, Lio/sentry/internal/debugmeta/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    :try_end_1
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_1 .. :try_end_1} :catch_0
 
-    if-lt v0, v1, :cond_0
+    .line 151
+    .line 152
+    .line 153
+    return-object v2
 
-    return-object p0
+    .line 154
+    :goto_2
+    invoke-static {v7}, Ly/c;->b(Ly/c;)V
 
-    .line 2
-    :cond_0
-    instance-of v0, p0, Ly/e;
-
-    if-nez v0, :cond_1
-
-    .line 3
-    new-instance v0, Ly/h;
-
-    invoke-direct {v0, p0}, Ly/h;-><init>(Landroid/graphics/drawable/Drawable;)V
-
-    return-object v0
-
-    :cond_1
-    return-object p0
+    .line 155
+    .line 156
+    .line 157
+    throw v0
 .end method

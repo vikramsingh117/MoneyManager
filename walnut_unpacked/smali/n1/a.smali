@@ -1,246 +1,195 @@
-.class public final Ln1/a;
+.class public final synthetic Ln1/a;
 .super Ljava/lang/Object;
-.source "AndroidResources.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
 
 
-# static fields
-.field public static final a:[I
+# instance fields
+.field public final synthetic d:Ln1/b;
 
-.field public static final b:[I
+.field public final synthetic e:Ln1/k;
 
-.field public static final c:[I
+.field public final synthetic i:Ln1/g;
 
-.field public static final d:[I
+.field public final synthetic v:Ljava/lang/String;
 
-.field public static final e:[I
+.field public final synthetic w:Ljava/lang/Object;
 
-.field public static final f:[I
-
-.field public static final g:[I
-
-.field public static final h:[I
-
-.field public static final i:[I
-
-.field public static final j:[I
-
-.field public static final k:[I
-
-.field public static final l:[I
+.field public final synthetic x:[Ljava/lang/Object;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 5
-
-    const/16 v0, 0x9
-
-    new-array v0, v0, [I
+.method public synthetic constructor <init>(Ln1/b;Ln1/k;Ln1/g;Ljava/lang/String;Ljava/lang/Object;[Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    fill-array-data v0, :array_0
-
-    sput-object v0, Ln1/a;->a:[I
-
-    const/16 v0, 0x8
-
-    new-array v1, v0, [I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    fill-array-data v1, :array_1
-
-    sput-object v1, Ln1/a;->b:[I
-
-    const/16 v1, 0xe
-
-    new-array v1, v1, [I
-
     .line 3
-    fill-array-data v1, :array_2
-
-    sput-object v1, Ln1/a;->c:[I
-
-    const/4 v1, 0x3
-
-    new-array v1, v1, [I
-
     .line 4
-    fill-array-data v1, :array_3
-
-    sput-object v1, Ln1/a;->d:[I
-
-    const/4 v1, 0x1
-
-    new-array v2, v1, [I
-
-    const v3, 0x1010199
-
-    const/4 v4, 0x0
-
-    aput v3, v2, v4
+    iput-object p1, p0, Ln1/a;->d:Ln1/b;
 
     .line 5
-    sput-object v2, Ln1/a;->e:[I
-
-    const/4 v2, 0x2
-
-    new-array v2, v2, [I
-
     .line 6
-    fill-array-data v2, :array_4
-
-    sput-object v2, Ln1/a;->f:[I
-
-    new-array v0, v0, [I
+    iput-object p2, p0, Ln1/a;->e:Ln1/k;
 
     .line 7
-    fill-array-data v0, :array_5
-
-    sput-object v0, Ln1/a;->g:[I
-
-    new-array v0, v1, [I
-
-    const v1, 0x10102e2
-
-    aput v1, v0, v4
-
     .line 8
-    sput-object v0, Ln1/a;->h:[I
-
-    const/4 v0, 0x4
-
-    new-array v1, v0, [I
+    iput-object p3, p0, Ln1/a;->i:Ln1/g;
 
     .line 9
-    fill-array-data v1, :array_6
-
-    sput-object v1, Ln1/a;->i:[I
-
-    new-array v1, v0, [I
-
     .line 10
-    fill-array-data v1, :array_7
-
-    sput-object v1, Ln1/a;->j:[I
-
-    new-array v0, v0, [I
+    iput-object p4, p0, Ln1/a;->v:Ljava/lang/String;
 
     .line 11
-    fill-array-data v0, :array_8
-
-    sput-object v0, Ln1/a;->k:[I
-
-    const/4 v0, 0x5
-
-    new-array v0, v0, [I
-
     .line 12
-    fill-array-data v0, :array_9
+    iput-object p5, p0, Ln1/a;->w:Ljava/lang/Object;
 
-    sput-object v0, Ln1/a;->l:[I
+    .line 13
+    .line 14
+    iput-object p6, p0, Ln1/a;->x:[Ljava/lang/Object;
 
+    .line 15
+    .line 16
     return-void
+.end method
 
-    nop
 
-    :array_0
-    .array-data 4
-        0x1010003
-        0x1010121
-        0x1010155
-        0x1010159
-        0x101031f
-        0x10103ea
-        0x10103fb
-        0x1010402
-        0x1010403
-    .end array-data
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
 
-    :array_1
-    .array-data 4
-        0x1010003
-        0x10101b5
-        0x10101b6
-        0x1010324
-        0x1010325
-        0x1010326
-        0x101045a
-        0x101045b
-    .end array-data
+    .line 1
+    iget-object v0, p0, Ln1/a;->d:Ln1/b;
 
-    :array_2
-    .array-data 4
-        0x1010003
-        0x1010404
-        0x1010405
-        0x1010406
-        0x1010407
-        0x1010408
-        0x1010409
-        0x101040a
-        0x101040b
-        0x101040c
-        0x101040d
-        0x10104cb
-        0x10104cc
-        0x101051e
-    .end array-data
+    .line 2
+    .line 3
+    iget-object v1, v0, Ln1/b;->e:Ln1/g;
 
-    :array_3
-    .array-data 4
-        0x1010003
-        0x1010405
-        0x101051e
-    .end array-data
+    .line 4
+    .line 5
+    iget-object v2, p0, Ln1/a;->i:Ln1/g;
 
-    :array_4
-    .array-data 4
-        0x1010003
-        0x10101cd
-    .end array-data
+    .line 6
+    .line 7
+    const/4 v3, 0x1
 
-    :array_5
-    .array-data 4
-        0x1010141
-        0x1010198
-        0x10101be
-        0x10101bf
-        0x10101c0
-        0x10102de
-        0x10102df
-        0x10102e0
-    .end array-data
+    .line 8
+    if-eq v1, v2, :cond_0
 
-    :array_6
-    .array-data 4
-        0x10102de
-        0x10102df
-        0x10102e0
-        0x10102e1
-    .end array-data
+    .line 9
+    .line 10
+    iput-object v2, v0, Ln1/b;->e:Ln1/g;
 
-    :array_7
-    .array-data 4
-        0x1010024
-        0x1010141
-        0x10102e0
-        0x10104d8
-    .end array-data
+    .line 11
+    .line 12
+    move v1, v3
 
-    :array_8
-    .array-data 4
-        0x10102e1
-        0x1010405
-        0x1010474
-        0x1010475
-    .end array-data
+    .line 13
+    goto :goto_0
 
-    :array_9
-    .array-data 4
-        0x10103fc
-        0x10103fd
-        0x10103fe
-        0x10103ff
-        0x1010405
-    .end array-data
+    .line 14
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 15
+    :goto_0
+    iget-object v2, v0, Ln1/b;->i:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    iget-object v4, p0, Ln1/a;->v:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-static {v2, v4}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v2
+
+    .line 23
+    if-nez v2, :cond_1
+
+    .line 24
+    .line 25
+    iput-object v4, v0, Ln1/b;->i:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    goto :goto_1
+
+    .line 28
+    :cond_1
+    move v3, v1
+
+    .line 29
+    :goto_1
+    iget-object v1, p0, Ln1/a;->e:Ln1/k;
+
+    .line 30
+    .line 31
+    iput-object v1, v0, Ln1/b;->d:Ln1/k;
+
+    .line 32
+    .line 33
+    iget-object v1, p0, Ln1/a;->w:Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    iput-object v1, v0, Ln1/b;->v:Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    iget-object v1, p0, Ln1/a;->x:[Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    iput-object v1, v0, Ln1/b;->w:[Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    iget-object v1, v0, Ln1/b;->x:Ln1/f;
+
+    .line 42
+    .line 43
+    if-eqz v1, :cond_2
+
+    .line 44
+    .line 45
+    if-eqz v3, :cond_2
+
+    .line 46
+    .line 47
+    check-cast v1, Llp/m;
+
+    .line 48
+    .line 49
+    invoke-virtual {v1}, Llp/m;->F()V
+
+    .line 50
+    .line 51
+    .line 52
+    const/4 v1, 0x0
+
+    .line 53
+    iput-object v1, v0, Ln1/b;->x:Ln1/f;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0}, Ln1/b;->b()V
+
+    .line 56
+    .line 57
+    .line 58
+    :cond_2
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 59
+    .line 60
+    return-object v0
 .end method

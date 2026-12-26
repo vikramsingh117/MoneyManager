@@ -1,336 +1,282 @@
 .class public final Lxh/a;
 .super Ljava/lang/Object;
-.source "Functions.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Le/a;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lxh/a$x;,
-        Lxh/a$b0;,
-        Lxh/a$r;,
-        Lxh/a$h0;,
-        Lxh/a$c0;,
-        Lxh/a$o;,
-        Lxh/a$n;,
-        Lxh/a$p;,
-        Lxh/a$t;,
-        Lxh/a$i;,
-        Lxh/a$h;,
-        Lxh/a$g;,
-        Lxh/a$f;,
-        Lxh/a$e;,
-        Lxh/a$d;,
-        Lxh/a$c;,
-        Lxh/a$b;,
-        Lxh/a$v;,
-        Lxh/a$w;,
-        Lxh/a$g0;,
-        Lxh/a$f0;,
-        Lxh/a$e0;,
-        Lxh/a$d0;,
-        Lxh/a$k;,
-        Lxh/a$m;,
-        Lxh/a$a;,
-        Lxh/a$y;,
-        Lxh/a$z;,
-        Lxh/a$a0;,
-        Lxh/a$s;,
-        Lxh/a$q;,
-        Lxh/a$j;,
-        Lxh/a$l;,
-        Lxh/a$u;
-    }
-.end annotation
+# instance fields
+.field public final synthetic a:I
 
-
-# static fields
-.field public static final a:Lxh/a$t;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lvh/n<",
-            "Ljava/lang/Object;",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final b:Lxh/a$p;
-
-.field public static final c:Lxh/a$n;
-
-.field public static final d:Lxh/a$o;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lvh/f<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final e:Lxh/a$c0;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lvh/f<",
-            "Ljava/lang/Throwable;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final f:Lxh/a$h0;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lvh/o<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final g:Lxh/a$r;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lvh/o<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final h:Lxh/a$b0;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/Callable<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final i:Lxh/a$x;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Comparator<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic b:Lzj/i;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Lzj/i;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lxh/a$t;
-
-    invoke-direct {v0}, Lxh/a$t;-><init>()V
-
-    sput-object v0, Lxh/a;->a:Lxh/a$t;
+    iput p2, p0, Lxh/a;->a:I
 
     .line 2
-    new-instance v0, Lxh/a$p;
-
-    invoke-direct {v0}, Lxh/a$p;-><init>()V
-
-    sput-object v0, Lxh/a;->b:Lxh/a$p;
-
     .line 3
-    new-instance v0, Lxh/a$n;
-
-    invoke-direct {v0}, Lxh/a$n;-><init>()V
-
-    sput-object v0, Lxh/a;->c:Lxh/a$n;
+    iput-object p1, p0, Lxh/a;->b:Lzj/i;
 
     .line 4
-    new-instance v0, Lxh/a$o;
-
-    invoke-direct {v0}, Lxh/a$o;-><init>()V
-
-    sput-object v0, Lxh/a;->d:Lxh/a$o;
-
     .line 5
-    new-instance v0, Lxh/a$c0;
-
-    invoke-direct {v0}, Lxh/a$c0;-><init>()V
-
-    sput-object v0, Lxh/a;->e:Lxh/a$c0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    new-instance v0, Lxh/a$h0;
-
-    invoke-direct {v0}, Lxh/a$h0;-><init>()V
-
-    sput-object v0, Lxh/a;->f:Lxh/a$h0;
-
     .line 7
-    new-instance v0, Lxh/a$r;
-
-    invoke-direct {v0}, Lxh/a$r;-><init>()V
-
-    sput-object v0, Lxh/a;->g:Lxh/a$r;
-
     .line 8
-    new-instance v0, Lxh/a$b0;
-
-    invoke-direct {v0}, Lxh/a$b0;-><init>()V
-
-    sput-object v0, Lxh/a;->h:Lxh/a$b0;
-
-    .line 9
-    new-instance v0, Lxh/a$x;
-
-    invoke-direct {v0}, Lxh/a$x;-><init>()V
-
-    sput-object v0, Lxh/a;->i:Lxh/a$x;
-
     return-void
 .end method
 
-.method public static a(Lvh/c;)Lvh/n;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T1:",
-            "Ljava/lang/Object;",
-            "T2:",
-            "Ljava/lang/Object;",
-            "R:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lvh/c<",
-            "-TT1;-TT2;+TR;>;)",
-            "Lvh/n<",
-            "[",
-            "Ljava/lang/Object;",
-            "TR;>;"
-        }
-    .end annotation
 
-    const-string v0, "f is null"
+# virtual methods
+.method public final a(Lc/o;)V
+    .locals 1
 
     .line 1
-    invoke-static {p0, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    iget p1, p0, Lxh/a;->a:I
 
     .line 2
-    new-instance v0, Lxh/a$b;
+    .line 3
+    packed-switch p1, :pswitch_data_0
 
-    invoke-direct {v0, p0}, Lxh/a$b;-><init>(Lvh/c;)V
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Lxh/a;->b:Lzj/i;
 
-    return-object v0
-.end method
+    .line 7
+    .line 8
+    check-cast p1, Lcom/daamitt/walnut/app/pfm/ui/sms/smsview/SmsViewActivity;
 
-.method public static b(Lvh/g;)Lvh/n;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T1:",
-            "Ljava/lang/Object;",
-            "T2:",
-            "Ljava/lang/Object;",
-            "T3:",
-            "Ljava/lang/Object;",
-            "R:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lvh/g<",
-            "TT1;TT2;TT3;TR;>;)",
-            "Lvh/n<",
-            "[",
-            "Ljava/lang/Object;",
-            "TR;>;"
-        }
-    .end annotation
+    .line 9
+    .line 10
+    iget-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/sms/smsview/SmsViewActivity;->V:Z
 
-    const-string v0, "f is null"
+    .line 11
+    .line 12
+    if-nez v0, :cond_0
 
-    .line 1
-    invoke-static {p0, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    .line 13
+    .line 14
+    const/4 v0, 0x1
 
-    .line 2
-    new-instance v0, Lxh/a$c;
+    .line 15
+    iput-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/sms/smsview/SmsViewActivity;->V:Z
 
-    invoke-direct {v0, p0}, Lxh/a$c;-><init>(Lvh/g;)V
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Lcom/daamitt/walnut/app/pfm/ui/sms/smsview/SmsViewActivity;->d()Ljava/lang/Object;
 
-    return-object v0
-.end method
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
 
-.method public static c(Lvh/h;)Lvh/n;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T1:",
-            "Ljava/lang/Object;",
-            "T2:",
-            "Ljava/lang/Object;",
-            "T3:",
-            "Ljava/lang/Object;",
-            "T4:",
-            "Ljava/lang/Object;",
-            "R:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lvh/h<",
-            "TT1;TT2;TT3;TT4;TR;>;)",
-            "Lvh/n<",
-            "[",
-            "Ljava/lang/Object;",
-            "TR;>;"
-        }
-    .end annotation
+    .line 21
+    check-cast p1, Lzh/b;
 
-    const-string v0, "f is null"
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 1
-    invoke-static {p0, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    return-void
 
-    .line 2
-    new-instance v0, Lxh/a$d;
+    .line 27
+    :pswitch_0
+    iget-object p1, p0, Lxh/a;->b:Lzj/i;
 
-    invoke-direct {v0, p0}, Lxh/a$d;-><init>(Lvh/h;)V
+    .line 28
+    .line 29
+    check-cast p1, Lcom/daamitt/walnut/app/pfm/ui/accounts/allAccounts/PfmAllAccountsActivity;
 
-    return-object v0
-.end method
+    .line 30
+    .line 31
+    iget-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/accounts/allAccounts/PfmAllAccountsActivity;->V:Z
 
-.method public static d(Lvh/i;)Lvh/n;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T1:",
-            "Ljava/lang/Object;",
-            "T2:",
-            "Ljava/lang/Object;",
-            "T3:",
-            "Ljava/lang/Object;",
-            "T4:",
-            "Ljava/lang/Object;",
-            "T5:",
-            "Ljava/lang/Object;",
-            "R:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lvh/i<",
-            "TT1;TT2;TT3;TT4;TT5;TR;>;)",
-            "Lvh/n<",
-            "[",
-            "Ljava/lang/Object;",
-            "TR;>;"
-        }
-    .end annotation
+    .line 32
+    .line 33
+    if-nez v0, :cond_1
 
-    const-string v0, "f is null"
+    .line 34
+    .line 35
+    const/4 v0, 0x1
 
-    .line 1
-    invoke-static {p0, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    .line 36
+    iput-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/accounts/allAccounts/PfmAllAccountsActivity;->V:Z
 
-    .line 2
-    new-instance v0, Lxh/a$e;
+    .line 37
+    .line 38
+    invoke-virtual {p1}, Lcom/daamitt/walnut/app/pfm/ui/accounts/allAccounts/PfmAllAccountsActivity;->d()Ljava/lang/Object;
 
-    invoke-direct {v0, p0}, Lxh/a$e;-><init>(Lvh/i;)V
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
 
-    return-object v0
+    .line 42
+    check-cast p1, Lzf/f;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 45
+    .line 46
+    .line 47
+    :cond_1
+    return-void
+
+    .line 48
+    :pswitch_1
+    iget-object p1, p0, Lxh/a;->b:Lzj/i;
+
+    .line 49
+    .line 50
+    check-cast p1, Lcom/daamitt/walnut/app/groups/groupview/PFMGroupViewActivity;
+
+    .line 51
+    .line 52
+    iget-boolean v0, p1, Lcom/daamitt/walnut/app/groups/groupview/PFMGroupViewActivity;->V:Z
+
+    .line 53
+    .line 54
+    if-nez v0, :cond_2
+
+    .line 55
+    .line 56
+    const/4 v0, 0x1
+
+    .line 57
+    iput-boolean v0, p1, Lcom/daamitt/walnut/app/groups/groupview/PFMGroupViewActivity;->V:Z
+
+    .line 58
+    .line 59
+    invoke-virtual {p1}, Lcom/daamitt/walnut/app/groups/groupview/PFMGroupViewActivity;->d()Ljava/lang/Object;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p1
+
+    .line 63
+    check-cast p1, Lzd/e1;
+
+    .line 64
+    .line 65
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 66
+    .line 67
+    .line 68
+    :cond_2
+    return-void
+
+    .line 69
+    :pswitch_2
+    iget-object p1, p0, Lxh/a;->b:Lzj/i;
+
+    .line 70
+    .line 71
+    check-cast p1, Lcom/daamitt/walnut/app/pfm/ui/reminders/addnewreminderscreen/AddNewReminderActivity;
+
+    .line 72
+    .line 73
+    iget-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/reminders/addnewreminderscreen/AddNewReminderActivity;->V:Z
+
+    .line 74
+    .line 75
+    if-nez v0, :cond_3
+
+    .line 76
+    .line 77
+    const/4 v0, 0x1
+
+    .line 78
+    iput-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/reminders/addnewreminderscreen/AddNewReminderActivity;->V:Z
+
+    .line 79
+    .line 80
+    invoke-virtual {p1}, Lcom/daamitt/walnut/app/pfm/ui/reminders/addnewreminderscreen/AddNewReminderActivity;->d()Ljava/lang/Object;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object p1
+
+    .line 84
+    check-cast p1, Lyg/y;
+
+    .line 85
+    .line 86
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 87
+    .line 88
+    .line 89
+    :cond_3
+    return-void
+
+    .line 90
+    :pswitch_3
+    iget-object p1, p0, Lxh/a;->b:Lzj/i;
+
+    .line 91
+    .line 92
+    check-cast p1, Lcom/daamitt/walnut/app/pfm/ui/sms/smssenderscreen/SMSViewerActivity;
+
+    .line 93
+    .line 94
+    iget-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/sms/smssenderscreen/SMSViewerActivity;->V:Z
+
+    .line 95
+    .line 96
+    if-nez v0, :cond_4
+
+    .line 97
+    .line 98
+    const/4 v0, 0x1
+
+    .line 99
+    iput-boolean v0, p1, Lcom/daamitt/walnut/app/pfm/ui/sms/smssenderscreen/SMSViewerActivity;->V:Z
+
+    .line 100
+    .line 101
+    invoke-virtual {p1}, Lcom/daamitt/walnut/app/pfm/ui/sms/smssenderscreen/SMSViewerActivity;->d()Ljava/lang/Object;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object p1
+
+    .line 105
+    check-cast p1, Lxh/e;
+
+    .line 106
+    .line 107
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 108
+    .line 109
+    .line 110
+    :cond_4
+    return-void
+
+    .line 111
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

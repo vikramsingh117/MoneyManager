@@ -1,46 +1,48 @@
 .class public final Lwj/d;
-.super Lwj/g;
-.source "NumberToken.java"
+.super Lm6/g1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final b:D
+.field public final u:Ldf/f;
+
+.field public final synthetic v:Laf/e;
 
 
 # direct methods
-.method public constructor <init>(D)V
+.method public constructor <init>(Laf/e;Ldf/f;)V
     .locals 1
 
-    const/4 v0, 0x1
-
     .line 1
-    invoke-direct {p0, v0}, Lwj/g;-><init>(I)V
+    const-string v0, "binding"
 
     .line 2
-    iput-wide p1, p0, Lwj/d;->b:D
-
-    return-void
-.end method
-
-.method public constructor <init>([CII)V
-    .locals 0
-
     .line 3
-    invoke-static {p1, p2, p3}, Ljava/lang/String;->valueOf([CII)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p1}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
-
-    move-result-wide p1
-
-    const/4 p3, 0x1
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    invoke-direct {p0, p3}, Lwj/g;-><init>(I)V
-
     .line 5
-    iput-wide p1, p0, Lwj/d;->b:D
+    .line 6
+    iput-object p1, p0, Lwj/d;->v:Laf/e;
 
+    .line 7
+    .line 8
+    iget-object p1, p2, Ldf/f;->e:Landroid/view/ViewGroup;
+
+    .line 9
+    .line 10
+    check-cast p1, Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 11
+    .line 12
+    invoke-direct {p0, p1}, Lm6/g1;-><init>(Landroid/view/View;)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object p2, p0, Lwj/d;->u:Ldf/f;
+
+    .line 16
+    .line 17
     return-void
 .end method

@@ -1,76 +1,406 @@
-.class public final synthetic Lo2/e;
+.class public interface abstract Lo2/e;
 .super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lo2/f;
+.implements Lp2/l;
 
 
-# direct methods
-.method public static synthetic a(I)Ljava/lang/String;
+# virtual methods
+.method public V()Lcom/bumptech/glide/d;
     .locals 1
 
-    const/4 v0, 0x1
+    .line 1
+    sget-object v0, Lo2/b;->e:Lo2/b;
 
-    if-ne p0, v0, :cond_0
+    .line 2
+    .line 3
+    return-object v0
+.end method
 
-    const-string p0, "PRE_COMP"
+.method public d(Lo2/g;)Ljava/lang/Object;
+    .locals 9
 
-    return-object p0
+    .line 1
+    move-object v0, p0
 
+    .line 2
+    check-cast v0, Lq1/p;
+
+    .line 3
+    .line 4
+    iget-object v1, v0, Lq1/p;->d:Lq1/p;
+
+    .line 5
+    .line 6
+    iget-boolean v1, v1, Lq1/p;->F:Z
+
+    .line 7
+    .line 8
+    if-nez v1, :cond_0
+
+    .line 9
+    .line 10
+    const-string v1, "ModifierLocal accessed from an unattached node"
+
+    .line 11
+    .line 12
+    invoke-static {v1}, Lm2/a;->a(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
     :cond_0
-    const/4 v0, 0x2
+    iget-object v1, v0, Lq1/p;->d:Lq1/p;
 
-    if-ne p0, v0, :cond_1
+    .line 16
+    .line 17
+    iget-boolean v1, v1, Lq1/p;->F:Z
 
-    const-string p0, "SOLID"
+    .line 18
+    .line 19
+    if-nez v1, :cond_1
 
-    return-object p0
+    .line 20
+    .line 21
+    const-string v1, "visitAncestors called on an unattached node"
 
+    .line 22
+    .line 23
+    invoke-static {v1}, Lm2/a;->b(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
     :cond_1
-    const/4 v0, 0x3
+    iget-object v0, v0, Lq1/p;->d:Lq1/p;
 
-    if-ne p0, v0, :cond_2
+    .line 27
+    .line 28
+    iget-object v0, v0, Lq1/p;->w:Lq1/p;
 
-    const-string p0, "IMAGE"
+    .line 29
+    .line 30
+    invoke-static {p0}, Lp2/f;->v(Lp2/l;)Lp2/h0;
 
-    return-object p0
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v1
 
+    .line 34
+    :goto_0
+    if-eqz v1, :cond_c
+
+    .line 35
+    .line 36
+    iget-object v2, v1, Lp2/h0;->W:Lcom/google/android/gms/internal/measurement/gf;
+
+    .line 37
+    .line 38
+    iget-object v2, v2, Lcom/google/android/gms/internal/measurement/gf;->g:Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    check-cast v2, Lq1/p;
+
+    .line 41
+    .line 42
+    iget v2, v2, Lq1/p;->v:I
+
+    .line 43
+    .line 44
+    and-int/lit8 v2, v2, 0x20
+
+    .line 45
+    .line 46
+    const/4 v3, 0x0
+
+    .line 47
+    if-eqz v2, :cond_a
+
+    .line 48
+    .line 49
+    :goto_1
+    if-eqz v0, :cond_a
+
+    .line 50
+    .line 51
+    iget v2, v0, Lq1/p;->i:I
+
+    .line 52
+    .line 53
+    and-int/lit8 v2, v2, 0x20
+
+    .line 54
+    .line 55
+    if-eqz v2, :cond_9
+
+    .line 56
+    .line 57
+    move-object v2, v0
+
+    .line 58
+    move-object v4, v3
+
+    .line 59
+    :goto_2
+    if-eqz v2, :cond_9
+
+    .line 60
+    .line 61
+    instance-of v5, v2, Lo2/e;
+
+    .line 62
+    .line 63
+    if-eqz v5, :cond_2
+
+    .line 64
+    .line 65
+    check-cast v2, Lo2/e;
+
+    .line 66
+    .line 67
+    invoke-interface {v2}, Lo2/e;->V()Lcom/bumptech/glide/d;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v5
+
+    .line 71
+    invoke-virtual {v5, p1}, Lcom/bumptech/glide/d;->q(Lo2/g;)Z
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v5
+
+    .line 75
+    if-eqz v5, :cond_8
+
+    .line 76
+    .line 77
+    invoke-interface {v2}, Lo2/e;->V()Lcom/bumptech/glide/d;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v0
+
+    .line 81
+    invoke-virtual {v0, p1}, Lcom/bumptech/glide/d;->r(Lo2/g;)Ljava/lang/Object;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object p1
+
+    .line 85
+    return-object p1
+
+    .line 86
     :cond_2
-    const/4 v0, 0x4
+    iget v5, v2, Lq1/p;->i:I
 
-    if-ne p0, v0, :cond_3
+    .line 87
+    .line 88
+    and-int/lit8 v5, v5, 0x20
 
-    const-string p0, "NULL"
+    .line 89
+    .line 90
+    if-eqz v5, :cond_8
 
-    return-object p0
+    .line 91
+    .line 92
+    instance-of v5, v2, Lp2/m;
 
+    .line 93
+    .line 94
+    if-eqz v5, :cond_8
+
+    .line 95
+    .line 96
+    move-object v5, v2
+
+    .line 97
+    check-cast v5, Lp2/m;
+
+    .line 98
+    .line 99
+    iget-object v5, v5, Lp2/m;->H:Lq1/p;
+
+    .line 100
+    .line 101
+    const/4 v6, 0x0
+
+    .line 102
+    :goto_3
+    const/4 v7, 0x1
+
+    .line 103
+    if-eqz v5, :cond_7
+
+    .line 104
+    .line 105
+    iget v8, v5, Lq1/p;->i:I
+
+    .line 106
+    .line 107
+    and-int/lit8 v8, v8, 0x20
+
+    .line 108
+    .line 109
+    if-eqz v8, :cond_6
+
+    .line 110
+    .line 111
+    add-int/lit8 v6, v6, 0x1
+
+    .line 112
+    .line 113
+    if-ne v6, v7, :cond_3
+
+    .line 114
+    .line 115
+    move-object v2, v5
+
+    .line 116
+    goto :goto_4
+
+    .line 117
     :cond_3
-    const/4 v0, 0x5
+    if-nez v4, :cond_4
 
-    if-ne p0, v0, :cond_4
+    .line 118
+    .line 119
+    new-instance v4, Lg1/e;
 
-    const-string p0, "SHAPE"
+    .line 120
+    .line 121
+    const/16 v7, 0x10
 
-    return-object p0
+    .line 122
+    .line 123
+    new-array v7, v7, [Lq1/p;
 
+    .line 124
+    .line 125
+    invoke-direct {v4, v7}, Lg1/e;-><init>([Ljava/lang/Object;)V
+
+    .line 126
+    .line 127
+    .line 128
     :cond_4
-    const/4 v0, 0x6
+    if-eqz v2, :cond_5
 
-    if-ne p0, v0, :cond_5
+    .line 129
+    .line 130
+    invoke-virtual {v4, v2}, Lg1/e;->b(Ljava/lang/Object;)V
 
-    const-string p0, "TEXT"
+    .line 131
+    .line 132
+    .line 133
+    move-object v2, v3
 
-    return-object p0
-
+    .line 134
     :cond_5
-    const/4 v0, 0x7
+    invoke-virtual {v4, v5}, Lg1/e;->b(Ljava/lang/Object;)V
 
-    if-ne p0, v0, :cond_6
-
-    const-string p0, "UNKNOWN"
-
-    return-object p0
-
+    .line 135
+    .line 136
+    .line 137
     :cond_6
-    const-string p0, "null"
+    :goto_4
+    iget-object v5, v5, Lq1/p;->x:Lq1/p;
 
-    return-object p0
+    .line 138
+    .line 139
+    goto :goto_3
+
+    .line 140
+    :cond_7
+    if-ne v6, v7, :cond_8
+
+    .line 141
+    .line 142
+    goto :goto_2
+
+    .line 143
+    :cond_8
+    invoke-static {v4}, Lp2/f;->f(Lg1/e;)Lq1/p;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object v2
+
+    .line 147
+    goto :goto_2
+
+    .line 148
+    :cond_9
+    iget-object v0, v0, Lq1/p;->w:Lq1/p;
+
+    .line 149
+    .line 150
+    goto :goto_1
+
+    .line 151
+    :cond_a
+    invoke-virtual {v1}, Lp2/h0;->y()Lp2/h0;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object v1
+
+    .line 155
+    if-eqz v1, :cond_b
+
+    .line 156
+    .line 157
+    iget-object v0, v1, Lp2/h0;->W:Lcom/google/android/gms/internal/measurement/gf;
+
+    .line 158
+    .line 159
+    if-eqz v0, :cond_b
+
+    .line 160
+    .line 161
+    iget-object v0, v0, Lcom/google/android/gms/internal/measurement/gf;->f:Ljava/lang/Object;
+
+    .line 162
+    .line 163
+    check-cast v0, Lp2/z1;
+
+    .line 164
+    .line 165
+    goto/16 :goto_0
+
+    .line 166
+    .line 167
+    :cond_b
+    move-object v0, v3
+
+    .line 168
+    goto/16 :goto_0
+
+    .line 169
+    .line 170
+    :cond_c
+    iget-object p1, p1, Lo2/g;->a:Lkotlin/jvm/functions/Function0;
+
+    .line 171
+    .line 172
+    invoke-interface {p1}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    .line 173
+    .line 174
+    .line 175
+    move-result-object p1
+
+    .line 176
+    return-object p1
 .end method

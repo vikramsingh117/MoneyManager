@@ -1,224 +1,152 @@
 .class public final Lcom/bumptech/glide/g;
-.super Ljava/lang/Object;
-.source "GlideBuilder.java"
-
-# interfaces
-.implements Lek/s;
-.implements Lgb/v1;
-.implements Lpa/a0;
+.super Landroid/content/ContextWrapper;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static p:I
+.field public static final k:Lcom/bumptech/glide/a;
 
-.field public static volatile q:Lp2/f;
 
-.field public static volatile r:Lp2/e;
+# instance fields
+.field public final a:Lia/f;
 
-.field public static final synthetic s:Lcom/bumptech/glide/g;
+.field public final b:Lcom/google/android/gms/common/f;
+
+.field public final c:Ln6/b0;
+
+.field public final d:Lan/z;
+
+.field public final e:Ljava/util/List;
+
+.field public final f:Lv/e;
+
+.field public final g:Lha/l;
+
+.field public final h:La9/c;
+
+.field public final i:I
+
+.field public j:Lxa/g;
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lcom/bumptech/glide/g;
-
-    invoke-direct {v0}, Lcom/bumptech/glide/g;-><init>()V
-
-    sput-object v0, Lcom/bumptech/glide/g;->s:Lcom/bumptech/glide/g;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>()V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lnc/e;[B)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    sget-object p1, Lla/b0;->f:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lpa/z;)V
-    .locals 0
-
-    .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public static b(Ljava/lang/StringBuilder;I)V
+.method static constructor <clinit>()V
     .locals 2
 
-    const/4 v0, 0x0
-
-    :goto_0
-    if-ge v0, p1, :cond_1
-
-    const-string v1, "?"
-
     .line 1
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    add-int/lit8 v1, p1, -0x1
-
-    if-ge v0, v1, :cond_0
-
-    const-string v1, ","
+    new-instance v0, Lcom/bumptech/glide/a;
 
     .line 2
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    :cond_0
-    add-int/lit8 v0, v0, 0x1
+    .line 4
+    .line 5
+    .line 6
+    sget-object v1, Lza/b;->a:Lza/a;
 
-    goto :goto_0
+    .line 7
+    .line 8
+    iput-object v1, v0, Lcom/bumptech/glide/a;->d:Lza/a;
 
-    :cond_1
+    .line 9
+    .line 10
+    sput-object v0, Lcom/bumptech/glide/g;->k:Lcom/bumptech/glide/a;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
-.method public static c()V
-    .locals 1
+.method public constructor <init>(Landroid/content/Context;Lia/f;Lua/o;Ln6/b0;Lan/z;Lv/e;Ljava/util/List;Lha/l;La9/c;)V
+    .locals 0
 
     .line 1
-    sget v0, Lcom/bumptech/glide/g;->p:I
-
-    if-lez v0, :cond_0
-
-    add-int/lit8 v0, v0, -0x1
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     .line 2
-    sput v0, Lcom/bumptech/glide/g;->p:I
+    .line 3
+    .line 4
+    move-result-object p1
 
-    :cond_0
+    .line 5
+    invoke-direct {p0, p1}, Landroid/content/ContextWrapper;-><init>(Landroid/content/Context;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iput-object p2, p0, Lcom/bumptech/glide/g;->a:Lia/f;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcom/bumptech/glide/g;->c:Ln6/b0;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lcom/bumptech/glide/g;->d:Lan/z;
+
+    .line 13
+    .line 14
+    iput-object p7, p0, Lcom/bumptech/glide/g;->e:Ljava/util/List;
+
+    .line 15
+    .line 16
+    iput-object p6, p0, Lcom/bumptech/glide/g;->f:Lv/e;
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Lcom/bumptech/glide/g;->g:Lha/l;
+
+    .line 19
+    .line 20
+    iput-object p9, p0, Lcom/bumptech/glide/g;->h:La9/c;
+
+    .line 21
+    .line 22
+    const/4 p1, 0x4
+
+    .line 23
+    iput p1, p0, Lcom/bumptech/glide/g;->i:I
+
+    .line 24
+    .line 25
+    new-instance p1, Lcom/google/android/gms/common/f;
+
+    .line 26
+    .line 27
+    invoke-direct {p1, p3}, Lcom/google/android/gms/common/f;-><init>(Ljava/lang/Object;)V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object p1, p0, Lcom/bumptech/glide/g;->b:Lcom/google/android/gms/common/f;
+
+    .line 31
+    .line 32
     return-void
-.end method
-
-.method public static d(I)I
-    .locals 1
-
-    const v0, -0x3361d2af    # -8.2930312E7f
-
-    mul-int p0, p0, v0
-
-    const/16 v0, 0xf
-
-    invoke-static {p0, v0}, Ljava/lang/Integer;->rotateLeft(II)I
-
-    move-result p0
-
-    const v0, 0x1b873593
-
-    mul-int p0, p0, v0
-
-    return p0
-.end method
-
-.method public static e(J)J
-    .locals 4
-
-    const/4 v0, 0x1
-
-    ushr-long v0, p0, v0
-
-    const-wide/16 v2, 0x1
-
-    and-long/2addr p0, v2
-
-    neg-long p0, p0
-
-    xor-long/2addr p0, v0
-
-    return-wide p0
-.end method
-
-.method public static f(I)I
-    .locals 1
-
-    ushr-int/lit8 v0, p0, 0x1
-
-    and-int/lit8 p0, p0, 0x1
-
-    neg-int p0, p0
-
-    xor-int/2addr p0, v0
-
-    return p0
-.end method
-
-.method public static g(J)J
-    .locals 4
-
-    const/4 v0, 0x1
-
-    ushr-long v0, p0, v0
-
-    const-wide/16 v2, 0x1
-
-    and-long/2addr p0, v2
-
-    neg-long p0, p0
-
-    xor-long/2addr p0, v0
-
-    return-wide p0
-.end method
-
-.method public static h(I)I
-    .locals 1
-
-    ushr-int/lit8 v0, p0, 0x1
-
-    and-int/lit8 p0, p0, 0x1
-
-    neg-int p0, p0
-
-    xor-int/2addr p0, v0
-
-    return p0
 .end method
 
 
 # virtual methods
-.method public a([BII)[B
-    .locals 0
-
-    add-int/2addr p3, p2
-
-    invoke-static {p1, p2, p3}, Ljava/util/Arrays;->copyOfRange([BII)[B
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public zza()Ljava/lang/Object;
+.method public final a()Lcom/bumptech/glide/j;
     .locals 1
 
-    sget-object v0, Lgb/x1;->b:Lgb/w1;
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/g;->b:Lcom/google/android/gms/common/f;
 
-    sget-object v0, Lva/wa;->q:Lva/wa;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/google/android/gms/common/f;->get()Ljava/lang/Object;
 
-    invoke-virtual {v0}, Lva/wa;->a()Lva/xa;
-
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    invoke-interface {v0}, Lva/xa;->c()Ljava/lang/String;
+    .line 7
+    check-cast v0, Lcom/bumptech/glide/j;
 
-    move-result-object v0
-
+    .line 8
+    .line 9
     return-object v0
 .end method

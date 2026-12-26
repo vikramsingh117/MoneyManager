@@ -1,76 +1,43 @@
-.class public abstract Lb/a;
+.class public interface abstract Lb/a;
 .super Ljava/lang/Object;
-.source "ActivityResultContract.kt"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Landroid/os/IInterface;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lb/a$a;
-    }
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<I:",
-        "Ljava/lang/Object;",
-        "O:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
+# static fields
+.field public static final a:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    const/16 v0, 0x24
 
+    .line 2
+    .line 3
+    const/16 v1, 0x2e
+
+    .line 4
+    .line 5
+    const-string v2, "android$support$customtabs$ICustomTabsCallback"
+
+    .line 6
+    .line 7
+    invoke-virtual {v2, v0, v1}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sput-object v0, Lb/a;->a:Ljava/lang/String;
+
+    .line 12
+    .line 13
     return-void
-.end method
-
-
-# virtual methods
-.method public abstract a(Landroid/content/Context;Ljava/lang/Object;)Landroid/content/Intent;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "TI;)",
-            "Landroid/content/Intent;"
-        }
-    .end annotation
-.end method
-
-.method public b(Landroid/content/Context;Ljava/lang/Object;)Lb/a$a;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "TI;)",
-            "Lb/a$a<",
-            "TO;>;"
-        }
-    .end annotation
-
-    const-string p2, "context"
-
-    invoke-static {p1, p2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 p1, 0x0
-
-    return-object p1
-.end method
-
-.method public abstract c(ILandroid/content/Intent;)Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(I",
-            "Landroid/content/Intent;",
-            ")TO;"
-        }
-    .end annotation
 .end method

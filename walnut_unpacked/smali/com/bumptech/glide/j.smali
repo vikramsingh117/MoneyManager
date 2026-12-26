@@ -1,133 +1,1460 @@
-.class public final enum Lcom/bumptech/glide/j;
-.super Ljava/lang/Enum;
-.source "Priority.java"
+.class public final Lcom/bumptech/glide/j;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "Lcom/bumptech/glide/j;",
-        ">;"
-    }
-.end annotation
+# instance fields
+.field public final a:Lla/w;
 
+.field public final b:Lio/sentry/v1;
 
-# static fields
-.field public static final enum p:Lcom/bumptech/glide/j;
+.field public final c:Lw7/e;
 
-.field public static final enum q:Lcom/bumptech/glide/j;
+.field public final d:Lio/sentry/r5;
 
-.field public static final enum r:Lcom/bumptech/glide/j;
+.field public final e:Lcom/bumptech/glide/load/data/h;
 
-.field public static final enum s:Lcom/bumptech/glide/j;
+.field public final f:Lio/sentry/r5;
 
-.field public static final synthetic t:[Lcom/bumptech/glide/j;
+.field public final g:Lgm/c;
+
+.field public final h:Lw7/c;
+
+.field public final i:Lwa/b;
+
+.field public final j:Lw7/m;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 9
+.method public constructor <init>()V
+    .locals 7
 
     .line 1
-    new-instance v0, Lcom/bumptech/glide/j;
-
-    const-string v1, "IMMEDIATE"
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Lcom/bumptech/glide/j;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, Lcom/bumptech/glide/j;->p:Lcom/bumptech/glide/j;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v1, Lcom/bumptech/glide/j;
-
-    const-string v3, "HIGH"
-
-    const/4 v4, 0x1
-
-    invoke-direct {v1, v3, v4}, Lcom/bumptech/glide/j;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, Lcom/bumptech/glide/j;->q:Lcom/bumptech/glide/j;
-
     .line 3
-    new-instance v3, Lcom/bumptech/glide/j;
-
-    const-string v5, "NORMAL"
-
-    const/4 v6, 0x2
-
-    invoke-direct {v3, v5, v6}, Lcom/bumptech/glide/j;-><init>(Ljava/lang/String;I)V
-
-    sput-object v3, Lcom/bumptech/glide/j;->r:Lcom/bumptech/glide/j;
-
     .line 4
-    new-instance v5, Lcom/bumptech/glide/j;
-
-    const-string v7, "LOW"
-
-    const/4 v8, 0x3
-
-    invoke-direct {v5, v7, v8}, Lcom/bumptech/glide/j;-><init>(Ljava/lang/String;I)V
-
-    sput-object v5, Lcom/bumptech/glide/j;->s:Lcom/bumptech/glide/j;
-
-    const/4 v7, 0x4
-
-    new-array v7, v7, [Lcom/bumptech/glide/j;
-
-    aput-object v0, v7, v2
-
-    aput-object v1, v7, v4
-
-    aput-object v3, v7, v6
-
-    aput-object v5, v7, v8
+    new-instance v0, Lw7/c;
 
     .line 5
-    sput-object v7, Lcom/bumptech/glide/j;->t:[Lcom/bumptech/glide/j;
+    .line 6
+    const/16 v1, 0x19
 
-    return-void
-.end method
+    .line 7
+    .line 8
+    invoke-direct {v0, v1}, Lw7/c;-><init>(I)V
 
-.method public constructor <init>(Ljava/lang/String;I)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+    .line 9
+    .line 10
+    .line 11
+    iput-object v0, p0, Lcom/bumptech/glide/j;->h:Lw7/c;
 
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 12
+    .line 13
+    new-instance v0, Lwa/b;
 
-    return-void
-.end method
+    .line 14
+    .line 15
+    invoke-direct {v0}, Lwa/b;-><init>()V
 
-.method public static valueOf(Ljava/lang/String;)Lcom/bumptech/glide/j;
-    .locals 1
+    .line 16
+    .line 17
+    .line 18
+    iput-object v0, p0, Lcom/bumptech/glide/j;->i:Lwa/b;
 
-    const-class v0, Lcom/bumptech/glide/j;
+    .line 19
+    .line 20
+    new-instance v3, Lx4/d;
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    .line 21
+    .line 22
+    const/16 v0, 0x14
 
-    move-result-object p0
+    .line 23
+    .line 24
+    invoke-direct {v3, v0}, Lx4/d;-><init>(I)V
 
-    check-cast p0, Lcom/bumptech/glide/j;
+    .line 25
+    .line 26
+    .line 27
+    new-instance v4, Lan/x;
 
-    return-object p0
-.end method
+    .line 28
+    .line 29
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
-.method public static values()[Lcom/bumptech/glide/j;
-    .locals 1
+    .line 30
+    .line 31
+    .line 32
+    new-instance v5, Lan/y;
 
-    sget-object v0, Lcom/bumptech/glide/j;->t:[Lcom/bumptech/glide/j;
+    .line 33
+    .line 34
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v0}, [Lcom/bumptech/glide/j;->clone()Ljava/lang/Object;
+    .line 35
+    .line 36
+    .line 37
+    new-instance v1, Lw7/m;
 
+    .line 38
+    .line 39
+    const/4 v2, 0x6
+
+    .line 40
+    const/4 v6, 0x0
+
+    .line 41
+    invoke-direct/range {v1 .. v6}, Lw7/m;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Z)V
+
+    .line 42
+    .line 43
+    .line 44
+    iput-object v1, p0, Lcom/bumptech/glide/j;->j:Lw7/m;
+
+    .line 45
+    .line 46
+    new-instance v0, Lla/w;
+
+    .line 47
+    .line 48
+    invoke-direct {v0, v1}, Lla/w;-><init>(Lw7/m;)V
+
+    .line 49
+    .line 50
+    .line 51
+    iput-object v0, p0, Lcom/bumptech/glide/j;->a:Lla/w;
+
+    .line 52
+    .line 53
+    new-instance v0, Lio/sentry/v1;
+
+    .line 54
+    .line 55
+    const/4 v1, 0x1
+
+    .line 56
+    invoke-direct {v0, v1}, Lio/sentry/v1;-><init>(I)V
+
+    .line 57
+    .line 58
+    .line 59
+    iput-object v0, p0, Lcom/bumptech/glide/j;->b:Lio/sentry/v1;
+
+    .line 60
+    .line 61
+    new-instance v0, Lw7/e;
+
+    .line 62
+    .line 63
+    const/16 v1, 0x17
+
+    .line 64
+    .line 65
+    invoke-direct {v0, v1}, Lw7/e;-><init>(I)V
+
+    .line 66
+    .line 67
+    .line 68
+    iput-object v0, p0, Lcom/bumptech/glide/j;->c:Lw7/e;
+
+    .line 69
+    .line 70
+    new-instance v0, Lio/sentry/r5;
+
+    .line 71
+    .line 72
+    const/4 v1, 0x2
+
+    .line 73
+    invoke-direct {v0, v1}, Lio/sentry/r5;-><init>(I)V
+
+    .line 74
+    .line 75
+    .line 76
+    iput-object v0, p0, Lcom/bumptech/glide/j;->d:Lio/sentry/r5;
+
+    .line 77
+    .line 78
+    new-instance v0, Lcom/bumptech/glide/load/data/h;
+
+    .line 79
+    .line 80
+    invoke-direct {v0}, Lcom/bumptech/glide/load/data/h;-><init>()V
+
+    .line 81
+    .line 82
+    .line 83
+    iput-object v0, p0, Lcom/bumptech/glide/j;->e:Lcom/bumptech/glide/load/data/h;
+
+    .line 84
+    .line 85
+    new-instance v0, Lio/sentry/r5;
+
+    .line 86
+    .line 87
+    const/4 v1, 0x1
+
+    .line 88
+    invoke-direct {v0, v1}, Lio/sentry/r5;-><init>(I)V
+
+    .line 89
+    .line 90
+    .line 91
+    iput-object v0, p0, Lcom/bumptech/glide/j;->f:Lio/sentry/r5;
+
+    .line 92
+    .line 93
+    new-instance v0, Lgm/c;
+
+    .line 94
+    .line 95
+    const/4 v1, 0x3
+
+    .line 96
+    const/4 v2, 0x0
+
+    .line 97
+    invoke-direct {v0, v1, v2}, Lgm/c;-><init>(IZ)V
+
+    .line 98
+    .line 99
+    .line 100
+    iput-object v0, p0, Lcom/bumptech/glide/j;->g:Lgm/c;
+
+    .line 101
+    .line 102
+    const-string v0, "Animation"
+
+    .line 103
+    .line 104
+    const-string v1, "Bitmap"
+
+    .line 105
+    .line 106
+    const-string v2, "BitmapDrawable"
+
+    .line 107
+    .line 108
+    filled-new-array {v0, v1, v2}, [Ljava/lang/String;
+
+    .line 109
+    .line 110
+    .line 111
     move-result-object v0
 
-    check-cast v0, [Lcom/bumptech/glide/j;
+    .line 112
+    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    return-object v0
+    .line 113
+    .line 114
+    .line 115
+    move-result-object v0
+
+    .line 116
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 117
+    .line 118
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 119
+    .line 120
+    .line 121
+    move-result v2
+
+    .line 122
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 123
+    .line 124
+    .line 125
+    const-string v2, "legacy_prepend_all"
+
+    .line 126
+    .line 127
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 128
+    .line 129
+    .line 130
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object v0
+
+    .line 134
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 135
+    .line 136
+    .line 137
+    move-result v2
+
+    .line 138
+    if-eqz v2, :cond_0
+
+    .line 139
+    .line 140
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-object v2
+
+    .line 144
+    check-cast v2, Ljava/lang/String;
+
+    .line 145
+    .line 146
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 147
+    .line 148
+    .line 149
+    goto :goto_0
+
+    .line 150
+    :cond_0
+    const-string v0, "legacy_append"
+
+    .line 151
+    .line 152
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 153
+    .line 154
+    .line 155
+    iget-object v2, p0, Lcom/bumptech/glide/j;->c:Lw7/e;
+
+    .line 156
+    .line 157
+    monitor-enter v2
+
+    .line 158
+    :try_start_0
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 159
+    .line 160
+    iget-object v3, v2, Lw7/e;->e:Ljava/lang/Object;
+
+    .line 161
+    .line 162
+    check-cast v3, Ljava/util/ArrayList;
+
+    .line 163
+    .line 164
+    invoke-direct {v0, v3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    .line 165
+    .line 166
+    .line 167
+    iget-object v3, v2, Lw7/e;->e:Ljava/lang/Object;
+
+    .line 168
+    .line 169
+    check-cast v3, Ljava/util/ArrayList;
+
+    .line 170
+    .line 171
+    invoke-virtual {v3}, Ljava/util/ArrayList;->clear()V
+
+    .line 172
+    .line 173
+    .line 174
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 175
+    .line 176
+    .line 177
+    move-result-object v3
+
+    .line 178
+    :goto_1
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 179
+    .line 180
+    .line 181
+    move-result v4
+
+    .line 182
+    if-eqz v4, :cond_1
+
+    .line 183
+    .line 184
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 185
+    .line 186
+    .line 187
+    move-result-object v4
+
+    .line 188
+    check-cast v4, Ljava/lang/String;
+
+    .line 189
+    .line 190
+    iget-object v5, v2, Lw7/e;->e:Ljava/lang/Object;
+
+    .line 191
+    .line 192
+    check-cast v5, Ljava/util/ArrayList;
+
+    .line 193
+    .line 194
+    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 195
+    .line 196
+    .line 197
+    goto :goto_1
+
+    .line 198
+    :catchall_0
+    move-exception v0
+
+    .line 199
+    goto :goto_3
+
+    .line 200
+    :cond_1
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 201
+    .line 202
+    .line 203
+    move-result-object v0
+
+    .line 204
+    :cond_2
+    :goto_2
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 205
+    .line 206
+    .line 207
+    move-result v3
+
+    .line 208
+    if-eqz v3, :cond_3
+
+    .line 209
+    .line 210
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 211
+    .line 212
+    .line 213
+    move-result-object v3
+
+    .line 214
+    check-cast v3, Ljava/lang/String;
+
+    .line 215
+    .line 216
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    .line 217
+    .line 218
+    .line 219
+    move-result v4
+
+    .line 220
+    if-nez v4, :cond_2
+
+    .line 221
+    .line 222
+    iget-object v4, v2, Lw7/e;->e:Ljava/lang/Object;
+
+    .line 223
+    .line 224
+    check-cast v4, Ljava/util/ArrayList;
+
+    .line 225
+    .line 226
+    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 227
+    .line 228
+    .line 229
+    goto :goto_2
+
+    .line 230
+    :cond_3
+    monitor-exit v2
+
+    .line 231
+    return-void
+
+    .line 232
+    :goto_3
+    :try_start_1
+    monitor-exit v2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 233
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Class;Lfa/c;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->b:Lio/sentry/v1;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, v0, Lio/sentry/v1;->a:Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    new-instance v2, Lwa/a;
+
+    .line 7
+    .line 8
+    invoke-direct {v2, p1, p2}, Lwa/a;-><init>(Ljava/lang/Class;Lfa/c;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 12
+    .line 13
+    .line 14
+    monitor-exit v0
+
+    .line 15
+    return-void
+
+    .line 16
+    :catchall_0
+    move-exception p1
+
+    .line 17
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 18
+    throw p1
+.end method
+
+.method public final b(Ljava/lang/Class;Lfa/l;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->d:Lio/sentry/r5;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, v0, Lio/sentry/r5;->a:Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    new-instance v2, Lwa/d;
+
+    .line 7
+    .line 8
+    invoke-direct {v2, p1, p2}, Lwa/d;-><init>(Ljava/lang/Class;Lfa/l;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 12
+    .line 13
+    .line 14
+    monitor-exit v0
+
+    .line 15
+    return-void
+
+    .line 16
+    :catchall_0
+    move-exception p1
+
+    .line 17
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 18
+    throw p1
+.end method
+
+.method public final c(Ljava/lang/Class;Ljava/lang/Class;Lla/u;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->a:Lla/w;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, v0, Lla/w;->a:Lla/z;
+
+    .line 5
+    .line 6
+    invoke-virtual {v1, p1, p2, p3}, Lla/z;->a(Ljava/lang/Class;Ljava/lang/Class;Lla/u;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object p1, v0, Lla/w;->b:Lcom/bumptech/glide/h;
+
+    .line 10
+    .line 11
+    iget-object p1, p1, Lcom/bumptech/glide/h;->a:Ljava/util/HashMap;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ljava/util/HashMap;->clear()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 14
+    .line 15
+    .line 16
+    monitor-exit v0
+
+    .line 17
+    return-void
+
+    .line 18
+    :catchall_0
+    move-exception p1
+
+    .line 19
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 20
+    throw p1
+.end method
+
+.method public final d(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lfa/k;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->c:Lw7/e;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    invoke-virtual {v0, p1}, Lw7/e;->s(Ljava/lang/String;)Ljava/util/List;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    new-instance v1, Lwa/c;
+
+    .line 9
+    .line 10
+    invoke-direct {v1, p2, p3, p4}, Lwa/c;-><init>(Ljava/lang/Class;Ljava/lang/Class;Lfa/k;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 14
+    .line 15
+    .line 16
+    monitor-exit v0
+
+    .line 17
+    return-void
+
+    .line 18
+    :catchall_0
+    move-exception p1
+
+    .line 19
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 20
+    throw p1
+.end method
+
+.method public final e()Ljava/util/ArrayList;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->g:Lgm/c;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, v0, Lgm/c;->d:Ljava/util/ArrayList;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-nez v0, :cond_0
+
+    .line 12
+    .line 13
+    return-object v1
+
+    .line 14
+    :cond_0
+    new-instance v0, Lcom/bumptech/glide/Registry$NoImageHeaderParserException;
+
+    .line 15
+    .line 16
+    invoke-direct {v0}, Lcom/bumptech/glide/Registry$NoImageHeaderParserException;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    throw v0
+
+    .line 20
+    :catchall_0
+    move-exception v1
+
+    .line 21
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 22
+    throw v1
+.end method
+
+.method public final f(Ljava/lang/Object;)Ljava/util/List;
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->a:Lla/w;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    monitor-enter v0
+
+    .line 11
+    :try_start_0
+    iget-object v2, v0, Lla/w;->b:Lcom/bumptech/glide/h;
+
+    .line 12
+    .line 13
+    iget-object v2, v2, Lcom/bumptech/glide/h;->a:Ljava/util/HashMap;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v2
+
+    .line 19
+    check-cast v2, Lla/v;
+
+    .line 20
+    .line 21
+    if-nez v2, :cond_0
+
+    .line 22
+    .line 23
+    const/4 v2, 0x0
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    iget-object v2, v2, Lla/v;->a:Ljava/util/List;
+
+    .line 26
+    .line 27
+    :goto_0
+    if-nez v2, :cond_2
+
+    .line 28
+    .line 29
+    iget-object v2, v0, Lla/w;->a:Lla/z;
+
+    .line 30
+    .line 31
+    invoke-virtual {v2, v1}, Lla/z;->b(Ljava/lang/Class;)Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v2
+
+    .line 35
+    invoke-static {v2}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v2
+
+    .line 39
+    iget-object v3, v0, Lla/w;->b:Lcom/bumptech/glide/h;
+
+    .line 40
+    .line 41
+    iget-object v3, v3, Lcom/bumptech/glide/h;->a:Ljava/util/HashMap;
+
+    .line 42
+    .line 43
+    new-instance v4, Lla/v;
+
+    .line 44
+    .line 45
+    invoke-direct {v4, v2}, Lla/v;-><init>(Ljava/util/List;)V
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v3, v1, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v3
+
+    .line 52
+    check-cast v3, Lla/v;
+
+    .line 53
+    .line 54
+    if-nez v3, :cond_1
+
+    .line 55
+    .line 56
+    goto :goto_1
+
+    .line 57
+    :cond_1
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 58
+    .line 59
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 60
+    .line 61
+    const-string v3, "Already cached loaders for model: "
+
+    .line 62
+    .line 63
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 64
+    .line 65
+    .line 66
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object v1
+
+    .line 73
+    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 74
+    .line 75
+    .line 76
+    throw p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 77
+    :catchall_0
+    move-exception p1
+
+    .line 78
+    goto :goto_3
+
+    .line 79
+    :cond_2
+    :goto_1
+    monitor-exit v0
+
+    .line 80
+    invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v0
+
+    .line 84
+    if-nez v0, :cond_7
+
+    .line 85
+    .line 86
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    .line 87
+    .line 88
+    .line 89
+    move-result v0
+
+    .line 90
+    sget-object v1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    .line 91
+    .line 92
+    const/4 v3, 0x0
+
+    .line 93
+    const/4 v4, 0x1
+
+    .line 94
+    move v5, v3
+
+    .line 95
+    :goto_2
+    if-ge v5, v0, :cond_5
+
+    .line 96
+    .line 97
+    invoke-interface {v2, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object v6
+
+    .line 101
+    check-cast v6, Lla/t;
+
+    .line 102
+    .line 103
+    invoke-interface {v6, p1}, Lla/t;->a(Ljava/lang/Object;)Z
+
+    .line 104
+    .line 105
+    .line 106
+    move-result v7
+
+    .line 107
+    if-eqz v7, :cond_4
+
+    .line 108
+    .line 109
+    if-eqz v4, :cond_3
+
+    .line 110
+    .line 111
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 112
+    .line 113
+    sub-int v4, v0, v5
+
+    .line 114
+    .line 115
+    invoke-direct {v1, v4}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 116
+    .line 117
+    .line 118
+    move v4, v3
+
+    .line 119
+    :cond_3
+    invoke-interface {v1, v6}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 120
+    .line 121
+    .line 122
+    :cond_4
+    add-int/lit8 v5, v5, 0x1
+
+    .line 123
+    .line 124
+    goto :goto_2
+
+    .line 125
+    :cond_5
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    .line 126
+    .line 127
+    .line 128
+    move-result v0
+
+    .line 129
+    if-nez v0, :cond_6
+
+    .line 130
+    .line 131
+    return-object v1
+
+    .line 132
+    :cond_6
+    new-instance v0, Lcom/bumptech/glide/Registry$NoModelLoaderAvailableException;
+
+    .line 133
+    .line 134
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 135
+    .line 136
+    const-string v3, "Found ModelLoaders for model class: "
+
+    .line 137
+    .line 138
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 139
+    .line 140
+    .line 141
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 142
+    .line 143
+    .line 144
+    const-string v2, ", but none that handle this specific model instance: "
+
+    .line 145
+    .line 146
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 147
+    .line 148
+    .line 149
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 150
+    .line 151
+    .line 152
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object p1
+
+    .line 156
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 157
+    .line 158
+    .line 159
+    throw v0
+
+    .line 160
+    :cond_7
+    new-instance v0, Lcom/bumptech/glide/Registry$NoModelLoaderAvailableException;
+
+    .line 161
+    .line 162
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 163
+    .line 164
+    const-string v2, "Failed to find any ModelLoaders registered for model class: "
+
+    .line 165
+    .line 166
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 167
+    .line 168
+    .line 169
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 170
+    .line 171
+    .line 172
+    move-result-object p1
+
+    .line 173
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 174
+    .line 175
+    .line 176
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-object p1
+
+    .line 180
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 181
+    .line 182
+    .line 183
+    throw v0
+
+    .line 184
+    :goto_3
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 185
+    throw p1
+.end method
+
+.method public final g(Ljava/lang/Object;)Lcom/bumptech/glide/load/data/f;
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->e:Lcom/bumptech/glide/load/data/h;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    invoke-static {p1}, Lbb/h;->b(Ljava/lang/Object;)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v1, v0, Lcom/bumptech/glide/load/data/h;->e:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    check-cast v1, Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v2
+
+    .line 15
+    invoke-virtual {v1, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    check-cast v1, Lcom/bumptech/glide/load/data/e;
+
+    .line 20
+    .line 21
+    if-nez v1, :cond_1
+
+    .line 22
+    .line 23
+    iget-object v2, v0, Lcom/bumptech/glide/load/data/h;->e:Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    check-cast v2, Ljava/util/HashMap;
+
+    .line 26
+    .line 27
+    invoke-virtual {v2}, Ljava/util/HashMap;->values()Ljava/util/Collection;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v2
+
+    .line 31
+    invoke-interface {v2}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v2
+
+    .line 35
+    :cond_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v3
+
+    .line 39
+    if-eqz v3, :cond_1
+
+    .line 40
+    .line 41
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v3
+
+    .line 45
+    check-cast v3, Lcom/bumptech/glide/load/data/e;
+
+    .line 46
+    .line 47
+    invoke-interface {v3}, Lcom/bumptech/glide/load/data/e;->a()Ljava/lang/Class;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v4
+
+    .line 51
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v5
+
+    .line 55
+    invoke-virtual {v4, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v4
+
+    .line 59
+    if-eqz v4, :cond_0
+
+    .line 60
+    .line 61
+    move-object v1, v3
+
+    .line 62
+    goto :goto_0
+
+    .line 63
+    :catchall_0
+    move-exception p1
+
+    .line 64
+    goto :goto_1
+
+    .line 65
+    :cond_1
+    :goto_0
+    if-nez v1, :cond_2
+
+    .line 66
+    .line 67
+    sget-object v1, Lcom/bumptech/glide/load/data/h;->i:Lcom/bumptech/glide/load/data/g;
+
+    .line 68
+    .line 69
+    :cond_2
+    invoke-interface {v1, p1}, Lcom/bumptech/glide/load/data/e;->b(Ljava/lang/Object;)Lcom/bumptech/glide/load/data/f;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 73
+    monitor-exit v0
+
+    .line 74
+    return-object p1
+
+    .line 75
+    :goto_1
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 76
+    throw p1
+.end method
+
+.method public final h(Lcom/bumptech/glide/load/data/e;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->e:Lcom/bumptech/glide/load/data/h;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, v0, Lcom/bumptech/glide/load/data/h;->e:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    check-cast v1, Ljava/util/HashMap;
+
+    .line 7
+    .line 8
+    invoke-interface {p1}, Lcom/bumptech/glide/load/data/e;->a()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v2
+
+    .line 12
+    invoke-virtual {v1, v2, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 13
+    .line 14
+    .line 15
+    monitor-exit v0
+
+    .line 16
+    return-void
+
+    .line 17
+    :catchall_0
+    move-exception p1
+
+    .line 18
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 19
+    throw p1
+.end method
+
+.method public final i(Ljava/lang/Class;Ljava/lang/Class;Lta/a;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/j;->f:Lio/sentry/r5;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, v0, Lio/sentry/r5;->a:Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    new-instance v2, Lta/b;
+
+    .line 7
+    .line 8
+    invoke-direct {v2, p1, p2, p3}, Lta/b;-><init>(Ljava/lang/Class;Ljava/lang/Class;Lta/a;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 12
+    .line 13
+    .line 14
+    monitor-exit v0
+
+    .line 15
+    return-void
+
+    .line 16
+    :catchall_0
+    move-exception p1
+
+    .line 17
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 18
+    throw p1
 .end method

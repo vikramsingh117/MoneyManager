@@ -1,118 +1,90 @@
 .class public final Lcom/google/gson/internal/sql/a;
-.super Ljava/lang/Object;
-.source "SqlTypesSupport.java"
+.super Lcom/google/gson/internal/bind/b;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static final a:Z
-
-.field public static final b:Lcom/google/gson/internal/sql/a$a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/gson/internal/bind/DefaultDateTypeAdapter$b<",
-            "+",
-            "Ljava/util/Date;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final c:Lcom/google/gson/internal/sql/a$b;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/gson/internal/bind/DefaultDateTypeAdapter$b<",
-            "+",
-            "Ljava/util/Date;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final d:Lcom/google/gson/p;
-
-.field public static final e:Lcom/google/gson/p;
-
-.field public static final f:Lcom/google/gson/p;
+# instance fields
+.field public final synthetic c:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 2
-
-    :try_start_0
-    const-string v0, "java.sql.Date"
+.method public synthetic constructor <init>(ILjava/lang/Class;)V
+    .locals 0
 
     .line 1
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
-    :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :catch_0
-    const/4 v0, 0x0
+    iput p1, p0, Lcom/google/gson/internal/sql/a;->c:I
 
     .line 2
-    :goto_0
-    sput-boolean v0, Lcom/google/gson/internal/sql/a;->a:Z
-
-    if-eqz v0, :cond_0
-
     .line 3
-    new-instance v0, Lcom/google/gson/internal/sql/a$a;
-
-    const-class v1, Ljava/sql/Date;
-
-    invoke-direct {v0, v1}, Lcom/google/gson/internal/sql/a$a;-><init>(Ljava/lang/Class;)V
-
-    sput-object v0, Lcom/google/gson/internal/sql/a;->b:Lcom/google/gson/internal/sql/a$a;
+    invoke-direct {p0, p2}, Lcom/google/gson/internal/bind/b;-><init>(Ljava/lang/Class;)V
 
     .line 4
-    new-instance v0, Lcom/google/gson/internal/sql/a$b;
-
-    const-class v1, Ljava/sql/Timestamp;
-
-    invoke-direct {v0, v1}, Lcom/google/gson/internal/sql/a$b;-><init>(Ljava/lang/Class;)V
-
-    sput-object v0, Lcom/google/gson/internal/sql/a;->c:Lcom/google/gson/internal/sql/a$b;
-
     .line 5
-    sget-object v0, Lcom/google/gson/internal/sql/SqlDateTypeAdapter;->b:Lcom/google/gson/p;
-
-    sput-object v0, Lcom/google/gson/internal/sql/a;->d:Lcom/google/gson/p;
-
     .line 6
-    sget-object v0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->b:Lcom/google/gson/p;
+    return-void
+.end method
 
-    sput-object v0, Lcom/google/gson/internal/sql/a;->e:Lcom/google/gson/p;
+
+# virtual methods
+.method public final b(Ljava/util/Date;)Ljava/util/Date;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lcom/google/gson/internal/sql/a;->c:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Ljava/sql/Timestamp;
 
     .line 7
-    sget-object v0, Lcom/google/gson/internal/sql/SqlTimestampTypeAdapter;->b:Lcom/google/gson/p;
-
-    sput-object v0, Lcom/google/gson/internal/sql/a;->f:Lcom/google/gson/p;
-
-    goto :goto_1
-
-    :cond_0
-    const/4 v0, 0x0
-
     .line 8
-    sput-object v0, Lcom/google/gson/internal/sql/a;->b:Lcom/google/gson/internal/sql/a$a;
+    invoke-virtual {p1}, Ljava/util/Date;->getTime()J
 
     .line 9
-    sput-object v0, Lcom/google/gson/internal/sql/a;->c:Lcom/google/gson/internal/sql/a$b;
-
     .line 10
-    sput-object v0, Lcom/google/gson/internal/sql/a;->d:Lcom/google/gson/p;
-
     .line 11
-    sput-object v0, Lcom/google/gson/internal/sql/a;->e:Lcom/google/gson/p;
+    move-result-wide v1
 
     .line 12
-    sput-object v0, Lcom/google/gson/internal/sql/a;->f:Lcom/google/gson/p;
+    invoke-direct {v0, v1, v2}, Ljava/sql/Timestamp;-><init>(J)V
 
-    :goto_1
-    return-void
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    :pswitch_0
+    new-instance v0, Ljava/sql/Date;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/util/Date;->getTime()J
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-wide v1
+
+    .line 22
+    invoke-direct {v0, v1, v2}, Ljava/sql/Date;-><init>(J)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-object v0
+
+    .line 26
+    nop
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

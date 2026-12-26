@@ -1,127 +1,182 @@
 .class public abstract Lq1/a;
 .super Ljava/lang/Object;
-.source "PagerAdapter.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final a:Landroid/database/DataSetObservable;
+# static fields
+.field public static final a:Lq1/f;
 
-.field public b:Landroid/database/DataSetObserver;
+.field public static final b:Lq1/f;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lq1/f;
+
+    .line 2
+    .line 3
+    const/high16 v1, -0x40800000    # -1.0f
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lq1/f;-><init>(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lq1/a;->a:Lq1/f;
+
+    .line 9
+    .line 10
+    new-instance v0, Lq1/f;
+
+    .line 11
+    .line 12
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1}, Lq1/f;-><init>(F)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lq1/a;->b:Lq1/f;
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public static final a(Lq1/q;Lnu/c;)Lq1/q;
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lq1/l;
 
     .line 2
-    new-instance v0, Landroid/database/DataSetObservable;
+    .line 3
+    invoke-direct {v0, p1}, Lq1/l;-><init>(Lnu/c;)V
 
-    invoke-direct {v0}, Landroid/database/DataSetObservable;-><init>()V
+    .line 4
+    .line 5
+    .line 6
+    invoke-interface {p0, v0}, Lq1/q;->g(Lq1/q;)Lq1/q;
 
-    iput-object v0, p0, Lq1/a;->a:Landroid/database/DataSetObservable;
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
 
-    return-void
+    .line 10
+    return-object p0
 .end method
 
+.method public static final b(Le1/p;Lq1/q;)Lq1/q;
+    .locals 2
 
-# virtual methods
-.method public abstract a(Landroid/view/ViewGroup;Ljava/lang/Object;)V
-.end method
+    .line 1
+    sget-object v0, Lq1/m;->d:Lq1/m;
 
-.method public b()V
-    .locals 0
+    .line 2
+    .line 3
+    invoke-interface {p1, v0}, Lq1/q;->b(Lkotlin/jvm/functions/Function1;)Z
 
-    return-void
-.end method
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-.method public abstract c()I
-.end method
+    .line 7
+    if-eqz v0, :cond_0
 
-.method public d(Ljava/lang/Object;)I
-    .locals 0
+    .line 8
+    .line 9
+    return-object p1
 
-    const/4 p1, -0x1
+    .line 10
+    :cond_0
+    const v0, 0x48ae8da7
 
-    return p1
-.end method
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, Le1/p;->X(I)V
 
-.method public e(I)Ljava/lang/CharSequence;
-    .locals 0
+    .line 14
+    .line 15
+    .line 16
+    new-instance v0, Ld6/d0;
 
-    const/4 p1, 0x0
+    .line 17
+    .line 18
+    const/4 v1, 0x1
 
+    .line 19
+    invoke-direct {v0, v1, p0}, Ld6/d0;-><init>(ILjava/lang/Object;)V
+
+    .line 20
+    .line 21
+    .line 22
+    sget-object v1, Lq1/n;->d:Lq1/n;
+
+    .line 23
+    .line 24
+    invoke-interface {p1, v1, v0}, Lq1/q;->a(Ljava/lang/Object;Lkotlin/jvm/functions/Function2;)Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    check-cast p1, Lq1/q;
+
+    .line 29
+    .line 30
+    const/4 v0, 0x0
+
+    .line 31
+    invoke-virtual {p0, v0}, Le1/p;->p(Z)V
+
+    .line 32
+    .line 33
+    .line 34
     return-object p1
 .end method
 
-.method public abstract f(Landroid/view/ViewGroup;I)Ljava/lang/Object;
-.end method
-
-.method public abstract g(Landroid/view/View;Ljava/lang/Object;)Z
-.end method
-
-.method public final h()V
+.method public static final c(Le1/p;Lq1/q;)Lq1/q;
     .locals 1
 
     .line 1
-    monitor-enter p0
+    const v0, 0x1a365f2c
 
     .line 2
-    :try_start_0
-    iget-object v0, p0, Lq1/a;->b:Landroid/database/DataSetObserver;
-
-    if-eqz v0, :cond_0
-
     .line 3
-    invoke-virtual {v0}, Landroid/database/DataSetObserver;->onChanged()V
-
     .line 4
-    :cond_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {p0, v0}, Le1/p;->W(I)V
 
     .line 5
-    iget-object v0, p0, Lq1/a;->a:Landroid/database/DataSetObservable;
-
-    invoke-virtual {v0}, Landroid/database/DataSetObservable;->notifyChanged()V
-
-    return-void
-
-    :catchall_0
-    move-exception v0
-
     .line 6
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 7
+    invoke-static {p0, p1}, Lq1/a;->b(Le1/p;Lq1/q;)Lq1/q;
 
-    throw v0
-.end method
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
 
-.method public i()V
-    .locals 0
+    .line 11
+    const/4 v0, 0x0
 
-    return-void
-.end method
+    .line 12
+    invoke-virtual {p0, v0}, Le1/p;->p(Z)V
 
-.method public j()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public k(Ljava/lang/Object;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public l(Landroid/view/ViewGroup;)V
-    .locals 0
-
-    return-void
+    .line 13
+    .line 14
+    .line 15
+    return-object p1
 .end method

@@ -1,104 +1,84 @@
-.class public final synthetic Lh5/t;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lh5/t;
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic p:I
+.field public A:I
 
-.field public final synthetic q:Lh5/y;
+.field public d:Ljava/lang/Object;
+
+.field public e:Ljava/lang/Object;
+
+.field public i:Ljava/io/Serializable;
+
+.field public v:Lou/c0;
+
+.field public w:Z
+
+.field public x:I
+
+.field public synthetic y:Ljava/lang/Object;
+
+.field public final synthetic z:Lh5/w;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh5/y;I)V
+.method public constructor <init>(Lh5/w;Lfu/c;)V
     .locals 0
 
-    iput p2, p0, Lh5/t;->p:I
+    .line 1
+    iput-object p1, p0, Lh5/t;->z:Lh5/w;
 
-    iput-object p1, p0, Lh5/t;->q:Lh5/y;
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
-
-    iget v0, p0, Lh5/t;->p:I
-
-    const-string v1, "this$0"
-
-    packed-switch v0, :pswitch_data_0
-
-    goto :goto_0
-
-    :pswitch_0
-    iget-object p1, p0, Lh5/t;->q:Lh5/y;
-
-    sget v0, Lh5/y;->e1:I
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    invoke-static {p1, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p1, p0, Lh5/t;->y:Ljava/lang/Object;
 
     .line 2
-    invoke-virtual {p1}, Lh5/y;->x0()Lcom/daamitt/walnut/app/homescreen/HomeFragVM;
-
-    move-result-object p1
-
-    sget-object v0, Lh5/f$b;->a:Lh5/f$b;
-
-    invoke-virtual {p1, v0}, Lcom/daamitt/walnut/app/homescreen/HomeFragVM;->j(Lh5/f;)V
-
-    return-void
-
     .line 3
-    :goto_0
-    iget-object v0, p0, Lh5/t;->q:Lh5/y;
+    iget p1, p0, Lh5/t;->A:I
 
     .line 4
-    invoke-static {v0, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 5
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    move-result-object v1
-
-    instance-of v1, v1, Lcom/daamitt/walnut/app/components/w369/ShopPromotionItem;
-
-    if-eqz v1, :cond_0
+    const/high16 v0, -0x80000000
 
     .line 6
-    invoke-virtual {v0}, Lh5/y;->x0()Lcom/daamitt/walnut/app/homescreen/HomeFragVM;
+    .line 7
+    or-int/2addr p1, v0
 
-    move-result-object v0
+    .line 8
+    iput p1, p0, Lh5/t;->A:I
 
-    new-instance v1, Lh5/f$p;
+    .line 9
+    .line 10
+    iget-object p1, p0, Lh5/t;->z:Lh5/w;
 
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    .line 11
+    .line 12
+    const/4 v0, 0x0
 
+    .line 13
+    invoke-static {p1, v0, p0}, Lh5/w;->g(Lh5/w;ZLfu/c;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
     move-result-object p1
 
-    const-string v2, "null cannot be cast to non-null type com.daamitt.walnut.app.components.w369.ShopPromotionItem"
-
-    invoke-static {p1, v2}, Lq6/a;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast p1, Lcom/daamitt/walnut/app/components/w369/ShopPromotionItem;
-
-    invoke-direct {v1, p1}, Lh5/f$p;-><init>(Lcom/daamitt/walnut/app/components/w369/ShopPromotionItem;)V
-
-    invoke-virtual {v0, v1}, Lcom/daamitt/walnut/app/homescreen/HomeFragVM;->j(Lh5/f;)V
-
-    :cond_0
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 17
+    return-object p1
 .end method

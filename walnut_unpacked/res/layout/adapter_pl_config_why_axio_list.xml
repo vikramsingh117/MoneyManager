@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="64.0dp" android:paddingTop="16.0dp" android:paddingRight="64.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="64.0dp" android:paddingVertical="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imvWhyAxioInfo" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+    <TextView android:textColor="@color/primary_text_color" android:gravity="center_horizontal" android:id="@id/tvWhyAxioInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" style="@style/TextStyle_Regular_14_Inter" />
+</LinearLayout>

@@ -1,84 +1,225 @@
 .class public final Ln2/m;
-.super Ljava/lang/Object;
-.source "ShapeFill.java"
-
-# interfaces
-.implements Ln2/b;
+.super Ln2/b1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Z
-
-.field public final b:Landroid/graphics/Path$FillType;
-
-.field public final c:Ljava/lang/String;
-
-.field public final d:Lm2/a;
-
-.field public final e:Lm2/d;
-
-.field public final f:Z
+.field public final synthetic x:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;ZLandroid/graphics/Path$FillType;Lm2/a;Lm2/d;Z)V
+.method public constructor <init>(III)V
+    .locals 4
+
+    .line 1
+    iput p3, p0, Ln2/m;->x:I
+
+    .line 2
+    .line 3
+    packed-switch p3, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Ln2/b1;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    int-to-long v0, p1
+
+    .line 10
+    const/16 p1, 0x20
+
+    .line 11
+    .line 12
+    shl-long/2addr v0, p1
+
+    .line 13
+    int-to-long p1, p2
+
+    .line 14
+    const-wide v2, 0xffffffffL
+
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    and-long/2addr p1, v2
+
+    .line 20
+    or-long/2addr p1, v0
+
+    .line 21
+    invoke-virtual {p0, p1, p2}, Ln2/b1;->j0(J)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+
+    .line 25
+    :pswitch_0
+    invoke-direct {p0}, Ln2/b1;-><init>()V
+
+    .line 26
+    .line 27
+    .line 28
+    int-to-long v0, p1
+
+    .line 29
+    const/16 p1, 0x20
+
+    .line 30
+    .line 31
+    shl-long/2addr v0, p1
+
+    .line 32
+    int-to-long p1, p2
+
+    .line 33
+    const-wide v2, 0xffffffffL
+
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    and-long/2addr p1, v2
+
+    .line 39
+    or-long/2addr p1, v0
+
+    .line 40
+    invoke-virtual {p0, p1, p2}, Ln2/b1;->j0(J)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-void
+
+    .line 44
+    :pswitch_1
+    invoke-direct {p0}, Ln2/b1;-><init>()V
+
+    .line 45
+    .line 46
+    .line 47
+    int-to-long v0, p1
+
+    .line 48
+    const/16 p1, 0x20
+
+    .line 49
+    .line 50
+    shl-long/2addr v0, p1
+
+    .line 51
+    int-to-long p1, p2
+
+    .line 52
+    const-wide v2, 0xffffffffL
+
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    and-long/2addr p1, v2
+
+    .line 58
+    or-long/2addr p1, v0
+
+    .line 59
+    invoke-virtual {p0, p1, p2}, Ln2/b1;->j0(J)V
+
+    .line 60
+    .line 61
+    .line 62
+    return-void
+
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method private final m0(JFLkotlin/jvm/functions/Function1;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    return-void
+.end method
 
-    .line 2
-    iput-object p1, p0, Ln2/m;->c:Ljava/lang/String;
+.method private final q0(JFLkotlin/jvm/functions/Function1;)V
+    .locals 0
 
-    .line 3
-    iput-boolean p2, p0, Ln2/m;->a:Z
+    .line 1
+    return-void
+.end method
 
-    .line 4
-    iput-object p3, p0, Ln2/m;->b:Landroid/graphics/Path$FillType;
+.method private final t0(JFLkotlin/jvm/functions/Function1;)V
+    .locals 0
 
-    .line 5
-    iput-object p4, p0, Ln2/m;->d:Lm2/a;
-
-    .line 6
-    iput-object p5, p0, Ln2/m;->e:Lm2/d;
-
-    .line 7
-    iput-boolean p6, p0, Ln2/m;->f:Z
-
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lg2/d0;Lo2/b;)Li2/c;
-    .locals 1
-
-    new-instance v0, Li2/g;
-
-    invoke-direct {v0, p1, p2, p0}, Li2/g;-><init>(Lg2/d0;Lo2/b;Ln2/m;)V
-
-    return-object v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "ShapeFill{color=, fillEnabled="
+.method public final T(Ln2/n;)I
+    .locals 0
 
     .line 1
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
+    iget p1, p0, Ln2/m;->x:I
 
     .line 2
-    iget-boolean v1, p0, Ln2/m;->a:Z
-
-    const/16 v2, 0x7d
-
     .line 3
-    invoke-static {v0, v1, v2}, Lcom/appsflyer/internal/e;->b(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    packed-switch p1, :pswitch_data_0
 
-    move-result-object v0
+    .line 4
+    .line 5
+    .line 6
+    const/high16 p1, -0x80000000
 
-    return-object v0
+    .line 7
+    .line 8
+    return p1
+
+    .line 9
+    :pswitch_0
+    const/high16 p1, -0x80000000
+
+    .line 10
+    .line 11
+    return p1
+
+    .line 12
+    :pswitch_1
+    const/high16 p1, -0x80000000
+
+    .line 13
+    .line 14
+    return p1
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final f0(JFLkotlin/jvm/functions/Function1;)V
+    .locals 0
+
+    .line 1
+    iget p1, p0, Ln2/m;->x:I
+
+    .line 2
+    .line 3
+    return-void
 .end method

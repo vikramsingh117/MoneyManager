@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.daamitt.walnut.app.customviews.BottomSheetTitle android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/pref_merge_account_title" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/accList" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</LinearLayout>

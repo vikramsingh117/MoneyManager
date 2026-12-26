@@ -1,78 +1,123 @@
-.class public final Ls1/a;
-.super Ljava/lang/Object;
-.source "Configuration.java"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+.class public final enum Ls1/a;
+.super Ljava/lang/Enum;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final p:Ljava/util/concurrent/atomic/AtomicInteger;
+# static fields
+.field public static final enum d:Ls1/a;
 
-.field public final synthetic q:Z
+.field public static final enum e:Ls1/a;
+
+.field public static final synthetic i:[Ls1/a;
 
 
 # direct methods
-.method public constructor <init>(Z)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput-boolean p1, p0, Ls1/a;->q:Z
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ls1/a;
 
     .line 2
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
+    .line 3
+    const-string v1, "SHOW_ORIGINAL"
 
-    const/4 v0, 0x0
+    .line 4
+    .line 5
+    const/4 v2, 0x0
 
-    invoke-direct {p1, v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-object p1, p0, Ls1/a;->p:Ljava/util/concurrent/atomic/AtomicInteger;
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Ls1/a;->d:Ls1/a;
 
+    .line 10
+    .line 11
+    new-instance v1, Ls1/a;
+
+    .line 12
+    .line 13
+    const-string v2, "SHOW_TRANSLATED"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Ls1/a;->e:Ls1/a;
+
+    .line 20
+    .line 21
+    filled-new-array {v0, v1}, [Ls1/a;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    sput-object v0, Ls1/a;->i:[Ls1/a;
+
+    .line 26
+    .line 27
+    invoke-static {v0}, Lyp/b;->v([Ljava/lang/Enum;)Lgu/b;
+
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
-
-# virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 3
+.method public static valueOf(Ljava/lang/String;)Ls1/a;
+    .locals 1
 
     .line 1
-    iget-boolean v0, p0, Ls1/a;->q:Z
-
-    if-eqz v0, :cond_0
-
-    const-string v0, "WM.task-"
-
-    goto :goto_0
-
-    :cond_0
-    const-string v0, "androidx.work-"
+    const-class v0, Ls1/a;
 
     .line 2
-    :goto_0
-    new-instance v1, Ljava/lang/Thread;
-
     .line 3
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
-    iget-object v2, p0, Ls1/a;->p:Ljava/util/concurrent/atomic/AtomicInteger;
+    .line 5
+    .line 6
+    move-result-object p0
 
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+    .line 7
+    check-cast p0, Ls1/a;
 
-    move-result v2
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+.method public static values()[Ls1/a;
+    .locals 1
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 1
+    sget-object v0, Ls1/a;->i:[Ls1/a;
 
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    invoke-direct {v1, p1, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    .line 7
+    check-cast v0, [Ls1/a;
 
-    return-object v1
+    .line 8
+    .line 9
+    return-object v0
 .end method

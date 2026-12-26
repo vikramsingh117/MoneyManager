@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector android:height="40.0dp" android:width="35.0dp" android:viewportWidth="161.36" android:viewportHeight="184.42"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <path android:fillColor="#f37920" android:pathData="M80.68,0l80.68,46.11l-50.82,29.04l-29.86,-17.06l-80.68,46.1l0,-58.08l80.68,-46.11l0,0z" />
-    <path android:fillColor="#ec1a3b" android:pathData="M80.68,184.41l80.68,-46.1l0,-58.08l-80.68,46.1l-29.86,-17.06l-50.82,29.04l80.68,46.1z" />
+  xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@drawable/$bank_saraswat__0" android:pathData="M80.68,0l80.68,46.11l-50.82,29.04l-29.86,-17.06l-80.68,46.1l0,-58.08l80.68,-46.11l0,0z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$bank_saraswat__1" android:pathData="M80.68,184.41l80.68,-46.1l0,-58.08l-80.68,46.1l-29.86,-17.06l-50.82,29.04l80.68,46.1z" android:fillType="evenOdd" />
 </vector>

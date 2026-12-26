@@ -1,41 +1,24 @@
 .class Lcom/google/gson/internal/Excluder$1;
-.super Lcom/google/gson/TypeAdapter;
-.source "Excluder.java"
+.super Lcom/google/gson/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/gson/internal/Excluder;->a(Lcom/google/gson/Gson;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/TypeAdapter;
-.end annotation
-
-.annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x1
-    name = null
-.end annotation
-
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lcom/google/gson/TypeAdapter<",
-        "TT;>;"
+        "Lcom/google/gson/v;"
     }
 .end annotation
 
 
 # instance fields
-.field public a:Lcom/google/gson/TypeAdapter;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/gson/TypeAdapter<",
-            "TT;>;"
-        }
-    .end annotation
-.end field
+.field public volatile a:Lcom/google/gson/v;
 
 .field public final synthetic b:Z
 
 .field public final synthetic c:Z
 
-.field public final synthetic d:Lcom/google/gson/Gson;
+.field public final synthetic d:Lcom/google/gson/j;
 
 .field public final synthetic e:Lcom/google/gson/reflect/TypeToken;
 
@@ -43,136 +26,166 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/gson/internal/Excluder;ZZLcom/google/gson/Gson;Lcom/google/gson/reflect/TypeToken;)V
+.method public constructor <init>(Lcom/google/gson/internal/Excluder;ZZLcom/google/gson/j;Lcom/google/gson/reflect/TypeToken;)V
     .locals 0
 
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
     iput-object p1, p0, Lcom/google/gson/internal/Excluder$1;->f:Lcom/google/gson/internal/Excluder;
 
+    .line 5
+    .line 6
     iput-boolean p2, p0, Lcom/google/gson/internal/Excluder$1;->b:Z
 
+    .line 7
+    .line 8
     iput-boolean p3, p0, Lcom/google/gson/internal/Excluder$1;->c:Z
 
-    iput-object p4, p0, Lcom/google/gson/internal/Excluder$1;->d:Lcom/google/gson/Gson;
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcom/google/gson/internal/Excluder$1;->d:Lcom/google/gson/j;
 
+    .line 11
+    .line 12
     iput-object p5, p0, Lcom/google/gson/internal/Excluder$1;->e:Lcom/google/gson/reflect/TypeToken;
 
-    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
-
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ltg/a;)Ljava/lang/Object;
+.method public final b(Lys/a;)Ljava/lang/Object;
     .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ltg/a;",
-            ")TT;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
     iget-boolean v0, p0, Lcom/google/gson/internal/Excluder$1;->b:Z
 
+    .line 2
+    .line 3
     if-eqz v0, :cond_0
 
-    .line 2
-    invoke-virtual {p1}, Ltg/a;->Y()V
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Lys/a;->N0()V
 
+    .line 6
+    .line 7
+    .line 8
     const/4 p1, 0x0
 
+    .line 9
     return-object p1
 
-    .line 3
+    .line 10
     :cond_0
-    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/TypeAdapter;
+    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/v;
 
-    if-eqz v0, :cond_1
+    .line 11
+    .line 12
+    if-nez v0, :cond_1
 
-    goto :goto_0
+    .line 13
+    .line 14
+    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->d:Lcom/google/gson/j;
 
-    .line 4
-    :cond_1
-    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->d:Lcom/google/gson/Gson;
-
+    .line 15
+    .line 16
     iget-object v1, p0, Lcom/google/gson/internal/Excluder$1;->f:Lcom/google/gson/internal/Excluder;
 
+    .line 17
+    .line 18
     iget-object v2, p0, Lcom/google/gson/internal/Excluder$1;->e:Lcom/google/gson/reflect/TypeToken;
 
-    invoke-virtual {v0, v1, v2}, Lcom/google/gson/Gson;->g(Lcom/google/gson/p;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/TypeAdapter;
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1, v2}, Lcom/google/gson/j;->g(Lcom/google/gson/w;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/v;
 
+    .line 21
+    .line 22
+    .line 23
     move-result-object v0
 
-    iput-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/TypeAdapter;
+    .line 24
+    iput-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/v;
 
-    .line 5
-    :goto_0
-    invoke-virtual {v0, p1}, Lcom/google/gson/TypeAdapter;->b(Ltg/a;)Ljava/lang/Object;
+    .line 25
+    .line 26
+    :cond_1
+    invoke-virtual {v0, p1}, Lcom/google/gson/v;->b(Lys/a;)Ljava/lang/Object;
 
+    .line 27
+    .line 28
+    .line 29
     move-result-object p1
 
+    .line 30
     return-object p1
 .end method
 
-.method public final c(Ltg/b;Ljava/lang/Object;)V
+.method public final c(Lys/b;Ljava/lang/Object;)V
     .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ltg/b;",
-            "TT;)V"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
     iget-boolean v0, p0, Lcom/google/gson/internal/Excluder$1;->c:Z
 
+    .line 2
+    .line 3
     if-eqz v0, :cond_0
 
-    .line 2
-    invoke-virtual {p1}, Ltg/b;->i()Ltg/b;
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Lys/b;->u()Lys/b;
 
+    .line 6
+    .line 7
+    .line 8
     return-void
 
-    .line 3
+    .line 9
     :cond_0
-    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/TypeAdapter;
+    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/v;
 
-    if-eqz v0, :cond_1
+    .line 10
+    .line 11
+    if-nez v0, :cond_1
 
-    goto :goto_0
+    .line 12
+    .line 13
+    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->d:Lcom/google/gson/j;
 
-    .line 4
-    :cond_1
-    iget-object v0, p0, Lcom/google/gson/internal/Excluder$1;->d:Lcom/google/gson/Gson;
-
+    .line 14
+    .line 15
     iget-object v1, p0, Lcom/google/gson/internal/Excluder$1;->f:Lcom/google/gson/internal/Excluder;
 
+    .line 16
+    .line 17
     iget-object v2, p0, Lcom/google/gson/internal/Excluder$1;->e:Lcom/google/gson/reflect/TypeToken;
 
-    invoke-virtual {v0, v1, v2}, Lcom/google/gson/Gson;->g(Lcom/google/gson/p;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/TypeAdapter;
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Lcom/google/gson/j;->g(Lcom/google/gson/w;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/v;
 
+    .line 20
+    .line 21
+    .line 22
     move-result-object v0
 
-    iput-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/TypeAdapter;
+    .line 23
+    iput-object v0, p0, Lcom/google/gson/internal/Excluder$1;->a:Lcom/google/gson/v;
 
-    .line 5
-    :goto_0
-    invoke-virtual {v0, p1, p2}, Lcom/google/gson/TypeAdapter;->c(Ltg/b;Ljava/lang/Object;)V
+    .line 24
+    .line 25
+    :cond_1
+    invoke-virtual {v0, p1, p2}, Lcom/google/gson/v;->c(Lys/b;Ljava/lang/Object;)V
 
+    .line 26
+    .line 27
+    .line 28
     return-void
 .end method

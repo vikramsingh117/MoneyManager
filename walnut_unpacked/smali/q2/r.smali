@@ -1,70 +1,39 @@
 .class public final Lq2/r;
 .super Ljava/lang/Object;
-.source "IntegerParser.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lq2/l0;
+.implements Lj2/p;
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lq2/l0<",
-        "Ljava/lang/Integer;",
-        ">;"
-    }
-.end annotation
+# instance fields
+.field public a:Lj2/o;
 
-
-# static fields
-.field public static final a:Lq2/r;
+.field public final synthetic b:Landroidx/compose/ui/platform/AndroidComposeView;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lq2/r;
-
-    invoke-direct {v0}, Lq2/r;-><init>()V
-
-    sput-object v0, Lq2/r;->a:Lq2/r;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
+.method public constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;)V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lq2/r;->b:Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 5
+    .line 6
+    sget-object p1, Lj2/o;->a:Lj2/n;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
     return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lr2/c;F)Ljava/lang/Object;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    invoke-static {p1}, Lq2/s;->d(Lr2/c;)F
-
-    move-result p1
-
-    mul-float p1, p1, p2
-
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
-
-    move-result p1
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p1
-
-    return-object p1
 .end method

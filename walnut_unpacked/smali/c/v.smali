@@ -1,47 +1,38 @@
 .class public final Lc/v;
-.super Ljava/lang/Object;
-.source "TwilightManager.java"
+.super Lc/u;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lc/v$a;
-    }
-.end annotation
-
-
-# static fields
-.field public static d:Lc/v;
-
-
-# instance fields
-.field public final a:Landroid/content/Context;
-
-.field public final b:Landroid/location/LocationManager;
-
-.field public final c:Lc/v$a;
-
-
-# direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/location/LocationManager;)V
+# virtual methods
+.method public g(Landroid/view/Window;)V
     .locals 1
+    .param p1    # Landroid/view/Window;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "window"
 
     .line 2
-    new-instance v0, Lc/v$a;
-
-    invoke-direct {v0}, Lc/v$a;-><init>()V
-
-    iput-object v0, p0, Lc/v;->c:Lc/v$a;
-
     .line 3
-    iput-object p1, p0, Lc/v;->a:Landroid/content/Context;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    iput-object p2, p0, Lc/v;->b:Landroid/location/LocationManager;
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
 
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    invoke-static {p1}, La1/t;->B(Landroid/view/WindowManager$LayoutParams;)V
+
+    .line 11
+    .line 12
+    .line 13
     return-void
 .end method

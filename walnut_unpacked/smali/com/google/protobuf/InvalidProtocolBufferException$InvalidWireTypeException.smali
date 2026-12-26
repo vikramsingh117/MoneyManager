@@ -1,6 +1,6 @@
 .class public Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 .super Lcom/google/protobuf/InvalidProtocolBufferException;
-.source "InvalidProtocolBufferException.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
@@ -12,15 +12,3 @@
     accessFlags = 0x9
     name = "InvalidWireTypeException"
 .end annotation
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    const-string v0, "Protocol message tag had invalid wire type."
-
-    invoke-direct {p0, v0}, Lcom/google/protobuf/InvalidProtocolBufferException;-><init>(Ljava/lang/String;)V
-
-    return-void
-.end method

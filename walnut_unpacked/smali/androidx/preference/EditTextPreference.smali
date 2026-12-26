@@ -1,253 +1,376 @@
 .class public Landroidx/preference/EditTextPreference;
 .super Landroidx/preference/DialogPreference;
-.source "EditTextPreference.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        Landroidx/preference/EditTextPreference$a;,
         Landroidx/preference/EditTextPreference$SavedState;
     }
 .end annotation
 
 
 # instance fields
-.field public h0:Ljava/lang/String;
+.field public k0:Ljava/lang/String;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 2
-
-    .line 10
-    sget v0, Landroidx/preference/R$attr;->editTextPreferenceStyle:I
-
-    const v1, 0x1010092
-
-    invoke-static {p1, v0, v1}, Lw/k;->a(Landroid/content/Context;II)I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    .line 11
-    invoke-direct {p0, p1, p2, v0, v1}, Landroidx/preference/EditTextPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-    .locals 1
-
-    const/4 p4, 0x0
+    .locals 3
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/DialogPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    const v0, 0x7f0401ce
 
     .line 2
-    sget-object v0, Landroidx/preference/R$styleable;->EditTextPreference:[I
-
-    invoke-virtual {p1, p2, v0, p3, p4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    move-result-object p1
-
     .line 3
-    sget p2, Landroidx/preference/R$styleable;->EditTextPreference_useSimpleSummaryProvider:I
-
-    invoke-static {p1, p2, p2, p4}, Lw/k;->b(Landroid/content/res/TypedArray;IIZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_1
-
     .line 4
-    sget-object p2, Landroidx/preference/EditTextPreference$a;->a:Landroidx/preference/EditTextPreference$a;
-
-    if-nez p2, :cond_0
+    const v1, 0x1010092
 
     .line 5
-    new-instance p2, Landroidx/preference/EditTextPreference$a;
-
-    invoke-direct {p2}, Landroidx/preference/EditTextPreference$a;-><init>()V
-
-    sput-object p2, Landroidx/preference/EditTextPreference$a;->a:Landroidx/preference/EditTextPreference$a;
-
     .line 6
-    :cond_0
-    sget-object p2, Landroidx/preference/EditTextPreference$a;->a:Landroidx/preference/EditTextPreference$a;
-
     .line 7
-    iput-object p2, p0, Landroidx/preference/Preference;->Z:Landroidx/preference/Preference$e;
+    invoke-static {v0, p1, v1}, Lm4/b;->b(ILandroid/content/Context;I)I
 
     .line 8
-    invoke-virtual {p0}, Landroidx/preference/Preference;->B()V
-
     .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    invoke-direct {p0, p1, p2, v0}, Landroidx/preference/DialogPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sget-object v1, Lf6/x;->d:[I
+
+    .line 15
+    .line 16
+    const/4 v2, 0x0
+
+    .line 17
+    invoke-virtual {p1, p2, v1, v0, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    invoke-virtual {p1, v2, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p2
+
+    .line 25
+    invoke-virtual {p1, v2, p2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p2
+
+    .line 29
+    if-eqz p2, :cond_1
+
+    .line 30
+    .line 31
+    sget-object p2, Lan/x;->e:Lan/x;
+
+    .line 32
+    .line 33
+    if-nez p2, :cond_0
+
+    .line 34
+    .line 35
+    new-instance p2, Lan/x;
+
+    .line 36
+    .line 37
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+
+    .line 38
+    .line 39
+    .line 40
+    sput-object p2, Lan/x;->e:Lan/x;
+
+    .line 41
+    .line 42
+    :cond_0
+    sget-object p2, Lan/x;->e:Lan/x;
+
+    .line 43
+    .line 44
+    iput-object p2, p0, Landroidx/preference/Preference;->c0:Lf6/k;
+
+    .line 45
+    .line 46
+    invoke-virtual {p0}, Landroidx/preference/Preference;->g()V
+
+    .line 47
+    .line 48
+    .line 49
     :cond_1
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
+    .line 50
+    .line 51
+    .line 52
     return-void
 .end method
 
 
 # virtual methods
-.method public final J(Landroid/content/res/TypedArray;I)Ljava/lang/Object;
+.method public final n(Landroid/content/res/TypedArray;I)Ljava/lang/Object;
     .locals 0
 
+    .line 1
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object p1
 
+    .line 5
     return-object p1
 .end method
 
-.method public final L(Landroid/os/Parcelable;)V
+.method public final o(Landroid/os/Parcelable;)V
     .locals 2
 
     .line 1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
+    .line 5
     const-class v1, Landroidx/preference/EditTextPreference$SavedState;
 
+    .line 6
+    .line 7
     invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 8
+    .line 9
+    .line 10
     move-result v0
 
+    .line 11
     if-nez v0, :cond_0
 
-    .line 2
-    invoke-super {p0, p1}, Landroidx/preference/Preference;->L(Landroid/os/Parcelable;)V
+    .line 12
+    .line 13
+    invoke-super {p0, p1}, Landroidx/preference/Preference;->o(Landroid/os/Parcelable;)V
 
+    .line 14
+    .line 15
+    .line 16
     return-void
 
-    .line 3
+    .line 17
     :cond_0
     check-cast p1, Landroidx/preference/EditTextPreference$SavedState;
 
-    .line 4
+    .line 18
+    .line 19
     invoke-virtual {p1}, Landroid/view/AbsSavedState;->getSuperState()Landroid/os/Parcelable;
 
+    .line 20
+    .line 21
+    .line 22
     move-result-object v0
 
-    invoke-super {p0, v0}, Landroidx/preference/Preference;->L(Landroid/os/Parcelable;)V
+    .line 23
+    invoke-super {p0, v0}, Landroidx/preference/Preference;->o(Landroid/os/Parcelable;)V
 
-    .line 5
-    iget-object p1, p1, Landroidx/preference/EditTextPreference$SavedState;->p:Ljava/lang/String;
+    .line 24
+    .line 25
+    .line 26
+    iget-object p1, p1, Landroidx/preference/EditTextPreference$SavedState;->d:Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, Landroidx/preference/EditTextPreference;->X(Ljava/lang/String;)V
+    .line 27
+    .line 28
+    invoke-virtual {p0, p1}, Landroidx/preference/EditTextPreference;->z(Ljava/lang/String;)V
 
+    .line 29
+    .line 30
+    .line 31
     return-void
 .end method
 
-.method public final M()Landroid/os/Parcelable;
+.method public final p()Landroid/os/Parcelable;
     .locals 2
 
-    const/4 v0, 0x1
-
     .line 1
-    iput-boolean v0, p0, Landroidx/preference/Preference;->X:Z
+    invoke-super {p0}, Landroidx/preference/Preference;->p()Landroid/os/Parcelable;
 
     .line 2
+    .line 3
+    .line 4
     sget-object v0, Landroid/view/AbsSavedState;->EMPTY_STATE:Landroid/view/AbsSavedState;
 
-    .line 3
-    iget-boolean v1, p0, Landroidx/preference/Preference;->F:Z
+    .line 5
+    .line 6
+    iget-boolean v1, p0, Landroidx/preference/Preference;->I:Z
 
+    .line 7
+    .line 8
     if-eqz v1, :cond_0
 
+    .line 9
+    .line 10
     return-object v0
 
-    .line 4
+    .line 11
     :cond_0
-    new-instance v1, Landroidx/preference/EditTextPreference$SavedState;
+    new-instance v0, Landroidx/preference/EditTextPreference$SavedState;
 
-    invoke-direct {v1, v0}, Landroidx/preference/EditTextPreference$SavedState;-><init>(Landroid/os/Parcelable;)V
+    .line 12
+    .line 13
+    invoke-direct {v0}, Landroidx/preference/EditTextPreference$SavedState;-><init>()V
 
-    .line 5
-    iget-object v0, p0, Landroidx/preference/EditTextPreference;->h0:Ljava/lang/String;
+    .line 14
+    .line 15
+    .line 16
+    iget-object v1, p0, Landroidx/preference/EditTextPreference;->k0:Ljava/lang/String;
 
-    .line 6
-    iput-object v0, v1, Landroidx/preference/EditTextPreference$SavedState;->p:Ljava/lang/String;
+    .line 17
+    .line 18
+    iput-object v1, v0, Landroidx/preference/EditTextPreference$SavedState;->d:Ljava/lang/String;
 
-    return-object v1
+    .line 19
+    .line 20
+    return-object v0
 .end method
 
-.method public final N(Ljava/lang/Object;)V
+.method public final q(Ljava/lang/Object;)V
     .locals 0
 
+    .line 1
     check-cast p1, Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->w(Ljava/lang/String;)Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->d(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 4
+    .line 5
+    .line 6
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Landroidx/preference/EditTextPreference;->X(Ljava/lang/String;)V
+    .line 7
+    invoke-virtual {p0, p1}, Landroidx/preference/EditTextPreference;->z(Ljava/lang/String;)V
 
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
-.method public final T()Z
+.method public final w()Z
     .locals 1
 
-    iget-object v0, p0, Landroidx/preference/EditTextPreference;->h0:Ljava/lang/String;
+    .line 1
+    iget-object v0, p0, Landroidx/preference/EditTextPreference;->k0:Ljava/lang/String;
 
+    .line 2
+    .line 3
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
+    .line 4
+    .line 5
+    .line 6
     move-result v0
 
+    .line 7
     if-nez v0, :cond_1
 
-    invoke-super {p0}, Landroidx/preference/Preference;->T()Z
+    .line 8
+    .line 9
+    invoke-super {p0}, Landroidx/preference/Preference;->w()Z
 
+    .line 10
+    .line 11
+    .line 12
     move-result v0
 
+    .line 13
     if-eqz v0, :cond_0
 
+    .line 14
+    .line 15
     goto :goto_0
 
+    .line 16
     :cond_0
     const/4 v0, 0x0
 
-    goto :goto_1
+    .line 17
+    return v0
 
+    .line 18
     :cond_1
     :goto_0
     const/4 v0, 0x1
 
-    :goto_1
+    .line 19
     return v0
 .end method
 
-.method public final X(Ljava/lang/String;)V
+.method public final z(Ljava/lang/String;)V
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Landroidx/preference/EditTextPreference;->T()Z
-
-    move-result v0
+    invoke-virtual {p0}, Landroidx/preference/EditTextPreference;->w()Z
 
     .line 2
-    iput-object p1, p0, Landroidx/preference/EditTextPreference;->h0:Ljava/lang/String;
-
     .line 3
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->P(Ljava/lang/String;)Z
-
     .line 4
-    invoke-virtual {p0}, Landroidx/preference/EditTextPreference;->T()Z
-
-    move-result p1
-
-    if-eq p1, v0, :cond_0
+    move-result v0
 
     .line 5
-    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->C(Z)V
+    iput-object p1, p0, Landroidx/preference/EditTextPreference;->k0:Ljava/lang/String;
 
     .line 6
-    :cond_0
-    invoke-virtual {p0}, Landroidx/preference/Preference;->B()V
+    .line 7
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->s(Ljava/lang/String;)V
 
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Landroidx/preference/EditTextPreference;->w()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-eq p1, v0, :cond_0
+
+    .line 15
+    .line 16
+    invoke-virtual {p0, p1}, Landroidx/preference/Preference;->h(Z)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    invoke-virtual {p0}, Landroidx/preference/Preference;->g()V
+
+    .line 20
+    .line 21
+    .line 22
     return-void
 .end method

@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<TextView android:textSize="@dimen/LargeText" android:textColor="@color/appprimary" android:gravity="left|center" android:layout_gravity="center_vertical" android:background="@drawable/rounded_corner_grey_color" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="120.0dp" android:minHeight="50.0dp" android:text="#Pune" android:singleLine="true"
-  xmlns:android="http://schemas.android.com/apk/res/android" />

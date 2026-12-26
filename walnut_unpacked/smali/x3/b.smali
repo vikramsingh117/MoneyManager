@@ -1,342 +1,380 @@
 .class public final Lx3/b;
 .super Ljava/lang/Object;
-.source "ActivityLifeCycleManager.java"
-
-# interfaces
-.implements Lcom/android/installreferrer/api/InstallReferrerStateListener;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/installreferrer/api/InstallReferrerClient;
+.field public a:[I
 
-.field public final synthetic b:Lx3/a;
+.field public b:[I
 
+.field public c:I
 
-# direct methods
-.method public constructor <init>(Lx3/a;Lcom/android/installreferrer/api/InstallReferrerClient;)V
-    .locals 0
+.field public d:[I
 
-    iput-object p1, p0, Lx3/b;->b:Lx3/a;
+.field public e:[F
 
-    iput-object p2, p0, Lx3/b;->a:Lcom/android/installreferrer/api/InstallReferrerClient;
+.field public f:I
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public g:[I
 
-    return-void
-.end method
+.field public h:[Ljava/lang/String;
+
+.field public i:I
 
 
 # virtual methods
-.method public final onInstallReferrerServiceDisconnected()V
-    .locals 2
+.method public final a(IF)V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lx3/b;->b:Lx3/a;
+    iget v0, p0, Lx3/b;->f:I
 
     .line 2
-    iget-object v1, v0, Lx3/a;->f:Lx3/s;
-
     .line 3
-    iget-boolean v1, v1, Lx3/s;->x:Z
-
-    if-nez v1, :cond_0
+    iget-object v1, p0, Lx3/b;->d:[I
 
     .line 4
-    invoke-static {v0}, Lx3/a;->a(Lx3/a;)V
+    .line 5
+    array-length v2, v1
 
+    .line 6
+    if-lt v0, v2, :cond_0
+
+    .line 7
+    .line 8
+    array-length v0, v1
+
+    .line 9
+    mul-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    invoke-static {v1, v0}, Ljava/util/Arrays;->copyOf([II)[I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iput-object v0, p0, Lx3/b;->d:[I
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Lx3/b;->e:[F
+
+    .line 18
+    .line 19
+    array-length v1, v0
+
+    .line 20
+    mul-int/lit8 v1, v1, 0x2
+
+    .line 21
+    .line 22
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([FI)[F
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    iput-object v0, p0, Lx3/b;->e:[F
+
+    .line 27
+    .line 28
     :cond_0
+    iget-object v0, p0, Lx3/b;->d:[I
+
+    .line 29
+    .line 30
+    iget v1, p0, Lx3/b;->f:I
+
+    .line 31
+    .line 32
+    aput p1, v0, v1
+
+    .line 33
+    .line 34
+    iget-object p1, p0, Lx3/b;->e:[F
+
+    .line 35
+    .line 36
+    add-int/lit8 v0, v1, 0x1
+
+    .line 37
+    .line 38
+    iput v0, p0, Lx3/b;->f:I
+
+    .line 39
+    .line 40
+    aput p2, p1, v1
+
+    .line 41
+    .line 42
     return-void
 .end method
 
-.method public final onInstallReferrerSetupFinished(I)V
-    .locals 6
-
-    const/4 v0, 0x1
-
-    if-eqz p1, :cond_2
-
-    if-eq p1, v0, :cond_1
-
-    const/4 v0, 0x2
-
-    if-eq p1, v0, :cond_0
-
-    goto/16 :goto_0
+.method public final b(II)V
+    .locals 3
 
     .line 1
-    :cond_0
-    iget-object p1, p0, Lx3/b;->b:Lx3/a;
+    iget v0, p0, Lx3/b;->c:I
 
     .line 2
-    iget-object p1, p1, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 3
-    invoke-virtual {p1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object p1
-
-    iget-object v0, p0, Lx3/b;->b:Lx3/a;
+    iget-object v1, p0, Lx3/b;->a:[I
 
     .line 4
-    iget-object v0, v0, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 5
-    iget-object v0, v0, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->p:Ljava/lang/String;
-
-    const-string v1, "Install Referrer data not set, API not supported by Play Store on device"
+    array-length v2, v1
 
     .line 6
-    invoke-virtual {p1, v0, v1}, Lx3/a0;->a(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto/16 :goto_0
+    if-lt v0, v2, :cond_0
 
     .line 7
-    :cond_1
-    iget-object p1, p0, Lx3/b;->b:Lx3/a;
-
     .line 8
-    iget-object p1, p1, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
+    array-length v0, v1
 
     .line 9
-    invoke-virtual {p1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object p1
-
-    iget-object v0, p0, Lx3/b;->b:Lx3/a;
+    mul-int/lit8 v0, v0, 0x2
 
     .line 10
-    iget-object v0, v0, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 11
-    iget-object v0, v0, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->p:Ljava/lang/String;
-
-    const-string v1, "Install Referrer data not set, connection to Play Store unavailable"
+    invoke-static {v1, v0}, Ljava/util/Arrays;->copyOf([II)[I
 
     .line 12
-    invoke-virtual {p1, v0, v1}, Lx3/a0;->a(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto/16 :goto_0
-
-    :cond_2
-    const/4 p1, 0x0
-
     .line 13
-    :try_start_0
-    iget-object v1, p0, Lx3/b;->a:Lcom/android/installreferrer/api/InstallReferrerClient;
-
-    invoke-virtual {v1}, Lcom/android/installreferrer/api/InstallReferrerClient;->getInstallReferrer()Lcom/android/installreferrer/api/ReferrerDetails;
-
-    move-result-object v1
-
     .line 14
-    invoke-virtual {v1}, Lcom/android/installreferrer/api/ReferrerDetails;->getInstallReferrer()Ljava/lang/String;
-
-    move-result-object v2
+    move-result-object v0
 
     .line 15
-    iget-object v3, p0, Lx3/b;->b:Lx3/a;
+    iput-object v0, p0, Lx3/b;->a:[I
 
     .line 16
-    iget-object v3, v3, Lx3/a;->f:Lx3/s;
-
     .line 17
-    invoke-virtual {v1}, Lcom/android/installreferrer/api/ReferrerDetails;->getReferrerClickTimestampSeconds()J
-
-    move-result-wide v4
+    iget-object v0, p0, Lx3/b;->b:[I
 
     .line 18
-    iput-wide v4, v3, Lx3/s;->D:J
-
     .line 19
-    iget-object v3, p0, Lx3/b;->b:Lx3/a;
+    array-length v1, v0
 
     .line 20
-    iget-object v3, v3, Lx3/a;->f:Lx3/s;
+    mul-int/lit8 v1, v1, 0x2
 
     .line 21
-    invoke-virtual {v1}, Lcom/android/installreferrer/api/ReferrerDetails;->getInstallBeginTimestampSeconds()J
-
-    move-result-wide v4
-
     .line 22
-    iput-wide v4, v3, Lx3/s;->p:J
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([II)[I
 
     .line 23
-    iget-object v1, p0, Lx3/b;->b:Lx3/a;
-
     .line 24
-    iget-object v1, v1, Lx3/a;->a:Lx3/f;
-
     .line 25
-    invoke-virtual {v1, v2}, Lx3/f;->g0(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 26
-    iget-object v1, p0, Lx3/b;->b:Lx3/a;
+    iput-object v0, p0, Lx3/b;->b:[I
 
     .line 27
-    iget-object v3, v1, Lx3/a;->f:Lx3/s;
-
     .line 28
-    iput-boolean v0, v3, Lx3/s;->x:Z
+    :cond_0
+    iget-object v0, p0, Lx3/b;->a:[I
 
     .line 29
-    iget-object v0, v1, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 30
-    invoke-virtual {v0}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lx3/b;->b:Lx3/a;
+    iget v1, p0, Lx3/b;->c:I
 
     .line 31
-    iget-object v1, v1, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 32
-    iget-object v1, v1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->p:Ljava/lang/String;
+    aput p1, v0, v1
 
     .line 33
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v4, "Install Referrer data set [Referrer URL-"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v2, "]"
-
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v1, v2}, Lx3/a0;->a(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_0
-    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
     .line 34
-    iget-object v1, p0, Lx3/b;->b:Lx3/a;
+    iget-object p1, p0, Lx3/b;->b:[I
 
     .line 35
-    iget-object v1, v1, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 36
-    invoke-virtual {v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lx3/b;->b:Lx3/a;
+    add-int/lit8 v0, v1, 0x1
 
     .line 37
-    iget-object v2, v2, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 38
-    iget-object v2, v2, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->p:Ljava/lang/String;
-
-    const-string v3, "Install referrer client null pointer exception caused by Google Play Install Referrer library - "
+    iput v0, p0, Lx3/b;->c:I
 
     .line 39
-    invoke-static {v3}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
     .line 40
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
+    aput p2, p1, v1
 
     .line 41
-    invoke-virtual {v1, v2, v0}, Lx3/a0;->a(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 42
-    iget-object v0, p0, Lx3/b;->a:Lcom/android/installreferrer/api/InstallReferrerClient;
+    return-void
+.end method
 
-    invoke-virtual {v0}, Lcom/android/installreferrer/api/InstallReferrerClient;->endConnection()V
+.method public final c(ILjava/lang/String;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lx3/b;->i:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lx3/b;->g:[I
+
+    .line 4
+    .line 5
+    array-length v2, v1
+
+    .line 6
+    if-lt v0, v2, :cond_0
+
+    .line 7
+    .line 8
+    array-length v0, v1
+
+    .line 9
+    mul-int/lit8 v0, v0, 0x2
+
+    .line 10
+    .line 11
+    invoke-static {v1, v0}, Ljava/util/Arrays;->copyOf([II)[I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iput-object v0, p0, Lx3/b;->g:[I
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Lx3/b;->h:[Ljava/lang/String;
+
+    .line 18
+    .line 19
+    array-length v1, v0
+
+    .line 20
+    mul-int/lit8 v1, v1, 0x2
+
+    .line 21
+    .line 22
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    check-cast v0, [Ljava/lang/String;
+
+    .line 27
+    .line 28
+    iput-object v0, p0, Lx3/b;->h:[Ljava/lang/String;
+
+    .line 29
+    .line 30
+    :cond_0
+    iget-object v0, p0, Lx3/b;->g:[I
+
+    .line 31
+    .line 32
+    iget v1, p0, Lx3/b;->i:I
+
+    .line 33
+    .line 34
+    aput p1, v0, v1
+
+    .line 35
+    .line 36
+    iget-object p1, p0, Lx3/b;->h:[Ljava/lang/String;
+
+    .line 37
+    .line 38
+    add-int/lit8 v0, v1, 0x1
+
+    .line 39
+    .line 40
+    iput v0, p0, Lx3/b;->i:I
+
+    .line 41
+    .line 42
+    aput-object p2, p1, v1
 
     .line 43
-    iget-object v0, p0, Lx3/b;->b:Lx3/a;
-
     .line 44
-    iget-object v0, v0, Lx3/a;->f:Lx3/s;
-
-    .line 45
-    iput-boolean p1, v0, Lx3/s;->x:Z
-
-    goto :goto_0
-
-    :catch_1
-    move-exception v0
-
-    .line 46
-    iget-object v1, p0, Lx3/b;->b:Lx3/a;
-
-    .line 47
-    iget-object v1, v1, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    .line 48
-    invoke-virtual {v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lx3/b;->b:Lx3/a;
-
-    .line 49
-    iget-object v2, v2, Lx3/a;->d:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    .line 50
-    iget-object v2, v2, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->p:Ljava/lang/String;
-
-    const-string v3, "Remote exception caused by Google Play Install Referrer library - "
-
-    .line 51
-    invoke-static {v3}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    .line 52
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 53
-    invoke-virtual {v1, v2, v0}, Lx3/a0;->a(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 54
-    iget-object v0, p0, Lx3/b;->a:Lcom/android/installreferrer/api/InstallReferrerClient;
-
-    invoke-virtual {v0}, Lcom/android/installreferrer/api/InstallReferrerClient;->endConnection()V
-
-    .line 55
-    iget-object v0, p0, Lx3/b;->b:Lx3/a;
-
-    .line 56
-    iget-object v0, v0, Lx3/a;->f:Lx3/s;
-
-    .line 57
-    iput-boolean p1, v0, Lx3/s;->x:Z
-
-    :goto_0
     return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "TypedBundle{mCountInt="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lx3/b;->c:I
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", mCountFloat="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget v1, p0, Lx3/b;->f:I
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", mCountString="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget v1, p0, Lx3/b;->i:I
+
+    .line 29
+    .line 30
+    const-string v2, ", mCountBoolean=0}"
+
+    .line 31
+    .line 32
+    invoke-static {v1, v2, v0}, Lcom/google/crypto/tink/shaded/protobuf/q0;->h(ILjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    return-object v0
 .end method

@@ -1,153 +1,172 @@
 .class public final Lq2/z;
-.super Ljava/lang/Object;
-.source "PointFParser.java"
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lq2/l0;
+.implements Lkotlin/jvm/functions/Function1;
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lq2/l0<",
-        "Landroid/graphics/PointF;",
-        ">;"
-    }
-.end annotation
+# instance fields
+.field public final synthetic d:I
 
-
-# static fields
-.field public static final a:Lq2/z;
+.field public final synthetic e:Lq2/a0;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lq2/z;
-
-    invoke-direct {v0}, Lq2/z;-><init>()V
-
-    sput-object v0, Lq2/z;->a:Lq2/z;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Lq2/a0;I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    iput p2, p0, Lq2/z;->d:I
 
+    .line 2
+    .line 3
+    iput-object p1, p0, Lq2/z;->e:Lq2/a0;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x1
+
+    .line 6
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lr2/c;F)Ljava/lang/Object;
-    .locals 4
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    invoke-virtual {p1}, Lr2/c;->m()I
-
-    move-result v0
-
-    const/4 v1, 0x1
-
-    if-ne v0, v1, :cond_0
+    iget v0, p0, Lq2/z;->d:I
 
     .line 2
-    invoke-static {p1, p2}, Lq2/s;->b(Lr2/c;F)Landroid/graphics/PointF;
-
-    move-result-object p1
-
-    goto :goto_1
-
-    :cond_0
-    const/4 v1, 0x3
-
-    if-ne v0, v1, :cond_1
-
     .line 3
-    invoke-static {p1, p2}, Lq2/s;->b(Lr2/c;F)Landroid/graphics/PointF;
-
-    move-result-object p1
-
-    goto :goto_1
-
-    :cond_1
-    const/4 v1, 0x7
-
-    if-ne v0, v1, :cond_3
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    new-instance v0, Landroid/graphics/PointF;
-
-    invoke-virtual {p1}, Lr2/c;->h()D
-
-    move-result-wide v1
-
-    double-to-float v1, v1
-
-    mul-float v1, v1, p2
-
-    invoke-virtual {p1}, Lr2/c;->h()D
-
-    move-result-wide v2
-
-    double-to-float v2, v2
-
-    mul-float v2, v2, p2
-
-    invoke-direct {v0, v1, v2}, Landroid/graphics/PointF;-><init>(FF)V
-
     .line 5
-    :goto_0
-    invoke-virtual {p1}, Lr2/c;->f()Z
-
-    move-result p2
-
-    if-eqz p2, :cond_2
-
     .line 6
-    invoke-virtual {p1}, Lr2/c;->s()V
-
-    goto :goto_0
-
-    :cond_2
-    move-object p1, v0
-
-    :goto_1
-    return-object p1
+    check-cast p1, Lq2/a2;
 
     .line 7
-    :cond_3
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const-string p2, "Cannot convert json to point. Next token is "
-
     .line 8
-    invoke-static {p2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p2
+    iget-object v0, p1, Lq2/a2;->e:Ljava/util/List;
 
     .line 9
-    invoke-static {v0}, Landroid/support/v4/media/c;->d(I)Ljava/lang/String;
+    .line 10
+    invoke-interface {v0, p1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
-    move-result-object v0
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
 
-    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 14
+    if-nez v0, :cond_0
 
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 15
+    .line 16
+    goto :goto_0
 
-    move-result-object p2
+    .line 17
+    :cond_0
+    iget-object v0, p0, Lq2/z;->e:Lq2/a0;
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 18
+    .line 19
+    iget-object v1, v0, Lq2/a0;->d:Landroidx/compose/ui/platform/AndroidComposeView;
 
-    throw p1
+    .line 20
+    .line 21
+    invoke-virtual {v1}, Landroidx/compose/ui/platform/AndroidComposeView;->getSnapshotObserver()Lp2/r1;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    iget-object v2, v0, Lq2/a0;->P:Lq2/z;
+
+    .line 26
+    .line 27
+    new-instance v3, Lfi/s;
+
+    .line 28
+    .line 29
+    const/16 v4, 0x15
+
+    .line 30
+    .line 31
+    invoke-direct {v3, v4, p1, v0}, Lfi/s;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v1, p1, v2, v3}, Lp2/r1;->a(Lp2/q1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :goto_0
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 38
+    .line 39
+    return-object p1
+
+    .line 40
+    :pswitch_0
+    check-cast p1, Landroid/view/accessibility/AccessibilityEvent;
+
+    .line 41
+    .line 42
+    iget-object v0, p0, Lq2/z;->e:Lq2/a0;
+
+    .line 43
+    .line 44
+    iget-object v1, v0, Lq2/a0;->d:Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 45
+    .line 46
+    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v1
+
+    .line 50
+    iget-object v0, v0, Lq2/a0;->d:Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 51
+    .line 52
+    invoke-interface {v1, v0, p1}, Landroid/view/ViewParent;->requestSendAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p1
+
+    .line 56
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object p1
+
+    .line 60
+    return-object p1
+
+    .line 61
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

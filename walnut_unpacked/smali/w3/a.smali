@@ -1,70 +1,262 @@
 .class public final Lw3/a;
 .super Ljava/lang/Object;
-.source "FactoryPools.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lw3/a$c;,
-        Lw3/a$d;,
-        Lw3/a$e;,
-        Lw3/a$b;
-    }
-.end annotation
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public b:I
+
+.field public c:I
+
+.field public d:F
 
 
-# static fields
-.field public static final a:Lw3/a$a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lw3/a$e<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-
-# direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lw3/a$a;
-
-    invoke-direct {v0}, Lw3/a$a;-><init>()V
-
-    sput-object v0, Lw3/a;->a:Lw3/a$a;
-
-    return-void
-.end method
-
-.method public static a(ILw3/a$b;)Lg0/d;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T::",
-            "Lw3/a$d;",
-            ">(I",
-            "Lw3/a$b<",
-            "TT;>;)",
-            "Lg0/d<",
-            "TT;>;"
-        }
-    .end annotation
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 4
 
     .line 1
-    new-instance v0, Lg0/f;
-
-    invoke-direct {v0, p0}, Lg0/f;-><init>(I)V
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
-    sget-object p0, Lw3/a;->a:Lw3/a$a;
-
     .line 3
-    new-instance v1, Lw3/a$c;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v1, v0, p1, p0}, Lw3/a$c;-><init>(Lg0/d;Lw3/a$b;Lw3/a$e;)V
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lw3/a;->a:Ljava/lang/String;
 
-    return-object v1
+    .line 7
+    .line 8
+    const/16 v2, 0x3a
+
+    .line 9
+    .line 10
+    invoke-static {v0, v1, v2}, Lcom/google/crypto/tink/shaded/protobuf/q0;->n(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    iget v1, p0, Lw3/a;->b:I
+
+    .line 15
+    .line 16
+    packed-switch v1, :pswitch_data_0
+
+    .line 17
+    .line 18
+    .line 19
+    const-string v1, "????"
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1}, Lio/sentry/d;->m(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    return-object v0
+
+    .line 26
+    :pswitch_0
+    const/4 v1, 0x0
+
+    .line 27
+    invoke-static {v0, v1}, Lio/sentry/d;->m(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    return-object v0
+
+    .line 32
+    :pswitch_1
+    invoke-static {v0}, Lr1/n;->v(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    iget v1, p0, Lw3/a;->c:I
+
+    .line 37
+    .line 38
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    const-string v3, "00000000"
+
+    .line 41
+    .line 42
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v1
+
+    .line 49
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v1
+
+    .line 56
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    const-string v3, "#"
+
+    .line 59
+    .line 60
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v3
+
+    .line 67
+    add-int/lit8 v3, v3, -0x8
+
+    .line 68
+    .line 69
+    invoke-virtual {v1, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object v1
+
+    .line 73
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v1
+
+    .line 80
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 81
+    .line 82
+    .line 83
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object v0
+
+    .line 87
+    return-object v0
+
+    .line 88
+    :pswitch_2
+    invoke-static {v0}, Lr1/n;->v(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v0
+
+    .line 92
+    iget v1, p0, Lw3/a;->d:F
+
+    .line 93
+    .line 94
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object v0
+
+    .line 101
+    return-object v0
+
+    .line 102
+    :pswitch_3
+    invoke-static {v0}, Lr1/n;->v(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object v0
+
+    .line 106
+    iget v1, p0, Lw3/a;->c:I
+
+    .line 107
+    .line 108
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 109
+    .line 110
+    .line 111
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object v0
+
+    .line 115
+    return-object v0
+
+    .line 116
+    nop
+
+    .line 117
+    :pswitch_data_0
+    .packed-switch 0x384
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

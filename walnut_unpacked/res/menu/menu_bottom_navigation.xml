@@ -3,6 +3,6 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:icon="@drawable/home_tab_selector" android:id="@id/tab_home" android:title="@string/home" />
     <item android:icon="@drawable/pfm_tab_selector" android:id="@id/tab_pfm" android:title="@string/money_manager" />
-    <item android:icon="@drawable/img_profile" android:id="@id/tab_catalogue" android:title="Profile" android:visible="true" />
-    <item android:icon="@drawable/credit_tab_selector" android:id="@id/tab_loan" android:title="@string/credit" android:visible="false" />
+    <item android:icon="@drawable/group_tab_selector" android:id="@id/tab_groups" android:visible="false" android:title="@string/groups" />
+    <item android:icon="@drawable/credit_tab_selector" android:id="@id/tab_loan" android:visible="false" android:title="@string/credit" />
 </menu>

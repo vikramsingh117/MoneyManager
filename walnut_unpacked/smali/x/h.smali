@@ -1,163 +1,131 @@
 .class public final Lx/h;
-.super Lx/g;
-.source "TypefaceCompatApi28Impl.java"
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic d:Ly/c1;
+
+.field public final synthetic e:Lkotlin/jvm/functions/Function1;
+
+.field public final synthetic i:Lx/w;
+
+.field public final synthetic v:Lx/x;
+
+.field public final synthetic w:Lm1/c;
+
+.field public final synthetic x:I
 
 
 # direct methods
-.method public constructor <init>()V
+.method public constructor <init>(Ly/c1;Lkotlin/jvm/functions/Function1;Lx/w;Lx/x;Lm1/c;I)V
     .locals 0
 
-    invoke-direct {p0}, Lx/g;-><init>()V
+    .line 1
+    iput-object p1, p0, Lx/h;->d:Ly/c1;
 
+    .line 2
+    .line 3
+    iput-object p2, p0, Lx/h;->e:Lkotlin/jvm/functions/Function1;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lx/h;->i:Lx/w;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lx/h;->v:Lx/x;
+
+    .line 8
+    .line 9
+    iput-object p5, p0, Lx/h;->w:Lm1/c;
+
+    .line 10
+    .line 11
+    iput p6, p0, Lx/h;->x:I
+
+    .line 12
+    .line 13
+    const/4 p1, 0x2
+
+    .line 14
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final k(Ljava/lang/Object;)Landroid/graphics/Typeface;
-    .locals 5
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    :try_start_0
-    iget-object v0, p0, Lx/g;->g:Ljava/lang/Class;
-
-    const/4 v1, 0x1
-
-    invoke-static {v0, v1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    const/4 v2, 0x0
+    move-object v5, p1
 
     .line 2
-    invoke-static {v0, v2, p1}, Ljava/lang/reflect/Array;->set(Ljava/lang/Object;ILjava/lang/Object;)V
+    check-cast v5, Le1/p;
 
     .line 3
-    iget-object p1, p0, Lx/g;->m:Ljava/lang/reflect/Method;
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x4
-
-    new-array v4, v4, [Ljava/lang/Object;
-
-    aput-object v0, v4, v2
-
-    const-string v0, "sans-serif"
-
-    aput-object v0, v4, v1
-
-    const/4 v0, 0x2
-
-    const/4 v1, -0x1
-
     .line 4
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    aput-object v2, v4, v0
-
-    const/4 v0, 0x3
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    aput-object v1, v4, v0
+    check-cast p2, Ljava/lang/Number;
 
     .line 5
-    invoke-virtual {p1, v3, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/graphics/Typeface;
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p1
-
-    :catch_0
-    move-exception p1
-
-    goto :goto_0
-
-    :catch_1
-    move-exception p1
-
     .line 6
-    :goto_0
-    new-instance v0, Ljava/lang/RuntimeException;
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
-    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+    .line 7
+    .line 8
+    .line 9
+    iget p1, p0, Lx/h;->x:I
 
-    throw v0
-.end method
+    .line 10
+    .line 11
+    or-int/lit8 p1, p1, 0x1
 
-.method public final q(Ljava/lang/Class;)Ljava/lang/reflect/Method;
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;)",
-            "Ljava/lang/reflect/Method;"
-        }
-    .end annotation
+    .line 12
+    .line 13
+    invoke-static {p1}, Le1/b;->u(I)I
 
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/NoSuchMethodException;
-        }
-    .end annotation
+    .line 14
+    .line 15
+    .line 16
+    move-result v6
 
-    const/4 v0, 0x1
+    .line 17
+    iget-object v0, p0, Lx/h;->d:Ly/c1;
 
-    .line 1
-    invoke-static {p1, v0}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
+    .line 18
+    .line 19
+    iget-object v1, p0, Lx/h;->e:Lkotlin/jvm/functions/Function1;
 
-    move-result-object p1
+    .line 20
+    .line 21
+    iget-object v2, p0, Lx/h;->i:Lx/w;
 
-    .line 2
-    const-class v1, Landroid/graphics/Typeface;
+    .line 22
+    .line 23
+    iget-object v3, p0, Lx/h;->v:Lx/x;
 
-    const/4 v2, 0x4
+    .line 24
+    .line 25
+    iget-object v4, p0, Lx/h;->w:Lm1/c;
 
-    new-array v2, v2, [Ljava/lang/Class;
+    .line 26
+    .line 27
+    invoke-static/range {v0 .. v6}, Landroidx/compose/animation/a;->d(Ly/c1;Lkotlin/jvm/functions/Function1;Lx/w;Lx/x;Lm1/c;Le1/p;I)V
 
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 28
+    .line 29
+    .line 30
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
 
-    move-result-object p1
-
-    const/4 v3, 0x0
-
-    aput-object p1, v2, v3
-
-    const-class p1, Ljava/lang/String;
-
-    aput-object p1, v2, v0
-
-    sget-object p1, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    const/4 v3, 0x2
-
-    aput-object p1, v2, v3
-
-    const/4 v3, 0x3
-
-    aput-object p1, v2, v3
-
-    const-string p1, "createFromFamiliesWithDefault"
-
-    .line 4
-    invoke-virtual {v1, p1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object p1
-
-    .line 5
-    invoke-virtual {p1, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
+    .line 31
+    .line 32
     return-object p1
 .end method

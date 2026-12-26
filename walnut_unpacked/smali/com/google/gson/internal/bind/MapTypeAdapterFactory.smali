@@ -1,9 +1,9 @@
 .class public final Lcom/google/gson/internal/bind/MapTypeAdapterFactory;
 .super Ljava/lang/Object;
-.source "MapTypeAdapterFactory.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lcom/google/gson/p;
+.implements Lcom/google/gson/w;
 
 
 # annotations
@@ -15,197 +15,273 @@
 
 
 # instance fields
-.field public final p:Lcom/google/gson/internal/d;
-
-.field public final q:Z
+.field public final d:Lua/o;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/gson/internal/d;)V
+.method public constructor <init>(Lua/o;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory;->p:Lcom/google/gson/internal/d;
-
-    const/4 p1, 0x0
-
     .line 3
-    iput-boolean p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory;->q:Z
+    .line 4
+    iput-object p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory;->d:Lua/o;
 
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lcom/google/gson/Gson;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/TypeAdapter;
-    .locals 11
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lcom/google/gson/Gson;",
-            "Lcom/google/gson/reflect/TypeToken<",
-            "TT;>;)",
-            "Lcom/google/gson/TypeAdapter<",
-            "TT;>;"
-        }
-    .end annotation
+.method public final a(Lcom/google/gson/j;Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/v;
+    .locals 7
 
     .line 1
     invoke-virtual {p2}, Lcom/google/gson/reflect/TypeToken;->getType()Ljava/lang/reflect/Type;
 
-    move-result-object v0
-
     .line 2
-    invoke-virtual {p2}, Lcom/google/gson/reflect/TypeToken;->getRawType()Ljava/lang/Class;
-
-    move-result-object v1
-
     .line 3
-    const-class v3, Ljava/util/Map;
-
-    invoke-virtual {v3, v1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    const/4 v0, 0x0
-
-    return-object v0
-
     .line 4
-    :cond_0
-    invoke-static {v0}, Lcom/google/gson/internal/a;->f(Ljava/lang/reflect/Type;)Ljava/lang/Class;
-
-    move-result-object v1
+    move-result-object v0
 
     .line 5
-    const-class v3, Ljava/lang/Object;
-
-    const-class v4, Ljava/lang/String;
-
-    const-class v5, Ljava/util/Properties;
-
-    const/4 v6, 0x2
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x1
-
-    if-ne v0, v5, :cond_1
-
-    new-array v0, v6, [Ljava/lang/reflect/Type;
-
-    aput-object v4, v0, v7
-
-    aput-object v4, v0, v8
-
-    goto :goto_0
+    invoke-virtual {p2}, Lcom/google/gson/reflect/TypeToken;->getRawType()Ljava/lang/Class;
 
     .line 6
-    :cond_1
-    const-class v4, Ljava/util/Map;
-
-    invoke-static {v0, v1, v4}, Lcom/google/gson/internal/a;->g(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-
-    move-result-object v0
-
     .line 7
-    instance-of v1, v0, Ljava/lang/reflect/ParameterizedType;
-
-    if-eqz v1, :cond_2
-
     .line 8
-    check-cast v0, Ljava/lang/reflect/ParameterizedType;
+    move-result-object v1
 
     .line 9
-    invoke-interface {v0}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_2
-    new-array v0, v6, [Ljava/lang/reflect/Type;
-
-    aput-object v3, v0, v7
-
-    aput-object v3, v0, v8
+    const-class v2, Ljava/util/Map;
 
     .line 10
-    :goto_0
-    aget-object v1, v0, v7
-
     .line 11
-    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
-
-    if-eq v1, v3, :cond_4
-
-    const-class v3, Ljava/lang/Boolean;
-
-    if-ne v1, v3, :cond_3
-
-    goto :goto_1
+    invoke-virtual {v2, v1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
     .line 12
+    .line 13
+    .line 14
+    move-result v3
+
+    .line 15
+    if-nez v3, :cond_0
+
+    .line 16
+    .line 17
+    const/4 p1, 0x0
+
+    .line 18
+    return-object p1
+
+    .line 19
+    :cond_0
+    const-class v3, Ljava/util/Properties;
+
+    .line 20
+    .line 21
+    invoke-virtual {v3, v1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v3
+
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    const/4 v5, 0x1
+
+    .line 27
+    const/4 v6, 0x0
+
+    .line 28
+    if-eqz v3, :cond_1
+
+    .line 29
+    .line 30
+    new-array v0, v4, [Ljava/lang/reflect/Type;
+
+    .line 31
+    .line 32
+    const-class v1, Ljava/lang/String;
+
+    .line 33
+    .line 34
+    aput-object v1, v0, v6
+
+    .line 35
+    .line 36
+    aput-object v1, v0, v5
+
+    .line 37
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_1
+    invoke-static {v0, v1, v2}, Lcom/google/gson/internal/f;->h(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    instance-of v1, v0, Ljava/lang/reflect/ParameterizedType;
+
+    .line 44
+    .line 45
+    if-eqz v1, :cond_2
+
+    .line 46
+    .line 47
+    check-cast v0, Ljava/lang/reflect/ParameterizedType;
+
+    .line 48
+    .line 49
+    invoke-interface {v0}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :cond_2
+    new-array v0, v4, [Ljava/lang/reflect/Type;
+
+    .line 55
+    .line 56
+    const-class v1, Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    aput-object v1, v0, v6
+
+    .line 59
+    .line 60
+    aput-object v1, v0, v5
+
+    .line 61
+    .line 62
+    :goto_0
+    aget-object v1, v0, v6
+
+    .line 63
+    .line 64
+    aget-object v0, v0, v5
+
+    .line 65
+    .line 66
+    sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    .line 67
+    .line 68
+    if-eq v1, v2, :cond_4
+
+    .line 69
+    .line 70
+    const-class v2, Ljava/lang/Boolean;
+
+    .line 71
+    .line 72
+    if-ne v1, v2, :cond_3
+
+    .line 73
+    .line 74
+    goto :goto_1
+
+    .line 75
     :cond_3
     invoke-static {v1}, Lcom/google/gson/reflect/TypeToken;->get(Ljava/lang/reflect/Type;)Lcom/google/gson/reflect/TypeToken;
 
-    move-result-object v1
+    .line 76
+    .line 77
+    .line 78
+    move-result-object v2
 
-    invoke-virtual {p1, v1}, Lcom/google/gson/Gson;->f(Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/TypeAdapter;
+    .line 79
+    invoke-virtual {p1, v2}, Lcom/google/gson/j;->f(Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/v;
 
-    move-result-object v1
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v2
 
+    .line 83
     goto :goto_2
 
-    .line 13
+    .line 84
     :cond_4
     :goto_1
-    sget-object v1, Lcom/google/gson/internal/bind/TypeAdapters;->c:Lcom/google/gson/TypeAdapter;
+    sget-object v2, Lcom/google/gson/internal/bind/g;->c:Lcom/google/gson/v;
 
+    .line 85
+    .line 86
     :goto_2
-    move-object v4, v1
+    new-instance v3, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
 
-    .line 14
-    aget-object v1, v0, v8
+    .line 87
+    .line 88
+    invoke-direct {v3, p1, v2, v1}, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;-><init>(Lcom/google/gson/j;Lcom/google/gson/v;Ljava/lang/reflect/Type;)V
 
-    invoke-static {v1}, Lcom/google/gson/reflect/TypeToken;->get(Ljava/lang/reflect/Type;)Lcom/google/gson/reflect/TypeToken;
+    .line 89
+    .line 90
+    .line 91
+    invoke-static {v0}, Lcom/google/gson/reflect/TypeToken;->get(Ljava/lang/reflect/Type;)Lcom/google/gson/reflect/TypeToken;
 
+    .line 92
+    .line 93
+    .line 94
     move-result-object v1
 
-    invoke-virtual {p1, v1}, Lcom/google/gson/Gson;->f(Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/TypeAdapter;
+    .line 95
+    invoke-virtual {p1, v1}, Lcom/google/gson/j;->f(Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/v;
 
-    move-result-object v6
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v1
 
-    .line 15
-    iget-object v1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory;->p:Lcom/google/gson/internal/d;
+    .line 99
+    new-instance v2, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
 
-    invoke-virtual {v1, p2}, Lcom/google/gson/internal/d;->a(Lcom/google/gson/reflect/TypeToken;)Lcom/google/gson/internal/k;
+    .line 100
+    .line 101
+    invoke-direct {v2, p1, v1, v0}, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;-><init>(Lcom/google/gson/j;Lcom/google/gson/v;Ljava/lang/reflect/Type;)V
 
-    move-result-object v9
+    .line 102
+    .line 103
+    .line 104
+    iget-object p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory;->d:Lua/o;
 
-    .line 16
-    new-instance v10, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;
+    .line 105
+    .line 106
+    invoke-virtual {p1, p2, v6}, Lua/o;->i(Lcom/google/gson/reflect/TypeToken;Z)Lcom/google/gson/internal/m;
 
-    aget-object v3, v0, v7
+    .line 107
+    .line 108
+    .line 109
+    move-result-object p1
 
-    aget-object v5, v0, v8
+    .line 110
+    new-instance p2, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;
 
-    move-object v0, v10
+    .line 111
+    .line 112
+    invoke-direct {p2, p0, v3, v2, p1}, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;-><init>(Lcom/google/gson/internal/bind/MapTypeAdapterFactory;Lcom/google/gson/v;Lcom/google/gson/v;Lcom/google/gson/internal/m;)V
 
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-object v7, v9
-
-    invoke-direct/range {v0 .. v7}, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;-><init>(Lcom/google/gson/internal/bind/MapTypeAdapterFactory;Lcom/google/gson/Gson;Ljava/lang/reflect/Type;Lcom/google/gson/TypeAdapter;Ljava/lang/reflect/Type;Lcom/google/gson/TypeAdapter;Lcom/google/gson/internal/k;)V
-
-    return-object v10
+    .line 113
+    .line 114
+    .line 115
+    return-object p2
 .end method

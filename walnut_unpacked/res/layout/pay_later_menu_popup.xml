@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/llStatementHistory" android:background="?selectableItemBackground" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:padding="4.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_bill" app:tint="@color/secondary_text_color" />
+        <TextView android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/statement_history" android:layout_weight="1.0" android:layout_marginStart="8.0dp" style="@style/TextStyle_Regular_14_Inter" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/llSetUpAutoPay" android:background="?selectableItemBackground" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="16.0dp" android:paddingVertical="8.0dp" app:layout_constraintTop_toBottomOf="@id/llStatementHistory">
+        <ImageView android:layout_gravity="center" android:id="@id/ivSetUpAutoPay" android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/rounded_corner_8r" app:tint="@color/pl_yellow" />
+        <ImageView android:padding="4.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_auto_debit" app:tint="@color/secondary_text_color" />
+        <TextView android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:id="@id/tvSetUpAutoPay" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/setup_autopay" android:layout_weight="1.0" android:layout_marginStart="8.0dp" style="@style/TextStyle_Regular_14_Inter" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/llHelpAndFAQContainer" android:background="?selectableItemBackground" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp" app:layout_constraintTop_toBottomOf="@id/llSetUpAutoPay">
+        <ImageView android:padding="4.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_help" app:tint="@color/secondary_text_color" />
+        <TextView android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/help_and_faq" android:layout_weight="1.0" android:layout_marginStart="8.0dp" style="@style/TextStyle_Regular_14_Inter" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

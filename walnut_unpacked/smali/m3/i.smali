@@ -1,226 +1,335 @@
 .class public final Lm3/i;
 .super Ljava/lang/Object;
-.source "StreamGifDecoder.java"
-
-# interfaces
-.implements Lz2/i;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lz2/i<",
-        "Ljava/io/InputStream;",
-        "Lm3/c;",
-        ">;"
-    }
-.end annotation
+# static fields
+.field public static final c:Lm3/i;
 
 
 # instance fields
-.field public final a:Ljava/util/List;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Lcom/bumptech/glide/load/ImageHeaderParser;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final a:F
 
-.field public final b:Lz2/i;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lz2/i<",
-            "Ljava/nio/ByteBuffer;",
-            "Lm3/c;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final c:Lc3/b;
+.field public final b:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;Lz2/i;Lc3/b;)V
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lm3/i;
+
+    .line 2
+    .line 3
+    sget v1, Lm3/f;->c:F
+
+    .line 4
+    .line 5
+    const/16 v2, 0x11
+
+    .line 6
+    .line 7
+    invoke-direct {v0, v2, v1}, Lm3/i;-><init>(IF)V
+
+    .line 8
+    .line 9
+    .line 10
+    sput-object v0, Lm3/i;->c:Lm3/i;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public constructor <init>(IF)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Lcom/bumptech/glide/load/ImageHeaderParser;",
-            ">;",
-            "Lz2/i<",
-            "Ljava/nio/ByteBuffer;",
-            "Lm3/c;",
-            ">;",
-            "Lc3/b;",
-            ")V"
-        }
-    .end annotation
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lm3/i;->a:Ljava/util/List;
-
     .line 3
-    iput-object p2, p0, Lm3/i;->b:Lz2/i;
-
     .line 4
-    iput-object p3, p0, Lm3/i;->c:Lc3/b;
+    iput p2, p0, Lm3/i;->a:F
 
+    .line 5
+    .line 6
+    iput p1, p0, Lm3/i;->b:I
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Lz2/g;)Z
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    check-cast p1, Ljava/io/InputStream;
+    const/4 v0, 0x1
 
     .line 2
-    sget-object v0, Lm3/h;->b:Lz2/f;
-
-    invoke-virtual {p2, v0}, Lz2/g;->c(Lz2/f;)Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Ljava/lang/Boolean;
-
-    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p2
-
-    if-nez p2, :cond_0
-
-    iget-object p2, p0, Lm3/i;->a:Ljava/util/List;
-
-    iget-object v0, p0, Lm3/i;->c:Lc3/b;
+    if-ne p0, p1, :cond_0
 
     .line 3
-    invoke-static {p2, p1, v0}, Lcom/bumptech/glide/load/c;->c(Ljava/util/List;Ljava/io/InputStream;Lc3/b;)Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
-
-    move-result-object p1
-
-    sget-object p2, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->GIF:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
-
-    if-ne p1, p2, :cond_0
-
-    const/4 p1, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p1, 0x0
-
-    :goto_0
-    return p1
-.end method
-
-.method public final b(Ljava/lang/Object;IILz2/g;)Lb3/v;
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    .line 1
-    check-cast p1, Ljava/io/InputStream;
-
-    .line 2
-    new-instance v0, Ljava/io/ByteArrayOutputStream;
-
-    const/16 v1, 0x4000
-
-    invoke-direct {v0, v1}, Ljava/io/ByteArrayOutputStream;-><init>(I)V
-
-    const/4 v2, 0x0
-
-    :try_start_0
-    new-array v1, v1, [B
-
-    .line 3
-    :goto_0
-    invoke-virtual {p1, v1}, Ljava/io/InputStream;->read([B)I
-
-    move-result v3
-
-    const/4 v4, -0x1
-
-    if-eq v3, v4, :cond_0
-
-    const/4 v4, 0x0
-
     .line 4
-    invoke-virtual {v0, v1, v4, v3}, Ljava/io/ByteArrayOutputStream;->write([BII)V
-
-    goto :goto_0
+    return v0
 
     .line 5
     :cond_0
-    invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    instance-of v1, p1, Lm3/i;
 
     .line 6
-    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
-
-    move-result-object p1
-
-    goto :goto_1
-
-    :catch_0
-    move-exception p1
-
-    const/4 v0, 0x5
-
-    const-string v1, "StreamGifDecoder"
-
     .line 7
-    invoke-static {v1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    const-string v0, "Error reading data from stream"
+    if-nez v1, :cond_1
 
     .line 8
-    invoke-static {v1, v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :cond_1
-    move-object p1, v2
-
-    :goto_1
-    if-nez p1, :cond_2
-
-    goto :goto_2
-
     .line 9
-    :cond_2
-    invoke-static {p1}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
-
-    move-result-object p1
+    goto :goto_0
 
     .line 10
-    iget-object v0, p0, Lm3/i;->b:Lz2/i;
+    :cond_1
+    check-cast p1, Lm3/i;
 
-    invoke-interface {v0, p1, p2, p3, p4}, Lz2/i;->b(Ljava/lang/Object;IILz2/g;)Lb3/v;
+    .line 11
+    .line 12
+    iget v1, p1, Lm3/i;->a:F
 
-    move-result-object v2
+    .line 13
+    .line 14
+    sget v2, Lm3/f;->b:F
 
-    :goto_2
-    return-object v2
+    .line 15
+    .line 16
+    iget v2, p0, Lm3/i;->a:F
+
+    .line 17
+    .line 18
+    invoke-static {v2, v1}, Ljava/lang/Float;->compare(FF)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    if-nez v1, :cond_2
+
+    .line 23
+    .line 24
+    iget v1, p0, Lm3/i;->b:I
+
+    .line 25
+    .line 26
+    iget p1, p1, Lm3/i;->b:I
+
+    .line 27
+    .line 28
+    if-ne v1, p1, :cond_2
+
+    .line 29
+    .line 30
+    return v0
+
+    .line 31
+    :cond_2
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 32
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    sget v0, Lm3/f;->b:F
+
+    .line 2
+    .line 3
+    iget v0, p0, Lm3/i;->a:F
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    const/16 v1, 0x1f
+
+    .line 10
+    .line 11
+    mul-int/2addr v0, v1
+
+    .line 12
+    iget v2, p0, Lm3/i;->b:I
+
+    .line 13
+    .line 14
+    invoke-static {v2, v0, v1}, Lx/v;->d(III)I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    const/4 v1, 0x0
+
+    .line 19
+    invoke-static {v1}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v1
+
+    .line 23
+    add-int/2addr v1, v0
+
+    .line 24
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "LineHeightStyle(alignment="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lm3/i;->a:F
+
+    .line 9
+    .line 10
+    invoke-static {v1}, Lm3/f;->b(F)Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v1
+
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    .line 17
+    const-string v1, ", trim="
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    const/4 v1, 0x1
+
+    .line 23
+    iget v2, p0, Lm3/i;->b:I
+
+    .line 24
+    .line 25
+    if-ne v2, v1, :cond_0
+
+    .line 26
+    .line 27
+    const-string v1, "LineHeightStyle.Trim.FirstLineTop"
+
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    const/16 v1, 0x10
+
+    .line 31
+    .line 32
+    if-ne v2, v1, :cond_1
+
+    .line 33
+    .line 34
+    const-string v1, "LineHeightStyle.Trim.LastLineBottom"
+
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_1
+    const/16 v1, 0x11
+
+    .line 38
+    .line 39
+    if-ne v2, v1, :cond_2
+
+    .line 40
+    .line 41
+    const-string v1, "LineHeightStyle.Trim.Both"
+
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_2
+    if-nez v2, :cond_3
+
+    .line 45
+    .line 46
+    const-string v1, "LineHeightStyle.Trim.None"
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_3
+    const-string v1, "Invalid"
+
+    .line 50
+    .line 51
+    :goto_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 52
+    .line 53
+    .line 54
+    const-string v1, ",mode=Mode(value=0))"
+
+    .line 55
+    .line 56
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    return-object v0
 .end method

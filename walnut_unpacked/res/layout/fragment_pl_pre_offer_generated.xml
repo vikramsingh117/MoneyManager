@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvPLConfig" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:paddingHorizontal="16.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toTopOf="@id/clApplyContainer" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/clApplyContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp" android:minHeight="52.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/llConsent" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/llActivateLineAction">
+            <View android:id="@id/viewDivider" android:background="@color/quaternary_text_color" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="8.0dp" />
+            <TextView android:textColor="@color/secondary_text_color" android:id="@id/tvConsent" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/TextStyle_Regular_10_Inter" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/llActivateLineAction" android:background="@drawable/rounded_corner_24r" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:minHeight="52.0dp" android:backgroundTint="@color/button_green_background_color" app:layout_constraintTop_toBottomOf="@id/llConsent">
+            <TextView android:textColor="@color/button_green_text_color" android:gravity="center_horizontal" android:id="@id/tvActivateButton" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/activate" style="@style/TextStyle_Bold_14_Inter" />
+            <TextView android:textColor="@color/button_sub_yellow_color" android:gravity="center" android:id="@id/tvFromWhereYouLeft" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/from_where_you_left" style="@style/TextStyle_Regular_9_Inter" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

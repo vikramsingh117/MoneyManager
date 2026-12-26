@@ -1,24 +1,20 @@
-.class public final Lk4/c;
+.class public abstract Lk4/c;
 .super Ljava/lang/Object;
-.source "CoreNotificationRenderer.java"
-
-# interfaces
-.implements Lk4/d;
-
-
-# instance fields
-.field public a:Ljava/lang/String;
-
-.field public b:Ljava/lang/String;
-
-.field public c:I
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>()V
+.method public static a(Landroid/content/Context;)Ljava/lang/String;
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    invoke-virtual {p0}, Landroid/content/Context;->getAttributionTag()Ljava/lang/String;
 
-    return-void
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method

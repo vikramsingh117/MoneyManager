@@ -1,78 +1,62 @@
 .class public final Lk0/b;
-.super Landroid/view/inputmethod/InputConnectionWrapper;
-.source "InputConnectionCompat.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic a:Lk0/d;
+.field public a:J
+
+.field public b:J
+
+.field public c:J
+
+.field public d:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/inputmethod/InputConnection;Lk0/d;)V
-    .locals 0
-
-    iput-object p2, p0, Lk0/b;->a:Lk0/d;
-
-    const/4 p2, 0x0
-
-    invoke-direct {p0, p1, p2}, Landroid/view/inputmethod/InputConnectionWrapper;-><init>(Landroid/view/inputmethod/InputConnection;Z)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final commitContent(Landroid/view/inputmethod/InputContentInfo;ILandroid/os/Bundle;)Z
+.method public static a(JJ)J
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lk0/b;->a:Lk0/d;
-
-    const/4 v1, 0x0
-
-    if-nez p1, :cond_0
-
-    goto :goto_0
+    const-wide/16 v0, 0x0
 
     .line 2
-    :cond_0
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v3, 0x19
-
-    if-ge v2, v3, :cond_1
-
-    goto :goto_0
-
     .line 3
-    :cond_1
-    new-instance v1, Lk0/e;
-
-    new-instance v2, Lk0/e$a;
-
-    invoke-direct {v2, p1}, Lk0/e$a;-><init>(Ljava/lang/Object;)V
-
-    invoke-direct {v1, v2}, Lk0/e;-><init>(Lk0/e$c;)V
+    cmp-long v0, p2, v0
 
     .line 4
-    :goto_0
-    check-cast v0, Landroidx/appcompat/widget/p;
-
-    invoke-virtual {v0, v1, p2, p3}, Landroidx/appcompat/widget/p;->a(Lk0/e;ILandroid/os/Bundle;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    const/4 p1, 0x1
-
-    return p1
-
     .line 5
-    :cond_2
-    invoke-super {p0, p1, p2, p3}, Landroid/view/inputmethod/InputConnectionWrapper;->commitContent(Landroid/view/inputmethod/InputContentInfo;ILandroid/os/Bundle;)Z
+    if-nez v0, :cond_0
 
-    move-result p1
+    .line 6
+    .line 7
+    return-wide p0
 
-    return p1
+    .line 8
+    :cond_0
+    const/4 v0, 0x4
+
+    .line 9
+    int-to-long v0, v0
+
+    .line 10
+    div-long/2addr p2, v0
+
+    .line 11
+    const/4 v2, 0x3
+
+    .line 12
+    int-to-long v2, v2
+
+    .line 13
+    mul-long/2addr p2, v2
+
+    .line 14
+    div-long/2addr p0, v0
+
+    .line 15
+    add-long/2addr p0, p2
+
+    .line 16
+    return-wide p0
 .end method

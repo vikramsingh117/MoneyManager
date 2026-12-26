@@ -1,66 +1,51 @@
 .class public final Lx2/c;
-.super Ljava/lang/Object;
-.source "GifHeader.java"
+.super Lq1/p;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lp2/x1;
 
 
 # instance fields
-.field public a:[I
+.field public G:Z
 
-.field public b:I
-
-.field public c:I
-
-.field public d:Lx2/b;
-
-.field public final e:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Lx2/b;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public f:I
-
-.field public g:I
-
-.field public h:Z
-
-.field public i:I
-
-.field public j:I
-
-.field public k:I
+.field public H:Lkotlin/jvm/functions/Function1;
 
 
-# direct methods
-.method public constructor <init>()V
+# virtual methods
+.method public final B0(Landroidx/compose/ui/semantics/SemanticsConfiguration;)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget-object v0, p0, Lx2/c;->H:Lkotlin/jvm/functions/Function1;
 
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final E()Z
+    .locals 1
+
+    .line 1
     const/4 v0, 0x0
 
     .line 2
-    iput-object v0, p0, Lx2/c;->a:[I
+    return v0
+.end method
 
-    const/4 v0, 0x0
+.method public final y0()Z
+    .locals 1
 
+    .line 1
+    iget-boolean v0, p0, Lx2/c;->G:Z
+
+    .line 2
     .line 3
-    iput v0, p0, Lx2/c;->b:I
-
-    .line 4
-    iput v0, p0, Lx2/c;->c:I
-
-    .line 5
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Lx2/c;->e:Ljava/util/ArrayList;
-
-    return-void
+    return v0
 .end method

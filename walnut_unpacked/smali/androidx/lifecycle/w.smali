@@ -1,11 +1,52 @@
-.class public interface abstract Landroidx/lifecycle/w;
-.super Ljava/lang/Object;
-.source "LifecycleEventObserver.java"
+.class public final Landroidx/lifecycle/w;
+.super Landroidx/lifecycle/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-# interfaces
-.implements Landroidx/lifecycle/x;
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract d(Landroidx/lifecycle/y;Landroidx/lifecycle/q$b;)V
+.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/os/Bundle;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string p2, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget p2, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    invoke-static {p1}, Landroidx/lifecycle/t0;->b(Landroid/app/Activity;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

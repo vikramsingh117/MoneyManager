@@ -1,566 +1,179 @@
-.class public final Ll0/j;
+.class public final synthetic Ll0/j;
 .super Ljava/lang/Object;
-.source "TextViewCompat.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Ll0/j$d;,
-        Ll0/j$c;,
-        Ll0/j$e;,
-        Ll0/j$a;,
-        Ll0/j$b;,
-        Ll0/j$f;
-    }
-.end annotation
+# instance fields
+.field public final synthetic A:Ld0/l;
+
+.field public final synthetic B:La0/n;
+
+.field public final synthetic C:Lm1/c;
+
+.field public final synthetic d:Ll0/w;
+
+.field public final synthetic e:Lq1/q;
+
+.field public final synthetic i:Lg0/t0;
+
+.field public final synthetic v:Ll0/f;
+
+.field public final synthetic w:F
+
+.field public final synthetic x:Lq1/h;
+
+.field public final synthetic y:Ld0/g;
+
+.field public final synthetic z:Li2/a;
 
 
 # direct methods
-.method public static a(Landroid/widget/TextView;)Lf0/c$a;
-    .locals 9
+.method public synthetic constructor <init>(Ll0/w;Lq1/q;Lg0/t0;Ll0/f;FLq1/h;Ld0/g;Li2/a;Ld0/l;La0/n;Lm1/c;I)V
+    .locals 0
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x1c
-
-    if-lt v0, v1, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Lf0/c$a;
-
-    invoke-static {p0}, Ll0/j$e;->b(Landroid/widget/TextView;)Landroid/text/PrecomputedText$Params;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Lf0/c$a;-><init>(Landroid/text/PrecomputedText$Params;)V
-
-    return-object v0
-
     .line 3
-    :cond_0
-    new-instance v2, Landroid/text/TextPaint;
-
     .line 4
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v3
-
-    invoke-direct {v2, v3}, Landroid/text/TextPaint;-><init>(Landroid/graphics/Paint;)V
+    iput-object p1, p0, Ll0/j;->d:Ll0/w;
 
     .line 5
-    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/4 v4, 0x0
-
-    const/16 v5, 0x17
-
-    const/4 v6, 0x1
-
-    if-lt v3, v5, :cond_1
-
-    const/4 v3, 0x1
-
-    const/4 v7, 0x1
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v3, 0x0
-
-    const/4 v7, 0x0
-
     .line 6
-    :goto_0
-    sget-object v8, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
-
-    if-lt v0, v5, :cond_2
+    iput-object p2, p0, Ll0/j;->e:Lq1/q;
 
     .line 7
-    invoke-static {p0}, Ll0/j$c;->a(Landroid/widget/TextView;)I
-
-    move-result v3
-
     .line 8
-    invoke-static {p0}, Ll0/j$c;->d(Landroid/widget/TextView;)I
-
-    move-result v7
+    iput-object p3, p0, Ll0/j;->i:Lg0/t0;
 
     .line 9
-    :cond_2
-    invoke-virtual {p0}, Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;
-
-    move-result-object v5
-
-    instance-of v5, v5, Landroid/text/method/PasswordTransformationMethod;
-
-    if-eqz v5, :cond_3
-
     .line 10
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->LTR:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
-
-    :cond_3
-    if-lt v0, v1, :cond_6
+    iput-object p4, p0, Ll0/j;->v:Ll0/f;
 
     .line 11
-    invoke-virtual {p0}, Landroid/widget/TextView;->getInputType()I
-
-    move-result v0
-
-    and-int/lit8 v0, v0, 0xf
-
-    const/4 v1, 0x3
-
-    if-ne v0, v1, :cond_6
-
     .line 12
-    invoke-static {p0}, Ll0/j$b;->d(Landroid/widget/TextView;)Ljava/util/Locale;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ll0/j$d;->a(Ljava/util/Locale;)Landroid/icu/text/DecimalFormatSymbols;
-
-    move-result-object p0
+    iput p5, p0, Ll0/j;->w:F
 
     .line 13
-    invoke-static {p0}, Ll0/j$e;->a(Landroid/icu/text/DecimalFormatSymbols;)[Ljava/lang/String;
-
-    move-result-object p0
-
-    aget-object p0, p0, v4
-
     .line 14
-    invoke-virtual {p0, v4}, Ljava/lang/String;->codePointAt(I)I
-
-    move-result p0
+    iput-object p6, p0, Ll0/j;->x:Lq1/h;
 
     .line 15
-    invoke-static {p0}, Ljava/lang/Character;->getDirectionality(I)B
-
-    move-result p0
-
-    if-eq p0, v6, :cond_5
-
-    const/4 v0, 0x2
-
-    if-ne p0, v0, :cond_4
-
-    goto :goto_1
-
     .line 16
-    :cond_4
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->LTR:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
+    iput-object p7, p0, Ll0/j;->y:Ld0/g;
 
     .line 17
-    :cond_5
-    :goto_1
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->RTL:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
-
     .line 18
-    :cond_6
-    invoke-static {p0}, Ll0/j$b;->b(Landroid/view/View;)I
-
-    move-result v0
-
-    if-ne v0, v6, :cond_7
-
-    const/4 v4, 0x1
+    iput-object p8, p0, Ll0/j;->z:Li2/a;
 
     .line 19
-    :cond_7
-    invoke-static {p0}, Ll0/j$b;->c(Landroid/view/View;)I
-
-    move-result p0
-
-    packed-switch p0, :pswitch_data_0
-
-    if-eqz v4, :cond_8
-
     .line 20
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_RTL:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
+    iput-object p9, p0, Ll0/j;->A:Ld0/l;
 
     .line 21
-    :pswitch_0
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_RTL:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
-
     .line 22
-    :pswitch_1
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
+    iput-object p10, p0, Ll0/j;->B:La0/n;
 
     .line 23
-    :pswitch_2
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->LOCALE:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
-
     .line 24
-    :pswitch_3
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->RTL:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
+    iput-object p11, p0, Ll0/j;->C:Lm1/c;
 
     .line 25
-    :pswitch_4
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->LTR:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
-
     .line 26
-    :pswitch_5
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->ANYRTL_LTR:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_2
-
-    .line 27
-    :cond_8
-    sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
-
-    .line 28
-    :goto_2
-    new-instance v0, Lf0/c$a;
-
-    invoke-direct {v0, v2, p0, v3, v7}, Lf0/c$a;-><init>(Landroid/text/TextPaint;Landroid/text/TextDirectionHeuristic;II)V
-
-    return-object v0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public static b(Landroid/widget/TextView;Landroid/content/res/ColorStateList;)V
-    .locals 2
-
-    .line 1
-    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 2
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x18
-
-    if-lt v0, v1, :cond_0
-
-    .line 3
-    invoke-static {p0, p1}, Ll0/j$c;->f(Landroid/widget/TextView;Landroid/content/res/ColorStateList;)V
-
-    goto :goto_0
-
-    .line 4
-    :cond_0
-    instance-of v0, p0, Ll0/l;
-
-    if-eqz v0, :cond_1
-
-    .line 5
-    check-cast p0, Ll0/l;
-
-    invoke-interface {p0, p1}, Ll0/l;->setSupportCompoundDrawablesTintList(Landroid/content/res/ColorStateList;)V
-
-    :cond_1
-    :goto_0
     return-void
 .end method
 
-.method public static c(Landroid/widget/TextView;I)V
-    .locals 3
+
+# virtual methods
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 13
 
     .line 1
-    invoke-static {p1}, Ltc/d;->l(I)I
+    move-object v11, p1
 
     .line 2
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x1c
-
-    if-lt v0, v1, :cond_0
+    check-cast v11, Le1/p;
 
     .line 3
-    invoke-static {p0, p1}, Ll0/j$e;->c(Landroid/widget/TextView;I)V
-
-    return-void
-
     .line 4
-    :cond_0
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
-    move-result-object v0
+    check-cast p2, Ljava/lang/Integer;
 
     .line 5
-    invoke-static {p0}, Ll0/j$a;->a(Landroid/widget/TextView;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
     .line 6
-    iget v0, v0, Landroid/graphics/Paint$FontMetricsInt;->top:I
-
-    goto :goto_0
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 7
-    :cond_1
-    iget v0, v0, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
     .line 8
-    :goto_0
-    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
-
-    move-result v1
-
-    if-le p1, v1, :cond_2
-
-    add-int/2addr p1, v0
-
     .line 9
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v0
+    const p1, 0x36030031
 
     .line 10
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v1
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v2
-
     .line 11
-    invoke-virtual {p0, v0, p1, v1, v2}, Landroid/widget/TextView;->setPadding(IIII)V
-
-    :cond_2
-    return-void
-.end method
-
-.method public static d(Landroid/widget/TextView;I)V
-    .locals 3
-
-    .line 1
-    invoke-static {p1}, Ltc/d;->l(I)I
-
-    .line 2
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
-    move-result-object v0
-
-    .line 3
-    invoke-static {p0}, Ll0/j$a;->a(Landroid/widget/TextView;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    .line 4
-    iget v0, v0, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
-
-    goto :goto_0
-
-    .line 5
-    :cond_0
-    iget v0, v0, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    .line 6
-    :goto_0
-    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
-
-    move-result v1
-
-    if-le p1, v1, :cond_1
-
-    sub-int/2addr p1, v0
-
-    .line 7
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v0
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v1
-
-    .line 8
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v2
-
-    .line 9
-    invoke-virtual {p0, v0, v1, v2, p1}, Landroid/widget/TextView;->setPadding(IIII)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public static e(Landroid/widget/TextView;I)V
-    .locals 2
-
-    .line 1
-    invoke-static {p1}, Ltc/d;->l(I)I
-
-    .line 2
-    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->getFontMetricsInt(Landroid/graphics/Paint$FontMetricsInt;)I
-
-    move-result v0
-
-    if-eq p1, v0, :cond_0
-
-    sub-int/2addr p1, v0
-
-    int-to-float p1, p1
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 3
-    invoke-virtual {p0, p1, v0}, Landroid/widget/TextView;->setLineSpacing(FF)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public static f(Landroid/widget/TextView;Lf0/c;)V
-    .locals 3
-
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/4 v1, 0x0
-
-    const/16 v2, 0x1d
-
-    if-lt v0, v2, :cond_0
-
-    .line 2
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-virtual {p0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    goto :goto_0
-
-    .line 3
-    :cond_0
-    invoke-static {p0}, Ll0/j;->a(Landroid/widget/TextView;)Lf0/c$a;
-
-    move-result-object v0
-
-    .line 4
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-virtual {v0, v1}, Lf0/c$a;->a(Lf0/c$a;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    .line 5
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    :goto_0
-    return-void
-
-    .line 6
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-string p1, "Given text can not be applied to TextView."
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public static g(Landroid/widget/TextView;I)V
-    .locals 2
-
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x17
-
-    if-lt v0, v1, :cond_0
-
-    .line 2
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextAppearance(I)V
-
-    goto :goto_0
-
-    .line 3
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v0, p1}, Landroid/widget/TextView;->setTextAppearance(Landroid/content/Context;I)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public static h(Landroid/widget/TextView;Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode$Callback;
-    .locals 2
-
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x1a
-
-    if-lt v0, v1, :cond_1
-
-    const/16 v1, 0x1b
-
-    if-gt v0, v1, :cond_1
-
-    instance-of v0, p1, Ll0/j$f;
-
-    if-nez v0, :cond_1
-
-    if-nez p1, :cond_0
-
-    goto :goto_0
-
-    .line 2
-    :cond_0
-    new-instance v0, Ll0/j$f;
-
-    invoke-direct {v0, p1, p0}, Ll0/j$f;-><init>(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)V
-
-    return-object v0
-
-    :cond_1
-    :goto_0
+    .line 12
+    invoke-static {p1}, Le1/b;->u(I)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v12
+
+    .line 16
+    iget-object v0, p0, Ll0/j;->d:Ll0/w;
+
+    .line 17
+    .line 18
+    iget-object v1, p0, Ll0/j;->e:Lq1/q;
+
+    .line 19
+    .line 20
+    iget-object v2, p0, Ll0/j;->i:Lg0/t0;
+
+    .line 21
+    .line 22
+    iget-object v3, p0, Ll0/j;->v:Ll0/f;
+
+    .line 23
+    .line 24
+    iget v4, p0, Ll0/j;->w:F
+
+    .line 25
+    .line 26
+    iget-object v5, p0, Ll0/j;->x:Lq1/h;
+
+    .line 27
+    .line 28
+    iget-object v6, p0, Ll0/j;->y:Ld0/g;
+
+    .line 29
+    .line 30
+    iget-object v7, p0, Ll0/j;->z:Li2/a;
+
+    .line 31
+    .line 32
+    iget-object v8, p0, Ll0/j;->A:Ld0/l;
+
+    .line 33
+    .line 34
+    iget-object v9, p0, Ll0/j;->B:La0/n;
+
+    .line 35
+    .line 36
+    iget-object v10, p0, Ll0/j;->C:Lm1/c;
+
+    .line 37
+    .line 38
+    invoke-static/range {v0 .. v12}, Lvm/c;->g(Ll0/w;Lq1/q;Lg0/t0;Ll0/f;FLq1/h;Ld0/g;Li2/a;Ld0/l;La0/n;Lm1/c;Le1/p;I)V
+
+    .line 39
+    .line 40
+    .line 41
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 42
+    .line 43
     return-object p1
 .end method

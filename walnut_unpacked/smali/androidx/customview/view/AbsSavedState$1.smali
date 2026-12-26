@@ -1,6 +1,6 @@
 .class Landroidx/customview/view/AbsSavedState$1;
 .super Landroidx/customview/view/AbsSavedState;
-.source "AbsSavedState.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
@@ -12,13 +12,3 @@
     accessFlags = 0x1
     name = null
 .end annotation
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Landroidx/customview/view/AbsSavedState;-><init>()V
-
-    return-void
-.end method

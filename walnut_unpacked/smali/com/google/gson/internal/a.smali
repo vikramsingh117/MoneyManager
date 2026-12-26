@@ -1,1315 +1,488 @@
-.class public final Lcom/google/gson/internal/a;
+.class public final synthetic Lcom/google/gson/internal/a;
 .super Ljava/lang/Object;
-.source "$Gson$Types.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lcom/google/gson/internal/m;
+.implements Lcom/google/android/gms/tasks/OnCompleteListener;
+.implements Lio/sentry/util/c;
+.implements Lio/sentry/m3;
+.implements Lio/sentry/z4;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lcom/google/gson/internal/a$c;,
-        Lcom/google/gson/internal/a$a;,
-        Lcom/google/gson/internal/a$b;
-    }
-.end annotation
+# instance fields
+.field public final synthetic d:I
 
-
-# static fields
-.field public static final a:[Ljava/lang/reflect/Type;
+.field public final synthetic e:Ljava/lang/String;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/reflect/Type;
-
-    sput-object v0, Lcom/google/gson/internal/a;->a:[Ljava/lang/reflect/Type;
-
-    return-void
-.end method
-
-.method public static a(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-    .locals 3
-
-    .line 1
-    instance-of v0, p0, Ljava/lang/Class;
-
-    if-eqz v0, :cond_1
-
-    .line 2
-    check-cast p0, Ljava/lang/Class;
-
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Class;->isArray()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    new-instance v0, Lcom/google/gson/internal/a$a;
-
-    invoke-virtual {p0}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lcom/google/gson/internal/a;->a(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Lcom/google/gson/internal/a$a;-><init>(Ljava/lang/reflect/Type;)V
-
-    move-object p0, v0
-
-    :cond_0
-    return-object p0
-
-    .line 4
-    :cond_1
-    instance-of v0, p0, Ljava/lang/reflect/ParameterizedType;
-
-    if-eqz v0, :cond_2
-
-    .line 5
-    check-cast p0, Ljava/lang/reflect/ParameterizedType;
-
-    .line 6
-    new-instance v0, Lcom/google/gson/internal/a$b;
-
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getOwnerType()Ljava/lang/reflect/Type;
-
-    move-result-object v1
-
-    .line 7
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getRawType()Ljava/lang/reflect/Type;
-
-    move-result-object v2
-
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-direct {v0, v1, v2, p0}, Lcom/google/gson/internal/a$b;-><init>(Ljava/lang/reflect/Type;Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)V
-
-    return-object v0
-
-    .line 8
-    :cond_2
-    instance-of v0, p0, Ljava/lang/reflect/GenericArrayType;
-
-    if-eqz v0, :cond_3
-
-    .line 9
-    check-cast p0, Ljava/lang/reflect/GenericArrayType;
-
-    .line 10
-    new-instance v0, Lcom/google/gson/internal/a$a;
-
-    invoke-interface {p0}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Lcom/google/gson/internal/a$a;-><init>(Ljava/lang/reflect/Type;)V
-
-    return-object v0
-
-    .line 11
-    :cond_3
-    instance-of v0, p0, Ljava/lang/reflect/WildcardType;
-
-    if-eqz v0, :cond_4
-
-    .line 12
-    check-cast p0, Ljava/lang/reflect/WildcardType;
-
-    .line 13
-    new-instance v0, Lcom/google/gson/internal/a$c;
-
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object v1
-
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getLowerBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-direct {v0, v1, p0}, Lcom/google/gson/internal/a$c;-><init>([Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)V
-
-    return-object v0
-
-    :cond_4
-    return-object p0
-.end method
-
-.method public static b(Ljava/lang/reflect/Type;)V
-    .locals 1
-
-    instance-of v0, p0, Ljava/lang/Class;
-
-    if-eqz v0, :cond_1
-
-    check-cast p0, Ljava/lang/Class;
-
-    invoke-virtual {p0}, Ljava/lang/Class;->isPrimitive()Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
-    :goto_1
-    invoke-static {p0}, Lu5/e;->f(Z)V
-
-    return-void
-.end method
-
-.method public static c(Ljava/lang/Object;Ljava/lang/Object;)Z
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/String;I)V
     .locals 0
 
-    if-eq p0, p1, :cond_1
+    .line 1
+    iput p3, p0, Lcom/google/gson/internal/a;->d:I
 
-    if-eqz p0, :cond_0
+    iput-object p2, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
-    :goto_1
-    return p0
+    return-void
 .end method
 
-.method public static d(Ljava/lang/reflect/Type;Ljava/lang/reflect/Type;)Z
-    .locals 4
-
-    const/4 v0, 0x1
-
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    .line 1
-    :cond_0
-    instance-of v1, p0, Ljava/lang/Class;
-
-    if-eqz v1, :cond_1
+.method public synthetic constructor <init>(Ljava/lang/String;I)V
+    .locals 0
 
     .line 2
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iput p2, p0, Lcom/google/gson/internal/a;->d:I
 
-    move-result p0
+    iput-object p1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
 
-    return p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lio/sentry/i4;)Lio/sentry/i4;
+    .locals 3
+
+    .line 1
+    iget-object v0, p1, Lio/sentry/i4;->M:Lio/sentry/o4;
+
+    .line 2
     .line 3
-    :cond_1
-    instance-of v1, p0, Ljava/lang/reflect/ParameterizedType;
+    sget-object v1, Lio/sentry/o4;->DEBUG:Lio/sentry/o4;
 
+    .line 4
+    .line 5
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_4
-
-    .line 4
-    instance-of v1, p1, Ljava/lang/reflect/ParameterizedType;
-
-    if-nez v1, :cond_2
-
-    return v2
-
-    .line 5
-    :cond_2
-    check-cast p0, Ljava/lang/reflect/ParameterizedType;
-
     .line 6
-    check-cast p1, Ljava/lang/reflect/ParameterizedType;
+    if-eq v0, v1, :cond_2
 
     .line 7
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getOwnerType()Ljava/lang/reflect/Type;
-
-    move-result-object v1
-
-    invoke-interface {p1}, Ljava/lang/reflect/ParameterizedType;->getOwnerType()Ljava/lang/reflect/Type;
-
-    move-result-object v3
-
-    invoke-static {v1, v3}, Lcom/google/gson/internal/a;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_3
-
     .line 8
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getRawType()Ljava/lang/reflect/Type;
-
-    move-result-object v1
-
-    invoke-interface {p1}, Ljava/lang/reflect/ParameterizedType;->getRawType()Ljava/lang/reflect/Type;
-
-    move-result-object v3
-
-    invoke-virtual {v1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_3
+    sget-object v0, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     .line 9
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-interface {p1}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
-
-    move-result-object p1
-
-    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_3
-
-    goto :goto_0
-
-    :cond_3
-    const/4 v0, 0x0
-
-    :goto_0
-    return v0
-
     .line 10
-    :cond_4
-    instance-of v1, p0, Ljava/lang/reflect/GenericArrayType;
-
-    if-eqz v1, :cond_6
+    const-string v1, "prodWithoutTink"
 
     .line 11
-    instance-of v0, p1, Ljava/lang/reflect/GenericArrayType;
-
-    if-nez v0, :cond_5
-
-    return v2
-
     .line 12
-    :cond_5
-    check-cast p0, Ljava/lang/reflect/GenericArrayType;
+    invoke-virtual {v1, v0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 
     .line 13
-    check-cast p1, Ljava/lang/reflect/GenericArrayType;
-
     .line 14
-    invoke-interface {p0}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-interface {p1}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
-
-    move-result-object p1
-
-    invoke-static {p0, p1}, Lcom/google/gson/internal/a;->d(Ljava/lang/reflect/Type;Ljava/lang/reflect/Type;)Z
-
-    move-result p0
-
-    return p0
-
     .line 15
-    :cond_6
-    instance-of v1, p0, Ljava/lang/reflect/WildcardType;
-
-    if-eqz v1, :cond_9
+    move-result-object v0
 
     .line 16
-    instance-of v1, p1, Ljava/lang/reflect/WildcardType;
-
-    if-nez v1, :cond_7
-
-    return v2
+    const-string v1, "toUpperCase(...)"
 
     .line 17
-    :cond_7
-    check-cast p0, Ljava/lang/reflect/WildcardType;
-
     .line 18
-    check-cast p1, Ljava/lang/reflect/WildcardType;
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object v1
-
-    invoke-interface {p1}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object v3
-
-    invoke-static {v1, v3}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_8
-
     .line 20
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getLowerBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    invoke-interface {p1}, Ljava/lang/reflect/WildcardType;->getLowerBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p1
-
-    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_8
-
-    goto :goto_1
-
-    :cond_8
-    const/4 v0, 0x0
-
-    :goto_1
-    return v0
-
     .line 21
-    :cond_9
-    instance-of v1, p0, Ljava/lang/reflect/TypeVariable;
-
-    if-eqz v1, :cond_c
+    const-string v1, "STAGE"
 
     .line 22
-    instance-of v1, p1, Ljava/lang/reflect/TypeVariable;
-
-    if-nez v1, :cond_a
-
-    return v2
-
     .line 23
-    :cond_a
-    check-cast p0, Ljava/lang/reflect/TypeVariable;
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 24
-    check-cast p1, Ljava/lang/reflect/TypeVariable;
-
     .line 25
-    invoke-interface {p0}, Ljava/lang/reflect/TypeVariable;->getGenericDeclaration()Ljava/lang/reflect/GenericDeclaration;
-
-    move-result-object v1
-
-    invoke-interface {p1}, Ljava/lang/reflect/TypeVariable;->getGenericDeclaration()Ljava/lang/reflect/GenericDeclaration;
-
-    move-result-object v3
-
-    if-ne v1, v3, :cond_b
-
     .line 26
-    invoke-interface {p0}, Ljava/lang/reflect/TypeVariable;->getName()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-interface {p1}, Ljava/lang/reflect/TypeVariable;->getName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_b
-
-    goto :goto_2
-
-    :cond_b
-    const/4 v0, 0x0
-
-    :goto_2
-    return v0
-
-    :cond_c
-    return v2
-.end method
-
-.method public static e(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-    .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/reflect/Type;",
-            "Ljava/lang/Class<",
-            "*>;",
-            "Ljava/lang/Class<",
-            "*>;)",
-            "Ljava/lang/reflect/Type;"
-        }
-    .end annotation
-
-    if-ne p2, p1, :cond_0
-
-    return-object p0
-
-    .line 1
-    :cond_0
-    invoke-virtual {p2}, Ljava/lang/Class;->isInterface()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_3
-
-    .line 2
-    invoke-virtual {p1}, Ljava/lang/Class;->getInterfaces()[Ljava/lang/Class;
-
-    move-result-object p0
-
-    const/4 v0, 0x0
-
-    .line 3
-    array-length v1, p0
-
-    :goto_0
-    if-ge v0, v1, :cond_3
-
-    .line 4
-    aget-object v2, p0, v0
-
-    if-ne v2, p2, :cond_1
-
-    .line 5
-    invoke-virtual {p1}, Ljava/lang/Class;->getGenericInterfaces()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    aget-object p0, p0, v0
-
-    return-object p0
-
-    .line 6
-    :cond_1
-    aget-object v2, p0, v0
-
-    invoke-virtual {p2, v2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    .line 7
-    invoke-virtual {p1}, Ljava/lang/Class;->getGenericInterfaces()[Ljava/lang/reflect/Type;
-
-    move-result-object p1
-
-    aget-object p1, p1, v0
-
-    aget-object p0, p0, v0
-
-    invoke-static {p1, p0, p2}, Lcom/google/gson/internal/a;->e(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_2
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    .line 8
-    :cond_3
-    invoke-virtual {p1}, Ljava/lang/Class;->isInterface()Z
-
-    move-result p0
-
-    if-nez p0, :cond_6
-
-    .line 9
-    :goto_1
-    const-class p0, Ljava/lang/Object;
-
-    if-eq p1, p0, :cond_6
-
-    .line 10
-    invoke-virtual {p1}, Ljava/lang/Class;->getSuperclass()Ljava/lang/Class;
-
-    move-result-object p0
-
-    if-ne p0, p2, :cond_4
-
-    .line 11
-    invoke-virtual {p1}, Ljava/lang/Class;->getGenericSuperclass()Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    return-object p0
-
-    .line 12
-    :cond_4
-    invoke-virtual {p2, p0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
     move-result v0
-
-    if-eqz v0, :cond_5
-
-    .line 13
-    invoke-virtual {p1}, Ljava/lang/Class;->getGenericSuperclass()Ljava/lang/reflect/Type;
-
-    move-result-object p1
-
-    invoke-static {p1, p0, p2}, Lcom/google/gson/internal/a;->e(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_5
-    move-object p1, p0
-
-    goto :goto_1
-
-    :cond_6
-    return-object p2
-.end method
-
-.method public static f(Ljava/lang/reflect/Type;)Ljava/lang/Class;
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/reflect/Type;",
-            ")",
-            "Ljava/lang/Class<",
-            "*>;"
-        }
-    .end annotation
-
-    .line 1
-    instance-of v0, p0, Ljava/lang/Class;
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    check-cast p0, Ljava/lang/Class;
-
-    return-object p0
-
-    .line 3
-    :cond_0
-    instance-of v0, p0, Ljava/lang/reflect/ParameterizedType;
-
-    if-eqz v0, :cond_1
-
-    .line 4
-    check-cast p0, Ljava/lang/reflect/ParameterizedType;
-
-    .line 5
-    invoke-interface {p0}, Ljava/lang/reflect/ParameterizedType;->getRawType()Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    .line 6
-    instance-of v0, p0, Ljava/lang/Class;
-
-    invoke-static {v0}, Lu5/e;->f(Z)V
-
-    .line 7
-    check-cast p0, Ljava/lang/Class;
-
-    return-object p0
-
-    .line 8
-    :cond_1
-    instance-of v0, p0, Ljava/lang/reflect/GenericArrayType;
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_2
-
-    .line 9
-    check-cast p0, Ljava/lang/reflect/GenericArrayType;
-
-    invoke-interface {p0}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    .line 10
-    invoke-static {p0}, Lcom/google/gson/internal/a;->f(Ljava/lang/reflect/Type;)Ljava/lang/Class;
-
-    move-result-object p0
-
-    invoke-static {p0, v1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object p0
-
-    return-object p0
-
-    .line 11
-    :cond_2
-    instance-of v0, p0, Ljava/lang/reflect/TypeVariable;
-
-    if-eqz v0, :cond_3
-
-    .line 12
-    const-class p0, Ljava/lang/Object;
-
-    return-object p0
-
-    .line 13
-    :cond_3
-    instance-of v0, p0, Ljava/lang/reflect/WildcardType;
-
-    if-eqz v0, :cond_4
-
-    .line 14
-    check-cast p0, Ljava/lang/reflect/WildcardType;
-
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    aget-object p0, p0, v1
-
-    invoke-static {p0}, Lcom/google/gson/internal/a;->f(Ljava/lang/reflect/Type;)Ljava/lang/Class;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_4
-    if-nez p0, :cond_5
-
-    const-string v0, "null"
-
-    goto :goto_0
-
-    .line 15
-    :cond_5
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 16
-    :goto_0
-    new-instance v1, Ljava/lang/IllegalArgumentException;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "Expected a Class, ParameterizedType, or GenericArrayType, but <"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p0, "> is of type "
-
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw v1
-.end method
-
-.method public static g(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/reflect/Type;",
-            "Ljava/lang/Class<",
-            "*>;",
-            "Ljava/lang/Class<",
-            "*>;)",
-            "Ljava/lang/reflect/Type;"
-        }
-    .end annotation
-
-    .line 1
-    instance-of v0, p0, Ljava/lang/reflect/WildcardType;
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    check-cast p0, Ljava/lang/reflect/WildcardType;
-
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    const/4 v0, 0x0
-
-    aget-object p0, p0, v0
-
-    .line 3
-    :cond_0
-    invoke-virtual {p2, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result v0
-
-    invoke-static {v0}, Lu5/e;->f(Z)V
-
-    .line 4
-    invoke-static {p0, p1, p2}, Lcom/google/gson/internal/a;->e(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-
-    move-result-object p2
-
-    .line 5
-    invoke-static {p0, p1, p2}, Lcom/google/gson/internal/a;->h(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static h(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/reflect/Type;",
-            "Ljava/lang/Class<",
-            "*>;",
-            "Ljava/lang/reflect/Type;",
-            ")",
-            "Ljava/lang/reflect/Type;"
-        }
-    .end annotation
-
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    invoke-static {p0, p1, p2, v0}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-    .locals 9
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/reflect/Type;",
-            "Ljava/lang/Class<",
-            "*>;",
-            "Ljava/lang/reflect/Type;",
-            "Ljava/util/Map<",
-            "Ljava/lang/reflect/TypeVariable<",
-            "*>;",
-            "Ljava/lang/reflect/Type;",
-            ">;)",
-            "Ljava/lang/reflect/Type;"
-        }
-    .end annotation
-
-    const/4 v0, 0x0
-
-    move-object v1, v0
-
-    .line 1
-    :cond_0
-    instance-of v2, p2, Ljava/lang/reflect/TypeVariable;
-
-    const/4 v3, 0x0
-
-    if-eqz v2, :cond_9
-
-    .line 2
-    move-object v2, p2
-
-    check-cast v2, Ljava/lang/reflect/TypeVariable;
-
-    .line 3
-    invoke-interface {p3, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Ljava/lang/reflect/Type;
-
-    if-eqz v4, :cond_2
-
-    .line 4
-    sget-object p0, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
-
-    if-ne v4, p0, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    move-object p2, v4
-
-    :goto_0
-    return-object p2
-
-    .line 5
-    :cond_2
-    sget-object p2, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
-
-    invoke-interface {p3, v2, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    if-nez v1, :cond_3
-
-    move-object v1, v2
-
-    .line 6
-    :cond_3
-    invoke-interface {v2}, Ljava/lang/reflect/TypeVariable;->getGenericDeclaration()Ljava/lang/reflect/GenericDeclaration;
-
-    move-result-object p2
-
-    .line 7
-    instance-of v4, p2, Ljava/lang/Class;
-
-    if-eqz v4, :cond_4
-
-    .line 8
-    check-cast p2, Ljava/lang/Class;
-
-    goto :goto_1
-
-    :cond_4
-    move-object p2, v0
-
-    :goto_1
-    if-nez p2, :cond_5
-
-    goto :goto_3
-
-    .line 9
-    :cond_5
-    invoke-static {p0, p1, p2}, Lcom/google/gson/internal/a;->e(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
-
-    move-result-object v4
-
-    .line 10
-    instance-of v5, v4, Ljava/lang/reflect/ParameterizedType;
-
-    if-eqz v5, :cond_8
-
-    .line 11
-    invoke-virtual {p2}, Ljava/lang/Class;->getTypeParameters()[Ljava/lang/reflect/TypeVariable;
-
-    move-result-object p2
-
-    .line 12
-    array-length v5, p2
-
-    :goto_2
-    if-ge v3, v5, :cond_7
-
-    .line 13
-    aget-object v6, p2, v3
-
-    invoke-virtual {v2, v6}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_6
-
-    .line 14
-    check-cast v4, Ljava/lang/reflect/ParameterizedType;
-
-    invoke-interface {v4}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
-
-    move-result-object p2
-
-    aget-object p2, p2, v3
-
-    goto :goto_4
-
-    :cond_6
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_2
-
-    .line 15
-    :cond_7
-    new-instance p0, Ljava/util/NoSuchElementException;
-
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    throw p0
-
-    :cond_8
-    :goto_3
-    move-object p2, v2
-
-    :goto_4
-    if-ne p2, v2, :cond_0
-
-    goto/16 :goto_9
-
-    .line 16
-    :cond_9
-    instance-of v0, p2, Ljava/lang/Class;
-
-    if-eqz v0, :cond_b
-
-    move-object v0, p2
-
-    check-cast v0, Ljava/lang/Class;
-
-    invoke-virtual {v0}, Ljava/lang/Class;->isArray()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_b
-
-    .line 17
-    invoke-virtual {v0}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
-
-    move-result-object p2
-
-    .line 18
-    invoke-static {p0, p1, p2, p3}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    .line 19
-    invoke-static {p2, p0}, Lcom/google/gson/internal/a;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_a
-
-    move-object p2, v0
-
-    goto/16 :goto_9
-
-    .line 20
-    :cond_a
-    new-instance p1, Lcom/google/gson/internal/a$a;
-
-    invoke-direct {p1, p0}, Lcom/google/gson/internal/a$a;-><init>(Ljava/lang/reflect/Type;)V
-
-    goto :goto_5
-
-    .line 21
-    :cond_b
-    instance-of v0, p2, Ljava/lang/reflect/GenericArrayType;
-
-    if-eqz v0, :cond_d
-
-    .line 22
-    check-cast p2, Ljava/lang/reflect/GenericArrayType;
-
-    .line 23
-    invoke-interface {p2}, Ljava/lang/reflect/GenericArrayType;->getGenericComponentType()Ljava/lang/reflect/Type;
-
-    move-result-object v0
-
-    .line 24
-    invoke-static {p0, p1, v0, p3}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    .line 25
-    invoke-static {v0, p0}, Lcom/google/gson/internal/a;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_c
-
-    goto/16 :goto_9
-
-    .line 26
-    :cond_c
-    new-instance p1, Lcom/google/gson/internal/a$a;
-
-    invoke-direct {p1, p0}, Lcom/google/gson/internal/a$a;-><init>(Ljava/lang/reflect/Type;)V
-
-    :goto_5
-    move-object p2, p1
-
-    goto/16 :goto_9
 
     .line 27
-    :cond_d
-    instance-of v0, p2, Ljava/lang/reflect/ParameterizedType;
-
-    const/4 v2, 0x1
-
-    if-eqz v0, :cond_11
-
-    .line 28
-    check-cast p2, Ljava/lang/reflect/ParameterizedType;
-
-    .line 29
-    invoke-interface {p2}, Ljava/lang/reflect/ParameterizedType;->getOwnerType()Ljava/lang/reflect/Type;
-
-    move-result-object v0
-
-    .line 30
-    invoke-static {p0, p1, v0, p3}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object v4
-
-    .line 31
-    invoke-static {v4, v0}, Lcom/google/gson/internal/a;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v0
-
-    xor-int/2addr v0, v2
-
-    .line 32
-    invoke-interface {p2}, Ljava/lang/reflect/ParameterizedType;->getActualTypeArguments()[Ljava/lang/reflect/Type;
-
-    move-result-object v5
-
-    .line 33
-    array-length v6, v5
-
-    :goto_6
-    if-ge v3, v6, :cond_10
-
-    .line 34
-    aget-object v7, v5, v3
-
-    invoke-static {p0, p1, v7, p3}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object v7
-
-    .line 35
-    aget-object v8, v5, v3
-
-    invoke-static {v7, v8}, Lcom/google/gson/internal/a;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_f
-
-    if-nez v0, :cond_e
-
-    .line 36
-    invoke-virtual {v5}, [Ljava/lang/reflect/Type;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v5, v0
-
-    check-cast v5, [Ljava/lang/reflect/Type;
-
-    const/4 v0, 0x1
-
-    .line 37
-    :cond_e
-    aput-object v7, v5, v3
-
-    :cond_f
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_6
-
-    :cond_10
-    if-eqz v0, :cond_15
-
-    .line 38
-    invoke-interface {p2}, Ljava/lang/reflect/ParameterizedType;->getRawType()Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    .line 39
-    new-instance p1, Lcom/google/gson/internal/a$b;
-
-    invoke-direct {p1, v4, p0, v5}, Lcom/google/gson/internal/a$b;-><init>(Ljava/lang/reflect/Type;Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)V
-
-    goto :goto_5
-
-    .line 40
-    :cond_11
-    instance-of v0, p2, Ljava/lang/reflect/WildcardType;
-
-    if-eqz v0, :cond_15
-
-    .line 41
-    check-cast p2, Ljava/lang/reflect/WildcardType;
-
-    .line 42
-    invoke-interface {p2}, Ljava/lang/reflect/WildcardType;->getLowerBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object v0
-
-    .line 43
-    invoke-interface {p2}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object v4
-
-    .line 44
-    array-length v5, v0
-
-    if-ne v5, v2, :cond_13
-
-    .line 45
-    aget-object v4, v0, v3
-
-    invoke-static {p0, p1, v4, p3}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    .line 46
-    aget-object p1, v0, v3
-
-    if-eq p0, p1, :cond_15
-
-    .line 47
-    instance-of p1, p0, Ljava/lang/reflect/WildcardType;
-
-    if-eqz p1, :cond_12
-
-    .line 48
-    check-cast p0, Ljava/lang/reflect/WildcardType;
-
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getLowerBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    goto :goto_7
-
-    :cond_12
-    new-array p1, v2, [Ljava/lang/reflect/Type;
-
-    aput-object p0, p1, v3
-
-    move-object p0, p1
-
-    .line 49
-    :goto_7
-    new-instance p2, Lcom/google/gson/internal/a$c;
-
-    new-array p1, v2, [Ljava/lang/reflect/Type;
-
-    const-class v0, Ljava/lang/Object;
-
-    aput-object v0, p1, v3
-
-    invoke-direct {p2, p1, p0}, Lcom/google/gson/internal/a$c;-><init>([Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)V
-
-    goto :goto_9
-
-    .line 50
-    :cond_13
-    array-length v0, v4
-
-    if-ne v0, v2, :cond_15
-
-    .line 51
-    aget-object v0, v4, v3
-
-    :try_start_0
-    invoke-static {p0, p1, v0, p3}, Lcom/google/gson/internal/a;->i(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/reflect/Type;Ljava/util/Map;)Ljava/lang/reflect/Type;
-
-    move-result-object p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 52
-    aget-object p1, v4, v3
-
-    if-eq p0, p1, :cond_15
-
-    .line 53
-    instance-of p1, p0, Ljava/lang/reflect/WildcardType;
-
-    if-eqz p1, :cond_14
-
-    .line 54
-    check-cast p0, Ljava/lang/reflect/WildcardType;
-
-    invoke-interface {p0}, Ljava/lang/reflect/WildcardType;->getUpperBounds()[Ljava/lang/reflect/Type;
-
-    move-result-object p0
-
-    goto :goto_8
-
-    :cond_14
-    new-array p1, v2, [Ljava/lang/reflect/Type;
-
-    aput-object p0, p1, v3
-
-    move-object p0, p1
-
-    .line 55
-    :goto_8
-    new-instance p2, Lcom/google/gson/internal/a$c;
-
-    sget-object p1, Lcom/google/gson/internal/a;->a:[Ljava/lang/reflect/Type;
-
-    invoke-direct {p2, p0, p1}, Lcom/google/gson/internal/a$c;-><init>([Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)V
-
-    goto :goto_9
-
-    :catchall_0
-    move-exception p0
-
-    .line 56
-    throw p0
-
-    :cond_15
-    :goto_9
-    if-eqz v1, :cond_16
-
-    .line 57
-    invoke-interface {p3, v1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_16
-    return-object p2
-.end method
-
-.method public static j(Ljava/lang/reflect/Type;)Ljava/lang/String;
-    .locals 1
-
-    instance-of v0, p0, Ljava/lang/Class;
-
     if-eqz v0, :cond_0
 
-    check-cast p0, Ljava/lang/Class;
+    .line 28
+    .line 29
+    goto :goto_1
 
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    .line 30
+    :cond_0
+    iget-object v0, p1, Lio/sentry/i4;->L:Lio/sentry/r5;
 
-    move-result-object p0
+    .line 31
+    .line 32
+    if-nez v0, :cond_1
 
+    .line 33
+    .line 34
     goto :goto_0
 
-    :cond_0
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    .line 35
+    :cond_1
+    iget-object v2, v0, Lio/sentry/r5;->a:Ljava/util/ArrayList;
 
-    move-result-object p0
-
+    .line 36
+    .line 37
     :goto_0
-    return-object p0
+    invoke-static {v2}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    const-string v0, "ICI"
+
+    .line 41
+    .line 42
+    iget-object v1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1, v0, v1}, Lio/sentry/x3;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    new-instance v0, Lio/sentry/protocol/e0;
+
+    .line 48
+    .line 49
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 50
+    .line 51
+    .line 52
+    iput-object v1, v0, Lio/sentry/protocol/e0;->e:Ljava/lang/String;
+
+    .line 53
+    .line 54
+    iput-object v0, p1, Lio/sentry/x3;->A:Lio/sentry/protocol/e0;
+
+    .line 55
+    .line 56
+    return-object p1
+
+    .line 57
+    :cond_2
+    :goto_1
+    return-object v2
+.end method
+
+.method public c()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lcom/google/gson/internal/a;->d:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lcom/google/gson/JsonIOException;
+
+    .line 7
+    .line 8
+    iget-object v1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    throw v0
+
+    .line 14
+    :pswitch_0
+    new-instance v0, Lcom/google/gson/JsonIOException;
+
+    .line 15
+    .line 16
+    iget-object v1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    throw v0
+
+    .line 22
+    :pswitch_1
+    new-instance v0, Lcom/google/gson/JsonIOException;
+
+    .line 23
+    .line 24
+    iget-object v1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    throw v0
+
+    .line 30
+    :pswitch_2
+    new-instance v0, Lcom/google/gson/JsonIOException;
+
+    .line 31
+    .line 32
+    iget-object v1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 33
+    .line 34
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    throw v0
+
+    .line 38
+    nop
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public f()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lcom/google/gson/internal/a;->d:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object v0, Lio/sentry/util/j;->a:Ljava/nio/charset/Charset;
+
+    .line 9
+    .line 10
+    const-string v0, "0000-0000"
+
+    .line 11
+    .line 12
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-eqz v0, :cond_0
+
+    .line 17
+    .line 18
+    const-string v1, "00000000-0000-0000-0000-000000000000"
+
+    .line 19
+    .line 20
+    :cond_0
+    const-string v0, "-"
+
+    .line 21
+    .line 22
+    const-string v2, ""
+
+    .line 23
+    .line 24
+    invoke-virtual {v1, v0, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    return-object v0
+
+    .line 29
+    :pswitch_0
+    return-object v1
+
+    .line 30
+    nop
+
+    .line 31
+    :pswitch_data_0
+    .packed-switch 0x5
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public h(Lio/sentry/t0;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-interface {p1, v0}, Lio/sentry/t0;->w(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onComplete(Lcom/google/android/gms/tasks/Task;)V
+    .locals 4
+
+    .line 1
+    sget-object v0, Lgj/e;->b:Landroidx/lifecycle/j0;
+
+    .line 2
+    .line 3
+    const-string v1, "request"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lcom/google/android/gms/tasks/Task;->isSuccessful()Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
+
+    .line 12
+    iget-object v2, p0, Lcom/google/gson/internal/a;->e:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    const-string v3, "InAppReviewManager"
+
+    .line 15
+    .line 16
+    if-eqz v1, :cond_0
+
+    .line 17
+    .line 18
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 19
+    .line 20
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 24
+    .line 25
+    .line 26
+    const-string v2, " startPrefetch -> get reviewInfo: success"
+
+    .line 27
+    .line 28
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    invoke-static {v3, v1}, Lcom/bumptech/glide/e;->E(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {p1}, Lcom/google/android/gms/tasks/Task;->getResult()Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    invoke-virtual {v0, p1}, Landroidx/lifecycle/j0;->j(Ljava/lang/Object;)V
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
+
+    .line 46
+    :cond_0
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 52
+    .line 53
+    .line 54
+    const-string v1, " startPrefetch -> get reviewInfo: failed"
+
+    .line 55
+    .line 56
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p1
+
+    .line 63
+    invoke-static {v3, p1}, Lcom/bumptech/glide/e;->E(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 64
+    .line 65
+    .line 66
+    const/4 p1, 0x0
+
+    .line 67
+    invoke-virtual {v0, p1}, Landroidx/lifecycle/j0;->j(Ljava/lang/Object;)V
+
+    .line 68
+    .line 69
+    .line 70
+    return-void
 .end method

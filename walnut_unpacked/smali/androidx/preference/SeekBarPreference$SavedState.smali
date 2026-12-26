@@ -1,6 +1,6 @@
 .class Landroidx/preference/SeekBarPreference$SavedState;
 .super Landroidx/preference/Preference$BaseSavedState;
-.source "SeekBarPreference.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
@@ -27,22 +27,41 @@
 
 
 # instance fields
-.field public p:I
+.field public d:I
 
-.field public q:I
+.field public e:I
 
-.field public r:I
+.field public i:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method static constructor <clinit>()V
     .locals 1
 
-    new-instance v0, Landroidx/preference/SeekBarPreference$SavedState$a;
+    .line 1
+    new-instance v0, Landroidx/preference/f;
 
-    invoke-direct {v0}, Landroidx/preference/SeekBarPreference$SavedState$a;-><init>()V
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
+    .line 5
+    .line 6
     sput-object v0, Landroidx/preference/SeekBarPreference$SavedState;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    sget-object v0, Landroid/view/AbsSavedState;->EMPTY_STATE:Landroid/view/AbsSavedState;
+
+    .line 5
+    invoke-direct {p0, v0}, Landroid/view/AbsSavedState;-><init>(Landroid/os/Parcelable;)V
 
     return-void
 .end method
@@ -51,37 +70,28 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Landroidx/preference/Preference$BaseSavedState;-><init>(Landroid/os/Parcel;)V
+    invoke-direct {p0, p1}, Landroid/view/AbsSavedState;-><init>(Landroid/os/Parcel;)V
 
     .line 2
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     move-result v0
 
-    iput v0, p0, Landroidx/preference/SeekBarPreference$SavedState;->p:I
+    iput v0, p0, Landroidx/preference/SeekBarPreference$SavedState;->d:I
 
     .line 3
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     move-result v0
 
-    iput v0, p0, Landroidx/preference/SeekBarPreference$SavedState;->q:I
+    iput v0, p0, Landroidx/preference/SeekBarPreference$SavedState;->e:I
 
     .line 4
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     move-result p1
 
-    iput p1, p0, Landroidx/preference/SeekBarPreference$SavedState;->r:I
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcelable;)V
-    .locals 0
-
-    .line 5
-    invoke-direct {p0, p1}, Landroidx/preference/Preference$BaseSavedState;-><init>(Landroid/os/Parcelable;)V
+    iput p1, p0, Landroidx/preference/SeekBarPreference$SavedState;->i:I
 
     return-void
 .end method
@@ -95,19 +105,34 @@
     invoke-super {p0, p1, p2}, Landroid/view/AbsSavedState;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
-    iget p2, p0, Landroidx/preference/SeekBarPreference$SavedState;->p:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 3
-    iget p2, p0, Landroidx/preference/SeekBarPreference$SavedState;->q:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 4
-    iget p2, p0, Landroidx/preference/SeekBarPreference$SavedState;->r:I
+    iget p2, p0, Landroidx/preference/SeekBarPreference$SavedState;->d:I
 
+    .line 5
+    .line 6
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 7
+    .line 8
+    .line 9
+    iget p2, p0, Landroidx/preference/SeekBarPreference$SavedState;->e:I
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget p2, p0, Landroidx/preference/SeekBarPreference$SavedState;->i:I
+
+    .line 15
+    .line 16
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 17
+    .line 18
+    .line 19
     return-void
 .end method

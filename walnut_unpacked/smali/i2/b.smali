@@ -1,215 +1,80 @@
 .class public final Li2/b;
-.super Ljava/lang/Object;
-.source "CompoundTrimPathContent.java"
-
-# interfaces
-.implements Lm2/l;
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Ljava/util/List;
+.field public synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:Li2/d;
+
+.field public i:I
 
 
 # direct methods
-.method public synthetic constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/util/List;)V
+.method public constructor <init>(Li2/d;Lfu/c;)V
     .locals 0
 
+    .line 1
+    iput-object p1, p0, Li2/b;->e:Li2/d;
+
+    .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
 
     .line 4
-    iput-object p1, p0, Li2/b;->a:Ljava/util/List;
-
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Lj2/a;
-    .locals 2
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    const/4 v1, 0x0
-
-    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lt2/a;
-
-    invoke-virtual {v0}, Lt2/a;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
+    iput-object p1, p0, Li2/b;->d:Ljava/lang/Object;
 
     .line 2
-    new-instance v0, Lj2/k;
-
-    iget-object v1, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-direct {v0, v1}, Lj2/k;-><init>(Ljava/util/List;)V
-
-    return-object v0
-
     .line 3
-    :cond_0
-    new-instance v0, Lj2/j;
-
-    iget-object v1, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-direct {v0, v1}, Lj2/j;-><init>(Ljava/util/List;)V
-
-    return-object v0
-.end method
-
-.method public final b()Ljava/util/List;
-    .locals 1
-
-    iget-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    return-object v0
-.end method
-
-.method public final c()Z
-    .locals 3
-
-    iget-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-ne v0, v2, :cond_0
-
-    iget-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lt2/a;
-
-    invoke-virtual {v0}, Lt2/a;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v1, 0x1
-
-    :cond_0
-    return v1
-.end method
-
-.method public final d(Li2/u;)V
-    .locals 1
-
-    iget-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    return-void
-.end method
-
-.method public final e(Landroid/graphics/Path;)V
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    :cond_0
-    :goto_0
-    add-int/lit8 v0, v0, -0x1
-
-    if-ltz v0, :cond_2
-
-    .line 2
-    iget-object v1, p0, Li2/b;->a:Ljava/util/List;
-
-    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Li2/u;
-
-    sget-object v2, Ls2/g;->a:Ls2/g$a;
-
-    if-eqz v1, :cond_0
-
-    .line 3
-    iget-boolean v2, v1, Li2/u;->a:Z
-
-    if-eqz v2, :cond_1
-
-    goto :goto_0
+    iget p1, p0, Li2/b;->i:I
 
     .line 4
-    :cond_1
-    iget-object v2, v1, Li2/u;->d:Lj2/d;
-
     .line 5
-    invoke-virtual {v2}, Lj2/d;->l()F
-
-    move-result v2
+    const/high16 v0, -0x80000000
 
     .line 6
-    iget-object v3, v1, Li2/u;->e:Lj2/d;
-
     .line 7
-    invoke-virtual {v3}, Lj2/d;->l()F
-
-    move-result v3
+    or-int/2addr p1, v0
 
     .line 8
-    iget-object v1, v1, Li2/u;->f:Lj2/d;
+    iput p1, p0, Li2/b;->i:I
 
     .line 9
-    invoke-virtual {v1}, Lj2/d;->l()F
-
-    move-result v1
-
-    const/high16 v4, 0x42c80000    # 100.0f
-
-    div-float/2addr v2, v4
-
-    div-float/2addr v3, v4
-
-    const/high16 v4, 0x43b40000    # 360.0f
-
-    div-float/2addr v1, v4
-
     .line 10
-    invoke-static {p1, v2, v3, v1}, Ls2/g;->a(Landroid/graphics/Path;FFF)V
+    const-wide/16 v1, 0x0
 
-    goto :goto_0
+    .line 11
+    .line 12
+    const-wide/16 v3, 0x0
 
-    :cond_2
-    return-void
+    .line 13
+    .line 14
+    iget-object v0, p0, Li2/b;->e:Li2/d;
+
+    .line 15
+    .line 16
+    move-object v5, p0
+
+    .line 17
+    invoke-virtual/range {v0 .. v5}, Li2/d;->a(JJLfu/c;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    return-object p1
 .end method

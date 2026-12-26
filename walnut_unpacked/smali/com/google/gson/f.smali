@@ -1,117 +1,65 @@
-.class public final Lcom/google/gson/f;
+.class public final enum Lcom/google/gson/f;
 .super Lcom/google/gson/h;
-.source "JsonArray.java"
-
-# interfaces
-.implements Ljava/lang/Iterable;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lcom/google/gson/h;",
-        "Ljava/lang/Iterable<",
-        "Lcom/google/gson/h;",
-        ">;"
-    }
-.end annotation
-
-
-# instance fields
-.field public final p:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Lcom/google/gson/h;",
-            ">;"
-        }
-    .end annotation
-.end field
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
 .method public constructor <init>()V
-    .locals 1
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Lcom/google/gson/h;-><init>()V
+    const-string v0, "LOWER_CASE_WITH_DASHES"
 
     .line 2
-    new-instance v0, Ljava/util/ArrayList;
+    .line 3
+    const/4 v1, 0x5
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    .line 4
+    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-object v0, p0, Lcom/google/gson/f;->p:Ljava/util/ArrayList;
-
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final b(Ljava/lang/reflect/Field;)Ljava/lang/String;
     .locals 1
 
-    if-eq p1, p0, :cond_1
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
-    instance-of v0, p1, Lcom/google/gson/f;
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
 
-    if-eqz v0, :cond_0
+    .line 5
+    const/16 v0, 0x2d
 
-    check-cast p1, Lcom/google/gson/f;
+    .line 6
+    .line 7
+    invoke-static {p1, v0}, Lcom/google/gson/h;->a(Ljava/lang/String;C)Ljava/lang/String;
 
-    iget-object p1, p1, Lcom/google/gson/f;->p:Ljava/util/ArrayList;
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
 
-    iget-object v0, p0, Lcom/google/gson/f;->p:Ljava/util/ArrayList;
+    .line 11
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-interface {p1, v0}, Ljava/util/List;->equals(Ljava/lang/Object;)Z
+    .line 12
+    .line 13
+    invoke-virtual {p1, v0}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
 
-    move-result p1
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
 
-    if-eqz p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p1, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p1, 0x1
-
-    :goto_1
-    return p1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    iget-object v0, p0, Lcom/google/gson/f;->p:Ljava/util/ArrayList;
-
-    invoke-interface {v0}, Ljava/util/List;->hashCode()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final iterator()Ljava/util/Iterator;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Iterator<",
-            "Lcom/google/gson/h;",
-            ">;"
-        }
-    .end annotation
-
-    iget-object v0, p0, Lcom/google/gson/f;->p:Ljava/util/ArrayList;
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    return-object v0
+    .line 17
+    return-object p1
 .end method

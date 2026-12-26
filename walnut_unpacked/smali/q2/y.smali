@@ -1,60 +1,73 @@
 .class public final Lq2/y;
-.super Ljava/lang/Object;
-.source "PathParser.java"
-
-# interfaces
-.implements Lq2/l0;
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lq2/l0<",
-        "Landroid/graphics/PointF;",
-        ">;"
-    }
-.end annotation
+# instance fields
+.field public d:Lv/w;
 
+.field public e:Lav/b;
 
-# static fields
-.field public static final a:Lq2/y;
+.field public synthetic i:Ljava/lang/Object;
+
+.field public final synthetic v:Lq2/a0;
+
+.field public w:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lq2/y;
-
-    invoke-direct {v0}, Lq2/y;-><init>()V
-
-    sput-object v0, Lq2/y;->a:Lq2/y;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
+.method public constructor <init>(Lq2/a0;Lfu/c;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    iput-object p1, p0, Lq2/y;->v:Lq2/a0;
 
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lr2/c;F)Ljava/lang/Object;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    invoke-static {p1, p2}, Lq2/s;->b(Lr2/c;F)Landroid/graphics/PointF;
+    .line 1
+    iput-object p1, p0, Lq2/y;->i:Ljava/lang/Object;
 
+    .line 2
+    .line 3
+    iget p1, p0, Lq2/y;->w:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Lq2/y;->w:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lq2/y;->v:Lq2/a0;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0}, Lq2/a0;->l(Lfu/c;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
     move-result-object p1
 
+    .line 16
     return-object p1
 .end method

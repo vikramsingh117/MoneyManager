@@ -1,94 +1,604 @@
-.class public abstract Lsh/a;
-.super Ljava/lang/Object;
-.source "MainThreadDisposable.java"
+.class public final Lsh/a;
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Luh/b;
+.implements Lkotlin/jvm/functions/Function0;
 
 
 # instance fields
-.field public final p:Ljava/util/concurrent/atomic/AtomicBoolean;
+.field public final synthetic d:I
+
+.field public final synthetic e:Lkotlin/Lazy;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Lkotlin/Lazy;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lsh/a;->d:I
 
     .line 2
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+    .line 3
+    iput-object p1, p0, Lsh/a;->e:Lkotlin/Lazy;
 
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>()V
+    .line 4
+    .line 5
+    const/4 p1, 0x0
 
-    iput-object v0, p0, Lsh/a;->p:Ljava/util/concurrent/atomic/AtomicBoolean;
+    .line 6
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
 
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
-    .locals 1
-
-    iget-object v0, p0, Lsh/a;->p:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public abstract b()V
-.end method
-
-.method public final dispose()V
-    .locals 3
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lsh/a;->p:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->compareAndSet(ZZ)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
+    iget v0, p0, Lsh/a;->d:I
 
     .line 2
-    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
-
-    move-result-object v0
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v1
-
-    if-ne v0, v1, :cond_0
-
     .line 3
-    invoke-virtual {p0}, Lsh/a;->b()V
-
-    goto :goto_0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    :cond_0
-    invoke-static {}, Lth/a;->a()Lrh/u;
+    .line 5
+    .line 6
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
 
+    .line 7
+    .line 8
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
     move-result-object v0
 
-    new-instance v1, Lsh/a$a;
+    .line 12
+    check-cast v0, Landroidx/lifecycle/l1;
 
-    invoke-direct {v1, p0}, Lsh/a$a;-><init>(Lsh/a;)V
+    .line 13
+    .line 14
+    instance-of v1, v0, Landroidx/lifecycle/n;
 
-    invoke-virtual {v0, v1}, Lrh/u;->c(Ljava/lang/Runnable;)Luh/b;
+    .line 15
+    .line 16
+    if-eqz v1, :cond_0
 
-    :cond_1
+    .line 17
+    .line 18
+    check-cast v0, Landroidx/lifecycle/n;
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 22
     :goto_0
-    return-void
+    if-eqz v0, :cond_1
+
+    .line 23
+    .line 24
+    invoke-interface {v0}, Landroidx/lifecycle/n;->g()Ly5/d;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    goto :goto_1
+
+    .line 29
+    :cond_1
+    sget-object v0, Ly5/a;->b:Ly5/a;
+
+    .line 30
+    .line 31
+    :goto_1
+    return-object v0
+
+    .line 32
+    :pswitch_0
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 33
+    .line 34
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 39
+    .line 40
+    invoke-interface {v0}, Landroidx/lifecycle/l1;->h()Landroidx/lifecycle/k1;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
+
+    .line 44
+    return-object v0
+
+    .line 45
+    :pswitch_1
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 46
+    .line 47
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 52
+    .line 53
+    instance-of v1, v0, Landroidx/lifecycle/n;
+
+    .line 54
+    .line 55
+    if-eqz v1, :cond_2
+
+    .line 56
+    .line 57
+    check-cast v0, Landroidx/lifecycle/n;
+
+    .line 58
+    .line 59
+    goto :goto_2
+
+    .line 60
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 61
+    :goto_2
+    if-eqz v0, :cond_3
+
+    .line 62
+    .line 63
+    invoke-interface {v0}, Landroidx/lifecycle/n;->g()Ly5/d;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v0
+
+    .line 67
+    goto :goto_3
+
+    .line 68
+    :cond_3
+    sget-object v0, Ly5/a;->b:Ly5/a;
+
+    .line 69
+    .line 70
+    :goto_3
+    return-object v0
+
+    .line 71
+    :pswitch_2
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 72
+    .line 73
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v0
+
+    .line 77
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 78
+    .line 79
+    invoke-interface {v0}, Landroidx/lifecycle/l1;->h()Landroidx/lifecycle/k1;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v0
+
+    .line 83
+    return-object v0
+
+    .line 84
+    :pswitch_3
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 85
+    .line 86
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object v0
+
+    .line 90
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 91
+    .line 92
+    instance-of v1, v0, Landroidx/lifecycle/n;
+
+    .line 93
+    .line 94
+    if-eqz v1, :cond_4
+
+    .line 95
+    .line 96
+    check-cast v0, Landroidx/lifecycle/n;
+
+    .line 97
+    .line 98
+    goto :goto_4
+
+    .line 99
+    :cond_4
+    const/4 v0, 0x0
+
+    .line 100
+    :goto_4
+    if-eqz v0, :cond_5
+
+    .line 101
+    .line 102
+    invoke-interface {v0}, Landroidx/lifecycle/n;->g()Ly5/d;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object v0
+
+    .line 106
+    goto :goto_5
+
+    .line 107
+    :cond_5
+    sget-object v0, Ly5/a;->b:Ly5/a;
+
+    .line 108
+    .line 109
+    :goto_5
+    return-object v0
+
+    .line 110
+    :pswitch_4
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 111
+    .line 112
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 113
+    .line 114
+    .line 115
+    move-result-object v0
+
+    .line 116
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 117
+    .line 118
+    invoke-interface {v0}, Landroidx/lifecycle/l1;->h()Landroidx/lifecycle/k1;
+
+    .line 119
+    .line 120
+    .line 121
+    move-result-object v0
+
+    .line 122
+    return-object v0
+
+    .line 123
+    :pswitch_5
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 124
+    .line 125
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 126
+    .line 127
+    .line 128
+    move-result-object v0
+
+    .line 129
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 130
+    .line 131
+    instance-of v1, v0, Landroidx/lifecycle/n;
+
+    .line 132
+    .line 133
+    if-eqz v1, :cond_6
+
+    .line 134
+    .line 135
+    check-cast v0, Landroidx/lifecycle/n;
+
+    .line 136
+    .line 137
+    goto :goto_6
+
+    .line 138
+    :cond_6
+    const/4 v0, 0x0
+
+    .line 139
+    :goto_6
+    if-eqz v0, :cond_7
+
+    .line 140
+    .line 141
+    invoke-interface {v0}, Landroidx/lifecycle/n;->g()Ly5/d;
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-object v0
+
+    .line 145
+    goto :goto_7
+
+    .line 146
+    :cond_7
+    sget-object v0, Ly5/a;->b:Ly5/a;
+
+    .line 147
+    .line 148
+    :goto_7
+    return-object v0
+
+    .line 149
+    :pswitch_6
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 150
+    .line 151
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object v0
+
+    .line 155
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 156
+    .line 157
+    invoke-interface {v0}, Landroidx/lifecycle/l1;->h()Landroidx/lifecycle/k1;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object v0
+
+    .line 161
+    return-object v0
+
+    .line 162
+    :pswitch_7
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 163
+    .line 164
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 165
+    .line 166
+    .line 167
+    move-result-object v0
+
+    .line 168
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 169
+    .line 170
+    instance-of v1, v0, Landroidx/lifecycle/n;
+
+    .line 171
+    .line 172
+    if-eqz v1, :cond_8
+
+    .line 173
+    .line 174
+    check-cast v0, Landroidx/lifecycle/n;
+
+    .line 175
+    .line 176
+    goto :goto_8
+
+    .line 177
+    :cond_8
+    const/4 v0, 0x0
+
+    .line 178
+    :goto_8
+    if-eqz v0, :cond_9
+
+    .line 179
+    .line 180
+    invoke-interface {v0}, Landroidx/lifecycle/n;->g()Ly5/d;
+
+    .line 181
+    .line 182
+    .line 183
+    move-result-object v0
+
+    .line 184
+    goto :goto_9
+
+    .line 185
+    :cond_9
+    sget-object v0, Ly5/a;->b:Ly5/a;
+
+    .line 186
+    .line 187
+    :goto_9
+    return-object v0
+
+    .line 188
+    :pswitch_8
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 189
+    .line 190
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 191
+    .line 192
+    .line 193
+    move-result-object v0
+
+    .line 194
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 195
+    .line 196
+    invoke-interface {v0}, Landroidx/lifecycle/l1;->h()Landroidx/lifecycle/k1;
+
+    .line 197
+    .line 198
+    .line 199
+    move-result-object v0
+
+    .line 200
+    return-object v0
+
+    .line 201
+    :pswitch_9
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 202
+    .line 203
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 204
+    .line 205
+    .line 206
+    move-result-object v0
+
+    .line 207
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 208
+    .line 209
+    instance-of v1, v0, Landroidx/lifecycle/n;
+
+    .line 210
+    .line 211
+    if-eqz v1, :cond_a
+
+    .line 212
+    .line 213
+    check-cast v0, Landroidx/lifecycle/n;
+
+    .line 214
+    .line 215
+    goto :goto_a
+
+    .line 216
+    :cond_a
+    const/4 v0, 0x0
+
+    .line 217
+    :goto_a
+    if-eqz v0, :cond_b
+
+    .line 218
+    .line 219
+    invoke-interface {v0}, Landroidx/lifecycle/n;->g()Ly5/d;
+
+    .line 220
+    .line 221
+    .line 222
+    move-result-object v0
+
+    .line 223
+    goto :goto_b
+
+    .line 224
+    :cond_b
+    sget-object v0, Ly5/a;->b:Ly5/a;
+
+    .line 225
+    .line 226
+    :goto_b
+    return-object v0
+
+    .line 227
+    :pswitch_a
+    iget-object v0, p0, Lsh/a;->e:Lkotlin/Lazy;
+
+    .line 228
+    .line 229
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 230
+    .line 231
+    .line 232
+    move-result-object v0
+
+    .line 233
+    check-cast v0, Landroidx/lifecycle/l1;
+
+    .line 234
+    .line 235
+    invoke-interface {v0}, Landroidx/lifecycle/l1;->h()Landroidx/lifecycle/k1;
+
+    .line 236
+    .line 237
+    .line 238
+    move-result-object v0
+
+    .line 239
+    return-object v0
+
+    .line 240
+    nop
+
+    .line 241
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

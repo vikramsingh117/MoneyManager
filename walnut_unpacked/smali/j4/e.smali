@@ -1,1012 +1,361 @@
-.class public final Lj4/e;
+.class public abstract Lj4/e;
 .super Ljava/lang/Object;
-.source "ProductConfigSettings.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
+# static fields
+.field public static final a:Ljava/lang/Class;
 
-.field public b:Ljava/lang/String;
+.field public static final b:Ljava/lang/reflect/Field;
 
-.field public final c:Lo4/b;
+.field public static final c:Ljava/lang/reflect/Field;
 
-.field public final d:Ljava/util/Map;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final d:Ljava/lang/reflect/Method;
+
+.field public static final e:Ljava/lang/reflect/Method;
+
+.field public static final f:Ljava/lang/reflect/Method;
+
+.field public static final g:Landroid/os/Handler;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lcom/clevertap/android/sdk/CleverTapInstanceConfig;Lo4/b;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 13
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v0, Landroid/app/Activity;
 
     .line 2
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    invoke-static {v0}, Ljava/util/Collections;->synchronizedMap(Ljava/util/Map;)Ljava/util/Map;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lj4/e;->d:Ljava/util/Map;
-
     .line 3
-    iput-object p1, p0, Lj4/e;->b:Ljava/lang/String;
+    new-instance v1, Landroid/os/Handler;
 
     .line 4
-    iput-object p2, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 5
-    iput-object p3, p0, Lj4/e;->c:Lo4/b;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 6
-    invoke-virtual {p0}, Lj4/e;->g()V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/lang/String;
-    .locals 2
-
-    const-string v0, "Product_Config_"
-
-    .line 1
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 2
-    iget-object v1, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    .line 3
-    iget-object v1, v1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->p:Ljava/lang/String;
-
-    .line 4
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "_"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v1, p0, Lj4/e;->b:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final b()Ljava/lang/String;
-    .locals 2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p0}, Lj4/e;->a()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "/"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "config_settings.json"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final c(Ljava/lang/String;)Lorg/json/JSONObject;
-    .locals 3
-
-    .line 1
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    .line 2
-    :try_start_0
-    new-instance v0, Lorg/json/JSONObject;
-
-    invoke-direct {v0, p1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object v0
-
-    :catch_0
-    move-exception p1
-
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 4
-    iget-object v0, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v0}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v1}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "LoadSettings failed: "
-
-    .line 5
-    invoke-static {v2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    .line 6
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
     .line 7
-    invoke-virtual {v0, v1, p1}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    :cond_0
-    const/4 p1, 0x0
-
-    return-object p1
-.end method
-
-.method public final declared-synchronized d()J
-    .locals 7
-
-    monitor-enter p0
-
-    const-wide/16 v0, 0x0
-
-    .line 1
-    :try_start_0
-    iget-object v2, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const-string v3, "ts"
-
-    invoke-interface {v2, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/String;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 2
-    :try_start_1
-    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_0
-
-    .line 3
-    invoke-static {v2}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
-
-    move-result-wide v0
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    double-to-long v0, v0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v2
-
-    .line 4
-    :try_start_2
-    invoke-virtual {v2}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 5
-    iget-object v3, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v3
-
-    iget-object v4, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v4}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v4
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "GetLastFetchTimeStampInMillis failed: "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 6
-    invoke-virtual {v2}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    .line 7
-    invoke-virtual {v3, v4, v2}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
     .line 8
-    :cond_0
-    :goto_0
-    monitor-exit p0
-
-    return-wide v0
-
-    :catchall_0
-    move-exception v0
-
-    monitor-exit p0
-
-    throw v0
-.end method
-
-.method public final declared-synchronized e()I
-    .locals 6
-
-    monitor-enter p0
-
-    const/4 v0, 0x5
-
-    .line 1
-    :try_start_0
-    iget-object v1, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const-string v2, "rc_n"
-
-    invoke-interface {v1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/String;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 2
-    :try_start_1
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    .line 3
-    invoke-static {v1}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
-
-    move-result-wide v0
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    double-to-int v0, v0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v1
-
-    .line 4
-    :try_start_2
-    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 5
-    iget-object v2, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v2}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
     move-result-object v2
-
-    iget-object v3, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v3}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v3
-
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v5, "GetNoOfCallsInAllowedWindow failed: "
-
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 6
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 7
-    invoke-virtual {v2, v3, v1}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 8
-    :cond_0
-    :goto_0
-    monitor-exit p0
-
-    return v0
-
-    :catchall_0
-    move-exception v0
-
-    monitor-exit p0
-
-    throw v0
-.end method
-
-.method public final declared-synchronized f()I
-    .locals 6
-
-    monitor-enter p0
-
-    const/16 v0, 0x3c
-
-    .line 1
-    :try_start_0
-    iget-object v1, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const-string v2, "rc_w"
-
-    invoke-interface {v1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/String;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 2
-    :try_start_1
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    .line 3
-    invoke-static {v1}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
-
-    move-result-wide v0
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    double-to-int v0, v0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v1
-
-    .line 4
-    :try_start_2
-    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 5
-    iget-object v2, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v2}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v2
-
-    iget-object v3, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v3}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v3
-
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v5, "GetWindowIntervalInMinutes failed: "
-
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 6
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 7
-    invoke-virtual {v2, v3, v1}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 8
-    :cond_0
-    :goto_0
-    monitor-exit p0
-
-    return v0
-
-    :catchall_0
-    move-exception v0
-
-    monitor-exit p0
-
-    throw v0
-.end method
-
-.method public final g()V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const/4 v1, 0x5
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "rc_n"
-
-    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 2
-    iget-object v0, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const/16 v1, 0x3c
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "rc_w"
-
-    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 3
-    iget-object v0, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const/4 v1, 0x0
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "ts"
-
-    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 4
-    iget-object v0, p0, Lj4/e;->d:Ljava/util/Map;
-
-    sget-wide v1, Lj4/a;->a:J
-
-    invoke-static {v1, v2}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "fetch_min_interval_seconds"
-
-    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 5
-    iget-object v0, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v0}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    .line 6
-    invoke-static {v1}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "Settings loaded with default values: "
-
-    .line 7
-    invoke-static {v2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    .line 8
-    iget-object v3, p0, Lj4/e;->d:Ljava/util/Map;
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v1, v2}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final declared-synchronized h(Lo4/b;)V
-    .locals 4
-
-    monitor-enter p0
-
-    if-eqz p1, :cond_0
-
-    .line 1
-    :try_start_0
-    invoke-virtual {p0}, Lj4/e;->b()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Lo4/b;->b(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 2
-    invoke-virtual {p0, p1}, Lj4/e;->c(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object p1
-
-    .line 3
-    invoke-virtual {p0, p1}, Lj4/e;->i(Lorg/json/JSONObject;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p1
-
-    .line 4
-    :try_start_1
-    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 5
-    iget-object v0, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v0}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v1}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v1
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "LoadSettings failed while reading file: "
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 6
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 7
-    invoke-virtual {v0, v1, p1}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 8
-    :goto_0
-    monitor-exit p0
-
-    return-void
 
     .line 9
-    :cond_0
-    :try_start_2
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const-string v0, "fileutils can\'t be null"
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    :catchall_0
-    move-exception p1
-
-    monitor-exit p0
-
-    throw p1
-.end method
-
-.method public final declared-synchronized i(Lorg/json/JSONObject;)V
-    .locals 7
-
-    monitor-enter p0
-
-    if-nez p1, :cond_0
-
-    .line 1
-    monitor-exit p0
-
-    return-void
-
-    .line 2
-    :cond_0
-    :try_start_0
-    invoke-virtual {p1}, Lorg/json/JSONObject;->keys()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    .line 3
-    :cond_1
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    .line 4
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/String;
-
-    .line 5
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-nez v2, :cond_1
-
-    .line 6
-    :try_start_1
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    .line 7
-    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v2
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 8
-    :try_start_2
-    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_1
-
-    .line 9
-    iget-object v3, p0, Lj4/e;->d:Ljava/util/Map;
-
-    invoke-interface {v3, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v2
+    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
     .line 10
-    invoke-virtual {v2}, Ljava/lang/Throwable;->printStackTrace()V
-
     .line 11
-    iget-object v3, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {v3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v3
-
-    iget-object v4, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v4}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v4
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "Failed loading setting for key "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, " Error: "
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 12
-    invoke-virtual {v2}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
+    sput-object v1, Lj4/e;->g:Landroid/os/Handler;
 
     .line 13
-    invoke-virtual {v3, v4, v1}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_0
-
     .line 14
-    :cond_2
-    iget-object p1, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-virtual {p1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object p1
-
-    iget-object v0, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v0}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v0
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "LoadSettings completed with settings: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v2, p0, Lj4/e;->d:Ljava/util/Map;
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v0, v1}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    const/4 v1, 0x0
 
     .line 15
-    monitor-exit p0
-
-    return-void
-
-    :catchall_0
-    move-exception p1
-
-    monitor-exit p0
-
-    throw p1
-.end method
-
-.method public final j(Ljava/lang/String;I)V
-    .locals 4
-
-    .line 1
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v0, "rc_n"
-
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_2
-
-    const-string v0, "rc_w"
-
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_0
-
-    goto :goto_0
-
-    .line 2
-    :cond_0
-    monitor-enter p0
-
-    .line 3
     :try_start_0
-    invoke-virtual {p0}, Lj4/e;->f()I
+    const-string v2, "android.app.ActivityThread"
 
-    move-result p1
+    .line 16
+    .line 17
+    invoke-static {v2}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    if-lez p2, :cond_1
-
-    if-eq p1, p2, :cond_1
-
-    .line 4
-    iget-object p1, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const-string v0, "rc_w"
-
-    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-interface {p1, v0, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 5
-    invoke-virtual {p0}, Lj4/e;->k()V
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v2
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 6
-    :cond_1
-    monitor-exit p0
-
+    .line 21
     goto :goto_0
 
+    .line 22
     :catchall_0
-    move-exception p1
+    move-object v2, v1
 
-    monitor-exit p0
+    .line 23
+    :goto_0
+    sput-object v2, Lj4/e;->a:Ljava/lang/Class;
 
-    throw p1
+    .line 24
+    .line 25
+    const/4 v2, 0x1
 
-    .line 7
-    :cond_2
-    monitor-enter p0
-
-    .line 8
+    .line 26
     :try_start_1
-    invoke-virtual {p0}, Lj4/e;->e()I
+    const-string v3, "mMainThread"
 
-    move-result p1
+    .line 27
+    .line 28
+    invoke-virtual {v0, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    int-to-long v0, p1
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v3
 
-    if-lez p2, :cond_3
-
-    int-to-long v2, p2
-
-    cmp-long p1, v0, v2
-
-    if-eqz p1, :cond_3
-
-    .line 9
-    iget-object p1, p0, Lj4/e;->d:Ljava/util/Map;
-
-    const-string v0, "rc_n"
-
-    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-interface {p1, v0, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 10
-    invoke-virtual {p0}, Lj4/e;->k()V
+    .line 32
+    invoke-virtual {v3, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 11
-    :cond_3
-    monitor-exit p0
+    .line 33
+    .line 34
+    .line 35
+    goto :goto_1
 
-    :goto_0
-    return-void
-
+    .line 36
     :catchall_1
-    move-exception p1
+    move-object v3, v1
 
-    monitor-exit p0
+    .line 37
+    :goto_1
+    sput-object v3, Lj4/e;->b:Ljava/lang/reflect/Field;
 
-    throw p1
-.end method
+    .line 38
+    .line 39
+    :try_start_2
+    const-string v3, "mToken"
 
-.method public final declared-synchronized k()V
-    .locals 3
+    .line 40
+    .line 41
+    invoke-virtual {v0, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    monitor-enter p0
-
-    .line 1
-    :try_start_0
-    iget-object v0, p0, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    invoke-static {v0}, Ln4/a;->a(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ln4/b;
-
+    .line 42
+    .line 43
+    .line 44
     move-result-object v0
 
-    invoke-virtual {v0}, Ln4/b;->a()Ln4/k;
+    .line 45
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
+    .line 46
+    .line 47
+    .line 48
+    goto :goto_2
+
+    .line 49
+    :catchall_2
+    move-object v0, v1
+
+    .line 50
+    :goto_2
+    sput-object v0, Lj4/e;->c:Ljava/lang/reflect/Field;
+
+    .line 51
+    .line 52
+    sget-object v0, Lj4/e;->a:Ljava/lang/Class;
+
+    .line 53
+    .line 54
+    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    .line 55
+    .line 56
+    const-class v4, Landroid/os/IBinder;
+
+    .line 57
+    .line 58
+    const-string v5, "performStopActivity"
+
+    .line 59
+    .line 60
+    if-nez v0, :cond_0
+
+    .line 61
+    .line 62
+    :catchall_3
+    move-object v0, v1
+
+    .line 63
+    goto :goto_3
+
+    .line 64
+    :cond_0
+    :try_start_3
+    const-class v6, Ljava/lang/String;
+
+    .line 65
+    .line 66
+    filled-new-array {v4, v3, v6}, [Ljava/lang/Class;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v6
+
+    .line 70
+    invoke-virtual {v0, v5, v6}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 71
+    .line 72
+    .line 73
     move-result-object v0
 
-    .line 2
-    new-instance v1, Lj4/e$b;
+    .line 74
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
-    invoke-direct {v1, p0}, Lj4/e$b;-><init>(Lj4/e;)V
+    .line 75
+    .line 76
+    .line 77
+    :goto_3
+    sput-object v0, Lj4/e;->d:Ljava/lang/reflect/Method;
 
-    invoke-virtual {v0, v1}, Ln4/k;->a(Ln4/g;)Ln4/k;
+    .line 78
+    .line 79
+    sget-object v0, Lj4/e;->a:Ljava/lang/Class;
 
-    const-string v1, "ProductConfigSettings#updateConfigToFile"
+    .line 80
+    .line 81
+    if-nez v0, :cond_1
 
-    new-instance v2, Lj4/e$a;
+    .line 82
+    .line 83
+    :catchall_4
+    move-object v0, v1
 
-    invoke-direct {v2, p0}, Lj4/e$a;-><init>(Lj4/e;)V
+    .line 84
+    goto :goto_4
 
-    .line 3
-    invoke-virtual {v0, v1, v2}, Ln4/k;->b(Ljava/lang/String;Ljava/util/concurrent/Callable;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 85
+    :cond_1
+    :try_start_4
+    filled-new-array {v4, v3}, [Ljava/lang/Class;
 
-    .line 4
-    monitor-exit p0
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v3
 
+    .line 89
+    invoke-virtual {v0, v5, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_4
+
+    .line 94
+    .line 95
+    .line 96
+    :goto_4
+    sput-object v0, Lj4/e;->e:Ljava/lang/reflect/Method;
+
+    .line 97
+    .line 98
+    sget-object v0, Lj4/e;->a:Ljava/lang/Class;
+
+    .line 99
+    .line 100
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 101
+    .line 102
+    const/16 v4, 0x1a
+
+    .line 103
+    .line 104
+    if-eq v3, v4, :cond_2
+
+    .line 105
+    .line 106
+    const/16 v4, 0x1b
+
+    .line 107
+    .line 108
+    if-ne v3, v4, :cond_4
+
+    .line 109
+    .line 110
+    :cond_2
+    if-nez v0, :cond_3
+
+    .line 111
+    .line 112
+    goto :goto_5
+
+    .line 113
+    :cond_3
+    :try_start_5
+    const-string v3, "requestRelaunchActivity"
+
+    .line 114
+    .line 115
+    const-class v4, Landroid/os/IBinder;
+
+    .line 116
+    .line 117
+    const-class v5, Ljava/util/List;
+
+    .line 118
+    .line 119
+    const-class v6, Ljava/util/List;
+
+    .line 120
+    .line 121
+    sget-object v7, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    .line 122
+    .line 123
+    sget-object v8, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    .line 124
+    .line 125
+    const-class v9, Landroid/content/res/Configuration;
+
+    .line 126
+    .line 127
+    const-class v10, Landroid/content/res/Configuration;
+
+    .line 128
+    .line 129
+    move-object v11, v8
+
+    .line 130
+    move-object v12, v8
+
+    .line 131
+    filled-new-array/range {v4 .. v12}, [Ljava/lang/Class;
+
+    .line 132
+    .line 133
+    .line 134
+    move-result-object v4
+
+    .line 135
+    invoke-virtual {v0, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 136
+    .line 137
+    .line 138
+    move-result-object v0
+
+    .line 139
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_5
+
+    .line 140
+    .line 141
+    .line 142
+    move-object v1, v0
+
+    .line 143
+    :catchall_5
+    :cond_4
+    :goto_5
+    sput-object v1, Lj4/e;->f:Ljava/lang/reflect/Method;
+
+    .line 144
+    .line 145
     return-void
-
-    :catchall_0
-    move-exception v0
-
-    monitor-exit p0
-
-    throw v0
 .end method

@@ -1,19 +1,32 @@
-.class public interface abstract Lb3/h;
+.class public abstract synthetic Lb3/h;
 .super Ljava/lang/Object;
-.source "DataFetcherGenerator.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lb3/h$a;
-    }
-.end annotation
+# direct methods
+.method public static bridge synthetic a(Landroid/app/job/JobInfo$Builder;Ljava/lang/String;)V
+    .locals 0
 
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/job/JobInfo$Builder;->setTraceTag(Ljava/lang/String;)Landroid/app/job/JobInfo$Builder;
 
-# virtual methods
-.method public abstract a()Z
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method
 
-.method public abstract cancel()V
+.method public static bridge synthetic b(Landroid/text/StaticLayout$Builder;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/text/StaticLayout$Builder;->setUseBoundsForWidth(Z)Landroid/text/StaticLayout$Builder;
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
 .end method

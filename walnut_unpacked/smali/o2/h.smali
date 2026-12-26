@@ -1,156 +1,133 @@
 .class public final Lo2/h;
-.super Lo2/b;
-.source "ShapeLayer.java"
+.super Lcom/bumptech/glide/d;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final D:Li2/d;
+.field public final e:Lo2/g;
 
-.field public final E:Lo2/c;
+.field public final f:Le1/w0;
 
 
 # direct methods
-.method public constructor <init>(Lg2/d0;Lo2/f;Lo2/c;)V
-    .locals 2
+.method public constructor <init>(Lo2/g;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lo2/b;-><init>(Lg2/d0;Lo2/f;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p3, p0, Lo2/h;->E:Lo2/c;
-
     .line 3
-    new-instance p3, Ln2/n;
-
     .line 4
-    iget-object p2, p2, Lo2/f;->a:Ljava/util/List;
-
-    const-string v0, "__container"
-
-    const/4 v1, 0x0
+    iput-object p1, p0, Lo2/h;->e:Lo2/g;
 
     .line 5
-    invoke-direct {p3, v0, p2, v1}, Ln2/n;-><init>(Ljava/lang/String;Ljava/util/List;Z)V
-
     .line 6
-    new-instance p2, Li2/d;
-
-    invoke-direct {p2, p1, p0, p3}, Li2/d;-><init>(Lg2/d0;Lo2/b;Ln2/n;)V
-
-    iput-object p2, p0, Lo2/h;->D:Li2/d;
+    const/4 p1, 0x0
 
     .line 7
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    invoke-static {p1}, Landroidx/compose/runtime/d;->h(Ljava/lang/Object;)Le1/w0;
 
+    .line 8
+    .line 9
+    .line 10
     move-result-object p1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    .line 11
+    iput-object p1, p0, Lo2/h;->f:Le1/w0;
 
-    move-result-object p3
-
-    invoke-virtual {p2, p1, p3}, Li2/d;->d(Ljava/util/List;Ljava/util/List;)V
-
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+.method public final q(Lo2/g;)Z
     .locals 1
 
     .line 1
-    invoke-super {p0, p1, p2, p3}, Lo2/b;->b(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+    iget-object v0, p0, Lo2/h;->e:Lo2/g;
 
     .line 2
-    iget-object p2, p0, Lo2/h;->D:Li2/d;
-
-    iget-object v0, p0, Lo2/b;->o:Landroid/graphics/Matrix;
-
-    invoke-virtual {p2, p1, v0, p3}, Li2/d;->b(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
-
-    return-void
-.end method
-
-.method public final m(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
-    .locals 1
-
-    iget-object v0, p0, Lo2/h;->D:Li2/d;
-
-    invoke-virtual {v0, p1, p2, p3}, Li2/d;->g(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
-
-    return-void
-.end method
-
-.method public final n()Lx3/b0;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lo2/b;->q:Lo2/f;
-
-    .line 2
-    iget-object v0, v0, Lo2/f;->w:Lx3/b0;
-
-    if-eqz v0, :cond_0
-
-    return-object v0
-
     .line 3
-    :cond_0
-    iget-object v0, p0, Lo2/h;->E:Lo2/c;
+    if-ne p1, v0, :cond_0
 
     .line 4
-    iget-object v0, v0, Lo2/b;->q:Lo2/f;
-
     .line 5
-    iget-object v0, v0, Lo2/f;->w:Lx3/b0;
+    const/4 p1, 0x1
 
-    return-object v0
+    .line 6
+    return p1
+
+    .line 7
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 8
+    return p1
 .end method
 
-.method public final p()Lq2/j;
+.method public final r(Lo2/g;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lo2/b;->q:Lo2/f;
+    iget-object v0, p0, Lo2/h;->e:Lo2/g;
 
     .line 2
-    iget-object v0, v0, Lo2/f;->x:Lq2/j;
-
-    if-eqz v0, :cond_0
-
-    return-object v0
-
     .line 3
-    :cond_0
-    iget-object v0, p0, Lo2/h;->E:Lo2/c;
+    if-ne p1, v0, :cond_0
 
     .line 4
-    iget-object v0, v0, Lo2/b;->q:Lo2/f;
-
     .line 5
-    iget-object v0, v0, Lo2/f;->x:Lq2/j;
+    const/4 p1, 0x1
 
-    return-object v0
-.end method
+    .line 6
+    goto :goto_0
 
-.method public final u(Ll2/e;ILjava/util/List;Ll2/e;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ll2/e;",
-            "I",
-            "Ljava/util/List<",
-            "Ll2/e;",
-            ">;",
-            "Ll2/e;",
-            ")V"
-        }
-    .end annotation
+    .line 7
+    :cond_0
+    const/4 p1, 0x0
 
-    iget-object v0, p0, Lo2/h;->D:Li2/d;
+    .line 8
+    :goto_0
+    if-nez p1, :cond_1
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Li2/d;->h(Ll2/e;ILjava/util/List;Ll2/e;)V
+    .line 9
+    .line 10
+    const-string p1, "Check failed."
 
-    return-void
+    .line 11
+    .line 12
+    invoke-static {p1}, Lm2/a;->b(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    :cond_1
+    iget-object p1, p0, Lo2/h;->f:Le1/w0;
+
+    .line 16
+    .line 17
+    check-cast p1, Le1/d2;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Le1/d2;->getValue()Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    if-nez p1, :cond_2
+
+    .line 24
+    .line 25
+    const/4 p1, 0x0
+
+    .line 26
+    :cond_2
+    return-object p1
 .end method

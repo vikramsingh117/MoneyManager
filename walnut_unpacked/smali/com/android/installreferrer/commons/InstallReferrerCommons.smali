@@ -1,51 +1,60 @@
 .class public final Lcom/android/installreferrer/commons/InstallReferrerCommons;
 .super Ljava/lang/Object;
-.source "InstallReferrerCommons.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 .method public static logVerbose(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 1
-
-    const/4 v0, 0x2
+    .locals 0
 
     .line 1
-    invoke-static {p0, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
+    const/4 p1, 0x2
 
     .line 2
-    invoke-static {p0, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {p0, p1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
 
-    :cond_0
+    .line 3
+    .line 4
+    .line 5
     return-void
 .end method
 
 .method public static logWarn(Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
 
+    .line 1
     const/4 v0, 0x5
 
-    .line 1
+    .line 2
     invoke-static {p0, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
 
+    .line 3
+    .line 4
+    .line 5
     move-result v0
 
+    .line 6
     if-eqz v0, :cond_0
 
-    .line 2
+    .line 7
+    .line 8
     invoke-static {p0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
+    .line 9
+    .line 10
+    .line 11
     :cond_0
     return-void
 .end method

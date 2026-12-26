@@ -1,80 +1,29 @@
-.class public final Lj3/b;
+.class public abstract Lj3/b;
 .super Ljava/lang/Object;
-.source "BytesResource.java"
-
-# interfaces
-.implements Lb3/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lb3/v<",
-        "[B>;"
-    }
-.end annotation
-
-
-# instance fields
-.field public final p:[B
+# static fields
+.field public static final a:Lj3/a;
 
 
 # direct methods
-.method public constructor <init>([B)V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const-string v0, "Argument must not be null"
+    new-instance v0, Lj3/a;
 
     .line 2
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
-
     .line 3
-    iput-object p1, p0, Lj3/b;->p:[B
+    invoke-direct {v0}, Landroid/text/style/CharacterStyle;-><init>()V
 
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lj3/b;->a:Lj3/a;
+
+    .line 7
+    .line 8
     return-void
-.end method
-
-
-# virtual methods
-.method public final a()I
-    .locals 1
-
-    iget-object v0, p0, Lj3/b;->p:[B
-
-    array-length v0, v0
-
-    return v0
-.end method
-
-.method public final c()Ljava/lang/Class;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/lang/Class<",
-            "[B>;"
-        }
-    .end annotation
-
-    const-class v0, [B
-
-    return-object v0
-.end method
-
-.method public final d()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final get()Ljava/lang/Object;
-    .locals 1
-
-    iget-object v0, p0, Lj3/b;->p:[B
-
-    return-object v0
 .end method

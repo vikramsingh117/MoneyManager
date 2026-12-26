@@ -1,72 +1,173 @@
 .class public final Lo/b;
 .super Ljava/lang/Object;
-.source "ChainHead.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public a:Lo/d;
+.field public final synthetic d:I
 
-.field public b:Lo/d;
-
-.field public c:Lo/d;
-
-.field public d:Lo/d;
-
-.field public e:Lo/d;
-
-.field public f:Lo/d;
-
-.field public g:Lo/d;
-
-.field public h:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Lo/d;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public i:I
-
-.field public j:I
-
-.field public k:F
-
-.field public l:I
-
-.field public m:Z
-
-.field public n:Z
-
-.field public o:Z
-
-.field public p:Z
-
-.field public q:Z
+.field public final synthetic e:Landroidx/appcompat/widget/ActionBarOverlayLayout;
 
 
 # direct methods
-.method public constructor <init>(Lo/d;IZ)V
-    .locals 1
+.method public synthetic constructor <init>(Landroidx/appcompat/widget/ActionBarOverlayLayout;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/4 v0, 0x0
+    iput p2, p0, Lo/b;->d:I
 
     .line 2
-    iput v0, p0, Lo/b;->k:F
-
     .line 3
-    iput-object p1, p0, Lo/b;->a:Lo/d;
+    iput-object p1, p0, Lo/b;->e:Landroidx/appcompat/widget/ActionBarOverlayLayout;
 
     .line 4
-    iput p2, p0, Lo/b;->l:I
-
     .line 5
-    iput-boolean p3, p0, Lo/b;->m:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
+    .line 7
+    .line 8
     return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lo/b;->d:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lo/b;->e:Landroidx/appcompat/widget/ActionBarOverlayLayout;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Landroidx/appcompat/widget/ActionBarOverlayLayout;->b()V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v1, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->v:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 12
+    .line 13
+    invoke-virtual {v1}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    iget-object v2, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->v:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 18
+    .line 19
+    invoke-virtual {v2}, Landroid/view/View;->getHeight()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v2
+
+    .line 23
+    neg-int v2, v2
+
+    .line 24
+    int-to-float v2, v2
+
+    .line 25
+    invoke-virtual {v1, v2}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    iget-object v2, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->P:Lao/e;
+
+    .line 30
+    .line 31
+    invoke-virtual {v1, v2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    iput-object v1, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->O:Landroid/view/ViewPropertyAnimator;
+
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    :pswitch_0
+    iget-object v0, p0, Lo/b;->e:Landroidx/appcompat/widget/ActionBarOverlayLayout;
+
+    .line 39
+    .line 40
+    invoke-virtual {v0}, Landroidx/appcompat/widget/ActionBarOverlayLayout;->b()V
+
+    .line 41
+    .line 42
+    .line 43
+    iget-object v1, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->v:Landroidx/appcompat/widget/ActionBarContainer;
+
+    .line 44
+    .line 45
+    invoke-virtual {v1}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v1
+
+    .line 49
+    const/4 v2, 0x0
+
+    .line 50
+    invoke-virtual {v1, v2}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v1
+
+    .line 54
+    iget-object v2, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->P:Lao/e;
+
+    .line 55
+    .line 56
+    invoke-virtual {v1, v2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v1
+
+    .line 60
+    iput-object v1, v0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->O:Landroid/view/ViewPropertyAnimator;
+
+    .line 61
+    .line 62
+    return-void
+
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

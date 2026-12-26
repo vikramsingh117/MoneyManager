@@ -1,36 +1,213 @@
-.class public final Li1/c;
-.super Ljava/lang/Object;
-.source "FrameworkSQLiteOpenHelperFactory.java"
+.class public abstract Li1/c;
+.super Lkotlin/collections/g;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lh1/c$c;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+.implements Lh1/b;
 
 
 # virtual methods
-.method public final a(Lh1/c$b;)Lh1/c;
-    .locals 4
+.method public addAll(Ljava/util/Collection;)Lh1/b;
+    .locals 1
 
-    new-instance v0, Li1/b;
+    .line 1
+    invoke-interface {p0}, Lh1/b;->builder()Li1/f;
 
-    iget-object v1, p1, Lh1/c$b;->a:Landroid/content/Context;
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
 
-    iget-object v2, p1, Lh1/c$b;->b:Ljava/lang/String;
+    .line 5
+    invoke-virtual {v0, p1}, Li1/f;->addAll(Ljava/util/Collection;)Z
 
-    iget-object v3, p1, Lh1/c$b;->c:Lh1/c$a;
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Li1/f;->f()Lh1/b;
 
-    iget-boolean p1, p1, Lh1/c$b;->d:Z
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
 
-    invoke-direct {v0, v1, v2, v3, p1}, Li1/b;-><init>(Landroid/content/Context;Ljava/lang/String;Lh1/c$a;Z)V
+    .line 12
+    return-object p1
+.end method
 
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0, p1}, Lkotlin/collections/g;->indexOf(Ljava/lang/Object;)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    const/4 v0, -0x1
+
+    .line 6
+    if-eq p1, v0, :cond_0
+
+    .line 7
+    .line 8
+    const/4 p1, 0x1
+
+    .line 9
+    return p1
+
+    .line 10
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 11
+    return p1
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .locals 2
+
+    .line 1
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Ljava/util/Collection;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    move-object v0, p1
+
+    .line 9
+    check-cast v0, Ljava/util/Collection;
+
+    .line 10
+    .line 11
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    return v1
+
+    .line 18
+    :cond_0
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    :cond_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-eqz v0, :cond_2
+
+    .line 27
+    .line 28
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    invoke-virtual {p0, v0}, Li1/c;->contains(Ljava/lang/Object;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
+
+    .line 36
+    if-nez v0, :cond_1
+
+    .line 37
+    .line 38
+    const/4 p1, 0x0
+
+    .line 39
+    return p1
+
+    .line 40
+    :cond_2
+    return v1
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Lkotlin/collections/g;->listIterator(I)Ljava/util/ListIterator;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public final listIterator()Ljava/util/ListIterator;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Lkotlin/collections/g;->listIterator(I)Ljava/util/ListIterator;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public final subList(II)Ljava/util/List;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lh1/a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1, p2}, Lh1/a;-><init>(Li1/c;II)V
+
+    .line 4
+    .line 5
+    .line 6
     return-object v0
 .end method

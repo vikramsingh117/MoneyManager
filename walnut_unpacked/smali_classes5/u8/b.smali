@@ -1,6 +1,0 @@
-.class public Lu8/b;
-.super Landroid/os/Binder;
-.source "BaseStub.java"
-
-# interfaces
-.implements Landroid/os/IInterface;

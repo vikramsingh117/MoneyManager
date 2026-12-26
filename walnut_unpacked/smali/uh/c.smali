@@ -1,116 +1,103 @@
 .class public final Luh/c;
-.super Ljava/util/concurrent/atomic/AtomicReference;
-.source "RunnableDisposable.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Luh/b;
+.implements Lkotlin/jvm/functions/Function0;
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/util/concurrent/atomic/AtomicReference<",
-        "Ljava/lang/Runnable;",
-        ">;",
-        "Luh/b;"
-    }
-.end annotation
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Runnable;)V
+.method public synthetic constructor <init>(Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;I)V
     .locals 0
 
-    invoke-direct {p0, p1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+    .line 1
+    iput p2, p0, Luh/c;->d:I
 
+    .line 2
+    .line 3
+    iput-object p1, p0, Luh/c;->e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
-    .locals 1
-
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v0
-
-    if-nez v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    return v0
-.end method
-
-.method public final dispose()V
+.method public final invoke()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x0
+    iget v0, p0, Luh/c;->d:I
 
     .line 2
-    invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
     .line 3
-    check-cast v0, Ljava/lang/Runnable;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+    .line 5
+    .line 6
+    iget-object v0, p0, Luh/c;->e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
 
-    :cond_0
-    return-void
-.end method
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Lc/o;->g()Ly5/d;
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    const-string v0, "RunnableDisposable(disposed="
-
-    .line 1
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
+    .line 9
+    .line 10
+    .line 11
     move-result-object v0
 
-    .line 2
-    invoke-virtual {p0}, Luh/c;->a()Z
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v1, ", "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, ")"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
+    .line 12
     return-object v0
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Luh/c;->e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0}, Lc/o;->h()Landroidx/lifecycle/k1;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    return-object v0
+
+    .line 20
+    :pswitch_1
+    iget-object v0, p0, Luh/c;->e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;->f()Landroidx/lifecycle/i1;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    return-object v0
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

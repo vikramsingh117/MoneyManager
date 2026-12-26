@@ -1,40 +1,86 @@
-.class public interface abstract annotation Lqg/a;
-.super Ljava/lang/Object;
-.source "JsonAdapter.java"
-
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
+.class public final Lqg/a;
+.super Lm6/g1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/AnnotationDefault;
-    value = .subannotation Lqg/a;
-        nullSafe = true
-    .end subannotation
-.end annotation
+# instance fields
+.field public final u:Landroid/view/View;
 
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
-.end annotation
+.field public final v:Lcom/daamitt/walnut/app/customviews/CircleInImageView;
 
-.annotation runtime Ljava/lang/annotation/Target;
-    value = {
-        .enum Ljava/lang/annotation/ElementType;->TYPE:Ljava/lang/annotation/ElementType;,
-        .enum Ljava/lang/annotation/ElementType;->FIELD:Ljava/lang/annotation/ElementType;
-    }
-.end annotation
+.field public final w:Landroid/widget/TextView;
+
+.field public final synthetic x:Lmh/b;
 
 
-# virtual methods
-.method public abstract nullSafe()Z
-.end method
+# direct methods
+.method public constructor <init>(Lmh/b;Landroid/view/View;)V
+    .locals 1
 
-.method public abstract value()Ljava/lang/Class;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/lang/Class<",
-            "*>;"
-        }
-    .end annotation
+    .line 1
+    const-string v0, "view"
+
+    .line 2
+    .line 3
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object p1, p0, Lqg/a;->x:Lmh/b;
+
+    .line 7
+    .line 8
+    invoke-direct {p0, p2}, Lm6/g1;-><init>(Landroid/view/View;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object p2, p0, Lqg/a;->u:Landroid/view/View;
+
+    .line 12
+    .line 13
+    const p1, 0x7f0a01e7
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {p2, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    check-cast p1, Lcom/daamitt/walnut/app/customviews/CircleInImageView;
+
+    .line 21
+    .line 22
+    iput-object p1, p0, Lqg/a;->v:Lcom/daamitt/walnut/app/customviews/CircleInImageView;
+
+    .line 23
+    .line 24
+    const p1, 0x7f0a0601
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p2, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p1
+
+    .line 31
+    check-cast p1, Landroid/widget/TextView;
+
+    .line 32
+    .line 33
+    iput-object p1, p0, Lqg/a;->w:Landroid/widget/TextView;
+
+    .line 34
+    .line 35
+    return-void
 .end method

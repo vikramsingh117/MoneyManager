@@ -1,48 +1,83 @@
-.class public final Lc/e;
+.class public final synthetic Lc/e;
 .super Ljava/lang/Object;
-.source "AlertController.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic p:Landroid/view/View;
+.field public final synthetic d:I
 
-.field public final synthetic q:Landroid/view/View;
-
-.field public final synthetic r:Landroidx/appcompat/app/AlertController;
+.field public final synthetic e:Lc/o;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/appcompat/app/AlertController;Landroid/view/View;Landroid/view/View;)V
+.method public synthetic constructor <init>(Lc/o;I)V
     .locals 0
 
-    iput-object p1, p0, Lc/e;->r:Landroidx/appcompat/app/AlertController;
+    .line 1
+    iput p2, p0, Lc/e;->d:I
 
-    iput-object p2, p0, Lc/e;->p:Landroid/view/View;
+    .line 2
+    .line 3
+    iput-object p1, p0, Lc/e;->e:Lc/o;
 
-    iput-object p3, p0, Lc/e;->q:Landroid/view/View;
-
+    .line 4
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 3
+    .locals 1
 
-    iget-object v0, p0, Lc/e;->r:Landroidx/appcompat/app/AlertController;
+    .line 1
+    iget v0, p0, Lc/e;->d:I
 
-    iget-object v0, v0, Landroidx/appcompat/app/AlertController;->g:Landroidx/appcompat/app/AlertController$RecycleListView;
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
 
-    iget-object v1, p0, Lc/e;->p:Landroid/view/View;
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lc/e;->e:Lc/o;
 
-    iget-object v2, p0, Lc/e;->q:Landroid/view/View;
+    .line 7
+    .line 8
+    invoke-static {v0}, Lc/o;->t(Lc/o;)V
 
-    invoke-static {v0, v1, v2}, Landroidx/appcompat/app/AlertController;->c(Landroid/view/View;Landroid/view/View;Landroid/view/View;)V
-
+    .line 9
+    .line 10
+    .line 11
     return-void
+
+    .line 12
+    :pswitch_0
+    iget-object v0, p0, Lc/e;->e:Lc/o;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Landroid/app/Activity;->invalidateOptionsMenu()V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

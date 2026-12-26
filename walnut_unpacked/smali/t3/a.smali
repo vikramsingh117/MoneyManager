@@ -1,70 +1,99 @@
 .class public final Lt3/a;
 .super Ljava/lang/Object;
-.source "NoTransition.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lt3/a$a;
-    }
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<R:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final a:Lt3/a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lt3/a<",
-            "*>;"
-        }
-    .end annotation
-.end field
+.field public static final c:Lt3/a;
 
-.field public static final b:Lt3/a$a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lt3/b<",
-            "*>;"
-        }
-    .end annotation
-.end field
+.field public static final d:Lt3/a;
+
+
+# instance fields
+.field public final a:Z
+
+.field public final b:Ljava/lang/Throwable;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    new-instance v0, Lt3/a;
-
-    invoke-direct {v0}, Lt3/a;-><init>()V
-
-    sput-object v0, Lt3/a;->a:Lt3/a;
+    sget-boolean v0, Lt3/g;->v:Z
 
     .line 2
-    new-instance v0, Lt3/a$a;
+    .line 3
+    const/4 v1, 0x0
 
-    invoke-direct {v0}, Lt3/a$a;-><init>()V
+    .line 4
+    if-eqz v0, :cond_0
 
-    sput-object v0, Lt3/a;->b:Lt3/a$a;
+    .line 5
+    .line 6
+    sput-object v1, Lt3/a;->d:Lt3/a;
 
+    .line 7
+    .line 8
+    sput-object v1, Lt3/a;->c:Lt3/a;
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    new-instance v0, Lt3/a;
+
+    .line 12
+    .line 13
+    const/4 v2, 0x0
+
+    .line 14
+    invoke-direct {v0, v1, v2}, Lt3/a;-><init>(Ljava/lang/Throwable;Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lt3/a;->d:Lt3/a;
+
+    .line 18
+    .line 19
+    new-instance v0, Lt3/a;
+
+    .line 20
+    .line 21
+    const/4 v2, 0x1
+
+    .line 22
+    invoke-direct {v0, v1, v2}, Lt3/a;-><init>(Ljava/lang/Throwable;Z)V
+
+    .line 23
+    .line 24
+    .line 25
+    sput-object v0, Lt3/a;->c:Lt3/a;
+
+    .line 26
+    .line 27
     return-void
 .end method
 
-.method public constructor <init>()V
+.method public constructor <init>(Ljava/lang/Throwable;Z)V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p2, p0, Lt3/a;->a:Z
+
+    .line 5
+    .line 6
+    iput-object p1, p0, Lt3/a;->b:Ljava/lang/Throwable;
+
+    .line 7
+    .line 8
     return-void
 .end method

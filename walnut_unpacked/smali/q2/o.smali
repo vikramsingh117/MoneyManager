@@ -1,904 +1,361 @@
 .class public final Lq2/o;
-.super Ljava/lang/Object;
-.source "GradientColorParser.java"
-
-# interfaces
-.implements Lq2/l0;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lq2/l0<",
-        "Ln2/c;",
-        ">;"
-    }
-.end annotation
+.super Ly4/b;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public a:I
+.field public final synthetic d:Landroidx/compose/ui/platform/AndroidComposeView;
+
+.field public final synthetic e:Lp2/h0;
+
+.field public final synthetic f:Landroidx/compose/ui/platform/AndroidComposeView;
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;Lp2/h0;Landroidx/compose/ui/platform/AndroidComposeView;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lq2/o;->d:Landroidx/compose/ui/platform/AndroidComposeView;
 
     .line 2
-    iput p1, p0, Lq2/o;->a:I
+    .line 3
+    iput-object p2, p0, Lq2/o;->e:Lp2/h0;
 
+    .line 4
+    .line 5
+    iput-object p3, p0, Lq2/o;->f:Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ly4/b;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lr2/c;F)Ljava/lang/Object;
-    .locals 19
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    move-object/from16 v0, p0
+.method public final d(Landroid/view/View;Lz4/e;)V
+    .locals 7
 
     .line 1
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    iget-object v0, p2, Lz4/e;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
 
     .line 2
-    invoke-virtual/range {p1 .. p1}, Lr2/c;->m()I
-
-    move-result v2
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    if-ne v2, v4, :cond_0
-
-    const/4 v2, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v2, 0x0
-
-    :goto_0
-    if-eqz v2, :cond_1
-
     .line 3
-    invoke-virtual/range {p1 .. p1}, Lr2/c;->a()V
+    iget-object v1, p0, Ly4/b;->a:Landroid/view/View$AccessibilityDelegate;
 
     .line 4
-    :cond_1
-    :goto_1
-    invoke-virtual/range {p1 .. p1}, Lr2/c;->f()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_2
-
     .line 5
-    invoke-virtual/range {p1 .. p1}, Lr2/c;->h()D
-
-    move-result-wide v5
-
-    double-to-float v5, v5
-
-    invoke-static {v5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v5
-
-    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
+    invoke-virtual {v1, p1, v0}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
 
     .line 6
-    :cond_2
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    move-result v5
-
-    const/4 v6, 0x3
-
-    const/4 v7, 0x4
-
-    const/4 v8, 0x2
-
-    if-ne v5, v7, :cond_3
-
-    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Float;
-
-    invoke-virtual {v5}, Ljava/lang/Float;->floatValue()F
-
-    move-result v5
-
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    cmpl-float v5, v5, v9
-
-    if-nez v5, :cond_3
-
-    const/4 v5, 0x0
-
     .line 7
-    invoke-static {v5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v5
-
-    invoke-virtual {v1, v3, v5}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
-
     .line 8
-    invoke-static {v9}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v5
-
-    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget-object p1, p0, Lq2/o;->d:Landroidx/compose/ui/platform/AndroidComposeView;
 
     .line 9
-    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Float;
-
-    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 10
-    invoke-virtual {v1, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Float;
-
-    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget-object v1, p1, Landroidx/compose/ui/platform/AndroidComposeView;->K:Lq2/a0;
 
     .line 11
-    invoke-virtual {v1, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Float;
-
-    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 12
-    iput v8, v0, Lq2/o;->a:I
-
-    :cond_3
-    if-eqz v2, :cond_4
+    invoke-virtual {v1}, Lq2/a0;->v()Z
 
     .line 13
-    invoke-virtual/range {p1 .. p1}, Lr2/c;->c()V
-
     .line 14
-    :cond_4
-    iget v2, v0, Lq2/o;->a:I
-
-    const/4 v5, -0x1
-
-    if-ne v2, v5, :cond_5
-
     .line 15
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
     move-result v2
-
-    div-int/2addr v2, v7
-
-    iput v2, v0, Lq2/o;->a:I
 
     .line 16
-    :cond_5
-    iget v2, v0, Lq2/o;->a:I
-
-    new-array v5, v2, [F
+    if-eqz v2, :cond_0
 
     .line 17
-    new-array v9, v2, [I
-
-    const/4 v10, 0x0
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
-
     .line 18
-    :goto_2
-    iget v13, v0, Lq2/o;->a:I
-
-    mul-int/lit8 v13, v13, 0x4
-
-    if-ge v10, v13, :cond_b
+    const/4 v2, 0x0
 
     .line 19
-    div-int/lit8 v13, v10, 0x4
+    invoke-virtual {v0, v2}, Landroid/view/accessibility/AccessibilityNodeInfo;->setVisibleToUser(Z)V
 
     .line 20
-    invoke-virtual {v1, v10}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v14
-
-    check-cast v14, Ljava/lang/Float;
-
-    invoke-virtual {v14}, Ljava/lang/Float;->floatValue()F
-
-    move-result v14
-
-    float-to-double v14, v14
-
     .line 21
-    rem-int/lit8 v7, v10, 0x4
-
-    if-eqz v7, :cond_9
-
-    const-wide v16, 0x406fe00000000000L    # 255.0
-
-    if-eq v7, v4, :cond_8
-
-    if-eq v7, v8, :cond_7
-
-    if-eq v7, v6, :cond_6
-
-    goto :goto_3
-
-    :cond_6
-    mul-double v14, v14, v16
-
-    double-to-int v7, v14
-
-    const/16 v14, 0xff
-
     .line 22
-    invoke-static {v14, v11, v12, v7}, Landroid/graphics/Color;->argb(IIII)I
-
-    move-result v7
-
-    aput v7, v9, v13
-
-    goto :goto_3
-
-    :cond_7
-    mul-double v14, v14, v16
-
-    double-to-int v12, v14
-
-    goto :goto_3
-
-    :cond_8
-    mul-double v14, v14, v16
-
-    double-to-int v11, v14
-
-    goto :goto_3
-
-    :cond_9
-    if-lez v13, :cond_a
-
-    add-int/lit8 v7, v13, -0x1
+    :cond_0
+    iget-object v2, p0, Lq2/o;->e:Lp2/h0;
 
     .line 23
-    aget v7, v5, v7
-
-    double-to-float v4, v14
-
-    cmpl-float v7, v7, v4
-
-    if-ltz v7, :cond_a
-
-    const v7, 0x3c23d70a    # 0.01f
-
-    add-float/2addr v4, v7
-
     .line 24
-    aput v4, v5, v13
-
-    goto :goto_3
-
-    :cond_a
-    double-to-float v4, v14
+    invoke-virtual {v2}, Lp2/h0;->y()Lp2/h0;
 
     .line 25
-    aput v4, v5, v13
-
-    :goto_3
-    add-int/lit8 v10, v10, 0x1
-
-    const/4 v4, 0x1
-
-    const/4 v7, 0x4
-
-    goto :goto_2
-
     .line 26
-    :cond_b
-    new-instance v4, Ln2/c;
-
-    invoke-direct {v4, v5, v9}, Ln2/c;-><init>([F[I)V
-
     .line 27
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    move-result v6
-
-    if-gt v6, v13, :cond_c
-
-    goto/16 :goto_16
+    move-result-object v3
 
     .line 28
-    :cond_c
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    move-result v6
-
-    sub-int/2addr v6, v13
-
-    div-int/2addr v6, v8
+    :goto_0
+    const/4 v4, 0x0
 
     .line 29
-    new-array v7, v6, [F
+    if-eqz v3, :cond_2
 
     .line 30
-    new-array v10, v6, [F
-
-    const/4 v11, 0x0
-
     .line 31
-    :goto_4
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    move-result v12
-
-    if-ge v13, v12, :cond_e
+    iget-object v5, v3, Lp2/h0;->W:Lcom/google/android/gms/internal/measurement/gf;
 
     .line 32
-    rem-int/lit8 v12, v13, 0x2
-
-    if-nez v12, :cond_d
-
     .line 33
-    invoke-virtual {v1, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v12
-
-    check-cast v12, Ljava/lang/Float;
-
-    invoke-virtual {v12}, Ljava/lang/Float;->floatValue()F
-
-    move-result v12
-
-    aput v12, v7, v11
-
-    goto :goto_5
+    const/16 v6, 0x8
 
     .line 34
-    :cond_d
-    invoke-virtual {v1, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v12
-
-    check-cast v12, Ljava/lang/Float;
-
-    invoke-virtual {v12}, Ljava/lang/Float;->floatValue()F
-
-    move-result v12
-
-    aput v12, v10, v11
-
-    add-int/lit8 v11, v11, 0x1
-
-    :goto_5
-    add-int/lit8 v13, v13, 0x1
-
-    goto :goto_4
-
     .line 35
-    :cond_e
-    iget-object v1, v4, Ln2/c;->a:[F
+    invoke-virtual {v5, v6}, Lcom/google/android/gms/internal/measurement/gf;->f(I)Z
 
     .line 36
-    array-length v4, v1
-
-    if-nez v4, :cond_f
-
-    move-object v1, v7
-
-    goto :goto_b
-
-    :cond_f
-    if-nez v6, :cond_10
-
-    goto :goto_b
-
     .line 37
-    :cond_10
-    array-length v4, v1
-
-    add-int/2addr v4, v6
-
-    new-array v11, v4, [F
-
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    const/4 v14, 0x0
-
-    const/4 v15, 0x0
-
-    :goto_6
-    if-ge v12, v4, :cond_17
-
     .line 38
-    array-length v3, v1
-
-    const/high16 v17, 0x7fc00000    # Float.NaN
-
-    if-ge v14, v3, :cond_11
-
-    aget v3, v1, v14
-
-    goto :goto_7
-
-    :cond_11
-    const/high16 v3, 0x7fc00000    # Float.NaN
-
-    :goto_7
-    if-ge v15, v6, :cond_12
+    move-result v5
 
     .line 39
-    aget v17, v7, v15
+    if-eqz v5, :cond_1
 
     .line 40
-    :cond_12
-    invoke-static/range {v17 .. v17}, Ljava/lang/Float;->isNaN(F)Z
-
-    move-result v18
-
-    if-nez v18, :cond_16
-
-    cmpg-float v18, v3, v17
-
-    if-gez v18, :cond_13
-
-    goto :goto_9
-
     .line 41
-    :cond_13
-    invoke-static {v3}, Ljava/lang/Float;->isNaN(F)Z
-
-    move-result v18
-
-    if-nez v18, :cond_15
-
-    cmpg-float v18, v17, v3
-
-    if-gez v18, :cond_14
-
-    goto :goto_8
+    goto :goto_1
 
     .line 42
-    :cond_14
-    aput v3, v11, v12
-
-    add-int/lit8 v14, v14, 0x1
-
-    add-int/lit8 v15, v15, 0x1
-
-    add-int/lit8 v13, v13, 0x1
-
-    goto :goto_a
+    :cond_1
+    invoke-virtual {v3}, Lp2/h0;->y()Lp2/h0;
 
     .line 43
-    :cond_15
-    :goto_8
-    aput v17, v11, v12
-
-    add-int/lit8 v15, v15, 0x1
-
-    goto :goto_a
-
     .line 44
-    :cond_16
-    :goto_9
-    aput v3, v11, v12
-
-    add-int/lit8 v14, v14, 0x1
-
-    :goto_a
-    add-int/lit8 v12, v12, 0x1
-
-    const/4 v3, 0x0
-
-    goto :goto_6
-
-    :cond_17
-    if-nez v13, :cond_18
-
-    move-object v1, v11
-
-    goto :goto_b
-
-    :cond_18
-    sub-int/2addr v4, v13
-
     .line 45
-    invoke-static {v11, v4}, Ljava/util/Arrays;->copyOf([FI)[F
-
-    move-result-object v1
+    move-result-object v3
 
     .line 46
-    :goto_b
-    array-length v3, v1
+    goto :goto_0
 
     .line 47
-    new-array v4, v3, [I
-
-    const/4 v11, 0x0
-
-    :goto_c
-    if-ge v11, v3, :cond_25
+    :cond_2
+    move-object v3, v4
 
     .line 48
-    aget v12, v1, v11
+    :goto_1
+    if-eqz v3, :cond_3
 
     .line 49
-    invoke-static {v5, v12}, Ljava/util/Arrays;->binarySearch([FF)I
-
-    move-result v13
-
     .line 50
-    invoke-static {v7, v12}, Ljava/util/Arrays;->binarySearch([FF)I
-
-    move-result v14
-
-    const-string v15, "Unreachable code."
-
-    const/high16 v17, 0x437f0000    # 255.0f
-
-    if-ltz v13, :cond_1f
-
-    if-lez v14, :cond_19
-
-    goto/16 :goto_11
+    iget v3, v3, Lp2/h0;->e:I
 
     .line 51
-    :cond_19
-    aget v13, v9, v13
-
-    if-lt v6, v8, :cond_1e
-
-    const/4 v14, 0x0
-
     .line 52
-    aget v18, v7, v14
-
-    cmpg-float v14, v12, v18
-
-    if-gtz v14, :cond_1a
-
-    goto :goto_f
-
-    :cond_1a
-    const/4 v14, 0x1
-
-    :goto_d
-    if-ge v14, v6, :cond_1d
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 53
-    aget v18, v7, v14
-
-    cmpg-float v18, v18, v12
-
-    if-gez v18, :cond_1b
-
-    add-int/lit8 v8, v6, -0x1
-
-    if-eq v14, v8, :cond_1b
-
-    add-int/lit8 v14, v14, 0x1
-
-    const/4 v8, 0x2
-
-    goto :goto_d
-
-    :cond_1b
-    if-gtz v18, :cond_1c
-
     .line 54
-    aget v8, v10, v14
-
-    mul-float v8, v8, v17
-
-    float-to-int v8, v8
-
-    goto :goto_e
-
     .line 55
-    :cond_1c
-    aget v8, v7, v14
-
-    add-int/lit8 v15, v14, -0x1
-
-    aget v18, v7, v15
-
-    sub-float v8, v8, v18
+    move-result-object v4
 
     .line 56
-    aget v18, v7, v15
-
-    sub-float v12, v12, v18
-
-    div-float/2addr v12, v8
+    :cond_3
+    const/4 v3, -0x1
 
     .line 57
-    aget v8, v10, v15
-
-    aget v14, v10, v14
-
-    sget-object v15, Ls2/f;->a:Landroid/graphics/PointF;
-
-    sub-float/2addr v14, v8
-
-    mul-float v14, v14, v12
-
-    add-float/2addr v14, v8
-
-    mul-float v14, v14, v17
-
-    float-to-int v8, v14
+    if-eqz v4, :cond_4
 
     .line 58
-    :goto_e
-    invoke-static {v13}, Landroid/graphics/Color;->red(I)I
-
-    move-result v12
-
     .line 59
-    invoke-static {v13}, Landroid/graphics/Color;->green(I)I
-
-    move-result v14
+    invoke-virtual {p1}, Landroidx/compose/ui/platform/AndroidComposeView;->getSemanticsOwner()Lx2/o;
 
     .line 60
-    invoke-static {v13}, Landroid/graphics/Color;->blue(I)I
-
-    move-result v13
-
     .line 61
-    invoke-static {v8, v12, v14, v13}, Landroid/graphics/Color;->argb(IIII)I
-
-    move-result v8
-
-    goto :goto_10
-
     .line 62
-    :cond_1d
-    new-instance v1, Ljava/lang/IllegalArgumentException;
-
-    invoke-direct {v1, v15}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw v1
-
-    :cond_1e
-    :goto_f
-    const/4 v8, 0x0
+    move-result-object v5
 
     .line 63
-    aget v12, v10, v8
-
-    mul-float v12, v12, v17
-
-    float-to-int v8, v12
+    invoke-virtual {v5}, Lx2/o;->a()Lx2/m;
 
     .line 64
-    invoke-static {v13}, Landroid/graphics/Color;->red(I)I
-
-    move-result v12
-
     .line 65
-    invoke-static {v13}, Landroid/graphics/Color;->green(I)I
-
-    move-result v14
-
     .line 66
-    invoke-static {v13}, Landroid/graphics/Color;->blue(I)I
-
-    move-result v13
+    move-result-object v5
 
     .line 67
-    invoke-static {v8, v12, v14, v13}, Landroid/graphics/Color;->argb(IIII)I
-
-    move-result v8
+    iget v5, v5, Lx2/m;->g:I
 
     .line 68
-    :goto_10
-    aput v8, v4, v11
-
-    move/from16 v17, v2
-
-    const/4 v0, 0x0
-
-    goto/16 :goto_15
-
-    :cond_1f
-    :goto_11
-    if-gez v14, :cond_20
-
-    add-int/lit8 v14, v14, 0x1
-
-    neg-int v14, v14
-
     .line 69
-    :cond_20
-    aget v8, v10, v14
-
-    const/4 v13, 0x2
-
-    if-lt v2, v13, :cond_24
-
-    const/4 v14, 0x0
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
     .line 70
-    aget v18, v5, v14
-
-    cmpl-float v14, v12, v18
-
-    if-nez v14, :cond_21
-
-    goto :goto_13
-
-    :cond_21
-    const/4 v14, 0x1
-
-    :goto_12
-    if-ge v14, v2, :cond_23
-
     .line 71
-    aget v18, v5, v14
-
-    cmpg-float v18, v18, v12
-
-    if-gez v18, :cond_22
-
-    add-int/lit8 v13, v2, -0x1
-
-    if-eq v14, v13, :cond_22
-
-    add-int/lit8 v14, v14, 0x1
-
-    const/4 v13, 0x2
-
-    goto :goto_12
-
     .line 72
-    :cond_22
-    aget v13, v5, v14
-
-    add-int/lit8 v15, v14, -0x1
-
-    aget v18, v5, v15
-
-    sub-float v13, v13, v18
+    move-result v6
 
     .line 73
-    aget v18, v5, v15
-
-    sub-float v12, v12, v18
-
-    div-float/2addr v12, v13
+    if-ne v6, v5, :cond_5
 
     .line 74
-    aget v13, v9, v14
-
     .line 75
-    aget v14, v9, v15
-
-    mul-float v8, v8, v17
-
-    float-to-int v8, v8
+    :cond_4
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 76
-    invoke-static {v14}, Landroid/graphics/Color;->red(I)I
-
-    move-result v15
-
-    invoke-static {v13}, Landroid/graphics/Color;->red(I)I
-
-    move-result v0
-
-    invoke-static {v15, v0, v12}, Ls2/f;->e(IIF)I
-
-    move-result v0
-
     .line 77
-    invoke-static {v14}, Landroid/graphics/Color;->green(I)I
-
-    move-result v15
-
-    move/from16 v17, v2
-
-    invoke-static {v13}, Landroid/graphics/Color;->green(I)I
-
-    move-result v2
-
-    invoke-static {v15, v2, v12}, Ls2/f;->e(IIF)I
-
-    move-result v2
-
     .line 78
-    invoke-static {v14}, Landroid/graphics/Color;->blue(I)I
-
-    move-result v14
-
-    invoke-static {v13}, Landroid/graphics/Color;->blue(I)I
-
-    move-result v13
-
-    invoke-static {v14, v13, v12}, Ls2/f;->e(IIF)I
-
-    move-result v12
+    move-result-object v4
 
     .line 79
-    invoke-static {v8, v0, v2, v12}, Landroid/graphics/Color;->argb(IIII)I
-
-    move-result v0
-
-    move v2, v0
-
-    const/4 v0, 0x0
-
-    goto :goto_14
+    :cond_5
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
     .line 80
-    :cond_23
-    new-instance v0, Ljava/lang/IllegalArgumentException;
-
-    invoke-direct {v0, v15}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_24
-    :goto_13
-    move/from16 v17, v2
-
-    const/4 v0, 0x0
-
     .line 81
-    aget v2, v9, v0
-
     .line 82
-    :goto_14
-    aput v2, v4, v11
-
-    :goto_15
-    add-int/lit8 v11, v11, 0x1
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, v17
-
-    const/4 v8, 0x2
-
-    goto/16 :goto_c
+    move-result v4
 
     .line 83
-    :cond_25
-    new-instance v0, Ln2/c;
+    iput v4, p2, Lz4/e;->b:I
 
-    invoke-direct {v0, v1, v4}, Ln2/c;-><init>([F[I)V
+    .line 84
+    .line 85
+    iget-object p2, p0, Lq2/o;->f:Landroidx/compose/ui/platform/AndroidComposeView;
 
-    move-object v4, v0
+    .line 86
+    .line 87
+    invoke-virtual {v0, p2, v4}, Landroid/view/accessibility/AccessibilityNodeInfo;->setParent(Landroid/view/View;I)V
 
-    :goto_16
-    return-object v4
+    .line 88
+    .line 89
+    .line 90
+    iget v2, v2, Lp2/h0;->e:I
+
+    .line 91
+    .line 92
+    iget-object v4, v1, Lq2/a0;->E:Lv/t;
+
+    .line 93
+    .line 94
+    invoke-virtual {v4, v2}, Lv/t;->d(I)I
+
+    .line 95
+    .line 96
+    .line 97
+    move-result v4
+
+    .line 98
+    if-eq v4, v3, :cond_7
+
+    .line 99
+    .line 100
+    invoke-virtual {p1}, Landroidx/compose/ui/platform/AndroidComposeView;->getAndroidViewsHandler$ui_release()Lq2/u0;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v5
+
+    .line 104
+    invoke-static {v5, v4}, Lq2/h0;->E(Lq2/u0;I)Lr3/h;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v5
+
+    .line 108
+    if-eqz v5, :cond_6
+
+    .line 109
+    .line 110
+    invoke-virtual {v0, v5}, Landroid/view/accessibility/AccessibilityNodeInfo;->setTraversalBefore(Landroid/view/View;)V
+
+    .line 111
+    .line 112
+    .line 113
+    goto :goto_2
+
+    .line 114
+    :cond_6
+    invoke-virtual {v0, p2, v4}, Landroid/view/accessibility/AccessibilityNodeInfo;->setTraversalBefore(Landroid/view/View;I)V
+
+    .line 115
+    .line 116
+    .line 117
+    :goto_2
+    iget-object v4, v1, Lq2/a0;->G:Ljava/lang/String;
+
+    .line 118
+    .line 119
+    invoke-static {p1, v2, v0, v4}, Landroidx/compose/ui/platform/AndroidComposeView;->a(Landroidx/compose/ui/platform/AndroidComposeView;ILandroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+
+    .line 120
+    .line 121
+    .line 122
+    :cond_7
+    iget-object v4, v1, Lq2/a0;->F:Lv/t;
+
+    .line 123
+    .line 124
+    invoke-virtual {v4, v2}, Lv/t;->d(I)I
+
+    .line 125
+    .line 126
+    .line 127
+    move-result v4
+
+    .line 128
+    if-eq v4, v3, :cond_9
+
+    .line 129
+    .line 130
+    invoke-virtual {p1}, Landroidx/compose/ui/platform/AndroidComposeView;->getAndroidViewsHandler$ui_release()Lq2/u0;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object v3
+
+    .line 134
+    invoke-static {v3, v4}, Lq2/h0;->E(Lq2/u0;I)Lr3/h;
+
+    .line 135
+    .line 136
+    .line 137
+    move-result-object v3
+
+    .line 138
+    if-eqz v3, :cond_8
+
+    .line 139
+    .line 140
+    invoke-virtual {v0, v3}, Landroid/view/accessibility/AccessibilityNodeInfo;->setTraversalAfter(Landroid/view/View;)V
+
+    .line 141
+    .line 142
+    .line 143
+    goto :goto_3
+
+    .line 144
+    :cond_8
+    invoke-virtual {v0, p2, v4}, Landroid/view/accessibility/AccessibilityNodeInfo;->setTraversalAfter(Landroid/view/View;I)V
+
+    .line 145
+    .line 146
+    .line 147
+    :goto_3
+    iget-object p2, v1, Lq2/a0;->H:Ljava/lang/String;
+
+    .line 148
+    .line 149
+    invoke-static {p1, v2, v0, p2}, Landroidx/compose/ui/platform/AndroidComposeView;->a(Landroidx/compose/ui/platform/AndroidComposeView;ILandroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+
+    .line 150
+    .line 151
+    .line 152
+    :cond_9
+    return-void
 .end method

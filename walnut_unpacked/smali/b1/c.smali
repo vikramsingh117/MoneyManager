@@ -1,296 +1,308 @@
-.class public Lb1/c;
-.super Landroidx/preference/b;
-.source "MultiSelectListPreferenceDialogFragmentCompat.java"
+.class public final Lb1/c;
+.super Lfu/i;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lnu/d;
 
 
 # instance fields
-.field public L0:Ljava/util/HashSet;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public e:I
 
-.field public M0:Z
+.field public synthetic i:Lb1/l;
 
-.field public N0:[Ljava/lang/CharSequence;
+.field public synthetic v:Lb1/p1;
 
-.field public O0:[Ljava/lang/CharSequence;
+.field public synthetic w:Ljava/lang/Object;
+
+.field public final synthetic x:Lb1/o;
+
+.field public final synthetic y:F
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Lb1/o;FLkotlin/coroutines/Continuation;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroidx/preference/b;-><init>()V
+    iput-object p1, p0, Lb1/c;->x:Lb1/o;
 
     .line 2
-    new-instance v0, Ljava/util/HashSet;
+    .line 3
+    iput p2, p0, Lb1/c;->y:F
 
-    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+    .line 4
+    .line 5
+    const/4 p1, 0x4
 
-    iput-object v0, p0, Lb1/c;->L0:Ljava/util/HashSet;
+    .line 6
+    invoke-direct {p0, p1, p3}, Lfu/i;-><init>(ILkotlin/coroutines/Continuation;)V
 
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final A0(Landroidx/appcompat/app/d$a;)V
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lb1/c;->O0:[Ljava/lang/CharSequence;
-
-    array-length v0, v0
-
-    .line 2
-    new-array v1, v0, [Z
-
-    const/4 v2, 0x0
-
-    :goto_0
-    if-ge v2, v0, :cond_0
-
-    .line 3
-    iget-object v3, p0, Lb1/c;->L0:Ljava/util/HashSet;
-
-    iget-object v4, p0, Lb1/c;->O0:[Ljava/lang/CharSequence;
-
-    aget-object v4, v4, v2
-
-    invoke-interface {v4}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v3, v4}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    aput-boolean v3, v1, v2
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    .line 4
-    :cond_0
-    iget-object v0, p0, Lb1/c;->N0:[Ljava/lang/CharSequence;
-
-    new-instance v2, Lb1/c$a;
-
-    invoke-direct {v2, p0}, Lb1/c$a;-><init>(Lb1/c;)V
-
-    .line 5
-    iget-object p1, p1, Landroidx/appcompat/app/d$a;->a:Landroidx/appcompat/app/AlertController$b;
-
-    iput-object v0, p1, Landroidx/appcompat/app/AlertController$b;->q:[Ljava/lang/CharSequence;
-
-    .line 6
-    iput-object v2, p1, Landroidx/appcompat/app/AlertController$b;->z:Landroid/content/DialogInterface$OnMultiChoiceClickListener;
-
-    .line 7
-    iput-object v1, p1, Landroidx/appcompat/app/AlertController$b;->v:[Z
-
-    const/4 v0, 0x1
-
-    .line 8
-    iput-boolean v0, p1, Landroidx/appcompat/app/AlertController$b;->w:Z
-
-    return-void
-.end method
-
-.method public final L(Landroid/os/Bundle;)V
+.method public final c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/preference/b;->L(Landroid/os/Bundle;)V
-
-    const/4 v0, 0x0
-
-    if-nez p1, :cond_1
+    check-cast p1, Lb1/l;
 
     .line 2
-    invoke-virtual {p0}, Landroidx/preference/b;->x0()Landroidx/preference/DialogPreference;
-
-    move-result-object p1
-
-    check-cast p1, Landroidx/preference/MultiSelectListPreference;
-
     .line 3
-    iget-object v1, p1, Landroidx/preference/MultiSelectListPreference;->h0:[Ljava/lang/CharSequence;
-
-    if-eqz v1, :cond_0
+    check-cast p2, Lb1/p1;
 
     .line 4
-    iget-object v1, p1, Landroidx/preference/MultiSelectListPreference;->i0:[Ljava/lang/CharSequence;
-
-    if-eqz v1, :cond_0
-
     .line 5
-    iget-object v1, p0, Lb1/c;->L0:Ljava/util/HashSet;
-
-    invoke-virtual {v1}, Ljava/util/HashSet;->clear()V
+    check-cast p4, Lkotlin/coroutines/Continuation;
 
     .line 6
-    iget-object v1, p0, Lb1/c;->L0:Ljava/util/HashSet;
-
     .line 7
-    iget-object v2, p1, Landroidx/preference/MultiSelectListPreference;->j0:Ljava/util/HashSet;
+    new-instance v0, Lb1/c;
 
     .line 8
-    invoke-interface {v1, v2}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
-
     .line 9
-    iput-boolean v0, p0, Lb1/c;->M0:Z
+    iget-object v1, p0, Lb1/c;->x:Lb1/o;
 
     .line 10
-    iget-object v0, p1, Landroidx/preference/MultiSelectListPreference;->h0:[Ljava/lang/CharSequence;
-
     .line 11
-    iput-object v0, p0, Lb1/c;->N0:[Ljava/lang/CharSequence;
+    iget v2, p0, Lb1/c;->y:F
 
     .line 12
-    iget-object p1, p1, Landroidx/preference/MultiSelectListPreference;->i0:[Ljava/lang/CharSequence;
-
     .line 13
-    iput-object p1, p0, Lb1/c;->O0:[Ljava/lang/CharSequence;
+    invoke-direct {v0, v1, v2, p4}, Lb1/c;-><init>(Lb1/o;FLkotlin/coroutines/Continuation;)V
 
-    goto :goto_0
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, v0, Lb1/c;->i:Lb1/l;
+
+    .line 17
+    .line 18
+    iput-object p2, v0, Lb1/c;->v:Lb1/p1;
+
+    .line 19
+    .line 20
+    iput-object p3, v0, Lb1/c;->w:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0, p1}, Lb1/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+
+    .line 1
+    sget-object v0, Leu/a;->d:Leu/a;
+
+    .line 2
+    .line 3
+    iget v1, p0, Lb1/c;->e:I
+
+    .line 4
+    .line 5
+    const/4 v2, 0x1
+
+    .line 6
+    if-eqz v1, :cond_1
+
+    .line 7
+    .line 8
+    if-ne v1, v2, :cond_0
+
+    .line 9
+    .line 10
+    invoke-static {p1}, Lcom/bumptech/glide/f;->P(Ljava/lang/Object;)V
+
+    .line 11
+    .line 12
+    .line 13
+    goto :goto_1
 
     .line 14
     :cond_0
     new-instance p1, Ljava/lang/IllegalStateException;
 
-    const-string v0, "MultiSelectListPreference requires an entries array and an entryValues array."
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
     .line 15
-    :cond_1
-    iget-object v1, p0, Lb1/c;->L0:Ljava/util/HashSet;
-
-    invoke-virtual {v1}, Ljava/util/HashSet;->clear()V
-
     .line 16
-    iget-object v1, p0, Lb1/c;->L0:Ljava/util/HashSet;
-
-    const-string v2, "MultiSelectListPreferenceDialogFragmentCompat.values"
-
-    invoke-virtual {p1, v2}, Landroid/os/Bundle;->getStringArrayList(Ljava/lang/String;)Ljava/util/ArrayList;
-
-    move-result-object v2
-
-    invoke-interface {v1, v2}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
-
-    const-string v1, "MultiSelectListPreferenceDialogFragmentCompat.changed"
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
 
     .line 17
-    invoke-virtual {p1, v1, v0}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v0
-
-    iput-boolean v0, p0, Lb1/c;->M0:Z
-
-    const-string v0, "MultiSelectListPreferenceDialogFragmentCompat.entries"
-
     .line 18
-    invoke-virtual {p1, v0}, Landroid/os/Bundle;->getCharSequenceArray(Ljava/lang/String;)[Ljava/lang/CharSequence;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lb1/c;->N0:[Ljava/lang/CharSequence;
-
-    const-string v0, "MultiSelectListPreferenceDialogFragmentCompat.entryValues"
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 19
-    invoke-virtual {p1, v0}, Landroid/os/Bundle;->getCharSequenceArray(Ljava/lang/String;)[Ljava/lang/CharSequence;
+    .line 20
+    .line 21
+    throw p1
 
-    move-result-object p1
+    .line 22
+    :cond_1
+    invoke-static {p1}, Lcom/bumptech/glide/f;->P(Ljava/lang/Object;)V
 
-    iput-object p1, p0, Lb1/c;->O0:[Ljava/lang/CharSequence;
+    .line 23
+    .line 24
+    .line 25
+    iget-object p1, p0, Lb1/c;->i:Lb1/l;
 
+    .line 26
+    .line 27
+    iget-object v1, p0, Lb1/c;->v:Lb1/p1;
+
+    .line 28
+    .line 29
+    iget-object v3, p0, Lb1/c;->w:Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    invoke-virtual {v1, v3}, Lb1/p1;->c(Ljava/lang/Object;)F
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v5
+
+    .line 35
+    invoke-static {v5}, Ljava/lang/Float;->isNaN(F)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v1
+
+    .line 39
+    if-nez v1, :cond_3
+
+    .line 40
+    .line 41
+    new-instance v1, Lou/z;
+
+    .line 42
+    .line 43
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    .line 44
+    .line 45
+    .line 46
+    iget-object v3, p0, Lb1/c;->x:Lb1/o;
+
+    .line 47
+    .line 48
+    invoke-virtual {v3}, Lb1/o;->e()F
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v4
+
+    .line 52
+    invoke-static {v4}, Ljava/lang/Float;->isNaN(F)Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v4
+
+    .line 56
+    if-eqz v4, :cond_2
+
+    .line 57
+    .line 58
+    const/4 v4, 0x0
+
+    .line 59
+    goto :goto_0
+
+    .line 60
+    :cond_2
+    invoke-virtual {v3}, Lb1/o;->e()F
+
+    .line 61
+    .line 62
+    .line 63
+    move-result v4
+
+    .line 64
     :goto_0
-    return-void
-.end method
+    iput v4, v1, Lou/z;->d:F
 
-.method public final V(Landroid/os/Bundle;)V
-    .locals 2
+    .line 65
+    .line 66
+    iget-object v7, v3, Lb1/o;->c:Ly/i;
 
-    .line 1
-    invoke-super {p0, p1}, Landroidx/preference/b;->V(Landroid/os/Bundle;)V
+    .line 67
+    .line 68
+    new-instance v8, La1/w2;
 
-    .line 2
-    new-instance v0, Ljava/util/ArrayList;
+    .line 69
+    .line 70
+    const/4 v3, 0x7
 
-    iget-object v1, p0, Lb1/c;->L0:Ljava/util/HashSet;
+    .line 71
+    invoke-direct {v8, v3, p1, v1}, La1/w2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
-    const-string v1, "MultiSelectListPreferenceDialogFragmentCompat.values"
-
-    invoke-virtual {p1, v1, v0}, Landroid/os/Bundle;->putStringArrayList(Ljava/lang/String;Ljava/util/ArrayList;)V
-
-    .line 3
-    iget-boolean v0, p0, Lb1/c;->M0:Z
-
-    const-string v1, "MultiSelectListPreferenceDialogFragmentCompat.changed"
-
-    invoke-virtual {p1, v1, v0}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
-
-    .line 4
-    iget-object v0, p0, Lb1/c;->N0:[Ljava/lang/CharSequence;
-
-    const-string v1, "MultiSelectListPreferenceDialogFragmentCompat.entries"
-
-    invoke-virtual {p1, v1, v0}, Landroid/os/Bundle;->putCharSequenceArray(Ljava/lang/String;[Ljava/lang/CharSequence;)V
-
-    .line 5
-    iget-object v0, p0, Lb1/c;->O0:[Ljava/lang/CharSequence;
-
-    const-string v1, "MultiSelectListPreferenceDialogFragmentCompat.entryValues"
-
-    invoke-virtual {p1, v1, v0}, Landroid/os/Bundle;->putCharSequenceArray(Ljava/lang/String;[Ljava/lang/CharSequence;)V
-
-    return-void
-.end method
-
-.method public final z0(Z)V
-    .locals 1
-
-    if-eqz p1, :cond_0
-
-    .line 1
-    iget-boolean p1, p0, Lb1/c;->M0:Z
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    invoke-virtual {p0}, Landroidx/preference/b;->x0()Landroidx/preference/DialogPreference;
-
-    move-result-object p1
-
-    check-cast p1, Landroidx/preference/MultiSelectListPreference;
-
-    .line 3
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 4
-    iget-object v0, p0, Lb1/c;->L0:Ljava/util/HashSet;
-
-    invoke-virtual {p1, v0}, Landroidx/preference/MultiSelectListPreference;->X(Ljava/util/Set;)V
-
-    :cond_0
+    .line 72
+    .line 73
+    .line 74
     const/4 p1, 0x0
 
-    .line 5
-    iput-boolean p1, p0, Lb1/c;->M0:Z
+    .line 75
+    iput-object p1, p0, Lb1/c;->i:Lb1/l;
 
-    return-void
+    .line 76
+    .line 77
+    iput-object p1, p0, Lb1/c;->v:Lb1/p1;
+
+    .line 78
+    .line 79
+    iput v2, p0, Lb1/c;->e:I
+
+    .line 80
+    .line 81
+    iget v6, p0, Lb1/c;->y:F
+
+    .line 82
+    .line 83
+    move-object v9, p0
+
+    .line 84
+    invoke-static/range {v4 .. v9}, Ly/d;->c(FFFLy/i;Lkotlin/jvm/functions/Function2;Lfu/i;)Ljava/lang/Object;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object p1
+
+    .line 88
+    if-ne p1, v0, :cond_3
+
+    .line 89
+    .line 90
+    return-object v0
+
+    .line 91
+    :cond_3
+    :goto_1
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 92
+    .line 93
+    return-object p1
 .end method

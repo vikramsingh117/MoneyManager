@@ -1,35 +1,3 @@
-.class public interface abstract Lmg/c;
+.class public abstract Lmg/c;
 .super Ljava/lang/Object;
-.source "FirebaseRemoteConfigValue.java"
-
-
-# virtual methods
-.method public abstract a()I
-.end method
-
-.method public abstract b()D
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/IllegalArgumentException;
-        }
-    .end annotation
-.end method
-
-.method public abstract c()Ljava/lang/String;
-.end method
-
-.method public abstract d()J
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/IllegalArgumentException;
-        }
-    .end annotation
-.end method
-
-.method public abstract e()Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/IllegalArgumentException;
-        }
-    .end annotation
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"

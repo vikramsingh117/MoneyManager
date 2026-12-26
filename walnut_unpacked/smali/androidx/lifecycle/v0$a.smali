@@ -1,9 +1,9 @@
 .class public final Landroidx/lifecycle/v0$a;
 .super Ljava/lang/Object;
-.source "ServiceLifecycleDispatcher.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/app/Application$ActivityLifecycleCallbacks;
 
 
 # annotations
@@ -12,62 +12,451 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x9
+    accessFlags = 0x19
     name = "a"
 .end annotation
 
 
-# instance fields
-.field public final p:Landroidx/lifecycle/b0;
-
-.field public final q:Landroidx/lifecycle/q$b;
-
-.field public r:Z
+# static fields
+.field public static final Companion:Landroidx/lifecycle/u0;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/b0;Landroidx/lifecycle/q$b;)V
+.method static constructor <clinit>()V
     .locals 1
+
+    .line 1
+    new-instance v0, Landroidx/lifecycle/u0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Landroidx/lifecycle/v0$a;->Companion:Landroidx/lifecycle/u0;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x0
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final registerIn(Landroid/app/Activity;)V
+    .locals 1
+    .param p0    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    sget-object v0, Landroidx/lifecycle/v0$a;->Companion:Landroidx/lifecycle/u0;
 
     .line 2
-    iput-boolean v0, p0, Landroidx/lifecycle/v0$a;->r:Z
-
     .line 3
-    iput-object p1, p0, Landroidx/lifecycle/v0$a;->p:Landroidx/lifecycle/b0;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
-    iput-object p2, p0, Landroidx/lifecycle/v0$a;->q:Landroidx/lifecycle/q$b;
+    .line 5
+    .line 6
+    const-string v0, "activity"
 
+    .line 7
+    .line 8
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    new-instance v0, Landroidx/lifecycle/v0$a;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Landroidx/lifecycle/v0$a;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {p0, v0}, La2/h;->h(Landroid/app/Activity;Landroidx/lifecycle/v0$a;)V
+
+    .line 17
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/os/Bundle;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
 
     .line 1
-    iget-boolean v0, p0, Landroidx/lifecycle/v0$a;->r:Z
-
-    if-nez v0, :cond_0
+    const-string p2, "activity"
 
     .line 2
-    iget-object v0, p0, Landroidx/lifecycle/v0$a;->p:Landroidx/lifecycle/b0;
-
-    iget-object v1, p0, Landroidx/lifecycle/v0$a;->q:Landroidx/lifecycle/q$b;
-
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/b0;->f(Landroidx/lifecycle/q$b;)V
-
-    const/4 v0, 0x1
-
     .line 3
-    iput-boolean v0, p0, Landroidx/lifecycle/v0$a;->r:Z
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :cond_0
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onActivityDestroyed(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onActivityPaused(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onActivityPostCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/os/Bundle;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string p2, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget p2, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    sget-object p2, Landroidx/lifecycle/r;->ON_CREATE:Landroidx/lifecycle/r;
+
+    .line 9
+    .line 10
+    invoke-static {p1, p2}, Landroidx/lifecycle/t0;->a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public onActivityPostResumed(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget v0, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    sget-object v0, Landroidx/lifecycle/r;->ON_RESUME:Landroidx/lifecycle/r;
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Landroidx/lifecycle/t0;->a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public onActivityPostStarted(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget v0, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    sget-object v0, Landroidx/lifecycle/r;->ON_START:Landroidx/lifecycle/r;
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Landroidx/lifecycle/t0;->a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public onActivityPreDestroyed(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget v0, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    sget-object v0, Landroidx/lifecycle/r;->ON_DESTROY:Landroidx/lifecycle/r;
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Landroidx/lifecycle/t0;->a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public onActivityPrePaused(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget v0, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    sget-object v0, Landroidx/lifecycle/r;->ON_PAUSE:Landroidx/lifecycle/r;
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Landroidx/lifecycle/t0;->a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public onActivityPreStopped(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget v0, Landroidx/lifecycle/v0;->e:I
+
+    .line 7
+    .line 8
+    sget-object v0, Landroidx/lifecycle/r;->ON_STOP:Landroidx/lifecycle/r;
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Landroidx/lifecycle/t0;->a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public onActivityResumed(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/os/Bundle;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string p1, "bundle"
+
+    .line 7
+    .line 8
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public onActivityStarted(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onActivityStopped(Landroid/app/Activity;)V
+    .locals 1
+    .param p1    # Landroid/app/Activity;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

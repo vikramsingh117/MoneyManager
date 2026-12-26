@@ -1,349 +1,538 @@
 .class public Landroidx/cardview/widget/CardView;
 .super Landroid/widget/FrameLayout;
-.source "CardView.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final w:[I
+.field public static final x:[I
 
-.field public static final x:Ltc/d;
+.field public static final y:Ln5/c;
 
 
 # instance fields
-.field public p:Z
+.field public d:Z
 
-.field public q:Z
+.field public e:Z
 
-.field public r:I
+.field public final i:Landroid/graphics/Rect;
 
-.field public s:I
+.field public final v:Landroid/graphics/Rect;
 
-.field public final t:Landroid/graphics/Rect;
-
-.field public final u:Landroid/graphics/Rect;
-
-.field public final v:Landroidx/cardview/widget/CardView$a;
+.field public final w:Ly0/i;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
-
-    const/4 v0, 0x1
-
-    new-array v0, v0, [I
-
-    const/4 v1, 0x0
-
-    const v2, 0x1010031
-
-    aput v2, v0, v1
+    .locals 2
 
     .line 1
-    sput-object v0, Landroidx/cardview/widget/CardView;->w:[I
+    const v0, 0x1010031
 
     .line 2
-    new-instance v0, Ltc/d;
+    .line 3
+    .line 4
+    filled-new-array {v0}, [I
 
-    invoke-direct {v0}, Ltc/d;-><init>()V
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
 
-    sput-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
+    .line 8
+    sput-object v0, Landroidx/cardview/widget/CardView;->x:[I
 
+    .line 9
+    .line 10
+    new-instance v0, Ln5/c;
+
+    .line 11
+    .line 12
+    const/16 v1, 0xb
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1}, Ln5/c;-><init>(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Landroidx/cardview/widget/CardView;->y:Ln5/c;
+
+    .line 18
+    .line 19
     return-void
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 9
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
     .line 1
-    sget v0, Landroidx/cardview/R$attr;->cardViewStyle:I
+    const v0, 0x7f0400c5
 
     .line 2
+    .line 3
+    .line 4
     invoke-direct {p0, p1, p2, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    .line 3
+    .line 5
+    .line 6
+    .line 7
     new-instance v1, Landroid/graphics/Rect;
 
+    .line 8
+    .line 9
     invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v1, p0, Landroidx/cardview/widget/CardView;->t:Landroid/graphics/Rect;
+    .line 10
+    .line 11
+    .line 12
+    iput-object v1, p0, Landroidx/cardview/widget/CardView;->i:Landroid/graphics/Rect;
 
-    .line 4
+    .line 13
+    .line 14
     new-instance v2, Landroid/graphics/Rect;
 
+    .line 15
+    .line 16
     invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v2, p0, Landroidx/cardview/widget/CardView;->u:Landroid/graphics/Rect;
+    .line 17
+    .line 18
+    .line 19
+    iput-object v2, p0, Landroidx/cardview/widget/CardView;->v:Landroid/graphics/Rect;
 
-    .line 5
-    new-instance v2, Landroidx/cardview/widget/CardView$a;
+    .line 20
+    .line 21
+    new-instance v2, Ly0/i;
 
-    invoke-direct {v2, p0}, Landroidx/cardview/widget/CardView$a;-><init>(Landroidx/cardview/widget/CardView;)V
+    .line 22
+    .line 23
+    invoke-direct {v2, p0}, Ly0/i;-><init>(Landroidx/cardview/widget/CardView;)V
 
-    iput-object v2, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    .line 24
+    .line 25
+    .line 26
+    iput-object v2, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    .line 6
-    sget-object v3, Landroidx/cardview/R$styleable;->CardView:[I
+    .line 27
+    .line 28
+    sget-object v3, Lt/a;->a:[I
 
-    sget v4, Landroidx/cardview/R$style;->CardView:I
+    .line 29
+    .line 30
+    const v4, 0x7f140132
 
+    .line 31
+    .line 32
+    .line 33
     invoke-virtual {p1, p2, v3, v0, v4}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
+    .line 34
+    .line 35
+    .line 36
     move-result-object p1
 
-    .line 7
-    sget p2, Landroidx/cardview/R$styleable;->CardView_cardBackgroundColor:I
+    .line 37
+    const/4 p2, 0x2
 
+    .line 38
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
+    .line 39
+    .line 40
+    .line 41
     move-result v0
 
-    const/4 v3, 0x0
+    .line 42
+    const/4 v3, 0x3
 
+    .line 43
+    const/4 v4, 0x0
+
+    .line 44
     if-eqz v0, :cond_0
 
-    .line 8
+    .line 45
+    .line 46
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
+    .line 47
+    .line 48
+    .line 49
     move-result-object p2
 
+    .line 50
     goto :goto_1
 
-    .line 9
+    .line 51
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p2
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
 
-    sget-object v0, Landroidx/cardview/widget/CardView;->w:[I
+    .line 55
+    sget-object v5, Landroidx/cardview/widget/CardView;->x:[I
 
-    invoke-virtual {p2, v0}, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
+    .line 56
+    .line 57
+    invoke-virtual {v0, v5}, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
 
-    move-result-object p2
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v0
 
-    .line 10
-    invoke-virtual {p2, v3, v3}, Landroid/content/res/TypedArray;->getColor(II)I
+    .line 61
+    invoke-virtual {v0, v4, v4}, Landroid/content/res/TypedArray;->getColor(II)I
 
-    move-result v0
+    .line 62
+    .line 63
+    .line 64
+    move-result v5
 
-    .line 11
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    .line 65
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
 
-    const/4 p2, 0x3
+    .line 66
+    .line 67
+    .line 68
+    new-array v0, v3, [F
 
-    new-array p2, p2, [F
+    .line 69
+    .line 70
+    invoke-static {v5, v0}, Landroid/graphics/Color;->colorToHSV(I[F)V
 
-    .line 12
-    invoke-static {v0, p2}, Landroid/graphics/Color;->colorToHSV(I[F)V
+    .line 71
+    .line 72
+    .line 73
+    aget p2, v0, p2
 
-    const/4 v0, 0x2
-
-    aget p2, p2, v0
-
+    .line 74
+    .line 75
     const/high16 v0, 0x3f000000    # 0.5f
 
+    .line 76
+    .line 77
     cmpl-float p2, p2, v0
 
+    .line 78
+    .line 79
     if-lez p2, :cond_1
 
-    .line 13
+    .line 80
+    .line 81
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
+    .line 82
+    .line 83
+    .line 84
     move-result-object p2
 
-    sget v0, Landroidx/cardview/R$color;->cardview_light_background:I
+    .line 85
+    const v0, 0x7f0600bf
 
+    .line 86
+    .line 87
+    .line 88
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getColor(I)I
 
+    .line 89
+    .line 90
+    .line 91
     move-result p2
 
+    .line 92
     goto :goto_0
 
-    .line 14
+    .line 93
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
+    .line 94
+    .line 95
+    .line 96
     move-result-object p2
 
-    sget v0, Landroidx/cardview/R$color;->cardview_dark_background:I
+    .line 97
+    const v0, 0x7f0600be
 
+    .line 98
+    .line 99
+    .line 100
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getColor(I)I
 
+    .line 101
+    .line 102
+    .line 103
     move-result p2
 
-    .line 15
+    .line 104
     :goto_0
     invoke-static {p2}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
+    .line 105
+    .line 106
+    .line 107
     move-result-object p2
 
-    .line 16
+    .line 108
     :goto_1
-    sget v0, Landroidx/cardview/R$styleable;->CardView_cardCornerRadius:I
+    const/4 v0, 0x0
 
-    const/4 v4, 0x0
+    .line 109
+    invoke-virtual {p1, v3, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    invoke-virtual {p1, v0, v4}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    .line 110
+    .line 111
+    .line 112
+    move-result v3
 
-    move-result v0
+    .line 113
+    const/4 v5, 0x4
 
-    .line 17
-    sget v5, Landroidx/cardview/R$styleable;->CardView_cardElevation:I
+    .line 114
+    invoke-virtual {p1, v5, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    invoke-virtual {p1, v5, v4}, Landroid/content/res/TypedArray;->getDimension(IF)F
-
+    .line 115
+    .line 116
+    .line 117
     move-result v5
 
-    .line 18
-    sget v6, Landroidx/cardview/R$styleable;->CardView_cardMaxElevation:I
+    .line 118
+    const/4 v6, 0x5
 
-    invoke-virtual {p1, v6, v4}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    .line 119
+    invoke-virtual {p1, v6, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v4
+    .line 120
+    .line 121
+    .line 122
+    move-result v0
 
-    .line 19
-    sget v6, Landroidx/cardview/R$styleable;->CardView_cardUseCompatPadding:I
+    .line 123
+    const/4 v6, 0x7
 
-    invoke-virtual {p1, v6, v3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    .line 124
+    invoke-virtual {p1, v6, v4}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
+    .line 125
+    .line 126
+    .line 127
     move-result v6
 
-    iput-boolean v6, p0, Landroidx/cardview/widget/CardView;->p:Z
+    .line 128
+    iput-boolean v6, p0, Landroidx/cardview/widget/CardView;->d:Z
 
-    .line 20
-    sget v6, Landroidx/cardview/R$styleable;->CardView_cardPreventCornerOverlap:I
+    .line 129
+    .line 130
+    const/4 v6, 0x6
 
+    .line 131
     const/4 v7, 0x1
 
+    .line 132
     invoke-virtual {p1, v6, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
+    .line 133
+    .line 134
+    .line 135
     move-result v6
 
-    iput-boolean v6, p0, Landroidx/cardview/widget/CardView;->q:Z
+    .line 136
+    iput-boolean v6, p0, Landroidx/cardview/widget/CardView;->e:Z
 
-    .line 21
-    sget v6, Landroidx/cardview/R$styleable;->CardView_contentPadding:I
+    .line 137
+    .line 138
+    const/16 v6, 0x8
 
-    invoke-virtual {p1, v6, v3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    .line 139
+    .line 140
+    invoke-virtual {p1, v6, v4}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 141
+    .line 142
+    .line 143
     move-result v6
 
-    .line 22
-    sget v8, Landroidx/cardview/R$styleable;->CardView_contentPaddingLeft:I
+    .line 144
+    const/16 v8, 0xa
 
+    .line 145
+    .line 146
     invoke-virtual {p1, v8, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 147
+    .line 148
+    .line 149
     move-result v8
 
+    .line 150
     iput v8, v1, Landroid/graphics/Rect;->left:I
 
-    .line 23
-    sget v8, Landroidx/cardview/R$styleable;->CardView_contentPaddingTop:I
+    .line 151
+    .line 152
+    const/16 v8, 0xc
 
+    .line 153
+    .line 154
     invoke-virtual {p1, v8, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 155
+    .line 156
+    .line 157
     move-result v8
 
+    .line 158
     iput v8, v1, Landroid/graphics/Rect;->top:I
 
-    .line 24
-    sget v8, Landroidx/cardview/R$styleable;->CardView_contentPaddingRight:I
+    .line 159
+    .line 160
+    const/16 v8, 0xb
 
+    .line 161
+    .line 162
     invoke-virtual {p1, v8, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 163
+    .line 164
+    .line 165
     move-result v8
 
+    .line 166
     iput v8, v1, Landroid/graphics/Rect;->right:I
 
-    .line 25
-    sget v8, Landroidx/cardview/R$styleable;->CardView_contentPaddingBottom:I
+    .line 167
+    .line 168
+    const/16 v8, 0x9
 
+    .line 169
+    .line 170
     invoke-virtual {p1, v8, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 171
+    .line 172
+    .line 173
     move-result v6
 
+    .line 174
     iput v6, v1, Landroid/graphics/Rect;->bottom:I
 
-    cmpl-float v1, v5, v4
+    .line 175
+    .line 176
+    cmpl-float v1, v5, v0
 
+    .line 177
+    .line 178
     if-lez v1, :cond_2
 
-    move v4, v5
+    .line 179
+    .line 180
+    move v0, v5
 
-    .line 26
+    .line 181
     :cond_2
-    sget v1, Landroidx/cardview/R$styleable;->CardView_android_minWidth:I
+    invoke-virtual {p1, v4, v4}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    invoke-virtual {p1, v1, v3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    .line 182
+    .line 183
+    .line 184
+    invoke-virtual {p1, v7, v4}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v1
-
-    iput v1, p0, Landroidx/cardview/widget/CardView;->r:I
-
-    .line 27
-    sget v1, Landroidx/cardview/R$styleable;->CardView_android_minHeight:I
-
-    invoke-virtual {p1, v1, v3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result v1
-
-    iput v1, p0, Landroidx/cardview/widget/CardView;->s:I
-
-    .line 28
+    .line 185
+    .line 186
+    .line 187
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    .line 29
-    sget-object p1, Landroidx/cardview/widget/CardView;->x:Ltc/d;
+    .line 188
+    .line 189
+    .line 190
+    new-instance p1, Lu/a;
 
-    .line 30
-    new-instance v1, Lk/b;
+    .line 191
+    .line 192
+    invoke-direct {p1, p2, v3}, Lu/a;-><init>(Landroid/content/res/ColorStateList;F)V
 
-    invoke-direct {v1, p2, v0}, Lk/b;-><init>(Landroid/content/res/ColorStateList;F)V
+    .line 193
+    .line 194
+    .line 195
+    iput-object p1, v2, Ly0/i;->e:Ljava/lang/Object;
 
-    .line 31
-    iput-object v1, v2, Landroidx/cardview/widget/CardView$a;->a:Landroid/graphics/drawable/Drawable;
+    .line 196
+    .line 197
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    .line 32
-    invoke-virtual {p0, v1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 33
+    .line 198
+    .line 199
+    .line 200
     invoke-virtual {p0, v7}, Landroid/view/View;->setClipToOutline(Z)V
 
-    .line 34
+    .line 201
+    .line 202
+    .line 203
     invoke-virtual {p0, v5}, Landroid/view/View;->setElevation(F)V
 
-    .line 35
-    invoke-virtual {p1, v2, v4}, Ltc/d;->G(Lk/a;F)V
+    .line 204
+    .line 205
+    .line 206
+    sget-object p1, Landroidx/cardview/widget/CardView;->y:Ln5/c;
 
+    .line 207
+    .line 208
+    invoke-virtual {p1, v2, v0}, Ln5/c;->k(Ly0/i;F)V
+
+    .line 209
+    .line 210
+    .line 211
     return-void
 .end method
 
-.method public static synthetic c(Landroidx/cardview/widget/CardView;IIII)V
+.method public static synthetic a(Landroidx/cardview/widget/CardView;IIII)V
     .locals 0
 
+    .line 1
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->setPadding(IIII)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
 .method public getCardBackgroundColor()Landroid/content/res/ColorStateList;
-    .locals 2
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
     .line 1
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
-
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
     .line 2
-    invoke-virtual {v0, v1}, Ltc/d;->w(Lk/a;)Lk/b;
-
-    move-result-object v0
-
     .line 3
-    iget-object v0, v0, Lk/b;->h:Landroid/content/res/ColorStateList;
+    iget-object v0, v0, Ly0/i;->e:Ljava/lang/Object;
 
+    .line 4
+    .line 5
+    check-cast v0, Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    check-cast v0, Lu/a;
+
+    .line 8
+    .line 9
+    iget-object v0, v0, Lu/a;->h:Landroid/content/res/ColorStateList;
+
+    .line 10
+    .line 11
     return-object v0
 .end method
 
@@ -351,154 +540,284 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
     .line 2
-    iget-object v0, v0, Landroidx/cardview/widget/CardView$a;->b:Landroidx/cardview/widget/CardView;
-
     .line 3
+    iget-object v0, v0, Ly0/i;->i:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Landroidx/cardview/widget/CardView;
+
+    .line 6
+    .line 7
     invoke-virtual {v0}, Landroid/view/View;->getElevation()F
 
+    .line 8
+    .line 9
+    .line 10
     move-result v0
 
+    .line 11
     return v0
 .end method
 
 .method public getContentPaddingBottom()I
     .locals 1
 
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->t:Landroid/graphics/Rect;
+    .line 1
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->i:Landroid/graphics/Rect;
 
+    .line 2
+    .line 3
     iget v0, v0, Landroid/graphics/Rect;->bottom:I
 
+    .line 4
+    .line 5
     return v0
 .end method
 
 .method public getContentPaddingLeft()I
     .locals 1
 
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->t:Landroid/graphics/Rect;
+    .line 1
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->i:Landroid/graphics/Rect;
 
+    .line 2
+    .line 3
     iget v0, v0, Landroid/graphics/Rect;->left:I
 
+    .line 4
+    .line 5
     return v0
 .end method
 
 .method public getContentPaddingRight()I
     .locals 1
 
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->t:Landroid/graphics/Rect;
+    .line 1
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->i:Landroid/graphics/Rect;
 
+    .line 2
+    .line 3
     iget v0, v0, Landroid/graphics/Rect;->right:I
 
+    .line 4
+    .line 5
     return v0
 .end method
 
 .method public getContentPaddingTop()I
     .locals 1
 
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->t:Landroid/graphics/Rect;
+    .line 1
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->i:Landroid/graphics/Rect;
 
+    .line 2
+    .line 3
     iget v0, v0, Landroid/graphics/Rect;->top:I
 
+    .line 4
+    .line 5
     return v0
 .end method
 
 .method public getMaxCardElevation()F
-    .locals 2
+    .locals 1
 
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
+    .line 1
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    .line 2
+    .line 3
+    iget-object v0, v0, Ly0/i;->e:Ljava/lang/Object;
 
-    invoke-virtual {v0, v1}, Ltc/d;->x(Lk/a;)F
+    .line 4
+    .line 5
+    check-cast v0, Landroid/graphics/drawable/Drawable;
 
-    move-result v0
+    .line 6
+    .line 7
+    check-cast v0, Lu/a;
 
+    .line 8
+    .line 9
+    iget v0, v0, Lu/a;->e:F
+
+    .line 10
+    .line 11
     return v0
 .end method
 
 .method public getPreventCornerOverlap()Z
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->q:Z
+    .line 1
+    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->e:Z
 
+    .line 2
+    .line 3
     return v0
 .end method
 
 .method public getRadius()F
-    .locals 2
+    .locals 1
 
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
+    .line 1
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    .line 2
+    .line 3
+    iget-object v0, v0, Ly0/i;->e:Ljava/lang/Object;
 
-    invoke-virtual {v0, v1}, Ltc/d;->y(Lk/a;)F
+    .line 4
+    .line 5
+    check-cast v0, Landroid/graphics/drawable/Drawable;
 
-    move-result v0
+    .line 6
+    .line 7
+    check-cast v0, Lu/a;
 
+    .line 8
+    .line 9
+    iget v0, v0, Lu/a;->a:F
+
+    .line 10
+    .line 11
     return v0
 .end method
 
 .method public getUseCompatPadding()Z
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->p:Z
+    .line 1
+    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->d:Z
 
+    .line 2
+    .line 3
     return v0
 .end method
 
-.method public onMeasure(II)V
+.method public final onMeasure(II)V
     .locals 0
 
+    .line 1
     invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 .method public setCardBackgroundColor(I)V
-    .locals 2
+    .locals 4
 
     .line 1
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
-
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
-
     invoke-static {p1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
     move-result-object p1
 
     .line 2
-    invoke-virtual {v0, v1}, Ltc/d;->w(Lk/a;)Lk/b;
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    move-result-object v0
+    iget-object v0, v0, Ly0/i;->e:Ljava/lang/Object;
+
+    check-cast v0, Landroid/graphics/drawable/Drawable;
 
     .line 3
-    invoke-virtual {v0, p1}, Lk/b;->b(Landroid/content/res/ColorStateList;)V
+    check-cast v0, Lu/a;
+
+    if-nez p1, :cond_0
 
     .line 4
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p1, 0x0
+
+    .line 5
+    invoke-static {p1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    :cond_0
+    iput-object p1, v0, Lu/a;->h:Landroid/content/res/ColorStateList;
+
+    .line 6
+    iget-object v1, v0, Lu/a;->b:Landroid/graphics/Paint;
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    move-result-object v2
+
+    iget-object v3, v0, Lu/a;->h:Landroid/content/res/ColorStateList;
+
+    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    move-result v3
+
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    move-result p1
+
+    invoke-virtual {v1, p1}, Landroid/graphics/Paint;->setColor(I)V
+
+    .line 7
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     return-void
 .end method
 
 .method public setCardBackgroundColor(Landroid/content/res/ColorStateList;)V
-    .locals 2
-
-    .line 5
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
-
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
-
-    .line 6
-    invoke-virtual {v0, v1}, Ltc/d;->w(Lk/a;)Lk/b;
-
-    move-result-object v0
-
-    .line 7
-    invoke-virtual {v0, p1}, Lk/b;->b(Landroid/content/res/ColorStateList;)V
+    .locals 4
 
     .line 8
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
+
+    .line 9
+    iget-object v0, v0, Ly0/i;->e:Ljava/lang/Object;
+
+    check-cast v0, Landroid/graphics/drawable/Drawable;
+
+    .line 10
+    check-cast v0, Lu/a;
+
+    if-nez p1, :cond_0
+
+    .line 11
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p1, 0x0
+
+    .line 12
+    invoke-static {p1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    move-result-object p1
+
+    :cond_0
+    iput-object p1, v0, Lu/a;->h:Landroid/content/res/ColorStateList;
+
+    .line 13
+    iget-object v1, v0, Lu/a;->b:Landroid/graphics/Paint;
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    move-result-object v2
+
+    iget-object v3, v0, Lu/a;->h:Landroid/content/res/ColorStateList;
+
+    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    move-result v3
+
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    move-result p1
+
+    invoke-virtual {v1, p1}, Landroid/graphics/Paint;->setColor(I)V
+
+    .line 14
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     return-void
@@ -508,26 +827,43 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
     .line 2
-    iget-object v0, v0, Landroidx/cardview/widget/CardView$a;->b:Landroidx/cardview/widget/CardView;
-
     .line 3
+    iget-object v0, v0, Ly0/i;->i:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Landroidx/cardview/widget/CardView;
+
+    .line 6
+    .line 7
     invoke-virtual {v0, p1}, Landroid/view/View;->setElevation(F)V
 
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 .method public setMaxCardElevation(F)V
     .locals 2
 
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
+    .line 1
+    sget-object v0, Landroidx/cardview/widget/CardView;->y:Ln5/c;
 
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    .line 2
+    .line 3
+    iget-object v1, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    invoke-virtual {v0, v1, p1}, Ltc/d;->G(Lk/a;F)V
+    .line 4
+    .line 5
+    invoke-virtual {v0, v1, p1}, Ln5/c;->k(Ly0/i;F)V
 
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
@@ -535,11 +871,11 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Landroidx/cardview/widget/CardView;->s:I
-
-    .line 2
     invoke-super {p0, p1}, Landroid/view/View;->setMinimumHeight(I)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
@@ -547,23 +883,25 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Landroidx/cardview/widget/CardView;->r:I
-
-    .line 2
     invoke-super {p0, p1}, Landroid/view/View;->setMinimumWidth(I)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 .method public final setPadding(IIII)V
     .locals 0
 
+    .line 1
     return-void
 .end method
 
 .method public final setPaddingRelative(IIII)V
     .locals 0
 
+    .line 1
     return-void
 .end method
 
@@ -571,25 +909,47 @@
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->q:Z
-
-    if-eq p1, v0, :cond_0
+    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->e:Z
 
     .line 2
-    iput-boolean p1, p0, Landroidx/cardview/widget/CardView;->q:Z
-
     .line 3
-    sget-object p1, Landroidx/cardview/widget/CardView;->x:Ltc/d;
-
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    if-eq p1, v0, :cond_0
 
     .line 4
-    invoke-virtual {p1, v0}, Ltc/d;->x(Lk/a;)F
+    .line 5
+    iput-boolean p1, p0, Landroidx/cardview/widget/CardView;->e:Z
 
-    move-result v1
+    .line 6
+    .line 7
+    iget-object p1, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    invoke-virtual {p1, v0, v1}, Ltc/d;->G(Lk/a;F)V
+    .line 8
+    .line 9
+    iget-object v0, p1, Ly0/i;->e:Ljava/lang/Object;
 
+    .line 10
+    .line 11
+    check-cast v0, Landroid/graphics/drawable/Drawable;
+
+    .line 12
+    .line 13
+    check-cast v0, Lu/a;
+
+    .line 14
+    .line 15
+    iget v0, v0, Lu/a;->e:F
+
+    .line 16
+    .line 17
+    sget-object v1, Landroidx/cardview/widget/CardView;->y:Ln5/c;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1, p1, v0}, Ln5/c;->k(Ly0/i;F)V
+
+    .line 20
+    .line 21
+    .line 22
     :cond_0
     return-void
 .end method
@@ -598,37 +958,55 @@
     .locals 2
 
     .line 1
-    sget-object v0, Landroidx/cardview/widget/CardView;->x:Ltc/d;
-
-    iget-object v1, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    iget-object v0, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
     .line 2
-    invoke-virtual {v0, v1}, Ltc/d;->w(Lk/a;)Lk/b;
-
-    move-result-object v0
-
     .line 3
-    iget v1, v0, Lk/b;->a:F
-
-    cmpl-float v1, p1, v1
-
-    if-nez v1, :cond_0
-
-    goto :goto_0
+    iget-object v0, v0, Ly0/i;->e:Ljava/lang/Object;
 
     .line 4
-    :cond_0
-    iput p1, v0, Lk/b;->a:F
-
-    const/4 p1, 0x0
-
     .line 5
-    invoke-virtual {v0, p1}, Lk/b;->c(Landroid/graphics/Rect;)V
+    check-cast v0, Landroid/graphics/drawable/Drawable;
 
     .line 6
+    .line 7
+    check-cast v0, Lu/a;
+
+    .line 8
+    .line 9
+    iget v1, v0, Lu/a;->a:F
+
+    .line 10
+    .line 11
+    cmpl-float v1, p1, v1
+
+    .line 12
+    .line 13
+    if-nez v1, :cond_0
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    iput p1, v0, Lu/a;->a:F
+
+    .line 17
+    .line 18
+    const/4 p1, 0x0
+
+    .line 19
+    invoke-virtual {v0, p1}, Lu/a;->b(Landroid/graphics/Rect;)V
+
+    .line 20
+    .line 21
+    .line 22
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    :goto_0
+    .line 23
+    .line 24
+    .line 25
     return-void
 .end method
 
@@ -636,25 +1014,47 @@
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->p:Z
-
-    if-eq v0, p1, :cond_0
+    iget-boolean v0, p0, Landroidx/cardview/widget/CardView;->d:Z
 
     .line 2
-    iput-boolean p1, p0, Landroidx/cardview/widget/CardView;->p:Z
-
     .line 3
-    sget-object p1, Landroidx/cardview/widget/CardView;->x:Ltc/d;
-
-    iget-object v0, p0, Landroidx/cardview/widget/CardView;->v:Landroidx/cardview/widget/CardView$a;
+    if-eq v0, p1, :cond_0
 
     .line 4
-    invoke-virtual {p1, v0}, Ltc/d;->x(Lk/a;)F
+    .line 5
+    iput-boolean p1, p0, Landroidx/cardview/widget/CardView;->d:Z
 
-    move-result v1
+    .line 6
+    .line 7
+    iget-object p1, p0, Landroidx/cardview/widget/CardView;->w:Ly0/i;
 
-    invoke-virtual {p1, v0, v1}, Ltc/d;->G(Lk/a;F)V
+    .line 8
+    .line 9
+    iget-object v0, p1, Ly0/i;->e:Ljava/lang/Object;
 
+    .line 10
+    .line 11
+    check-cast v0, Landroid/graphics/drawable/Drawable;
+
+    .line 12
+    .line 13
+    check-cast v0, Lu/a;
+
+    .line 14
+    .line 15
+    iget v0, v0, Lu/a;->e:F
+
+    .line 16
+    .line 17
+    sget-object v1, Landroidx/cardview/widget/CardView;->y:Ln5/c;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1, p1, v0}, Ln5/c;->k(Ly0/i;F)V
+
+    .line 20
+    .line 21
+    .line 22
     :cond_0
     return-void
 .end method

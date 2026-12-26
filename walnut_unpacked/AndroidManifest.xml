@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="32" android:compileSdkVersionCodename="12" android:installLocation="auto" package="com.daamitt.walnut.offline" platformBuildVersionCode="32" platformBuildVersionName="12">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="auto" package="com.daamitt.walnut.v2" platformBuildVersionCode="36" platformBuildVersionName="16">
     <uses-permission android:name="android.permission.READ_SMS"/>
     <uses-permission android:name="android.permission.RECEIVE_SMS"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
-    <uses-permission android:name="android.permission.VIBRATE"/>
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
@@ -12,11 +11,14 @@
     <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
     <uses-permission android:name="android.permission.CAMERA"/>
     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SHORT_SERVICE"/>
     <uses-permission android:maxSdkVersion="30" android:name="android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS"/>
     <uses-feature android:name="android.hardware.camera.autofocus"/>
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
-    <permission android:name="com.daamitt.walnut.offline.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
-    <uses-permission android:name="com.daamitt.walnut.offline.permission.C2D_MESSAGE"/>
+    <permission android:name="com.daamitt.walnut.v2.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.daamitt.walnut.v2.permission.C2D_MESSAGE"/>
     <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
     <uses-permission android:name="android.permission.READ_CONTACTS"/>
     <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
@@ -34,224 +36,79 @@
             <action android:name="android.intent.action.GET_CONTENT"/>
             <data android:mimeType="image/*"/>
         </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="miui.intent.action.APP_PERM_EDITOR"/>
+        </intent>
+        <package android:name="com.miui.securitycenter"/>
+        <package android:name="com.miui.permcenter"/>
+        <package android:name="com.android.settings"/>
+        <package android:name="com.google.android.apps.maps"/>
         <package android:name="com.truecaller"/>
         <package android:name="com.truecaller.debug"/>
-        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.facebook.lite"/>
+        <package android:name="com.samsung.android.mapsagent"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:host="pay" android:scheme="upi"/>
+        </intent>
     </queries>
     <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
-    <uses-permission android:name="com.truecaller.permission.sdk.internal.read_account_state"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.truecaller.permission.sdk.internal.read_account_state"/>
+    <uses-permission android:name="com.daamitt.walnut.v2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
     <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
-    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
-    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:fullBackupContent="@xml/appsflyer_backup_rules" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.daamitt.walnut.app.WalnutApp" android:preserveLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.Walnut" android:usesCleartextTraffic="true">
+    <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO"/>
+    <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <permission android:name="com.daamitt.walnut.v2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/appsflyer_data_extraction_rules" android:extractNativeLibs="false" android:fullBackupContent="@xml/appsflyer_backup_rules" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.daamitt.walnut.app.WalnutApp" android:preserveLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:theme="@style/Theme.Walnut">
         <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_axio_logo"/>
         <meta-data android:name="com.google.firebase.messaging.default_notification_channel" android:value="@string/general_channel_id"/>
-        <activity android:exported="true" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.MainActivity" android:screenOrientation="portrait" android:theme="@style/Theme.App.Starting">
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.mainactivity.MainActivity" android:screenOrientation="portrait" android:theme="@style/Theme.App.Starting">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/" android:scheme="http"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="main" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutMain" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="accounts" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutAccount" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="groups" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutGroups" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="pay" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="payments" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutPay" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutPayments" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="prime" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutPrime" android:scheme="https"/>
-            </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="upi" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="sms" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutSMS" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter>
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="upionboarding" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="pl" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/loanUser" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="pfm" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/pfmUser" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="findastore" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/findastore" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/w369user" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/w369merchant" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="w369user" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:autoVerify="true" android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="axio.co" android:pathPrefix="/home" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/home" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/pfm" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/pfm" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/shop" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/shop" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/paylater" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/paylater" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/amzpaylater" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/amzpaylater" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/share" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/share" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/split" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/split" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/w369merchant" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/w369merchant" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/content" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/content" android:scheme="https"/>
-                <data android:host="axio.co" android:pathPrefix="/theme" android:scheme="http"/>
-                <data android:host="axio.co" android:pathPrefix="/theme" android:scheme="https"/>
-            </intent-filter>
-            <intent-filter android:autoVerify="true" android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="home" android:scheme="axio"/>
-                <data android:host="pfm" android:scheme="axio"/>
-                <data android:host="shop" android:scheme="axio"/>
-                <data android:host="paylater" android:scheme="axio"/>
-                <data android:host="amzpaylater" android:scheme="axio"/>
-                <data android:host="split" android:scheme="axio"/>
-                <data android:host="share" android:scheme="axio"/>
-                <data android:host="w369merchant" android:scheme="axio"/>
-                <data android:host="theme" android:scheme="axio"/>
+                <data android:scheme="axio"/>
+                <data android:host="home"/>
+                <data android:host="pfm"/>
+                <data android:host="shop"/>
+                <data android:host="w369merchant"/>
+                <data android:host="merchant"/>
+                <data android:host="paylater"/>
+                <data android:host="amzpaylater"/>
+                <data android:host="personalloan"/>
+                <data android:host="xef"/>
+                <data android:host="split"/>
+                <data android:host="share"/>
+                <data android:host="content"/>
+                <data android:host="theme"/>
+                <data android:host="fdhome"/>
+                <data android:host="fdsdkhome"/>
+                <data android:host="fdhelp"/>
+                <data android:host="fddashboard/pending"/>
+                <data android:host="fddashboard/booked"/>
+                <data android:host="deposits"/>
             </intent-filter>
         </activity>
-        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.PfmFeatureLandingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.OnBoarding"/>
-        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.splashscreen.MainOnBoardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.OnBoarding"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.OtpActivity" android:screenOrientation="portrait" android:theme="@style/Theme.OnBoarding" android:windowSoftInputMode="adjustResize">
+        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.PfmFeatureLandingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut"/>
+        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.splashscreen.MainOnBoardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.otp.OtpActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="com.daamitt.walnut.app.VALIDATE_OTP"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -259,7 +116,8 @@
         </activity>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.SilentLockActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.profile.ProfileActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.AboutWalnutActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.alerts.AlertsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.AboutAxioActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.WalnutPrimeDashboardActivity" android:screenOrientation="portrait"/>
         <meta-data android:name="com.google.android.gms.analytics.globalConfigResource" android:resource="@xml/ga_global_config"/>
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
@@ -276,6 +134,7 @@
                 <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
             </intent-filter>
         </receiver>
+        <receiver android:exported="false" android:name="com.daamitt.walnut.app.services.NotificationActionBroadcastReceiver"/>
         <service android:exported="true" android:name="com.daamitt.walnut.app.services.WalnutGcmListenerService">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
@@ -301,17 +160,54 @@
                 <action android:name="android.net.wifi.WIFI_STATE_CHANGED"/>
             </intent-filter>
         </receiver>
-        <provider android:authorities="com.daamitt.walnut.offline.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+        <receiver android:exported="true" android:name="com.daamitt.walnut.app.services.OTPBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.gms.auth.api.phone.SMS_RETRIEVED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.daamitt.walnut.v2.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="com.daamitt.walnut.v2.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="okhttp3.internal.platform.PlatformInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
         </provider>
         <meta-data android:name="CLEVERTAP_ACCOUNT_ID" android:value="@string/clevertap_account_id"/>
         <meta-data android:name="CLEVERTAP_TOKEN" android:value="@string/clevertap_token"/>
         <meta-data android:name="CLEVERTAP_REGION" android:value="in1"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.settings.AppSettingsActivity" android:screenOrientation="portrait">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:foregroundServiceType="dataSync|shortService" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.onboarding.PFMOnboardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut"/>
+        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ui.transactions.alltransactions.AllTransactionsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ui.transactions.txndetails.PFMSelectTxnActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ui.trends.TrendsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM"/>
+        <activity android:label="@string/app_name" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ui.reminders.billreview.PfmBillReviewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:label="" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ui.transactions.txndetails.PFMTransactionDetailsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus" android:windowSoftInputMode="adjustResize"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.transactions.manualtxnscreen.PFMManualTxnActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut" android:windowSoftInputMode="adjustPan"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.reminders.addnewreminderscreen.AddNewReminderActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.reminders.reminderviewscreen.ReminderViewActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.reminders.overduereminders.OverdueRemindersActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.accounts.allAccounts.PfmAllAccountsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.merchants.merchanttxn.PFMMerchantTxnListActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.tags.tagslist.TagsListActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.accounts.allcreditcardaccounts.PfmAllCreditAccountsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/title_activity_app_pref_tags" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.tags.settings.TagsPrefActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.categories.settings.CategoryPrefsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.budget.BudgetCategoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.transactions.searchViewScreen.PfmSearchViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:label="@string/app_name">
+                <action android:name="com.daamitt.walnut.app.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.transactions.missedtxninfoscreen.MissedTxnInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.sms.smssenderscreen.SMSViewerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.sms.smsview.SmsViewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.sms.inboxscreen.InboxComposeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ui.summary.maps.MapsActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:name="com.daamitt.walnut.app.pfm.ui.summary.weeklysummary.SummaryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.settings.AppSettingsActivity" android:screenOrientation="portrait">
             <intent-filter>
                 <action android:name="com.daamitt.walnut.app.EnableAppLock"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -321,174 +217,101 @@
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.settings.AppSubSettingsActivity" android:screenOrientation="portrait"/>
-        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.summary.MapsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="true" android:label="" android:launchMode="standard" android:name="com.daamitt.walnut.app.summary.SummaryActivity" android:screenOrientation="portrait">
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="summary" android:scheme="walnut"/>
-            </intent-filter>
-            <intent-filter android:label="@string/app_name">
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="wnut.in" android:pathPrefix="/wnutSummary" android:scheme="http"/>
-            </intent-filter>
-        </activity>
-        <receiver android:name="com.daamitt.walnut.app.summary.services.SummaryAlarmReceiver"/>
-        <service android:exported="false" android:name="com.daamitt.walnut.app.summary.services.SummaryAlarmJobIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.PFMOnboardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.OnBoarding"/>
-        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.RecurringSpendsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.TxnListActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM"/>
-        <activity android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.credittxnlistscreen.CreditTxnListActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM"/>
-        <activity android:label="@string/app_name" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.reminder.BillReviewActivity" android:screenOrientation="portrait"/>
-        <activity android:label="" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ShowTxnActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus"/>
-        <activity android:label="" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.showcredittxnscreen.ShowCreditTxnActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.KiranaAccountActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.manualtxnscreen.ManualTxnActivity" android:screenOrientation="portrait"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.reminder.addnewreminderscreen.AddNewReminderActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus"/>
-        <activity android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.reminder.reminderviewscreen.ReminderViewActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.AllAccountsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.MerchantTxnListActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.CategoryTxnListActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.TagsListActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.TagTxnListActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM"/>
-        <activity android:exported="false" android:label="" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.chartscreen.ChartActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:launchMode="standard" android:name="com.daamitt.walnut.app.pfm.ChartListActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.AllCreditCardAccountsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="@string/title_activity_app_pref_tags" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.preferences.tag.TagsPrefActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.preferences.category.CategoryPrefActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.AllAccountsRefreshBalanceActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.budget.BudgetCategoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
-        <activity android:exported="true" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.SearchViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Axio.PFM">
-            <intent-filter android:label="@string/app_name">
-                <action android:name="com.daamitt.walnut.app.intent.action.SEARCH"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-            </intent-filter>
-        </activity>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.missedtxninfoscreen.MissedTxnInfoActivity" android:screenOrientation="portrait"/>
-        <service android:enabled="true" android:exported="false" android:name="com.daamitt.walnut.app.pfm.services.WalnutService"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.settings.AppSubSettingsActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.pfm.ui.reminders.calenderview.CalenderViewActivity" android:screenOrientation="portrait"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.daamitt.walnut.app.pfm.services.WalnutService"/>
         <service android:enabled="true" android:exported="false" android:name="com.daamitt.walnut.app.pfm.services.CategorizationService"/>
-        <service android:exported="false" android:name="com.daamitt.walnut.app.pfm.services.WalnutJobIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <receiver android:enabled="true" android:exported="true" android:name="com.daamitt.walnut.app.pfm.services.SmsBroadcastReceiver">
-            <intent-filter android:priority="2147483647">
+        <receiver android:enabled="true" android:exported="true" android:name="com.daamitt.walnut.app.pfm.services.SmsBroadcastReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
                 <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
             </intent-filter>
         </receiver>
         <receiver android:name="com.daamitt.walnut.app.pfm.services.AlarmReceiver"/>
         <receiver android:name="com.daamitt.walnut.app.pfm.missedtxn.MissedTxnNotificationAlarmReceiver"/>
-        <service android:exported="false" android:name="com.daamitt.walnut.app.pfm.missedtxn.MissedTxnNotificationAlarmJobIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.prioritysms.smssenderscreen.SmsSenderActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.prioritysms.SmsViewActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.prioritysms.inboxscreen.InboxActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCDrawDownActivity" android:screenOrientation="portrait"/>
+        <receiver android:name="com.daamitt.walnut.app.pfm.services.summary.SummaryAlarmReceiver"/>
+        <service android:enabled="false" android:exported="false" android:label="@string/notification_service_name" android:name="com.daamitt.walnut.app.pfm.services.WalnutNotificationService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCInformationActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCTopupEMIActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCDrawDownInfoActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCTermsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCReactivateTopupActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCCheckEMIActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCTopupsActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCDrawDownPrePaymentActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCOfferRevokedActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCNeedHelpActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.LOCSetupAutoDebitActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.loc.views.EddmWebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"/>
-        <service android:enabled="true" android:exported="false" android:name="com.daamitt.walnut.app.loc.services.LOCService"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.RecentGroupsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.CreateGroupActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.SelectGroupMembersActivity" android:screenOrientation="portrait">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.daamitt.walnut.app.loc.services.LOCService"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.recentgroups.RecentGroupsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.creategroup.CreateGroupActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.selectmembers.SelectGroupMembersActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="CreateGroup"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.editgroupscreen.EditGroupActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.GroupViewActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.TransactionSplitActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut" android:windowSoftInputMode="stateHidden"/>
-        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.FriendsSettlementActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.groupdetails.GroupDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.groupedit.GroupEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.groupview.PFMGroupViewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.txnsplit.TxnSplitDetailsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.txnsplit.TxnSplitEditActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut"/>
+        <activity android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.groupsettlement.GroupSettlementActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.alltransactions.GroupsAllTransactionsActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.daamitt.walnut.app.groups.allgroups.AllGroupsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
         <service android:name="com.daamitt.walnut.app.groups.GroupsService"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.tranchedetails.TrancheDetailsActivity" android:screenOrientation="portrait"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.billdetails.BillDetailsActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.merchantdetails.MerchantDetailsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.upcomingduesscreen.UpcomingDuesActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Transparent"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.billmonthselectionscreen.BillMonthSelectionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Transparent"/>
         <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.searchmerchants.SearchMerchantsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing|stateVisible"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.billrepaymentsscreen.BillRepaymentsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Transparent"/>
         <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.allmerchantscreen.BrowseAllMerchantsActivity" android:screenOrientation="portrait"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.webviewscreen.W369WebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="adjustResize"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.paybillscreen.PayBillWebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="adjustResize"/>
-        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.smsbackupscreen.PayLaterDayZeroSmsBackupActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"/>
-        <activity android:exported="false" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.standalone.WebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"/>
-        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.standalone.SelectTxnActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Walnut.NoTranslucentStatus"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.w369.views.tranchedetails.PayLaterTrancheDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.personalloan.repaymentschedulescreen.PlRepaymentScheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.personalloan.loandetailscreen.PlLoanDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.personalloan.passbook.ui.PlPassBookActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.personalloan.pastloanscreen.PlPastLoansActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.personalloan.transactiondetails.PlTransactionDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:label="" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.upswingfdui.featurelanding.FdFeatureLandingActivity" android:screenOrientation="portrait"/>
         <activity android:exported="false" android:launchMode="singleTop" android:name="com.daamitt.walnut.app.standalone.registrationscreen.FetchAndLoadWebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="adjustResize"/>
-        <service android:enabled="false" android:exported="false" android:label="@string/notification_service_name" android:name="com.daamitt.walnut.app.systemservices.WalnutNotificationService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
-            <intent-filter>
-                <action android:name="android.service.notification.NotificationListenerService"/>
-            </intent-filter>
-        </service>
+        <provider android:authorities="com.daamitt.walnut.v2.clevertap.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.clevertap.android.sdk.CleverTapFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/clevertap_notification_file_paths"/>
+        </provider>
         <activity android:configChanges="keyboardHidden" android:name="com.clevertap.android.sdk.InAppNotificationActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <activity android:configChanges="keyboardHidden" android:name="com.clevertap.android.sdk.inbox.CTInboxActivity" android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"/>
         <receiver android:enabled="true" android:exported="false" android:name="com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver"/>
-        <service android:exported="false" android:name="com.clevertap.android.sdk.pushnotification.amp.CTBackgroundIntentService" android:permission="android.permission.BIND_JOB_SERVICE">
-            <intent-filter>
-                <action android:name="com.clevertap.BG_EVENT"/>
-            </intent-filter>
-        </service>
-        <service android:exported="false" android:name="com.clevertap.android.sdk.pushnotification.amp.CTBackgroundJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <activity android:exported="true" android:name="androidx.biometric.DeviceCredentialHandlerActivity" android:theme="@style/DeviceCredentialHandlerTheme"/>
-        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.ktx.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
-        </service>
-        <provider android:authorities="com.daamitt.walnut.offline.firebaseperfprovider" android:exported="false" android:initOrder="101" android:name="com.google.firebase.perf.provider.FirebasePerfProvider"/>
-        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
-        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
-        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
-        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
-            <intent-filter>
+        <receiver android:exported="true" android:name="com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter android:priority="-1">
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
             </intent-filter>
         </receiver>
-        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
-            <intent-filter android:priority="-500">
-                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
-            </intent-filter>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.debug.FirebaseAppCheckDebugRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.playintegrity.FirebaseAppCheckPlayIntegrityRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
         </service>
-        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
-        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
-        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
-        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
-        <provider android:authorities="com.daamitt.walnut.offline.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
-        <activity android:enabled="false" android:exported="false" android:launchMode="singleInstance" android:name="com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity" android:process=":playcore_missing_splits_activity" android:stateNotNeeded="true"/>
-        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
-        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService">
-            <meta-data android:name="com.google.android.play.core.assetpacks.versionCode" android:value="11003"/>
-        </service>
-        <service android:enabled="false" android:exported="false" android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"/>
-        <provider android:authorities="com.daamitt.walnut.offline.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
-            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
-        </provider>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
         <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
         <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
         <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
         <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
             <intent-filter>
@@ -530,16 +353,55 @@
                 <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
             </intent-filter>
         </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="com.daamitt.walnut.v2.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <provider android:authorities="com.daamitt.walnut.v2.SentryInitProvider" android:exported="false" android:name="io.sentry.android.core.SentryInitProvider"/>
+        <provider android:authorities="com.daamitt.walnut.v2.SentryPerformanceProvider" android:exported="false" android:initOrder="200" android:name="io.sentry.android.core.SentryPerformanceProvider"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
             <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
         </service>
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
-        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
-        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base"/>
-        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
-        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_STANDALONE_APK"/>
-        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
-        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+        <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing" android:value="true"/>
+        <meta-data android:name="io.sentry.auto-init" android:value="false"/>
+        <activity android:configChanges="uiMode" android:exported="false" android:launchMode="singleTask" android:name="one.upswing.sdk.ui.UpswingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
     </application>
 </manifest>

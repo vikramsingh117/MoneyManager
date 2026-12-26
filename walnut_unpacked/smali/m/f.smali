@@ -1,94 +1,145 @@
-.class public final synthetic Lm/f;
+.class public final Lm/f;
 .super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Landroid/view/MenuItem$OnMenuItemClickListener;
+
+
+# static fields
+.field public static final i:[Ljava/lang/Class;
+
+
+# instance fields
+.field public d:Ljava/lang/Object;
+
+.field public e:Ljava/lang/reflect/Method;
 
 
 # direct methods
-.method public static synthetic a(I)Z
-    .locals 3
-
-    const/4 v0, 0x0
-
-    const/4 v1, 0x1
-
-    if-ne p0, v1, :cond_0
-
-    return v0
-
-    :cond_0
-    const/4 v2, 0x2
-
-    if-ne p0, v2, :cond_1
-
-    return v0
-
-    :cond_1
-    const/4 v2, 0x3
-
-    if-ne p0, v2, :cond_2
-
-    return v0
-
-    :cond_2
-    const/4 v0, 0x4
-
-    if-ne p0, v0, :cond_3
-
-    return v1
-
-    :cond_3
-    const/4 v0, 0x5
-
-    if-ne p0, v0, :cond_4
-
-    return v1
-
-    :cond_4
-    const/4 p0, 0x0
-
-    throw p0
-.end method
-
-.method public static b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-class v0, Landroid/view/MenuItem;
 
     .line 2
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
     .line 3
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    filled-new-array {v0}, [Ljava/lang/Class;
 
     .line 4
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 5
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lm/f;->i:[Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lm/f;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lm/f;->e:Ljava/lang/reflect/Method;
+
+    .line 4
+    .line 5
+    :try_start_0
+    invoke-virtual {v1}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
 
     .line 6
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 7
+    .line 8
+    move-result-object v2
 
-    move-result-object p0
+    .line 9
+    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
-    return-object p0
-.end method
+    .line 10
+    .line 11
+    if-ne v2, v3, :cond_0
 
-.method public static c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-    .locals 1
+    .line 12
+    .line 13
+    filled-new-array {p1}, [Ljava/lang/Object;
 
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
 
-    .line 2
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 17
+    invoke-virtual {v1, v0, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
 
-    .line 4
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 21
+    check-cast p1, Ljava/lang/Boolean;
 
-    return-object v0
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p1
+
+    .line 27
+    return p1
+
+    .line 28
+    :catch_0
+    move-exception p1
+
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    filled-new-array {p1}, [Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-virtual {v1, v0, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 35
+    .line 36
+    .line 37
+    const/4 p1, 0x1
+
+    .line 38
+    return p1
+
+    .line 39
+    :goto_0
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    .line 40
+    .line 41
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    .line 42
+    .line 43
+    .line 44
+    throw v0
 .end method

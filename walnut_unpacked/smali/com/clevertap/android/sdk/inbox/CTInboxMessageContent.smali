@@ -1,6 +1,6 @@
 .class public Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;
 .super Ljava/lang/Object;
-.source "CTInboxMessageContent.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -21,1038 +21,1355 @@
 # instance fields
 .field public A:Ljava/lang/String;
 
-.field public p:Ljava/lang/String;
+.field public B:Ljava/lang/String;
 
-.field public q:Ljava/lang/String;
+.field public C:Ljava/lang/String;
 
-.field public r:Ljava/lang/Boolean;
+.field public D:Ljava/lang/String;
 
-.field public s:Ljava/lang/Boolean;
+.field public E:Ljava/lang/String;
 
-.field public t:Ljava/lang/String;
+.field public F:Ljava/lang/String;
 
-.field public u:Lorg/json/JSONArray;
+.field public d:Ljava/lang/String;
 
-.field public v:Ljava/lang/String;
+.field public e:Ljava/lang/String;
+
+.field public i:Ljava/lang/Boolean;
+
+.field public v:Ljava/lang/Boolean;
 
 .field public w:Ljava/lang/String;
 
 .field public x:Ljava/lang/String;
 
-.field public y:Ljava/lang/String;
+.field public y:Lorg/json/JSONArray;
 
 .field public z:Ljava/lang/String;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent$a;
-
-    invoke-direct {v0}, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent$a;-><init>()V
-
-    sput-object v0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;)V
+.method static constructor <clinit>()V
     .locals 2
 
+    .line 1
+    new-instance v0, Lum/g;
+
     .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 3
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
+    const/16 v1, 0x18
 
     .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->A:Ljava/lang/String;
-
     .line 5
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->w:Ljava/lang/String;
+    invoke-direct {v0, v1}, Lum/g;-><init>(I)V
 
     .line 6
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->x:Ljava/lang/String;
-
     .line 7
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
-
     .line 8
-    invoke-virtual {p1}, Landroid/os/Parcel;->readByte()B
-
-    move-result v0
-
-    const/4 v1, 0x1
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->s:Ljava/lang/Boolean;
+    sput-object v0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
-    invoke-virtual {p1}, Landroid/os/Parcel;->readByte()B
+    .line 10
+    return-void
+.end method
 
-    move-result v0
+.method public static a(Lorg/json/JSONObject;)Ljava/lang/String;
+    .locals 3
 
-    if-eqz v0, :cond_1
+    .line 1
+    const-string v0, "bg"
 
-    goto :goto_1
-
-    :cond_1
+    .line 2
+    .line 3
     const/4 v1, 0x0
 
-    :goto_1
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    .line 4
+    if-nez p0, :cond_0
 
-    move-result-object v0
+    .line 5
+    .line 6
+    return-object v1
 
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->r:Ljava/lang/Boolean;
+    .line 7
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
+    .line 8
+    .line 9
     .line 10
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->p:Ljava/lang/String;
+    move-result v2
 
     .line 11
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->t:Ljava/lang/String;
+    if-eqz v2, :cond_1
 
     .line 12
-    :try_start_0
-    invoke-virtual {p1}, Landroid/os/Parcel;->readByte()B
+    .line 13
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result v0
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
 
-    if-nez v0, :cond_2
+    .line 17
+    return-object p0
 
-    const/4 v0, 0x0
+    .line 18
+    :catch_0
+    move-exception p0
 
-    goto :goto_2
+    .line 19
+    goto :goto_0
 
-    :cond_2
-    new-instance v0, Lorg/json/JSONArray;
-
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
-
-    :goto_2
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->u:Lorg/json/JSONArray;
+    .line 20
+    :cond_1
+    const-string p0, ""
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    .line 21
+    .line 22
+    return-object p0
 
-    :catch_0
-    move-exception v0
+    .line 23
+    :goto_0
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
 
-    const-string v1, "Unable to init CTInboxMessageContent with Parcel - "
+    .line 24
+    .line 25
+    .line 26
+    sget p0, Ldb/p;->c:I
 
+    .line 27
+    .line 28
+    return-object v1
+.end method
+
+.method public static b(Lorg/json/JSONObject;)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    const-string v0, "color"
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-nez p0, :cond_0
+
+    .line 5
+    .line 6
+    return-object v1
+
+    .line 7
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    if-eqz v2, :cond_1
+
+    .line 12
     .line 13
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 14
-    invoke-static {v0, v1}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
-
     .line 15
-    :goto_3
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
     .line 16
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    move-result-object p0
 
-    move-result-object p1
+    .line 17
+    return-object p0
 
-    iput-object p1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->y:Ljava/lang/String;
+    .line 18
+    :catch_0
+    move-exception p0
 
-    return-void
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_1
+    const-string p0, ""
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 21
+    .line 22
+    return-object p0
+
+    .line 23
+    :goto_0
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    sget p0, Ldb/p;->c:I
+
+    .line 27
+    .line 28
+    return-object v1
+.end method
+
+.method public static c(Lorg/json/JSONObject;)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    const-string v0, "text"
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-nez p0, :cond_0
+
+    .line 5
+    .line 6
+    return-object v1
+
+    .line 7
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    if-eqz v2, :cond_1
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+
+    .line 18
+    :catch_0
+    move-exception p0
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_1
+    const-string p0, ""
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 21
+    .line 22
+    return-object p0
+
+    .line 23
+    :goto_0
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    sget p0, Ldb/p;->c:I
+
+    .line 27
+    .line 28
+    return-object v1
+.end method
+
+.method public static d(Lorg/json/JSONObject;)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    const-string v0, "type"
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-nez p0, :cond_0
+
+    .line 5
+    .line 6
+    return-object v1
+
+    .line 7
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    if-eqz v2, :cond_1
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+
+    .line 18
+    :catch_0
+    move-exception p0
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_1
+    const-string p0, ""
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 21
+    .line 22
+    return-object p0
+
+    .line 23
+    :goto_0
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    sget p0, Ldb/p;->c:I
+
+    .line 27
+    .line 28
+    return-object v1
 .end method
 
 
 # virtual methods
-.method public final a(Lorg/json/JSONObject;)Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "bg"
-
-    const/4 v1, 0x0
-
-    if-nez p1, :cond_0
-
-    return-object v1
-
-    .line 1
-    :cond_0
-    :try_start_0
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_1
-    const-string p1, ""
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    :goto_0
-    return-object p1
-
-    :catch_0
-    move-exception p1
-
-    const-string v0, "Unable to get Link Text Color with JSON - "
-
-    .line 2
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 3
-    invoke-static {p1, v0}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
-
-    return-object v1
-.end method
-
-.method public final b(Lorg/json/JSONObject;)Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "color"
-
-    const/4 v1, 0x0
-
-    if-nez p1, :cond_0
-
-    return-object v1
-
-    .line 1
-    :cond_0
-    :try_start_0
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_1
-    const-string p1, ""
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    :goto_0
-    return-object p1
-
-    :catch_0
-    move-exception p1
-
-    const-string v0, "Unable to get Link Text Color with JSON - "
-
-    .line 2
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 3
-    invoke-static {p1, v0}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
-
-    return-object v1
-.end method
-
-.method public final c(Lorg/json/JSONObject;)Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "text"
-
-    const/4 v1, 0x0
-
-    if-nez p1, :cond_0
-
-    return-object v1
-
-    .line 1
-    :cond_0
-    :try_start_0
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_1
-    const-string p1, ""
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    :goto_0
-    return-object p1
-
-    :catch_0
-    move-exception p1
-
-    const-string v0, "Unable to get Link Text with JSON - "
-
-    .line 2
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 3
-    invoke-static {p1, v0}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
-
-    return-object v1
-.end method
-
-.method public final d(Lorg/json/JSONObject;)Ljava/lang/String;
-    .locals 5
-
-    const-string v0, "text"
-
-    const-string v1, "android"
-
-    const-string v2, "url"
-
-    const/4 v3, 0x0
-
-    if-nez p1, :cond_0
-
-    return-object v3
-
-    .line 1
-    :cond_0
-    :try_start_0
-    invoke-virtual {p1, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_1
-
-    invoke-virtual {p1, v2}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_1
-    move-object p1, v3
-
-    :goto_0
-    if-nez p1, :cond_2
-
-    return-object v3
-
-    .line 2
-    :cond_2
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_3
-
-    .line 3
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object p1
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_1
-
-    :cond_3
-    move-object p1, v3
-
-    :goto_1
-    const-string v1, ""
-
-    if-eqz p1, :cond_4
-
-    .line 4
-    :try_start_1
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_4
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-    :try_end_1
-    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
-
-    :cond_4
-    return-object v1
-
-    :catch_0
-    move-exception p1
-
-    const-string v0, "Unable to get Link URL with JSON - "
-
-    .line 5
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 6
-    invoke-static {p1, v0}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
-
-    return-object v3
-.end method
-
 .method public final describeContents()I
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
     return v0
 .end method
 
-.method public final e(Lorg/json/JSONObject;)Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "type"
-
-    const/4 v1, 0x0
-
-    if-nez p1, :cond_0
-
-    return-object v1
-
-    .line 1
-    :cond_0
-    :try_start_0
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_1
-    const-string p1, ""
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    :goto_0
-    return-object p1
-
-    :catch_0
-    move-exception p1
-
-    const-string v0, "Unable to get Link Type with JSON - "
-
-    .line 2
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 3
-    invoke-static {p1, v0}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
-
-    return-object v1
-.end method
-
-.method public final g(Lorg/json/JSONObject;)Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;
+.method public final e(Lorg/json/JSONObject;)V
     .locals 18
 
+    .line 1
     move-object/from16 v1, p0
 
+    .line 2
+    .line 3
     move-object/from16 v0, p1
 
+    .line 4
+    .line 5
     const-string v2, "links"
 
+    .line 6
+    .line 7
     const-string v3, "android"
 
+    .line 8
+    .line 9
     const-string v4, "hasLinks"
 
-    const-string v5, "poster"
+    .line 10
+    .line 11
+    const-string v5, "hasUrl"
 
-    const-string v6, "content_type"
+    .line 12
+    .line 13
+    const-string v6, "action"
 
-    const-string v7, "hasUrl"
+    .line 14
+    .line 15
+    const-string v7, "poster"
 
-    const-string v8, "action"
+    .line 16
+    .line 17
+    const-string v8, "content_type"
 
+    .line 18
+    .line 19
     const-string v9, "media"
 
+    .line 20
+    .line 21
     const-string v10, "icon"
 
+    .line 22
+    .line 23
     const-string v11, "message"
 
+    .line 24
+    .line 25
     const-string v12, "title"
 
-    .line 1
+    .line 26
+    .line 27
     :try_start_0
     invoke-virtual {v0, v12}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
+    .line 28
+    .line 29
+    .line 30
     move-result v13
 
+    .line 31
     if-eqz v13, :cond_0
 
-    .line 2
+    .line 32
+    .line 33
     invoke-virtual {v0, v12}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
+    .line 34
+    .line 35
+    .line 36
     move-result-object v12
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 37
     goto :goto_0
 
-    :cond_0
-    const/4 v12, 0x0
-
-    :goto_0
-    const-string v13, "color"
-
-    const-string v14, "text"
-
-    const-string v15, ""
-
-    if-eqz v12, :cond_3
-
-    .line 3
-    :try_start_1
-    invoke-virtual {v12, v14}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v16
-
-    if-eqz v16, :cond_1
-
-    invoke-virtual {v12, v14}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v16
-
-    move-object/from16 v17, v16
-
-    move-object/from16 v16, v15
-
-    move-object/from16 v15, v17
-
-    goto :goto_1
-
-    :cond_1
-    move-object/from16 v16, v15
-
-    :goto_1
-    iput-object v15, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
-
-    .line 4
-    invoke-virtual {v12, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v15
-
-    if-eqz v15, :cond_2
-
-    invoke-virtual {v12, v13}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v12
-
-    goto :goto_2
-
-    :cond_2
-    move-object/from16 v12, v16
-
-    .line 5
-    :goto_2
-    iput-object v12, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->A:Ljava/lang/String;
-
-    goto :goto_3
-
-    :cond_3
-    move-object/from16 v16, v15
-
-    .line 6
-    :goto_3
-    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v12
-
-    if-eqz v12, :cond_4
-
-    .line 7
-    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v11
-
-    goto :goto_4
-
-    :cond_4
-    const/4 v11, 0x0
-
-    :goto_4
-    if-eqz v11, :cond_7
-
-    .line 8
-    invoke-virtual {v11, v14}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v12
-
-    if-eqz v12, :cond_5
-
-    invoke-virtual {v11, v14}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v12
-
-    goto :goto_5
-
-    :cond_5
-    move-object/from16 v12, v16
-
-    :goto_5
-    iput-object v12, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->w:Ljava/lang/String;
-
-    .line 9
-    invoke-virtual {v11, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v12
-
-    if-eqz v12, :cond_6
-
-    invoke-virtual {v11, v13}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v11
-
-    goto :goto_6
-
-    :cond_6
-    move-object/from16 v11, v16
-
-    .line 10
-    :goto_6
-    iput-object v11, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->x:Ljava/lang/String;
-
-    .line 11
-    :cond_7
-    invoke-virtual {v0, v10}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v11
-
-    if-eqz v11, :cond_8
-
-    .line 12
-    invoke-virtual {v0, v10}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v10
-    :try_end_1
-    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
-
-    goto :goto_7
-
-    :cond_8
-    const/4 v10, 0x0
-
-    :goto_7
-    const-string v11, "url"
-
-    if-eqz v10, :cond_a
-
-    .line 13
-    :try_start_2
-    invoke-virtual {v10, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v12
-
-    if-eqz v12, :cond_9
-
-    invoke-virtual {v10, v11}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v10
-
-    goto :goto_8
-
-    :cond_9
-    move-object/from16 v10, v16
-
-    :goto_8
-    iput-object v10, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->t:Ljava/lang/String;
-
-    .line 14
-    :cond_a
-    invoke-virtual {v0, v9}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v10
-
-    if-eqz v10, :cond_b
-
-    .line 15
-    invoke-virtual {v0, v9}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v9
-
-    goto :goto_9
-
-    :cond_b
-    const/4 v9, 0x0
-
-    :goto_9
-    if-eqz v9, :cond_f
-
-    .line 16
-    invoke-virtual {v9, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v10
-
-    if-eqz v10, :cond_c
-
-    invoke-virtual {v9, v11}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v10
-
-    goto :goto_a
-
-    :cond_c
-    move-object/from16 v10, v16
-
-    :goto_a
-    iput-object v10, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
-
-    .line 17
-    invoke-virtual {v9, v6}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v10
-
-    if-eqz v10, :cond_d
-
-    .line 18
-    invoke-virtual {v9, v6}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v6
-
-    goto :goto_b
-
-    :cond_d
-    move-object/from16 v6, v16
-
-    :goto_b
-    iput-object v6, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
-    .line 19
-    invoke-virtual {v9, v5}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_e
-
-    .line 20
-    invoke-virtual {v9, v5}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v5
-
-    goto :goto_c
-
-    :cond_e
-    move-object/from16 v5, v16
-
-    :goto_c
-    iput-object v5, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->y:Ljava/lang/String;
-
-    .line 21
-    :cond_f
-    invoke-virtual {v0, v8}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_10
-
-    .line 22
-    invoke-virtual {v0, v8}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v0
-
-    goto :goto_d
-
-    :cond_10
-    const/4 v0, 0x0
-
-    :goto_d
-    if-eqz v0, :cond_18
-
-    .line 23
-    invoke-virtual {v0, v7}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v5
-
-    const/4 v6, 0x1
-
-    if-eqz v5, :cond_11
-
-    .line 24
-    invoke-virtual {v0, v7}, Lorg/json/JSONObject;->getBoolean(Ljava/lang/String;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_11
-
-    const/4 v5, 0x1
-
-    goto :goto_e
-
-    :cond_11
-    const/4 v5, 0x0
-
-    .line 25
-    :goto_e
-    invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v5
-
-    iput-object v5, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->s:Ljava/lang/Boolean;
-
-    .line 26
-    invoke-virtual {v0, v4}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_12
-
-    .line 27
-    invoke-virtual {v0, v4}, Lorg/json/JSONObject;->getBoolean(Ljava/lang/String;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_12
-
-    goto :goto_f
-
-    :cond_12
-    const/4 v6, 0x0
-
-    .line 28
-    :goto_f
-    invoke-static {v6}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v4
-
-    iput-object v4, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->r:Ljava/lang/Boolean;
-
-    .line 29
-    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_13
-
-    .line 30
-    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v4
-
-    goto :goto_10
-
-    :cond_13
-    const/4 v4, 0x0
-
-    :goto_10
-    if-eqz v4, :cond_16
-
-    .line 31
-    iget-object v5, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->s:Ljava/lang/Boolean;
-
-    invoke-virtual {v5}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_16
-
-    .line 32
-    invoke-virtual {v4, v3}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_14
-
-    .line 33
-    invoke-virtual {v4, v3}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v3
-
-    goto :goto_11
-
-    :cond_14
-    const/4 v3, 0x0
-
-    :goto_11
-    if-eqz v3, :cond_16
-
-    .line 34
-    invoke-virtual {v3, v14}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_15
-
-    .line 35
-    invoke-virtual {v3, v14}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v15
-
-    goto :goto_12
-
-    :cond_15
-    move-object/from16 v15, v16
-
-    :goto_12
-    iput-object v15, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->p:Ljava/lang/String;
-
-    :cond_16
-    if-eqz v4, :cond_18
-
-    .line 36
-    iget-object v3, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->r:Ljava/lang/Boolean;
-
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_18
-
-    .line 37
-    invoke-virtual {v0, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_17
-
     .line 38
-    invoke-virtual {v0, v2}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    move-result-object v0
-
-    goto :goto_13
-
-    :cond_17
-    const/4 v0, 0x0
-
-    :goto_13
-    iput-object v0, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->u:Lorg/json/JSONArray;
-    :try_end_2
-    .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_0
-
-    goto :goto_14
-
     :catch_0
     move-exception v0
 
-    const-string v2, "Unable to init CTInboxMessageContent with JSON - "
-
     .line 39
-    invoke-static {v2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
+    goto/16 :goto_12
 
     .line 40
-    invoke-static {v0, v2}, Landroidx/recyclerview/widget/e;->h(Lorg/json/JSONException;Ljava/lang/StringBuilder;)V
+    .line 41
+    :cond_0
+    const/4 v12, 0x0
 
+    .line 42
+    :goto_0
+    const-string v13, "color"
+
+    .line 43
+    .line 44
+    const-string v15, "text"
+
+    .line 45
+    .line 46
+    const-string v14, ""
+
+    .line 47
+    .line 48
+    if-eqz v12, :cond_3
+
+    .line 49
+    .line 50
+    :try_start_1
+    invoke-virtual {v12, v15}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v16
+
+    .line 54
+    if-eqz v16, :cond_1
+
+    .line 55
+    .line 56
+    invoke-virtual {v12, v15}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v16
+
+    .line 60
+    move-object/from16 v17, v16
+
+    .line 61
+    .line 62
+    move-object/from16 v16, v2
+
+    .line 63
+    .line 64
+    move-object/from16 v2, v17
+
+    .line 65
+    .line 66
+    goto :goto_1
+
+    .line 67
+    :cond_1
+    move-object/from16 v16, v2
+
+    .line 68
+    .line 69
+    move-object v2, v14
+
+    .line 70
+    :goto_1
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->E:Ljava/lang/String;
+
+    .line 71
+    .line 72
+    invoke-virtual {v12, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 73
+    .line 74
+    .line 75
+    move-result v2
+
+    .line 76
+    if-eqz v2, :cond_2
+
+    .line 77
+    .line 78
+    invoke-virtual {v12, v13}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v2
+
+    .line 82
+    goto :goto_2
+
+    .line 83
+    :cond_2
+    move-object v2, v14
+
+    .line 84
+    :goto_2
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->F:Ljava/lang/String;
+
+    .line 85
+    .line 86
+    goto :goto_3
+
+    .line 87
+    :cond_3
+    move-object/from16 v16, v2
+
+    .line 88
+    .line 89
+    :goto_3
+    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v2
+
+    .line 93
+    if-eqz v2, :cond_4
+
+    .line 94
+    .line 95
+    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v2
+
+    .line 99
+    goto :goto_4
+
+    .line 100
+    :cond_4
+    const/4 v2, 0x0
+
+    .line 101
+    :goto_4
+    if-eqz v2, :cond_7
+
+    .line 102
+    .line 103
+    invoke-virtual {v2, v15}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 104
+    .line 105
+    .line 106
+    move-result v11
+
+    .line 107
+    if-eqz v11, :cond_5
+
+    .line 108
+    .line 109
+    invoke-virtual {v2, v15}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v11
+
+    .line 113
+    goto :goto_5
+
+    .line 114
+    :cond_5
+    move-object v11, v14
+
+    .line 115
+    :goto_5
+    iput-object v11, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->B:Ljava/lang/String;
+
+    .line 116
+    .line 117
+    invoke-virtual {v2, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 118
+    .line 119
+    .line 120
+    move-result v11
+
+    .line 121
+    if-eqz v11, :cond_6
+
+    .line 122
+    .line 123
+    invoke-virtual {v2, v13}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object v2
+
+    .line 127
+    goto :goto_6
+
+    .line 128
+    :cond_6
+    move-object v2, v14
+
+    .line 129
+    :goto_6
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->C:Ljava/lang/String;
+
+    .line 130
+    .line 131
+    :cond_7
+    invoke-virtual {v0, v10}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 132
+    .line 133
+    .line 134
+    move-result v2
+
+    .line 135
+    if-eqz v2, :cond_8
+
+    .line 136
+    .line 137
+    invoke-virtual {v0, v10}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 138
+    .line 139
+    .line 140
+    move-result-object v2
+    :try_end_1
+    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
+
+    .line 141
+    goto :goto_7
+
+    .line 142
+    :cond_8
+    const/4 v2, 0x0
+
+    .line 143
+    :goto_7
+    const-string v10, "alt_text"
+
+    .line 144
+    .line 145
+    const-string v11, "url"
+
+    .line 146
+    .line 147
+    if-eqz v2, :cond_a
+
+    .line 148
+    .line 149
+    :try_start_2
+    invoke-virtual {v2, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 150
+    .line 151
+    .line 152
+    move-result v12
+
+    .line 153
+    if-eqz v12, :cond_9
+
+    .line 154
+    .line 155
+    invoke-virtual {v2, v11}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object v12
+
+    .line 159
+    goto :goto_8
+
+    .line 160
+    :cond_9
+    move-object v12, v14
+
+    .line 161
+    :goto_8
+    iput-object v12, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->w:Ljava/lang/String;
+
+    .line 162
+    .line 163
+    invoke-virtual {v2, v10, v14}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object v2
+
+    .line 167
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->x:Ljava/lang/String;
+
+    .line 168
+    .line 169
+    :cond_a
+    invoke-virtual {v0, v9}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 170
+    .line 171
+    .line 172
+    move-result v2
+
+    .line 173
+    if-eqz v2, :cond_b
+
+    .line 174
+    .line 175
+    invoke-virtual {v0, v9}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 176
+    .line 177
+    .line 178
+    move-result-object v2
+
+    .line 179
+    goto :goto_9
+
+    .line 180
+    :cond_b
+    const/4 v2, 0x0
+
+    .line 181
+    :goto_9
+    if-eqz v2, :cond_f
+
+    .line 182
+    .line 183
+    invoke-virtual {v2, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 184
+    .line 185
+    .line 186
+    move-result v9
+
+    .line 187
+    if-eqz v9, :cond_c
+
+    .line 188
+    .line 189
+    invoke-virtual {v2, v11}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 190
+    .line 191
+    .line 192
+    move-result-object v9
+
+    .line 193
+    goto :goto_a
+
+    .line 194
+    :cond_c
+    move-object v9, v14
+
+    .line 195
+    :goto_a
+    iput-object v9, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
+
+    .line 196
+    .line 197
+    invoke-virtual {v2, v10, v14}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 198
+    .line 199
+    .line 200
+    move-result-object v9
+
+    .line 201
+    iput-object v9, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->A:Ljava/lang/String;
+
+    .line 202
+    .line 203
+    invoke-virtual {v2, v8}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 204
+    .line 205
+    .line 206
+    move-result v9
+
+    .line 207
+    if-eqz v9, :cond_d
+
+    .line 208
+    .line 209
+    invoke-virtual {v2, v8}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 210
+    .line 211
+    .line 212
+    move-result-object v8
+
+    .line 213
+    goto :goto_b
+
+    .line 214
+    :cond_d
+    move-object v8, v14
+
+    .line 215
+    :goto_b
+    iput-object v8, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->e:Ljava/lang/String;
+
+    .line 216
+    .line 217
+    invoke-virtual {v2, v7}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 218
+    .line 219
+    .line 220
+    move-result v8
+
+    .line 221
+    if-eqz v8, :cond_e
+
+    .line 222
+    .line 223
+    invoke-virtual {v2, v7}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 224
+    .line 225
+    .line 226
+    move-result-object v2
+
+    .line 227
+    goto :goto_c
+
+    .line 228
+    :cond_e
+    move-object v2, v14
+
+    .line 229
+    :goto_c
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->D:Ljava/lang/String;
+
+    .line 230
+    .line 231
+    :cond_f
+    invoke-virtual {v0, v6}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 232
+    .line 233
+    .line 234
+    move-result v2
+
+    .line 235
+    if-eqz v2, :cond_10
+
+    .line 236
+    .line 237
+    invoke-virtual {v0, v6}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 238
+    .line 239
+    .line 240
+    move-result-object v0
+
+    .line 241
+    goto :goto_d
+
+    .line 242
+    :cond_10
+    const/4 v0, 0x0
+
+    .line 243
+    :goto_d
+    if-eqz v0, :cond_18
+
+    .line 244
+    .line 245
+    invoke-virtual {v0, v5}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 246
+    .line 247
+    .line 248
+    move-result v2
+
+    .line 249
+    const/4 v6, 0x0
+
+    .line 250
+    const/4 v7, 0x1
+
+    .line 251
+    if-eqz v2, :cond_11
+
+    .line 252
+    .line 253
+    invoke-virtual {v0, v5}, Lorg/json/JSONObject;->getBoolean(Ljava/lang/String;)Z
+
+    .line 254
+    .line 255
+    .line 256
+    move-result v2
+
+    .line 257
+    if-eqz v2, :cond_11
+
+    .line 258
+    .line 259
+    move v2, v7
+
+    .line 260
+    goto :goto_e
+
+    .line 261
+    :cond_11
+    move v2, v6
+
+    .line 262
+    :goto_e
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 263
+    .line 264
+    .line 265
+    move-result-object v2
+
+    .line 266
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/Boolean;
+
+    .line 267
+    .line 268
+    invoke-virtual {v0, v4}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 269
+    .line 270
+    .line 271
+    move-result v2
+
+    .line 272
+    if-eqz v2, :cond_12
+
+    .line 273
+    .line 274
+    invoke-virtual {v0, v4}, Lorg/json/JSONObject;->getBoolean(Ljava/lang/String;)Z
+
+    .line 275
+    .line 276
+    .line 277
+    move-result v2
+
+    .line 278
+    if-eqz v2, :cond_12
+
+    .line 279
+    .line 280
+    move v6, v7
+
+    .line 281
+    :cond_12
+    invoke-static {v6}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 282
+    .line 283
+    .line 284
+    move-result-object v2
+
+    .line 285
+    iput-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->i:Ljava/lang/Boolean;
+
+    .line 286
+    .line 287
+    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 288
+    .line 289
+    .line 290
+    move-result v2
+
+    .line 291
+    if-eqz v2, :cond_13
+
+    .line 292
+    .line 293
+    invoke-virtual {v0, v11}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 294
+    .line 295
+    .line 296
+    move-result-object v2
+
+    .line 297
+    goto :goto_f
+
+    .line 298
+    :cond_13
+    const/4 v2, 0x0
+
+    .line 299
+    :goto_f
+    if-eqz v2, :cond_16
+
+    .line 300
+    .line 301
+    iget-object v4, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/Boolean;
+
+    .line 302
+    .line 303
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 304
+    .line 305
+    .line 306
+    move-result v4
+
+    .line 307
+    if-eqz v4, :cond_16
+
+    .line 308
+    .line 309
+    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 310
+    .line 311
+    .line 312
+    move-result v4
+
+    .line 313
+    if-eqz v4, :cond_14
+
+    .line 314
+    .line 315
+    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 316
+    .line 317
+    .line 318
+    move-result-object v3
+
+    .line 319
+    goto :goto_10
+
+    .line 320
+    :cond_14
+    const/4 v3, 0x0
+
+    .line 321
+    :goto_10
+    if-eqz v3, :cond_16
+
+    .line 322
+    .line 323
+    invoke-virtual {v3, v15}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 324
+    .line 325
+    .line 326
+    move-result v4
+
+    .line 327
+    if-eqz v4, :cond_15
+
+    .line 328
+    .line 329
+    invoke-virtual {v3, v15}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 330
+    .line 331
+    .line 332
+    move-result-object v14
+
+    .line 333
+    :cond_15
+    iput-object v14, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->d:Ljava/lang/String;
+
+    .line 334
+    .line 335
+    :cond_16
+    if-eqz v2, :cond_18
+
+    .line 336
+    .line 337
+    iget-object v2, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->i:Ljava/lang/Boolean;
+
+    .line 338
+    .line 339
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 340
+    .line 341
+    .line 342
+    move-result v2
+
+    .line 343
+    if-eqz v2, :cond_18
+
+    .line 344
+    .line 345
+    move-object/from16 v2, v16
+
+    .line 346
+    .line 347
+    invoke-virtual {v0, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    .line 348
+    .line 349
+    .line 350
+    move-result v3
+
+    .line 351
+    if-eqz v3, :cond_17
+
+    .line 352
+    .line 353
+    invoke-virtual {v0, v2}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    .line 354
+    .line 355
+    .line 356
+    move-result-object v14
+
+    .line 357
+    goto :goto_11
+
+    .line 358
+    :cond_17
+    const/4 v14, 0x0
+
+    .line 359
+    :goto_11
+    iput-object v14, v1, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->y:Lorg/json/JSONArray;
+    :try_end_2
+    .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_0
+
+    .line 360
+    .line 361
     :cond_18
-    :goto_14
-    return-object v1
+    return-void
+
+    .line 362
+    :goto_12
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
+
+    .line 363
+    .line 364
+    .line 365
+    sget v0, Ldb/p;->c:I
+
+    .line 366
+    .line 367
+    return-void
+.end method
+
+.method public final f()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->e:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    const-string v1, "audio"
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    return v0
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    return v0
+.end method
+
+.method public final g()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->e:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    const-string v1, "image/gif"
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    return v0
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    return v0
 .end method
 
 .method public final h()Z
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
-    if-eqz v0, :cond_0
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->e:Ljava/lang/String;
 
     .line 2
-    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
-
-    if-eqz v1, :cond_0
-
-    const-string v1, "audio"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v0
-
+    .line 3
     if-eqz v0, :cond_0
 
+    .line 4
+    .line 5
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    const-string v1, "image"
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    if-eqz v1, :cond_0
+
+    .line 16
+    .line 17
+    const-string v1, "image/gif"
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    if-nez v0, :cond_0
+
+    .line 24
+    .line 25
     const/4 v0, 0x1
 
-    goto :goto_0
+    .line 26
+    return v0
 
+    .line 27
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
+    .line 28
     return v0
 .end method
 
@@ -1060,104 +1377,48 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
-    if-eqz v0, :cond_0
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->e:Ljava/lang/String;
 
     .line 2
-    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
-
-    if-eqz v1, :cond_0
-
-    const-string v1, "image/gif"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    return v0
-.end method
-
-.method public final j()Z
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
-
-    if-eqz v1, :cond_0
-
-    const-string v1, "image"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    const-string v1, "image/gif"
-
     .line 3
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    return v0
-.end method
-
-.method public final k()Z
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
     if-eqz v0, :cond_0
 
-    .line 2
-    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
+    .line 4
+    .line 5
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
 
+    .line 6
+    .line 7
     if-eqz v1, :cond_0
 
+    .line 8
+    .line 9
     const-string v1, "video"
 
+    .line 10
+    .line 11
     invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
+    .line 12
+    .line 13
+    .line 14
     move-result v0
 
+    .line 15
     if-eqz v0, :cond_0
 
+    .line 16
+    .line 17
     const/4 v0, 0x1
 
-    goto :goto_0
+    .line 18
+    return v0
 
+    .line 19
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
+    .line 20
     return v0
 .end method
 
@@ -1165,99 +1426,190 @@
     .locals 0
 
     .line 1
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->E:Ljava/lang/String;
 
     .line 2
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->A:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 3
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->w:Ljava/lang/String;
-
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 4
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->x:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 5
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 6
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->s:Ljava/lang/Boolean;
-
-    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p2
-
-    int-to-byte p2, p2
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->F:Ljava/lang/String;
 
     .line 7
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->r:Ljava/lang/Boolean;
-
-    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p2
-
-    int-to-byte p2, p2
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
-
     .line 8
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->p:Ljava/lang/String;
-
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 9
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->t:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 10
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->u:Lorg/json/JSONArray;
-
-    if-nez p2, :cond_0
-
-    const/4 p2, 0x0
-
     .line 11
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p2, 0x1
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->B:Ljava/lang/String;
 
     .line 12
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
-
     .line 13
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->u:Lorg/json/JSONArray;
-
-    invoke-virtual {p2}, Lorg/json/JSONArray;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 14
-    :goto_0
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->q:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 15
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->y:Ljava/lang/String;
+    .line 16
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->C:Ljava/lang/String;
 
+    .line 17
+    .line 18
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
+    .line 19
+    .line 20
+    .line 21
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->z:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->A:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->v:Ljava/lang/Boolean;
+
+    .line 32
+    .line 33
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p2
+
+    .line 37
+    int-to-byte p2, p2
+
+    .line 38
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->i:Ljava/lang/Boolean;
+
+    .line 42
+    .line 43
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result p2
+
+    .line 47
+    int-to-byte p2, p2
+
+    .line 48
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
+    .line 49
+    .line 50
+    .line 51
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->d:Ljava/lang/String;
+
+    .line 52
+    .line 53
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->w:Ljava/lang/String;
+
+    .line 57
+    .line 58
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 59
+    .line 60
+    .line 61
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->x:Ljava/lang/String;
+
+    .line 62
+    .line 63
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 64
+    .line 65
+    .line 66
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->y:Lorg/json/JSONArray;
+
+    .line 67
+    .line 68
+    if-nez p2, :cond_0
+
+    .line 69
+    .line 70
+    const/4 p2, 0x0
+
+    .line 71
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
+    .line 72
+    .line 73
+    .line 74
+    goto :goto_0
+
+    .line 75
+    :cond_0
+    const/4 p2, 0x1
+
+    .line 76
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
+    .line 77
+    .line 78
+    .line 79
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->y:Lorg/json/JSONArray;
+
+    .line 80
+    .line 81
+    invoke-virtual {p2}, Lorg/json/JSONArray;->toString()Ljava/lang/String;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object p2
+
+    .line 85
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 86
+    .line 87
+    .line 88
+    :goto_0
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->e:Ljava/lang/String;
+
+    .line 89
+    .line 90
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 91
+    .line 92
+    .line 93
+    iget-object p2, p0, Lcom/clevertap/android/sdk/inbox/CTInboxMessageContent;->D:Ljava/lang/String;
+
+    .line 94
+    .line 95
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 96
+    .line 97
+    .line 98
     return-void
 .end method

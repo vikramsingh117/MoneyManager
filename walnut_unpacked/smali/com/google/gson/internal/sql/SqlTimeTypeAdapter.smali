@@ -1,20 +1,18 @@
 .class final Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;
-.super Lcom/google/gson/TypeAdapter;
-.source "SqlTimeTypeAdapter.java"
+.super Lcom/google/gson/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lcom/google/gson/TypeAdapter<",
-        "Ljava/sql/Time;",
-        ">;"
+        "Lcom/google/gson/v;"
     }
 .end annotation
 
 
 # static fields
-.field public static final b:Lcom/google/gson/p;
+.field public static final b:Lcom/google/gson/w;
 
 
 # instance fields
@@ -22,15 +20,23 @@
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method static constructor <clinit>()V
     .locals 1
 
+    .line 1
     new-instance v0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter$1;
 
+    .line 2
+    .line 3
     invoke-direct {v0}, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter$1;-><init>()V
 
-    sput-object v0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->b:Lcom/google/gson/p;
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->b:Lcom/google/gson/w;
 
+    .line 7
+    .line 8
     return-void
 .end method
 
@@ -38,7 +44,7 @@
     .locals 2
 
     .line 2
-    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
     new-instance v0, Ljava/text/SimpleDateFormat;
@@ -52,7 +58,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/google/gson/internal/sql/SqlTimeTypeAdapter$1;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
@@ -63,135 +69,278 @@
 
 
 # virtual methods
-.method public final b(Ltg/a;)Ljava/lang/Object;
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final b(Lys/a;)Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    monitor-enter p0
+    const-string v0, "Failed parsing \'"
 
     .line 2
-    :try_start_0
-    invoke-virtual {p1}, Ltg/a;->L()I
-
-    move-result v0
-
-    const/16 v1, 0x9
-
-    if-ne v0, v1, :cond_0
-
     .line 3
-    invoke-virtual {p1}, Ltg/a;->u()V
+    invoke-virtual {p1}, Lys/a;->D0()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    const/16 v2, 0x9
+
+    .line 8
+    .line 9
+    if-ne v1, v2, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p1}, Lys/a;->n0()V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    return-object p1
+
+    .line 16
+    :cond_0
+    invoke-virtual {p1}, Lys/a;->u0()Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    monitor-enter p0
+
+    .line 21
+    :try_start_0
+    iget-object v2, p0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->a:Ljava/text/SimpleDateFormat;
+
+    .line 22
+    .line 23
+    invoke-virtual {v2}, Ljava/text/DateFormat;->getTimeZone()Ljava/util/TimeZone;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v2
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 p1, 0x0
-
-    .line 4
-    monitor-exit p0
-
-    goto :goto_0
-
-    .line 5
-    :cond_0
+    .line 27
     :try_start_1
-    iget-object v0, p0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->a:Ljava/text/SimpleDateFormat;
+    iget-object v3, p0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->a:Ljava/text/SimpleDateFormat;
 
-    invoke-virtual {p1}, Ltg/a;->B()Ljava/lang/String;
+    .line 28
+    .line 29
+    invoke-virtual {v3, v1}, Ljava/text/DateFormat;->parse(Ljava/lang/String;)Ljava/util/Date;
 
-    move-result-object p1
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v3
 
-    invoke-virtual {v0, p1}, Ljava/text/DateFormat;->parse(Ljava/lang/String;)Ljava/util/Date;
+    .line 33
+    new-instance v4, Ljava/sql/Time;
 
-    move-result-object p1
+    .line 34
+    .line 35
+    invoke-virtual {v3}, Ljava/util/Date;->getTime()J
 
-    .line 6
-    new-instance v0, Ljava/sql/Time;
+    .line 36
+    .line 37
+    .line 38
+    move-result-wide v5
 
-    invoke-virtual {p1}, Ljava/util/Date;->getTime()J
-
-    move-result-wide v1
-
-    invoke-direct {v0, v1, v2}, Ljava/sql/Time;-><init>(J)V
+    .line 39
+    invoke-direct {v4, v5, v6}, Ljava/sql/Time;-><init>(J)V
     :try_end_1
     .catch Ljava/text/ParseException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    monitor-exit p0
-
-    move-object p1, v0
-
-    :goto_0
-    return-object p1
-
-    :catch_0
-    move-exception p1
-
-    .line 7
+    .line 40
+    .line 41
+    .line 42
     :try_start_2
-    new-instance v0, Lcom/google/gson/JsonSyntaxException;
+    iget-object p1, p0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->a:Ljava/text/SimpleDateFormat;
 
-    invoke-direct {v0, p1}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/Throwable;)V
+    .line 43
+    .line 44
+    invoke-virtual {p1, v2}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
 
-    throw v0
+    .line 45
+    .line 46
+    .line 47
+    monitor-exit p0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
+    .line 48
+    return-object v4
+
+    .line 49
     :catchall_0
     move-exception p1
 
-    monitor-exit p0
+    .line 50
+    goto :goto_1
 
+    .line 51
+    :catchall_1
+    move-exception p1
+
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :catch_0
+    move-exception v3
+
+    .line 54
+    :try_start_3
+    new-instance v4, Lcom/google/gson/JsonSyntaxException;
+
+    .line 55
+    .line 56
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    const-string v0, "\' as SQL Time; at path "
+
+    .line 65
+    .line 66
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {p1}, Lys/a;->v()Ljava/lang/String;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+
+    .line 73
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p1
+
+    .line 80
+    invoke-direct {v4, p1, v3}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 81
+    .line 82
+    .line 83
+    throw v4
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    .line 84
+    :goto_0
+    :try_start_4
+    iget-object v0, p0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->a:Ljava/text/SimpleDateFormat;
+
+    .line 85
+    .line 86
+    invoke-virtual {v0, v2}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
+
+    .line 87
+    .line 88
+    .line 89
+    throw p1
+
+    .line 90
+    :goto_1
+    monitor-exit p0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    .line 91
     throw p1
 .end method
 
-.method public final c(Ltg/b;Ljava/lang/Object;)V
+.method public final c(Lys/b;Ljava/lang/Object;)V
     .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
     check-cast p2, Ljava/sql/Time;
 
     .line 2
-    monitor-enter p0
-
+    .line 3
     if-nez p2, :cond_0
 
-    const/4 p2, 0x0
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Lys/b;->u()Lys/b;
 
-    goto :goto_0
+    .line 6
+    .line 7
+    .line 8
+    return-void
 
-    .line 3
+    .line 9
     :cond_0
+    monitor-enter p0
+
+    .line 10
     :try_start_0
     iget-object v0, p0, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;->a:Ljava/text/SimpleDateFormat;
 
+    .line 11
+    .line 12
     invoke-virtual {v0, p2}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
 
+    .line 13
+    .line 14
+    .line 15
     move-result-object p2
 
-    :goto_0
-    invoke-virtual {p1, p2}, Ltg/b;->t(Ljava/lang/String;)Ltg/b;
+    .line 16
+    monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 4
-    monitor-exit p0
+    .line 17
+    invoke-virtual {p1, p2}, Lys/b;->Q(Ljava/lang/String;)V
 
+    .line 18
+    .line 19
+    .line 20
     return-void
 
+    .line 21
     :catchall_0
     move-exception p1
 
+    .line 22
+    :try_start_1
     monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    .line 23
     throw p1
 .end method

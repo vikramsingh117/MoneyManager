@@ -1,287 +1,529 @@
-.class public final enum Lf4/k;
-.super Ljava/lang/Enum;
-.source "CTInboxMessageType.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "Lf4/k;",
-        ">;"
-    }
-.end annotation
+.class public final Lf4/k;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final enum q:Lf4/k;
-
-.field public static final enum r:Lf4/k;
-
-.field public static final enum s:Lf4/k;
-
-.field public static final enum t:Lf4/k;
-
-.field public static final synthetic u:[Lf4/k;
+.field public static final j:Landroid/util/SparseIntArray;
 
 
 # instance fields
-.field public final p:Ljava/lang/String;
+.field public a:I
+
+.field public b:I
+
+.field public c:I
+
+.field public d:F
+
+.field public e:F
+
+.field public f:F
+
+.field public g:I
+
+.field public h:Ljava/lang/String;
+
+.field public i:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 10
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    new-instance v0, Lf4/k;
-
-    const-string v1, "SimpleMessage"
-
-    const/4 v2, 0x0
-
-    const-string v3, "simple"
-
-    invoke-direct {v0, v1, v2, v3}, Lf4/k;-><init>(Ljava/lang/String;ILjava/lang/String;)V
-
-    sput-object v0, Lf4/k;->q:Lf4/k;
+    new-instance v0, Landroid/util/SparseIntArray;
 
     .line 2
-    new-instance v1, Lf4/k;
-
-    const-string v3, "IconMessage"
-
-    const/4 v4, 0x1
-
-    const-string v5, "message-icon"
-
-    invoke-direct {v1, v3, v4, v5}, Lf4/k;-><init>(Ljava/lang/String;ILjava/lang/String;)V
-
-    sput-object v1, Lf4/k;->r:Lf4/k;
-
     .line 3
-    new-instance v3, Lf4/k;
-
-    const-string v5, "CarouselMessage"
-
-    const/4 v6, 0x2
-
-    const-string v7, "carousel"
-
-    invoke-direct {v3, v5, v6, v7}, Lf4/k;-><init>(Ljava/lang/String;ILjava/lang/String;)V
-
-    sput-object v3, Lf4/k;->s:Lf4/k;
+    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
 
     .line 4
-    new-instance v5, Lf4/k;
-
-    const-string v7, "CarouselImageMessage"
-
-    const/4 v8, 0x3
-
-    const-string v9, "carousel-image"
-
-    invoke-direct {v5, v7, v8, v9}, Lf4/k;-><init>(Ljava/lang/String;ILjava/lang/String;)V
-
-    sput-object v5, Lf4/k;->t:Lf4/k;
-
-    const/4 v7, 0x4
-
-    new-array v7, v7, [Lf4/k;
-
-    aput-object v0, v7, v2
-
-    aput-object v1, v7, v4
-
-    aput-object v3, v7, v6
-
-    aput-object v5, v7, v8
-
     .line 5
-    sput-object v7, Lf4/k;->u:[Lf4/k;
+    .line 6
+    sput-object v0, Lf4/k;->j:Landroid/util/SparseIntArray;
 
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            ")V"
-        }
-    .end annotation
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    iput-object p3, p0, Lf4/k;->p:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public static f(Ljava/lang/String;)Lf4/k;
-    .locals 2
-
-    .line 1
-    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
-
-    move-result v0
-
-    const/4 v1, -0x1
-
-    sparse-switch v0, :sswitch_data_0
-
-    goto :goto_0
-
-    :sswitch_0
-    const-string v0, "carousel"
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
+    .line 7
+    .line 8
     const/4 v1, 0x3
 
-    goto :goto_0
+    .line 9
+    const/4 v2, 0x1
 
-    :sswitch_1
-    const-string v0, "simple"
+    .line 10
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    .line 11
+    .line 12
+    .line 13
+    const/4 v3, 0x5
 
-    move-result p0
+    .line 14
+    const/4 v4, 0x2
 
-    if-nez p0, :cond_1
+    .line 15
+    invoke-virtual {v0, v3, v4}, Landroid/util/SparseIntArray;->append(II)V
 
-    goto :goto_0
+    .line 16
+    .line 17
+    .line 18
+    const/16 v5, 0x9
 
-    :cond_1
-    const/4 v1, 0x2
+    .line 19
+    .line 20
+    invoke-virtual {v0, v5, v1}, Landroid/util/SparseIntArray;->append(II)V
 
-    goto :goto_0
+    .line 21
+    .line 22
+    .line 23
+    const/4 v1, 0x4
 
-    :sswitch_2
-    const-string v0, "message-icon"
+    .line 24
+    invoke-virtual {v0, v4, v1}, Landroid/util/SparseIntArray;->append(II)V
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {v0, v2, v3}, Landroid/util/SparseIntArray;->append(II)V
 
-    move-result p0
+    .line 28
+    .line 29
+    .line 30
+    const/4 v2, 0x0
 
-    if-nez p0, :cond_2
+    .line 31
+    const/4 v3, 0x6
 
-    goto :goto_0
+    .line 32
+    invoke-virtual {v0, v2, v3}, Landroid/util/SparseIntArray;->append(II)V
 
-    :cond_2
-    const/4 v1, 0x1
+    .line 33
+    .line 34
+    .line 35
+    const/4 v2, 0x7
 
-    goto :goto_0
+    .line 36
+    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
 
-    :sswitch_3
-    const-string v0, "carousel-image"
+    .line 37
+    .line 38
+    .line 39
+    const/16 v1, 0x8
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    .line 40
+    .line 41
+    invoke-virtual {v0, v1, v1}, Landroid/util/SparseIntArray;->append(II)V
 
-    move-result p0
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {v0, v2, v5}, Landroid/util/SparseIntArray;->append(II)V
 
-    if-nez p0, :cond_3
+    .line 45
+    .line 46
+    .line 47
+    const/16 v1, 0xa
 
-    goto :goto_0
+    .line 48
+    .line 49
+    invoke-virtual {v0, v3, v1}, Landroid/util/SparseIntArray;->append(II)V
 
-    :cond_3
-    const/4 v1, 0x0
+    .line 50
+    .line 51
+    .line 52
+    return-void
+.end method
 
-    :goto_0
-    packed-switch v1, :pswitch_data_0
 
-    const/4 p0, 0x0
+# virtual methods
+.method public final a(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 7
 
-    return-object p0
+    .line 1
+    sget-object v0, Lf4/q;->f:[I
 
     .line 2
-    :pswitch_0
-    sget-object p0, Lf4/k;->s:Lf4/k;
-
-    return-object p0
-
     .line 3
-    :pswitch_1
-    sget-object p0, Lf4/k;->q:Lf4/k;
-
-    return-object p0
+    invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     .line 4
-    :pswitch_2
-    sget-object p0, Lf4/k;->r:Lf4/k;
-
-    return-object p0
-
     .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->getIndexCount()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p2
+
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    move v1, v0
+
+    .line 13
+    :goto_0
+    if-ge v1, p2, :cond_4
+
+    .line 14
+    .line 15
+    invoke-virtual {p1, v1}, Landroid/content/res/TypedArray;->getIndex(I)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v2
+
+    .line 19
+    sget-object v3, Lf4/k;->j:Landroid/util/SparseIntArray;
+
+    .line 20
+    .line 21
+    invoke-virtual {v3, v2}, Landroid/util/SparseIntArray;->get(I)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v3
+
+    .line 25
+    const/4 v4, 0x3
+
+    .line 26
+    packed-switch v3, :pswitch_data_0
+
+    .line 27
+    .line 28
+    .line 29
+    goto/16 :goto_1
+
+    .line 30
+    .line 31
+    :pswitch_0
+    invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->peekValue(I)Landroid/util/TypedValue;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v3
+
+    .line 35
+    iget v3, v3, Landroid/util/TypedValue;->type:I
+
+    .line 36
+    .line 37
+    const/4 v5, -0x1
+
+    .line 38
+    const/4 v6, 0x1
+
+    .line 39
+    if-ne v3, v6, :cond_0
+
+    .line 40
+    .line 41
+    invoke-virtual {p1, v2, v5}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v2
+
+    .line 45
+    iput v2, p0, Lf4/k;->i:I
+
+    .line 46
+    .line 47
+    goto/16 :goto_1
+
+    .line 48
+    .line 49
+    :cond_0
+    if-ne v3, v4, :cond_1
+
+    .line 50
+    .line 51
+    invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v3
+
+    .line 55
+    iput-object v3, p0, Lf4/k;->h:Ljava/lang/String;
+
+    .line 56
+    .line 57
+    const-string v4, "/"
+
+    .line 58
+    .line 59
+    invoke-virtual {v3, v4}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v3
+
+    .line 63
+    if-lez v3, :cond_3
+
+    .line 64
+    .line 65
+    invoke-virtual {p1, v2, v5}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v2
+
+    .line 69
+    iput v2, p0, Lf4/k;->i:I
+
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :cond_1
+    iget v3, p0, Lf4/k;->i:I
+
+    .line 73
+    .line 74
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getInteger(II)I
+
+    .line 75
+    .line 76
+    .line 77
+    goto :goto_1
+
+    .line 78
+    :pswitch_1
+    iget v3, p0, Lf4/k;->f:F
+
+    .line 79
+    .line 80
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v2
+
+    .line 84
+    iput v2, p0, Lf4/k;->f:F
+
+    .line 85
+    .line 86
+    goto :goto_1
+
+    .line 87
+    :pswitch_2
+    iget v3, p0, Lf4/k;->g:I
+
+    .line 88
+    .line 89
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getInteger(II)I
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v2
+
+    .line 93
+    iput v2, p0, Lf4/k;->g:I
+
+    .line 94
+    .line 95
+    goto :goto_1
+
+    .line 96
     :pswitch_3
-    sget-object p0, Lf4/k;->t:Lf4/k;
+    iget v3, p0, Lf4/k;->d:F
 
-    return-object p0
+    .line 97
+    .line 98
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
-    :sswitch_data_0
-    .sparse-switch
-        -0x6b456952 -> :sswitch_3
-        -0x4f6db581 -> :sswitch_2
-        -0x35c7ce4e -> :sswitch_1
-        0x2c6160 -> :sswitch_0
-    .end sparse-switch
+    .line 99
+    .line 100
+    .line 101
+    move-result v2
 
+    .line 102
+    iput v2, p0, Lf4/k;->d:F
+
+    .line 103
+    .line 104
+    goto :goto_1
+
+    .line 105
+    :pswitch_4
+    iget v3, p0, Lf4/k;->b:I
+
+    .line 106
+    .line 107
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getInteger(II)I
+
+    .line 108
+    .line 109
+    .line 110
+    move-result v2
+
+    .line 111
+    iput v2, p0, Lf4/k;->b:I
+
+    .line 112
+    .line 113
+    goto :goto_1
+
+    .line 114
+    :pswitch_5
+    iget v3, p0, Lf4/k;->a:I
+
+    .line 115
+    .line 116
+    invoke-static {p1, v2, v3}, Lf4/n;->g(Landroid/content/res/TypedArray;II)I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result v2
+
+    .line 120
+    iput v2, p0, Lf4/k;->a:I
+
+    .line 121
+    .line 122
+    goto :goto_1
+
+    .line 123
+    :pswitch_6
+    invoke-virtual {p1, v2, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    .line 124
+    .line 125
+    .line 126
+    goto :goto_1
+
+    .line 127
+    :pswitch_7
+    invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->peekValue(I)Landroid/util/TypedValue;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object v3
+
+    .line 131
+    iget v3, v3, Landroid/util/TypedValue;->type:I
+
+    .line 132
+    .line 133
+    if-ne v3, v4, :cond_2
+
+    .line 134
+    .line 135
+    invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    .line 136
+    .line 137
+    .line 138
+    goto :goto_1
+
+    .line 139
+    :cond_2
+    sget-object v3, Lx3/a;->a:[Ljava/lang/String;
+
+    .line 140
+    .line 141
+    invoke-virtual {p1, v2, v0}, Landroid/content/res/TypedArray;->getInteger(II)I
+
+    .line 142
+    .line 143
+    .line 144
+    move-result v2
+
+    .line 145
+    aget-object v2, v3, v2
+
+    .line 146
+    .line 147
+    goto :goto_1
+
+    .line 148
+    :pswitch_8
+    iget v3, p0, Lf4/k;->c:I
+
+    .line 149
+    .line 150
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    .line 151
+    .line 152
+    .line 153
+    move-result v2
+
+    .line 154
+    iput v2, p0, Lf4/k;->c:I
+
+    .line 155
+    .line 156
+    goto :goto_1
+
+    .line 157
+    :pswitch_9
+    iget v3, p0, Lf4/k;->e:F
+
+    .line 158
+    .line 159
+    invoke-virtual {p1, v2, v3}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    .line 160
+    .line 161
+    .line 162
+    move-result v2
+
+    .line 163
+    iput v2, p0, Lf4/k;->e:F
+
+    .line 164
+    .line 165
+    :cond_3
+    :goto_1
+    add-int/lit8 v1, v1, 0x1
+
+    .line 166
+    .line 167
+    goto/16 :goto_0
+
+    .line 168
+    .line 169
+    :cond_4
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 170
+    .line 171
+    .line 172
+    return-void
+
+    .line 173
     :pswitch_data_0
-    .packed-switch 0x0
+    .packed-switch 0x1
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
         :pswitch_3
         :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lf4/k;
-    .locals 1
-
-    const-class v0, Lf4/k;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    move-result-object p0
-
-    check-cast p0, Lf4/k;
-
-    return-object p0
-.end method
-
-.method public static values()[Lf4/k;
-    .locals 1
-
-    sget-object v0, Lf4/k;->u:[Lf4/k;
-
-    invoke-virtual {v0}, [Lf4/k;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lf4/k;
-
-    return-object v0
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lf4/k;->p:Ljava/lang/String;
-
-    return-object v0
 .end method

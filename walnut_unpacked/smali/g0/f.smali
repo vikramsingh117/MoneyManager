@@ -1,107 +1,21 @@
-.class public final Lg0/f;
-.super Lg0/e;
-.source "Pools.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Lg0/e<",
-        "TT;>;"
-    }
-.end annotation
-
-
-# instance fields
-.field public final c:Ljava/lang/Object;
-
-
-# direct methods
-.method public constructor <init>(I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1}, Lg0/e;-><init>(I)V
-
-    .line 2
-    new-instance p1, Ljava/lang/Object;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lg0/f;->c:Ljava/lang/Object;
-
-    return-void
-.end method
+.class public interface abstract Lg0/f;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)Z
+.method public a()F
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TT;)Z"
-        }
-    .end annotation
 
     .line 1
-    iget-object v0, p0, Lg0/f;->c:Ljava/lang/Object;
-
-    monitor-enter v0
+    const/4 v0, 0x0
 
     .line 2
-    :try_start_0
-    invoke-super {p0, p1}, Lg0/e;->a(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    monitor-exit v0
-
-    return p1
-
-    :catchall_0
-    move-exception p1
+    int-to-float v0, v0
 
     .line 3
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
+    return v0
 .end method
 
-.method public final b()Ljava/lang/Object;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()TT;"
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lg0/f;->c:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    .line 2
-    :try_start_0
-    invoke-super {p0}, Lg0/e;->b()Ljava/lang/Object;
-
-    move-result-object v1
-
-    monitor-exit v0
-
-    return-object v1
-
-    :catchall_0
-    move-exception v1
-
-    .line 3
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw v1
+.method public abstract b(Lo3/c;I[ILo3/m;[I)V
 .end method

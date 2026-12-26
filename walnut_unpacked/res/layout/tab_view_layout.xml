@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="16.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48.0dp"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:textColor="@color/primary_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/TVLTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextStyle_Regular_17_Inter" />
-    <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/TVLSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextStyle_Regular_14_Inter" />
-</LinearLayout>

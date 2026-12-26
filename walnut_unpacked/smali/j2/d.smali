@@ -1,205 +1,179 @@
 .class public final Lj2/d;
-.super Lj2/g;
-.source "FloatKeyframeAnimation.java"
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lj2/g<",
-        "Ljava/lang/Float;",
-        ">;"
-    }
-.end annotation
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Lou/x;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;)V
+.method public constructor <init>(Lmh/d;Lt1/d;Lou/x;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Lt2/a<",
-            "Ljava/lang/Float;",
-            ">;>;)V"
-        }
-    .end annotation
 
-    invoke-direct {p0, p1}, Lj2/g;-><init>(Ljava/util/List;)V
+    const/4 p1, 0x1
+
+    iput p1, p0, Lj2/d;->d:I
+
+    .line 1
+    iput-object p3, p0, Lj2/d;->e:Lou/x;
+
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lou/x;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lj2/d;->d:I
+
+    .line 2
+    iput-object p1, p0, Lj2/d;->e:Lou/x;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final g(Lt2/a;F)Ljava/lang/Object;
-    .locals 0
-
-    invoke-virtual {p0, p1, p2}, Lj2/d;->m(Lt2/a;F)F
-
-    move-result p1
-
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final l()F
-    .locals 2
-
-    invoke-virtual {p0}, Lj2/a;->b()Lt2/a;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Lj2/a;->d()F
-
-    move-result v1
-
-    invoke-virtual {p0, v0, v1}, Lj2/d;->m(Lt2/a;F)F
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final m(Lt2/a;F)F
-    .locals 9
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lt2/a<",
-            "Ljava/lang/Float;",
-            ">;F)F"
-        }
-    .end annotation
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget-object v0, p1, Lt2/a;->b:Ljava/lang/Object;
-
-    if-eqz v0, :cond_3
-
-    iget-object v0, p1, Lt2/a;->c:Ljava/lang/Object;
-
-    if-eqz v0, :cond_3
+    iget v0, p0, Lj2/d;->d:I
 
     .line 2
-    iget-object v1, p0, Lj2/a;->e:Lt2/c;
-
-    if-eqz v1, :cond_0
-
     .line 3
-    iget v2, p1, Lt2/a;->g:F
-
-    iget-object v0, p1, Lt2/a;->h:Ljava/lang/Float;
-
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
-
-    move-result v3
-
-    iget-object v0, p1, Lt2/a;->b:Ljava/lang/Object;
-
-    move-object v4, v0
-
-    check-cast v4, Ljava/lang/Float;
-
-    iget-object v0, p1, Lt2/a;->c:Ljava/lang/Object;
-
-    move-object v5, v0
-
-    check-cast v5, Ljava/lang/Float;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    invoke-virtual {p0}, Lj2/a;->e()F
-
-    move-result v7
-
     .line 5
-    iget v8, p0, Lj2/a;->d:F
-
-    move v6, p2
-
     .line 6
-    invoke-virtual/range {v1 .. v8}, Lt2/c;->b(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Float;
-
-    if-eqz v0, :cond_0
+    check-cast p1, Lt1/d;
 
     .line 7
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    return p1
-
     .line 8
-    :cond_0
-    iget v0, p1, Lt2/a;->i:F
-
-    const v1, -0x358c9d09
-
-    cmpl-float v0, v0, v1
-
-    if-nez v0, :cond_1
+    iget-boolean v0, p1, Lq1/p;->F:Z
 
     .line 9
-    iget-object v0, p1, Lt2/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/Float;
-
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
-
-    move-result v0
-
-    iput v0, p1, Lt2/a;->i:F
-
     .line 10
-    :cond_1
-    iget v0, p1, Lt2/a;->i:F
+    if-nez v0, :cond_0
 
     .line 11
-    iget v2, p1, Lt2/a;->j:F
-
-    cmpl-float v1, v2, v1
-
-    if-nez v1, :cond_2
-
     .line 12
-    iget-object v1, p1, Lt2/a;->c:Ljava/lang/Object;
-
-    check-cast v1, Ljava/lang/Float;
-
-    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
-
-    move-result v1
-
-    iput v1, p1, Lt2/a;->j:F
+    sget-object p1, Lp2/b2;->e:Lp2/b2;
 
     .line 13
-    :cond_2
-    iget p1, p1, Lt2/a;->j:F
-
     .line 14
-    sget-object v1, Ls2/f;->a:Landroid/graphics/PointF;
-
-    invoke-static {p1, v0, p2, v0}, Landroidx/activity/k;->b(FFFF)F
-
-    move-result p1
-
-    return p1
+    goto :goto_1
 
     .line 15
-    :cond_3
-    new-instance p1, Ljava/lang/IllegalStateException;
+    :cond_0
+    iget-object v0, p1, Lt1/d;->H:Lt1/d;
 
-    const-string p2, "Missing values for keyframe."
+    .line 16
+    .line 17
+    if-nez v0, :cond_1
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    .line 18
+    .line 19
+    goto :goto_0
 
-    throw p1
+    .line 20
+    :cond_1
+    const-string v0, "DragAndDropTarget self reference must be null at the start of a drag and drop session"
+
+    .line 21
+    .line 22
+    invoke-static {v0}, Lm2/a;->b(Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 26
+    iput-object v0, p1, Lt1/d;->H:Lt1/d;
+
+    .line 27
+    .line 28
+    iget-object p1, p0, Lj2/d;->e:Lou/x;
+
+    .line 29
+    .line 30
+    iget-boolean v0, p1, Lou/x;->d:Z
+
+    .line 31
+    .line 32
+    iput-boolean v0, p1, Lou/x;->d:Z
+
+    .line 33
+    .line 34
+    sget-object p1, Lp2/b2;->d:Lp2/b2;
+
+    .line 35
+    .line 36
+    :goto_1
+    return-object p1
+
+    .line 37
+    :pswitch_0
+    check-cast p1, Lj2/f;
+
+    .line 38
+    .line 39
+    iget-boolean p1, p1, Lj2/f;->I:Z
+
+    .line 40
+    .line 41
+    if-eqz p1, :cond_2
+
+    .line 42
+    .line 43
+    iget-object p1, p0, Lj2/d;->e:Lou/x;
+
+    .line 44
+    .line 45
+    const/4 v0, 0x0
+
+    .line 46
+    iput-boolean v0, p1, Lou/x;->d:Z
+
+    .line 47
+    .line 48
+    sget-object p1, Lp2/b2;->i:Lp2/b2;
+
+    .line 49
+    .line 50
+    goto :goto_2
+
+    .line 51
+    :cond_2
+    sget-object p1, Lp2/b2;->d:Lp2/b2;
+
+    .line 52
+    .line 53
+    :goto_2
+    return-object p1
+
+    .line 54
+    nop
+
+    .line 55
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

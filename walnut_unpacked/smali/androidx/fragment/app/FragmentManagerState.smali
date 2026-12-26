@@ -1,6 +1,6 @@
 .class final Landroidx/fragment/app/FragmentManagerState;
 .super Ljava/lang/Object;
-.source "FragmentManagerState.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -27,193 +27,44 @@
 
 
 # instance fields
-.field public p:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public d:Ljava/util/ArrayList;
 
-.field public q:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public e:Ljava/util/ArrayList;
 
-.field public r:[Landroidx/fragment/app/BackStackRecordState;
+.field public i:[Landroidx/fragment/app/BackStackRecordState;
 
-.field public s:I
+.field public v:I
 
-.field public t:Ljava/lang/String;
+.field public w:Ljava/lang/String;
 
-.field public u:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public x:Ljava/util/ArrayList;
 
-.field public v:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Landroidx/fragment/app/BackStackState;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public y:Ljava/util/ArrayList;
 
-.field public w:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Landroidx/fragment/app/FragmentManager$LaunchedFragmentInfo;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public z:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Landroidx/fragment/app/FragmentManagerState$a;
-
-    invoke-direct {v0}, Landroidx/fragment/app/FragmentManagerState$a;-><init>()V
-
-    sput-object v0, Landroidx/fragment/app/FragmentManagerState;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/4 v0, 0x0
+    new-instance v0, Landroidx/fragment/app/a;
 
     .line 2
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->t:Ljava/lang/String;
-
     .line 3
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->u:Ljava/util/ArrayList;
+    const/4 v1, 0x3
 
     .line 4
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->v:Ljava/util/ArrayList;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;)V
-    .locals 1
+    invoke-direct {v0, v1}, Landroidx/fragment/app/a;-><init>(I)V
 
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/4 v0, 0x0
-
     .line 6
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->t:Ljava/lang/String;
-
     .line 7
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->u:Ljava/util/ArrayList;
+    sput-object v0, Landroidx/fragment/app/FragmentManagerState;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 8
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->v:Ljava/util/ArrayList;
-
     .line 9
-    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->p:Ljava/util/ArrayList;
-
-    .line 10
-    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->q:Ljava/util/ArrayList;
-
-    .line 11
-    sget-object v0, Landroidx/fragment/app/BackStackRecordState;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->createTypedArray(Landroid/os/Parcelable$Creator;)[Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Landroidx/fragment/app/BackStackRecordState;
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->r:[Landroidx/fragment/app/BackStackRecordState;
-
-    .line 12
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    move-result v0
-
-    iput v0, p0, Landroidx/fragment/app/FragmentManagerState;->s:I
-
-    .line 13
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->t:Ljava/lang/String;
-
-    .line 14
-    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->u:Ljava/util/ArrayList;
-
-    .line 15
-    sget-object v0, Landroidx/fragment/app/BackStackState;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->createTypedArrayList(Landroid/os/Parcelable$Creator;)Ljava/util/ArrayList;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->v:Ljava/util/ArrayList;
-
-    .line 16
-    sget-object v0, Landroidx/fragment/app/FragmentManager$LaunchedFragmentInfo;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->createTypedArrayList(Landroid/os/Parcelable$Creator;)Ljava/util/ArrayList;
-
-    move-result-object p1
-
-    iput-object p1, p0, Landroidx/fragment/app/FragmentManagerState;->w:Ljava/util/ArrayList;
-
     return-void
 .end method
 
@@ -222,8 +73,10 @@
 .method public final describeContents()I
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
     return v0
 .end method
 
@@ -231,44 +84,77 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->p:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+    iget-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->d:Ljava/util/ArrayList;
 
     .line 2
-    iget-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->q:Ljava/util/ArrayList;
-
+    .line 3
     invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
-    .line 3
-    iget-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->r:[Landroidx/fragment/app/BackStackRecordState;
-
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeTypedArray([Landroid/os/Parcelable;I)V
-
     .line 4
-    iget p2, p0, Landroidx/fragment/app/FragmentManagerState;->s:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 5
-    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->t:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 6
-    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->u:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+    iget-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->e:Ljava/util/ArrayList;
 
     .line 7
-    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->v:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
-
     .line 8
-    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->w:Ljava/util/ArrayList;
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
+    .line 9
+    .line 10
+    .line 11
+    iget-object v0, p0, Landroidx/fragment/app/FragmentManagerState;->i:[Landroidx/fragment/app/BackStackRecordState;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeTypedArray([Landroid/os/Parcelable;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    iget p2, p0, Landroidx/fragment/app/FragmentManagerState;->v:I
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->w:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->x:Ljava/util/ArrayList;
+
+    .line 27
+    .line 28
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->y:Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
 
+    .line 34
+    .line 35
+    .line 36
+    iget-object p2, p0, Landroidx/fragment/app/FragmentManagerState;->z:Ljava/util/ArrayList;
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
+
+    .line 39
+    .line 40
+    .line 41
     return-void
 .end method

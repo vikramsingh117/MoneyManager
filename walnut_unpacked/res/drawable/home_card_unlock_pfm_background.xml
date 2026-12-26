@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16.0dp" />
+            <solid android:color="@color/unlock_pfm_background" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16.0dp" />
+            <gradient android:startColor="@color/pl_loan_details_card_background" android:endColor="@color/transparent" android:angle="0.0" android:type="radial" android:centerX="0.6" android:centerY="0.75" android:gradientRadius="180.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16.0dp" />
+            <stroke android:width="1.0dp" android:color="@color/home_card_stroke_color" />
+        </shape>
+    </item>
+</layer-list>

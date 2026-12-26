@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/secondary_text_color" android:id="@id/tvThatsAll" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/thats_all_without_exclamation" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TextStyle_Regular_10_Inter" />
+    <ImageView android:layout_width="26.0dp" android:layout_height="0.0dp" android:src="@drawable/ic_wave" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tvThatsAll" app:layout_constraintStart_toEndOf="@id/tvThatsAll" app:layout_constraintTop_toTopOf="@id/tvThatsAll" app:tint="@color/secondary_text_color" />
+    <ImageView android:layout_width="26.0dp" android:layout_height="0.0dp" android:src="@drawable/ic_wave" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tvThatsAll" app:layout_constraintEnd_toStartOf="@id/tvThatsAll" app:layout_constraintTop_toTopOf="@id/tvThatsAll" app:tint="@color/secondary_text_color" />
+</androidx.constraintlayout.widget.ConstraintLayout>

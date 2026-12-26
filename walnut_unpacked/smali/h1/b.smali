@@ -1,67 +1,31 @@
 .class public interface abstract Lh1/b;
 .super Ljava/lang/Object;
-.source "SupportSQLiteDatabase.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljava/io/Closeable;
+.implements Ljava/util/List;
+.implements Ljava/util/Collection;
+.implements Lpu/a;
 
 
 # virtual methods
-.method public abstract B0()V
+.method public abstract Q(I)Lh1/b;
 .end method
 
-.method public abstract C0(Ljava/lang/String;[Ljava/lang/Object;)V
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/database/SQLException;
-        }
-    .end annotation
+.method public abstract W(Li1/b;)Lh1/b;
 .end method
 
-.method public abstract D()Ljava/util/List;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/List<",
-            "Landroid/util/Pair<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;>;"
-        }
-    .end annotation
+.method public abstract add(ILjava/lang/Object;)Lh1/b;
 .end method
 
-.method public abstract E0()V
+.method public abstract add(Ljava/lang/Object;)Lh1/b;
 .end method
 
-.method public abstract I(Ljava/lang/String;)V
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/database/SQLException;
-        }
-    .end annotation
+.method public abstract addAll(Ljava/util/Collection;)Lh1/b;
 .end method
 
-.method public abstract O0(Ljava/lang/String;)Landroid/database/Cursor;
+.method public abstract builder()Li1/f;
 .end method
 
-.method public abstract S(Ljava/lang/String;)Lh1/f;
-.end method
-
-.method public abstract W(Lh1/e;)Landroid/database/Cursor;
-.end method
-
-.method public abstract i0()Z
-.end method
-
-.method public abstract isOpen()Z
-.end method
-
-.method public abstract x()V
-.end method
-
-.method public abstract x0()Z
-.end method
-
-.method public abstract y()V
+.method public abstract set(ILjava/lang/Object;)Lh1/b;
 .end method

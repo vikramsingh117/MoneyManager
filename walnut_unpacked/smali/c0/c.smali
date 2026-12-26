@@ -1,58 +1,120 @@
-.class public final Lc0/c;
+.class public interface abstract Lc0/c;
 .super Ljava/lang/Object;
-.source "ConfigurationCompat.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lc0/c$a;
-    }
-.end annotation
+# static fields
+.field public static final a:Lc0/b;
 
 
 # direct methods
-.method public static a(Landroid/content/res/Configuration;)Lc0/f;
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lc0/b;->a:Lc0/b;
+
+    .line 2
+    .line 3
+    sput-object v0, Lc0/c;->a:Lc0/b;
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(FFF)F
     .locals 2
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x18
-
-    if-lt v0, v1, :cond_0
+    sget-object v0, Lc0/c;->a:Lc0/b;
 
     .line 2
-    invoke-static {p0}, Lc0/c$a;->a(Landroid/content/res/Configuration;)Landroid/os/LocaleList;
-
-    move-result-object p0
-
     .line 3
-    new-instance v0, Lc0/f;
-
-    new-instance v1, Lc0/i;
-
-    invoke-direct {v1, p0}, Lc0/i;-><init>(Ljava/lang/Object;)V
-
-    invoke-direct {v0, v1}, Lc0/f;-><init>(Lc0/h;)V
-
-    return-object v0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    new-array v0, v0, [Ljava/util/Locale;
-
-    const/4 v1, 0x0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
-    iget-object p0, p0, Landroid/content/res/Configuration;->locale:Ljava/util/Locale;
+    .line 5
+    .line 6
+    add-float/2addr p2, p1
 
-    aput-object p0, v0, v1
+    .line 7
+    const/4 v0, 0x0
 
-    invoke-static {v0}, Lc0/f;->a([Ljava/util/Locale;)Lc0/f;
+    .line 8
+    cmpl-float v1, p1, v0
 
-    move-result-object p0
+    .line 9
+    .line 10
+    if-ltz v1, :cond_0
 
-    return-object p0
+    .line 11
+    .line 12
+    cmpg-float v1, p2, p3
+
+    .line 13
+    .line 14
+    if-gtz v1, :cond_0
+
+    .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    cmpg-float v1, p1, v0
+
+    .line 18
+    .line 19
+    if-gez v1, :cond_1
+
+    .line 20
+    .line 21
+    cmpl-float v1, p2, p3
+
+    .line 22
+    .line 23
+    if-lez v1, :cond_1
+
+    .line 24
+    .line 25
+    :goto_0
+    return v0
+
+    .line 26
+    :cond_1
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    sub-float/2addr p2, p3
+
+    .line 31
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p3
+
+    .line 35
+    cmpg-float p3, v0, p3
+
+    .line 36
+    .line 37
+    if-gez p3, :cond_2
+
+    .line 38
+    .line 39
+    return p1
+
+    .line 40
+    :cond_2
+    return p2
 .end method

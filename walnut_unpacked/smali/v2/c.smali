@@ -1,94 +1,34 @@
 .class public final Lv2/c;
-.super Lpd/a;
-.source "ApiCommonMOTPSend.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field private errorMessage:Ljava/lang/String;
-    .annotation runtime Lsd/m;
-        value = "error_message"
-    .end annotation
-.end field
+.field public final a:Ljava/util/HashMap;
 
 
 # direct methods
 .method public constructor <init>()V
-    .locals 0
+    .locals 1
 
-    invoke-direct {p0}, Lpd/a;-><init>()V
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lv2/c;->a:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
     return-void
-.end method
-
-
-# virtual methods
-.method public final bridge synthetic a()Lsd/l;
-    .locals 1
-
-    invoke-virtual {p0}, Lv2/c;->f()Lv2/c;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final b(Ljava/lang/String;Ljava/lang/Object;)Lsd/l;
-    .locals 0
-
-    invoke-super {p0, p1, p2}, Lpd/a;->d(Ljava/lang/String;Ljava/lang/Object;)Lpd/a;
-
-    return-object p0
-.end method
-
-.method public final bridge synthetic c()Lpd/a;
-    .locals 1
-
-    invoke-virtual {p0}, Lv2/c;->f()Lv2/c;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final bridge synthetic clone()Ljava/lang/Object;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/CloneNotSupportedException;
-        }
-    .end annotation
-
-    invoke-virtual {p0}, Lv2/c;->f()Lv2/c;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final d(Ljava/lang/String;Ljava/lang/Object;)Lpd/a;
-    .locals 0
-
-    invoke-super {p0, p1, p2}, Lpd/a;->d(Ljava/lang/String;Ljava/lang/Object;)Lpd/a;
-
-    return-object p0
-.end method
-
-.method public final f()Lv2/c;
-    .locals 1
-
-    invoke-super {p0}, Lpd/a;->c()Lpd/a;
-
-    move-result-object v0
-
-    check-cast v0, Lv2/c;
-
-    return-object v0
-.end method
-
-.method public final g()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lv2/c;->errorMessage:Ljava/lang/String;
-
-    return-object v0
 .end method

@@ -1,6 +1,6 @@
 .class final Landroidx/fragment/app/BackStackRecordState;
 .super Ljava/lang/Object;
-.source "BackStackRecordState.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -27,74 +27,61 @@
 
 
 # instance fields
-.field public final A:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final A:Ljava/lang/CharSequence;
 
-.field public final B:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final B:I
 
-.field public final C:Z
+.field public final C:Ljava/lang/CharSequence;
 
-.field public final p:[I
+.field public final D:Ljava/util/ArrayList;
 
-.field public final q:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final E:Ljava/util/ArrayList;
 
-.field public final r:[I
+.field public final F:Z
 
-.field public final s:[I
+.field public final d:[I
 
-.field public final t:I
+.field public final e:Ljava/util/ArrayList;
 
-.field public final u:Ljava/lang/String;
+.field public final i:[I
 
-.field public final v:I
+.field public final v:[I
 
 .field public final w:I
 
-.field public final x:Ljava/lang/CharSequence;
+.field public final x:Ljava/lang/String;
 
 .field public final y:I
 
-.field public final z:Ljava/lang/CharSequence;
+.field public final z:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
-    new-instance v0, Landroidx/fragment/app/BackStackRecordState$a;
+    .line 1
+    new-instance v0, Landroidx/fragment/app/a;
 
-    invoke-direct {v0}, Landroidx/fragment/app/BackStackRecordState$a;-><init>()V
+    .line 2
+    .line 3
+    const/4 v1, 0x0
 
+    .line 4
+    invoke-direct {v0, v1}, Landroidx/fragment/app/a;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
     sput-object v0, Landroidx/fragment/app/BackStackRecordState;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 8
+    .line 9
     return-void
 .end method
 
 .method public constructor <init>(Landroid/os/Parcel;)V
-    .locals 1
+    .locals 2
 
     .line 29
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -104,99 +91,97 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->p:[I
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->d:[I
 
     .line 31
     invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->q:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->e:Ljava/util/ArrayList;
 
     .line 32
     invoke-virtual {p1}, Landroid/os/Parcel;->createIntArray()[I
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->r:[I
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->i:[I
 
     .line 33
     invoke-virtual {p1}, Landroid/os/Parcel;->createIntArray()[I
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->s:[I
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->v:[I
 
     .line 34
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     move-result v0
 
-    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->t:I
+    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->w:I
 
     .line 35
     invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->u:Ljava/lang/String;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->x:Ljava/lang/String;
 
     .line 36
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     move-result v0
 
-    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->v:I
+    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->y:I
 
     .line 37
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     move-result v0
 
-    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->w:I
+    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->z:I
 
     .line 38
     sget-object v0, Landroid/text/TextUtils;->CHAR_SEQUENCE_CREATOR:Landroid/os/Parcelable$Creator;
 
     invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Ljava/lang/CharSequence;
+    check-cast v1, Ljava/lang/CharSequence;
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->x:Ljava/lang/CharSequence;
+    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->A:Ljava/lang/CharSequence;
 
     .line 39
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
-    move-result v0
+    move-result v1
 
-    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->y:I
+    iput v1, p0, Landroidx/fragment/app/BackStackRecordState;->B:I
 
     .line 40
-    sget-object v0, Landroid/text/TextUtils;->CHAR_SEQUENCE_CREATOR:Landroid/os/Parcelable$Creator;
-
     invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Ljava/lang/CharSequence;
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->z:Ljava/lang/CharSequence;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->C:Ljava/lang/CharSequence;
 
     .line 41
     invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->A:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->D:Ljava/util/ArrayList;
 
     .line 42
     invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->B:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->E:Ljava/util/ArrayList;
 
     .line 43
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
@@ -213,19 +198,19 @@
     const/4 p1, 0x0
 
     :goto_0
-    iput-boolean p1, p0, Landroidx/fragment/app/BackStackRecordState;->C:Z
+    iput-boolean p1, p0, Landroidx/fragment/app/BackStackRecordState;->F:Z
 
     return-void
 .end method
 
-.method public constructor <init>(Landroidx/fragment/app/b;)V
-    .locals 7
+.method public constructor <init>(Lr5/a;)V
+    .locals 8
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iget-object v0, p1, Landroidx/fragment/app/j0;->a:Ljava/util/ArrayList;
+    iget-object v0, p1, Lr5/a;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
@@ -236,10 +221,10 @@
     .line 3
     new-array v1, v1, [I
 
-    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->p:[I
+    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->d:[I
 
     .line 4
-    iget-boolean v1, p1, Landroidx/fragment/app/j0;->g:Z
+    iget-boolean v1, p1, Lr5/a;->g:Z
 
     if-eqz v1, :cond_2
 
@@ -248,175 +233,173 @@
 
     invoke-direct {v1, v0}, Ljava/util/ArrayList;-><init>(I)V
 
-    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->q:Ljava/util/ArrayList;
+    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->e:Ljava/util/ArrayList;
 
     .line 6
     new-array v1, v0, [I
 
-    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->r:[I
+    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->i:[I
 
     .line 7
     new-array v1, v0, [I
 
-    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->s:[I
+    iput-object v1, p0, Landroidx/fragment/app/BackStackRecordState;->v:[I
 
     const/4 v1, 0x0
 
-    const/4 v2, 0x0
+    move v2, v1
 
     :goto_0
     if-ge v1, v0, :cond_1
 
     .line 8
-    iget-object v3, p1, Landroidx/fragment/app/j0;->a:Ljava/util/ArrayList;
+    iget-object v3, p1, Lr5/a;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Landroidx/fragment/app/j0$a;
+    check-cast v3, Lr5/m0;
 
     .line 9
-    iget-object v4, p0, Landroidx/fragment/app/BackStackRecordState;->p:[I
+    iget-object v4, p0, Landroidx/fragment/app/BackStackRecordState;->d:[I
 
     add-int/lit8 v5, v2, 0x1
 
-    iget v6, v3, Landroidx/fragment/app/j0$a;->a:I
+    iget v6, v3, Lr5/m0;->a:I
 
     aput v6, v4, v2
 
     .line 10
-    iget-object v2, p0, Landroidx/fragment/app/BackStackRecordState;->q:Ljava/util/ArrayList;
+    iget-object v4, p0, Landroidx/fragment/app/BackStackRecordState;->e:Ljava/util/ArrayList;
 
-    iget-object v4, v3, Landroidx/fragment/app/j0$a;->b:Landroidx/fragment/app/Fragment;
+    iget-object v6, v3, Lr5/m0;->b:Landroidx/fragment/app/Fragment;
 
-    if-eqz v4, :cond_0
+    if-eqz v6, :cond_0
 
-    iget-object v4, v4, Landroidx/fragment/app/Fragment;->u:Ljava/lang/String;
+    iget-object v6, v6, Landroidx/fragment/app/Fragment;->x:Ljava/lang/String;
 
     goto :goto_1
 
     :cond_0
-    const/4 v4, 0x0
+    const/4 v6, 0x0
 
     :goto_1
-    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 11
-    iget-object v2, p0, Landroidx/fragment/app/BackStackRecordState;->p:[I
+    iget-object v4, p0, Landroidx/fragment/app/BackStackRecordState;->d:[I
 
-    add-int/lit8 v4, v5, 0x1
+    add-int/lit8 v6, v2, 0x2
 
-    iget-boolean v6, v3, Landroidx/fragment/app/j0$a;->c:Z
+    iget-boolean v7, v3, Lr5/m0;->c:Z
 
-    aput v6, v2, v5
+    aput v7, v4, v5
 
-    add-int/lit8 v5, v4, 0x1
+    add-int/lit8 v5, v2, 0x3
 
     .line 12
-    iget v6, v3, Landroidx/fragment/app/j0$a;->d:I
+    iget v7, v3, Lr5/m0;->d:I
 
-    aput v6, v2, v4
+    aput v7, v4, v6
 
-    add-int/lit8 v4, v5, 0x1
+    add-int/lit8 v6, v2, 0x4
 
     .line 13
-    iget v6, v3, Landroidx/fragment/app/j0$a;->e:I
+    iget v7, v3, Lr5/m0;->e:I
 
-    aput v6, v2, v5
+    aput v7, v4, v5
 
-    add-int/lit8 v5, v4, 0x1
+    add-int/lit8 v5, v2, 0x5
 
     .line 14
-    iget v6, v3, Landroidx/fragment/app/j0$a;->f:I
+    iget v7, v3, Lr5/m0;->f:I
 
-    aput v6, v2, v4
+    aput v7, v4, v6
 
-    add-int/lit8 v4, v5, 0x1
+    add-int/lit8 v2, v2, 0x6
 
     .line 15
-    iget v6, v3, Landroidx/fragment/app/j0$a;->g:I
+    iget v6, v3, Lr5/m0;->g:I
 
-    aput v6, v2, v5
+    aput v6, v4, v5
 
     .line 16
-    iget-object v2, p0, Landroidx/fragment/app/BackStackRecordState;->r:[I
+    iget-object v4, p0, Landroidx/fragment/app/BackStackRecordState;->i:[I
 
-    iget-object v5, v3, Landroidx/fragment/app/j0$a;->h:Landroidx/lifecycle/q$c;
+    iget-object v5, v3, Lr5/m0;->h:Landroidx/lifecycle/s;
 
     invoke-virtual {v5}, Ljava/lang/Enum;->ordinal()I
 
     move-result v5
 
-    aput v5, v2, v1
+    aput v5, v4, v1
 
     .line 17
-    iget-object v2, p0, Landroidx/fragment/app/BackStackRecordState;->s:[I
+    iget-object v4, p0, Landroidx/fragment/app/BackStackRecordState;->v:[I
 
-    iget-object v3, v3, Landroidx/fragment/app/j0$a;->i:Landroidx/lifecycle/q$c;
+    iget-object v3, v3, Lr5/m0;->i:Landroidx/lifecycle/s;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
     move-result v3
 
-    aput v3, v2, v1
+    aput v3, v4, v1
 
     add-int/lit8 v1, v1, 0x1
-
-    move v2, v4
 
     goto :goto_0
 
     .line 18
     :cond_1
-    iget v0, p1, Landroidx/fragment/app/j0;->f:I
-
-    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->t:I
-
-    .line 19
-    iget-object v0, p1, Landroidx/fragment/app/j0;->i:Ljava/lang/String;
-
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->u:Ljava/lang/String;
-
-    .line 20
-    iget v0, p1, Landroidx/fragment/app/b;->s:I
-
-    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->v:I
-
-    .line 21
-    iget v0, p1, Landroidx/fragment/app/j0;->j:I
+    iget v0, p1, Lr5/a;->f:I
 
     iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->w:I
 
-    .line 22
-    iget-object v0, p1, Landroidx/fragment/app/j0;->k:Ljava/lang/CharSequence;
+    .line 19
+    iget-object v0, p1, Lr5/a;->i:Ljava/lang/String;
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->x:Ljava/lang/CharSequence;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->x:Ljava/lang/String;
 
-    .line 23
-    iget v0, p1, Landroidx/fragment/app/j0;->l:I
+    .line 20
+    iget v0, p1, Lr5/a;->t:I
 
     iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->y:I
 
-    .line 24
-    iget-object v0, p1, Landroidx/fragment/app/j0;->m:Ljava/lang/CharSequence;
+    .line 21
+    iget v0, p1, Lr5/a;->j:I
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->z:Ljava/lang/CharSequence;
+    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->z:I
+
+    .line 22
+    iget-object v0, p1, Lr5/a;->k:Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->A:Ljava/lang/CharSequence;
+
+    .line 23
+    iget v0, p1, Lr5/a;->l:I
+
+    iput v0, p0, Landroidx/fragment/app/BackStackRecordState;->B:I
+
+    .line 24
+    iget-object v0, p1, Lr5/a;->m:Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->C:Ljava/lang/CharSequence;
 
     .line 25
-    iget-object v0, p1, Landroidx/fragment/app/j0;->n:Ljava/util/ArrayList;
+    iget-object v0, p1, Lr5/a;->n:Ljava/util/ArrayList;
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->A:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->D:Ljava/util/ArrayList;
 
     .line 26
-    iget-object v0, p1, Landroidx/fragment/app/j0;->o:Ljava/util/ArrayList;
+    iget-object v0, p1, Lr5/a;->o:Ljava/util/ArrayList;
 
-    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->B:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/fragment/app/BackStackRecordState;->E:Ljava/util/ArrayList;
 
     .line 27
-    iget-boolean p1, p1, Landroidx/fragment/app/j0;->p:Z
+    iget-boolean p1, p1, Lr5/a;->p:Z
 
-    iput-boolean p1, p0, Landroidx/fragment/app/BackStackRecordState;->C:Z
+    iput-boolean p1, p0, Landroidx/fragment/app/BackStackRecordState;->F:Z
 
     return-void
 
@@ -436,8 +419,10 @@
 .method public final describeContents()I
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
     return v0
 .end method
 
@@ -445,76 +430,134 @@
     .locals 1
 
     .line 1
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->p:[I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->d:[I
 
     .line 2
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->q:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
-
     .line 3
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->r:[I
-
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
 
     .line 4
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->s:[I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
-
     .line 5
-    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->t:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 6
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->u:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->e:Ljava/util/ArrayList;
 
     .line 7
-    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->v:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 8
-    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->w:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
     .line 9
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->x:Ljava/lang/CharSequence;
-
-    const/4 v0, 0x0
-
-    invoke-static {p2, p1, v0}, Landroid/text/TextUtils;->writeToParcel(Ljava/lang/CharSequence;Landroid/os/Parcel;I)V
-
     .line 10
-    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->y:I
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 11
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->z:Ljava/lang/CharSequence;
-
-    invoke-static {p2, p1, v0}, Landroid/text/TextUtils;->writeToParcel(Ljava/lang/CharSequence;Landroid/os/Parcel;I)V
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->i:[I
 
     .line 12
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->A:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
-
     .line 13
-    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->B:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
 
     .line 14
-    iget-boolean p2, p0, Landroidx/fragment/app/BackStackRecordState;->C:Z
+    .line 15
+    .line 16
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->v:[I
 
+    .line 17
+    .line 18
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->w:I
+
+    .line 22
+    .line 23
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 24
+    .line 25
+    .line 26
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->x:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->y:I
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->z:I
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->A:Ljava/lang/CharSequence;
+
+    .line 42
+    .line 43
+    const/4 v0, 0x0
+
+    .line 44
+    invoke-static {p2, p1, v0}, Landroid/text/TextUtils;->writeToParcel(Ljava/lang/CharSequence;Landroid/os/Parcel;I)V
+
+    .line 45
+    .line 46
+    .line 47
+    iget p2, p0, Landroidx/fragment/app/BackStackRecordState;->B:I
+
+    .line 48
+    .line 49
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 50
+    .line 51
+    .line 52
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->C:Ljava/lang/CharSequence;
+
+    .line 53
+    .line 54
+    invoke-static {p2, p1, v0}, Landroid/text/TextUtils;->writeToParcel(Ljava/lang/CharSequence;Landroid/os/Parcel;I)V
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->D:Ljava/util/ArrayList;
+
+    .line 58
+    .line 59
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+
+    .line 60
+    .line 61
+    .line 62
+    iget-object p2, p0, Landroidx/fragment/app/BackStackRecordState;->E:Ljava/util/ArrayList;
+
+    .line 63
+    .line 64
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+
+    .line 65
+    .line 66
+    .line 67
+    iget-boolean p2, p0, Landroidx/fragment/app/BackStackRecordState;->F:Z
+
+    .line 68
+    .line 69
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 70
+    .line 71
+    .line 72
     return-void
 .end method

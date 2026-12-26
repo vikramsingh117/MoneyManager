@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/clContainer" android:layout_width="match_parent" android:layout_height="match_parent"
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/mainLayout" android:layout_width="match_parent" android:layout_height="match_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerLoadingLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
-        <include layout="@layout/shimmer_layout_top_merchants" />
-    </com.facebook.shimmer.ShimmerFrameLayout>
-    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvCatalogueList" android:paddingTop="24.0dp" android:paddingBottom="8.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.StaggeredGridLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" app:spanCount="2" />
-    <com.daamitt.walnut.app.standalone.ErrorImageView android:orientation="vertical" android:id="@id/llNoResultContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <eightbitlab.com.blurview.BlurView android:id="@id/blurViewShopFrag" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="8.0dp">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/ablShopFrag" android:layout_width="match_parent" android:layout_height="wrap_content" android:outlineProvider="none" app:elevation="2.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbarShopFrag" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+                <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/llProfileInfo" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:id="@id/ivProfileMenu" android:layout_width="48.0dp" android:layout_height="40.0dp" android:scaleType="centerInside" android:paddingEnd="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/img_profile" />
+                    <TextView android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:id="@id/tvHi" android:layout_width="wrap_content" android:layout_height="0.0dp" android:text="Hi " app:layout_constraintBottom_toBottomOf="@id/ivProfileMenu" app:layout_constraintStart_toEndOf="@id/ivProfileMenu" app:layout_constraintTop_toTopOf="@id/ivProfileMenu" style="@style/TextStyle_Light_17_Publica" />
+                    <TextView android:textColor="@color/primary_text_color" android:gravity="center_vertical" android:id="@id/tvProfileName" android:layout_width="wrap_content" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/ivProfileMenu" app:layout_constraintStart_toEndOf="@id/tvHi" app:layout_constraintTop_toTopOf="@id/ivProfileMenu" style="@style/TextStyle_Bold_17_Publica" />
+                    <ImageView android:id="@id/ivSearch" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_search_white_24dp" android:layout_marginEnd="24.0dp" app:layout_constraintBottom_toBottomOf="@id/ivProfileMenu" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/ivProfileMenu" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.appcompat.widget.Toolbar>
+        </com.google.android.material.appbar.AppBarLayout>
+    </eightbitlab.com.blurview.BlurView>
+    <androidx.core.widget.NestedScrollView android:layout_gravity="fill_vertical" android:id="@id/nsvContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clMainContainer" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerLoadingLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include layout="@layout/shimmer_layout_top_merchants" />
+                </com.facebook.shimmer.ShimmerFrameLayout>
+                <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvCatalogueList" android:paddingTop="24.0dp" android:paddingBottom="8.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.StaggeredGridLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" app:spanCount="2" />
+                <com.daamitt.walnut.app.customviews.ErrorImageView android:orientation="vertical" android:id="@id/llNoResultContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

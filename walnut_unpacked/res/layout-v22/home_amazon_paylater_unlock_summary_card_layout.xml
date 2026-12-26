@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:id="@id/cvAmazonContainer" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="24.0dp" android:layout_marginRight="16.0dp" android:layout_marginHorizontal="16.0dp" app:cardBackgroundColor="@color/white" app:layout_constraintDimensionRatio="H,328:200" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/clAccountContainer"
-  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:id="@id/ivAmazonHome" android:layout_width="match_parent" android:layout_height="match_parent" />
-    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/sflShimmer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:shimmer_base_alpha="1.0" app:shimmer_base_color="@color/background_color_level_new_2" app:shimmer_clip_to_children="false" app:shimmer_colored="true" app:shimmer_highlight_color="@color/shimmer_highlight_color">
-        <View android:layout_width="match_parent" android:layout_height="match_parent" />
-    </com.facebook.shimmer.ShimmerFrameLayout>
-</FrameLayout>

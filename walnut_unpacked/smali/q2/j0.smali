@@ -1,61 +1,204 @@
 .class public final Lq2/j0;
 .super Ljava/lang/Object;
-.source "ShapeStrokeParser.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Landroid/content/ComponentCallbacks2;
 
 
-# static fields
-.field public static final a:Lr2/c$a;
+# instance fields
+.field public final synthetic d:Landroid/content/res/Configuration;
 
-.field public static final b:Lr2/c$a;
+.field public final synthetic e:Lv2/c;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 9
-
-    const-string v0, "nm"
-
-    const-string v1, "c"
-
-    const-string v2, "w"
-
-    const-string v3, "o"
-
-    const-string v4, "lc"
-
-    const-string v5, "lj"
-
-    const-string v6, "ml"
-
-    const-string v7, "hd"
-
-    const-string v8, "d"
+.method public constructor <init>(Landroid/content/res/Configuration;Lv2/c;)V
+    .locals 0
 
     .line 1
-    filled-new-array/range {v0 .. v8}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/j0;->a:Lr2/c$a;
-
-    const-string v0, "n"
-
-    const-string v1, "v"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    filled-new-array {v0, v1}, [Ljava/lang/String;
+    .line 3
+    .line 4
+    iput-object p1, p0, Lq2/j0;->d:Landroid/content/res/Configuration;
 
-    move-result-object v0
+    .line 5
+    .line 6
+    iput-object p2, p0, Lq2/j0;->e:Lv2/c;
 
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
+    .line 7
+    .line 8
+    return-void
+.end method
 
-    move-result-object v0
 
-    sput-object v0, Lq2/j0;->b:Lr2/c$a;
+# virtual methods
+.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
+    .locals 4
 
+    .line 1
+    iget-object v0, p0, Lq2/j0;->d:Landroid/content/res/Configuration;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Landroid/content/res/Configuration;->updateFrom(Landroid/content/res/Configuration;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    iget-object v2, p0, Lq2/j0;->e:Lv2/c;
+
+    .line 8
+    .line 9
+    iget-object v2, v2, Lv2/c;->a:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    invoke-virtual {v2}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v2
+
+    .line 15
+    invoke-interface {v2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v2
+
+    .line 19
+    :cond_0
+    :goto_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v3
+
+    .line 23
+    if-eqz v3, :cond_2
+
+    .line 24
+    .line 25
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v3
+
+    .line 29
+    check-cast v3, Ljava/util/Map$Entry;
+
+    .line 30
+    .line 31
+    invoke-interface {v3}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v3
+
+    .line 35
+    check-cast v3, Ljava/lang/ref/WeakReference;
+
+    .line 36
+    .line 37
+    invoke-virtual {v3}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v3
+
+    .line 41
+    check-cast v3, Lv2/a;
+
+    .line 42
+    .line 43
+    if-eqz v3, :cond_1
+
+    .line 44
+    .line 45
+    iget v3, v3, Lv2/a;->b:I
+
+    .line 46
+    .line 47
+    invoke-static {v1, v3}, Landroid/content/res/Configuration;->needNewResources(II)Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v3
+
+    .line 51
+    if-eqz v3, :cond_0
+
+    .line 52
+    .line 53
+    :cond_1
+    invoke-interface {v2}, Ljava/util/Iterator;->remove()V
+
+    .line 54
+    .line 55
+    .line 56
+    goto :goto_0
+
+    .line 57
+    :cond_2
+    invoke-virtual {v0, p1}, Landroid/content/res/Configuration;->setTo(Landroid/content/res/Configuration;)V
+
+    .line 58
+    .line 59
+    .line 60
+    return-void
+.end method
+
+.method public final onLowMemory()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lq2/j0;->e:Lv2/c;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lv2/c;->a:Ljava/util/HashMap;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final onTrimMemory(I)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lq2/j0;->e:Lv2/c;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lv2/c;->a:Ljava/util/HashMap;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/util/HashMap;->clear()V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method

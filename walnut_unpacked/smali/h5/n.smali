@@ -1,159 +1,72 @@
-.class public final synthetic Lh5/n;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Landroidx/lifecycle/j0;
+.class public final Lh5/n;
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic p:I
+.field public synthetic d:Ljava/lang/Object;
 
-.field public final synthetic q:Ll7/f0;
+.field public e:I
+
+.field public final synthetic i:Lb8/e;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ll7/f0;I)V
+.method public constructor <init>(Lb8/e;Lkotlin/coroutines/Continuation;)V
     .locals 0
 
-    iput p2, p0, Lh5/n;->p:I
+    .line 1
+    iput-object p1, p0, Lh5/n;->i:Lb8/e;
 
-    iput-object p1, p0, Lh5/n;->q:Ll7/f0;
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final d(Ljava/lang/Object;)V
-    .locals 17
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    iget v2, v0, Lh5/n;->p:I
-
-    const-string v3, "this$0"
-
-    packed-switch v2, :pswitch_data_0
-
-    move-object/from16 v0, p0
-
-    goto :goto_0
-
-    :pswitch_0
-    iget-object v2, v0, Lh5/n;->q:Ll7/f0;
-
-    check-cast v2, Lh5/y;
-
-    check-cast v1, Lw7/j;
-
-    sget v4, Lh5/y;->e1:I
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    invoke-static {v2, v3}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v3, "it"
+    iput-object p1, p0, Lh5/n;->d:Ljava/lang/Object;
 
     .line 2
-    invoke-static {v1, v3}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 3
-    invoke-virtual {v2}, Lh5/y;->x0()Lcom/daamitt/walnut/app/homescreen/HomeFragVM;
-
-    move-result-object v3
+    iget p1, p0, Lh5/n;->e:I
 
     .line 4
-    new-instance v15, Lh5/f$y;
-
     .line 5
-    iget-object v5, v1, Lw7/j;->h:Ljava/util/List;
+    const/high16 v0, -0x80000000
 
     .line 6
-    iget-boolean v6, v1, Lw7/j;->a:Z
-
     .line 7
-    iget-boolean v7, v1, Lw7/j;->b:Z
+    or-int/2addr p1, v0
 
     .line 8
-    iget-boolean v8, v1, Lw7/j;->c:Z
+    iput p1, p0, Lh5/n;->e:I
 
     .line 9
-    iget-boolean v9, v1, Lw7/j;->d:Z
-
     .line 10
-    iget-boolean v10, v1, Lw7/j;->e:Z
+    iget-object p1, p0, Lh5/n;->i:Lb8/e;
 
     .line 11
-    iget-wide v11, v1, Lw7/j;->n:D
-
     .line 12
-    iget-wide v13, v1, Lw7/j;->o:D
+    const/4 v0, 0x0
 
     .line 13
-    iget v4, v1, Lw7/j;->m:F
-
-    move/from16 v16, v4
-
-    move-object v4, v15
-
-    move-object v0, v15
-
-    move/from16 v15, v16
+    invoke-virtual {p1, v0, p0}, Lb8/e;->a(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
     .line 14
-    invoke-direct/range {v4 .. v15}, Lh5/f$y;-><init>(Ljava/util/List;ZZZZZDDF)V
-
     .line 15
-    invoke-virtual {v3, v0}, Lcom/daamitt/walnut/app/homescreen/HomeFragVM;->j(Lh5/f;)V
-
     .line 16
-    invoke-virtual {v2}, Lh5/y;->x0()Lcom/daamitt/walnut/app/homescreen/HomeFragVM;
-
-    move-result-object v0
+    move-result-object p1
 
     .line 17
-    new-instance v2, Lh5/f$x;
-
-    .line 18
-    iget-boolean v3, v1, Lw7/j;->X:Z
-
-    .line 19
-    iget-boolean v4, v1, Lw7/j;->Y:Z
-
-    .line 20
-    iget-object v5, v1, Lw7/j;->Z:Ljava/lang/String;
-
-    .line 21
-    iget-object v1, v1, Lw7/j;->b0:Ljava/lang/Integer;
-
-    .line 22
-    invoke-direct {v2, v3, v4, v5, v1}, Lh5/f$x;-><init>(ZZLjava/lang/String;Ljava/lang/Integer;)V
-
-    .line 23
-    invoke-virtual {v0, v2}, Lcom/daamitt/walnut/app/homescreen/HomeFragVM;->j(Lh5/f;)V
-
-    return-void
-
-    .line 24
-    :goto_0
-    iget-object v2, v0, Lh5/n;->q:Ll7/f0;
-
-    sget v4, Ll7/f0;->p0:I
-
-    .line 25
-    invoke-static {v2, v3}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 26
-    invoke-virtual {v2, v1}, Ll7/f0;->t0(Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p1
 .end method

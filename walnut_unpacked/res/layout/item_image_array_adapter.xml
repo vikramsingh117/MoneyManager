@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:layout_gravity="center_vertical" android:id="@id/IIAAImageView" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="center" />
-    <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/IIAATextView" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_toRightOf="@id/IIAAImageView" android:layout_centerVertical="true" android:textAlignment="center" android:paddingStart="8.0dp" />
-</RelativeLayout>

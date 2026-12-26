@@ -1,113 +1,139 @@
-.class public final La1/h;
+.class public final synthetic La1/h;
 .super Ljava/lang/Object;
-.source "Multicaster.kt"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
 
 
 # instance fields
-.field public final a:Lqi/c;
+.field public final synthetic d:J
 
-.field public final b:Lnj/e0;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lnj/d<",
-            "TT;>;"
-        }
-    .end annotation
-.end field
+.field public final synthetic e:Lkotlin/jvm/functions/Function0;
 
-.field public final c:Lkj/b0;
-
-.field public final d:Lnj/d;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lnj/d<",
-            "TT;>;"
-        }
-    .end annotation
-.end field
-
-.field public final e:Z
-
-.field public final f:Laj/p;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Laj/p<",
-            "TT;",
-            "Lti/d<",
-            "-",
-            "Lqi/i;",
-            ">;",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final g:Z
+.field public final synthetic i:Z
 
 
 # direct methods
-.method public constructor <init>(Lkj/b0;ILnj/d;Laj/p;)V
-    .locals 2
-
-    const/4 v0, 0x0
-
-    const-string v1, "scope"
+.method public synthetic constructor <init>(JLkotlin/jvm/functions/Function0;Z)V
+    .locals 0
 
     .line 1
-    invoke-static {p1, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, La1/h;->c:Lkj/b0;
-
-    iput-object p3, p0, La1/h;->d:Lnj/d;
-
-    iput-boolean v0, p0, La1/h;->e:Z
-
-    iput-object p4, p0, La1/h;->f:Laj/p;
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, La1/h;->g:Z
-
+    .line 2
     .line 3
-    new-instance p3, La1/f;
-
-    invoke-direct {p3, p0, p2}, La1/f;-><init>(La1/h;I)V
-
-    invoke-static {p1, p3}, Ltc/d;->B(ILaj/a;)Lqi/c;
-
-    move-result-object p1
-
-    iput-object p1, p0, La1/h;->a:Lqi/c;
-
     .line 4
-    new-instance p1, La1/g;
-
-    const/4 p2, 0x0
-
-    invoke-direct {p1, p0, p2}, La1/g;-><init>(La1/h;Lti/d;)V
+    iput-wide p1, p0, La1/h;->d:J
 
     .line 5
-    new-instance p2, Lnj/e0;
+    .line 6
+    iput-object p3, p0, La1/h;->e:Lkotlin/jvm/functions/Function0;
 
-    invoke-direct {p2, p1}, Lnj/e0;-><init>(Laj/p;)V
+    .line 7
+    .line 8
+    iput-boolean p4, p0, La1/h;->i:Z
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    .line 1
+    check-cast p1, Lu1/d;
+
+    .line 2
+    .line 3
+    iget-object v0, p1, Lu1/d;->d:Lu1/a;
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lu1/a;->b()J
 
     .line 6
-    iput-object p2, p0, La1/h;->b:Lnj/e0;
+    .line 7
+    .line 8
+    move-result-wide v0
 
-    return-void
+    .line 9
+    const/16 v2, 0x20
+
+    .line 10
+    .line 11
+    shr-long/2addr v0, v2
+
+    .line 12
+    long-to-int v0, v0
+
+    .line 13
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    const/high16 v1, 0x40000000    # 2.0f
+
+    .line 18
+    .line 19
+    div-float/2addr v0, v1
+
+    .line 20
+    invoke-static {p1, v0}, La1/v1;->q(Lu1/d;F)Lx1/f;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    new-instance v1, Lx1/l;
+
+    .line 25
+    .line 26
+    const/4 v2, 0x5
+
+    .line 27
+    iget-wide v3, p0, La1/h;->d:J
+
+    .line 28
+    .line 29
+    invoke-direct {v1, v2, v3, v4}, Lx1/l;-><init>(IJ)V
+
+    .line 30
+    .line 31
+    .line 32
+    new-instance v2, La1/i;
+
+    .line 33
+    .line 34
+    iget-object v3, p0, La1/h;->e:Lkotlin/jvm/functions/Function0;
+
+    .line 35
+    .line 36
+    iget-boolean v4, p0, La1/h;->i:Z
+
+    .line 37
+    .line 38
+    invoke-direct {v2, v3, v4, v0, v1}, La1/i;-><init>(Lkotlin/jvm/functions/Function0;ZLx1/f;Lx1/l;)V
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p1, v2}, Lu1/d;->a(Lkotlin/jvm/functions/Function1;)Li5/a;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p1
+
+    .line 45
+    return-object p1
 .end method

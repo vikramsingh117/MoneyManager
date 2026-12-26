@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.facebook.shimmer.ShimmerFrameLayout android:id="@id/sflPayLaterLoadingCard" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="24.0dp" android:layout_marginStart="-16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintDimensionRatio="H,360:210" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/clPfmSummaryContainer"
+<com.facebook.shimmer.ShimmerFrameLayout android:id="@id/sflPayLaterLoadingCard" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/vertical_card_top_margin" android:layout_marginStart="-16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintDimensionRatio="H,360:210" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/flPlTrancheClosedCard"
   xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
     <View android:id="@id/viewPayLaterSummaryContainer" android:background="@drawable/shimmer_rounded_12r" android:layout_width="match_parent" android:layout_height="match_parent" />
 </com.facebook.shimmer.ShimmerFrameLayout>

@@ -1,6 +1,6 @@
 .class public Lcom/google/firebase/remoteconfig/RemoteConfigRegistrar;
 .super Ljava/lang/Object;
-.source "RemoteConfigRegistrar.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -19,247 +19,460 @@
 .method public constructor <init>()V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
-.method public static synthetic a(Lpe/c;)Lmg/f;
+.method public static synthetic a(Loq/q;Lcom/google/crypto/tink/internal/q;)Lls/f;
     .locals 0
 
-    invoke-static {p0}, Lcom/google/firebase/remoteconfig/RemoteConfigRegistrar;->lambda$getComponents$0(Lpe/c;)Lmg/f;
+    .line 1
+    invoke-static {p0, p1}, Lcom/google/firebase/remoteconfig/RemoteConfigRegistrar;->lambda$getComponents$0(Loq/q;Loq/c;)Lls/f;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object p0
 
+    .line 5
     return-object p0
 .end method
 
-.method private static lambda$getComponents$0(Lpe/c;)Lmg/f;
+.method private static lambda$getComponents$0(Loq/q;Loq/c;)Lls/f;
     .locals 9
 
     .line 1
-    new-instance v6, Lmg/f;
-
-    const-class v0, Landroid/content/Context;
+    new-instance v0, Lls/f;
 
     .line 2
-    invoke-interface {p0, v0}, Lpe/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v1, v0
-
-    check-cast v1, Landroid/content/Context;
-
-    const-class v0, Lhe/d;
-
     .line 3
-    invoke-interface {p0, v0}, Lpe/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v2, v0
-
-    check-cast v2, Lhe/d;
-
-    const-class v0, Lrf/f;
+    const-class v1, Landroid/content/Context;
 
     .line 4
-    invoke-interface {p0, v0}, Lpe/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v3, v0
-
-    check-cast v3, Lrf/f;
-
-    const-class v0, Lje/a;
-
     .line 5
-    invoke-interface {p0, v0}, Lpe/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lje/a;
-
-    const-string v4, "frc"
+    invoke-interface {p1, v1}, Loq/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 6
-    monitor-enter v0
-
     .line 7
-    :try_start_0
-    iget-object v5, v0, Lje/a;->a:Ljava/util/HashMap;
-
-    invoke-virtual {v5, v4}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
-
-    move-result v5
-
-    if-nez v5, :cond_0
-
     .line 8
-    iget-object v5, v0, Lje/a;->a:Ljava/util/HashMap;
+    move-result-object v1
 
     .line 9
-    new-instance v7, Lie/b;
-
-    iget-object v8, v0, Lje/a;->c:Lqf/b;
-
-    invoke-direct {v7, v8}, Lie/b;-><init>(Lqf/b;)V
+    check-cast v1, Landroid/content/Context;
 
     .line 10
-    invoke-virtual {v5, v4, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 11
+    invoke-interface {p1, p0}, Loq/c;->b(Loq/q;)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    move-object v2, p0
+
+    .line 16
+    check-cast v2, Ljava/util/concurrent/ScheduledExecutorService;
+
+    .line 17
+    .line 18
+    const-class p0, Lyp/g;
+
+    .line 19
+    .line 20
+    invoke-interface {p1, p0}, Loq/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p0
+
+    .line 24
+    move-object v3, p0
+
+    .line 25
+    check-cast v3, Lyp/g;
+
+    .line 26
+    .line 27
+    const-class p0, Lrr/d;
+
+    .line 28
+    .line 29
+    invoke-interface {p1, p0}, Loq/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    move-object v4, p0
+
+    .line 34
+    check-cast v4, Lrr/d;
+
+    .line 35
+    .line 36
+    const-class p0, Laq/a;
+
+    .line 37
+    .line 38
+    invoke-interface {p1, p0}, Loq/c;->a(Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p0
+
+    .line 42
+    check-cast p0, Laq/a;
+
+    .line 43
+    .line 44
+    const-string v5, "frc"
+
+    .line 45
+    .line 46
+    monitor-enter p0
+
+    .line 47
+    :try_start_0
+    iget-object v6, p0, Laq/a;->a:Ljava/util/HashMap;
+
+    .line 48
+    .line 49
+    invoke-virtual {v6, v5}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v6
+
+    .line 53
+    if-nez v6, :cond_0
+
+    .line 54
+    .line 55
+    iget-object v6, p0, Laq/a;->a:Ljava/util/HashMap;
+
+    .line 56
+    .line 57
+    new-instance v7, Lzp/b;
+
+    .line 58
+    .line 59
+    iget-object v8, p0, Laq/a;->b:Lqr/b;
+
+    .line 60
+    .line 61
+    invoke-direct {v7, v8}, Lzp/b;-><init>(Lqr/b;)V
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {v6, v5, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 65
+    .line 66
+    .line 67
+    goto :goto_0
+
+    .line 68
+    :catchall_0
+    move-exception v0
+
+    .line 69
+    move-object p1, v0
+
+    .line 70
+    goto :goto_1
+
+    .line 71
     :cond_0
-    iget-object v5, v0, Lje/a;->a:Ljava/util/HashMap;
+    :goto_0
+    iget-object v6, p0, Laq/a;->a:Ljava/util/HashMap;
 
-    invoke-virtual {v5, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 72
+    .line 73
+    invoke-virtual {v6, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v5
 
-    check-cast v4, Lie/b;
+    .line 77
+    check-cast v5, Lzp/b;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit v0
+    .line 78
+    .line 79
+    monitor-exit p0
 
-    .line 12
-    const-class v0, Lle/a;
+    .line 80
+    const-class p0, Lcq/b;
 
-    .line 13
-    invoke-interface {p0, v0}, Lpe/c;->h(Ljava/lang/Class;)Lqf/b;
+    .line 81
+    .line 82
+    invoke-interface {p1, p0}, Loq/c;->d(Ljava/lang/Class;)Lqr/b;
 
-    move-result-object v5
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v6
 
-    move-object v0, v6
+    .line 86
+    invoke-direct/range {v0 .. v6}, Lls/f;-><init>(Landroid/content/Context;Ljava/util/concurrent/ScheduledExecutorService;Lyp/g;Lrr/d;Lzp/b;Lqr/b;)V
 
-    invoke-direct/range {v0 .. v5}, Lmg/f;-><init>(Landroid/content/Context;Lhe/d;Lrf/f;Lie/b;Lqf/b;)V
+    .line 87
+    .line 88
+    .line 89
+    return-object v0
 
-    return-object v6
+    .line 90
+    :goto_1
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    :catchall_0
-    move-exception p0
-
-    .line 14
-    monitor-exit v0
-
-    throw p0
+    .line 91
+    throw p1
 .end method
 
 
 # virtual methods
 .method public getComponents()Ljava/util/List;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
             "Ljava/util/List<",
-            "Lpe/b<",
-            "*>;>;"
+            "Loq/b;",
+            ">;"
         }
     .end annotation
 
-    const/4 v0, 0x2
-
-    new-array v0, v0, [Lpe/b;
-
     .line 1
-    const-class v1, Lmg/f;
+    new-instance v0, Loq/q;
 
     .line 2
-    invoke-static {v1}, Lpe/b;->a(Ljava/lang/Class;)Lpe/b$b;
-
-    move-result-object v1
-
-    const-string v2, "fire-rc"
-
     .line 3
-    iput-object v2, v1, Lpe/b$b;->a:Ljava/lang/String;
+    const-class v1, Leq/b;
 
     .line 4
-    const-class v3, Landroid/content/Context;
-
     .line 5
-    new-instance v4, Lpe/l;
-
-    const/4 v5, 0x1
-
-    const/4 v6, 0x0
-
-    invoke-direct {v4, v3, v5, v6}, Lpe/l;-><init>(Ljava/lang/Class;II)V
+    const-class v2, Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 6
-    invoke-virtual {v1, v4}, Lpe/b$b;->a(Lpe/l;)Lpe/b$b;
-
-    const-class v3, Lhe/d;
-
     .line 7
-    new-instance v4, Lpe/l;
-
-    invoke-direct {v4, v3, v5, v6}, Lpe/l;-><init>(Ljava/lang/Class;II)V
+    invoke-direct {v0, v1, v2}, Loq/q;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 8
-    invoke-virtual {v1, v4}, Lpe/b$b;->a(Lpe/l;)Lpe/b$b;
-
-    const-class v3, Lrf/f;
-
     .line 9
-    new-instance v4, Lpe/l;
-
-    invoke-direct {v4, v3, v5, v6}, Lpe/l;-><init>(Ljava/lang/Class;II)V
-
     .line 10
-    invoke-virtual {v1, v4}, Lpe/b$b;->a(Lpe/l;)Lpe/b$b;
-
-    const-class v3, Lje/a;
+    const-class v1, Los/a;
 
     .line 11
-    new-instance v4, Lpe/l;
-
-    invoke-direct {v4, v3, v5, v6}, Lpe/l;-><init>(Ljava/lang/Class;II)V
-
     .line 12
-    invoke-virtual {v1, v4}, Lpe/b$b;->a(Lpe/l;)Lpe/b$b;
-
-    const-class v3, Lle/a;
+    filled-new-array {v1}, [Ljava/lang/Class;
 
     .line 13
-    new-instance v4, Lpe/l;
-
-    invoke-direct {v4, v3, v6, v5}, Lpe/l;-><init>(Ljava/lang/Class;II)V
-
     .line 14
-    invoke-virtual {v1, v4}, Lpe/b$b;->a(Lpe/l;)Lpe/b$b;
-
-    sget-object v3, Lmg/g;->p:Lmg/g;
-
     .line 15
-    iput-object v3, v1, Lpe/b$b;->f:Lpe/e;
+    move-result-object v1
 
     .line 16
-    invoke-virtual {v1}, Lpe/b$b;->c()Lpe/b$b;
+    new-instance v2, Loq/a;
 
     .line 17
-    invoke-virtual {v1}, Lpe/b$b;->b()Lpe/b;
-
-    move-result-object v1
-
-    aput-object v1, v0, v6
-
-    const-string v1, "21.2.0"
-
     .line 18
-    invoke-static {v2, v1}, Llg/f;->a(Ljava/lang/String;Ljava/lang/String;)Lpe/b;
-
-    move-result-object v1
-
-    aput-object v1, v0, v5
+    const-class v3, Lls/f;
 
     .line 19
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    .line 20
+    invoke-direct {v2, v3, v1}, Loq/a;-><init>(Ljava/lang/Class;[Ljava/lang/Class;)V
 
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, "fire-rc"
+
+    .line 24
+    .line 25
+    iput-object v1, v2, Loq/a;->a:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    const-class v3, Landroid/content/Context;
+
+    .line 28
+    .line 29
+    invoke-static {v3}, Loq/j;->b(Ljava/lang/Class;)Loq/j;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v3
+
+    .line 33
+    invoke-virtual {v2, v3}, Loq/a;->a(Loq/j;)V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance v3, Loq/j;
+
+    .line 37
+    .line 38
+    const/4 v4, 0x1
+
+    .line 39
+    const/4 v5, 0x0
+
+    .line 40
+    invoke-direct {v3, v0, v4, v5}, Loq/j;-><init>(Loq/q;II)V
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {v2, v3}, Loq/a;->a(Loq/j;)V
+
+    .line 44
+    .line 45
+    .line 46
+    const-class v3, Lyp/g;
+
+    .line 47
+    .line 48
+    invoke-static {v3}, Loq/j;->b(Ljava/lang/Class;)Loq/j;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v3
+
+    .line 52
+    invoke-virtual {v2, v3}, Loq/a;->a(Loq/j;)V
+
+    .line 53
+    .line 54
+    .line 55
+    const-class v3, Lrr/d;
+
+    .line 56
+    .line 57
+    invoke-static {v3}, Loq/j;->b(Ljava/lang/Class;)Loq/j;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v3
+
+    .line 61
+    invoke-virtual {v2, v3}, Loq/a;->a(Loq/j;)V
+
+    .line 62
+    .line 63
+    .line 64
+    const-class v3, Laq/a;
+
+    .line 65
+    .line 66
+    invoke-static {v3}, Loq/j;->b(Ljava/lang/Class;)Loq/j;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v3
+
+    .line 70
+    invoke-virtual {v2, v3}, Loq/a;->a(Loq/j;)V
+
+    .line 71
+    .line 72
+    .line 73
+    const-class v3, Lcq/b;
+
+    .line 74
+    .line 75
+    invoke-static {v3}, Loq/j;->a(Ljava/lang/Class;)Loq/j;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object v3
+
+    .line 79
+    invoke-virtual {v2, v3}, Loq/a;->a(Loq/j;)V
+
+    .line 80
+    .line 81
+    .line 82
+    new-instance v3, Lcom/google/firebase/messaging/p;
+
+    .line 83
+    .line 84
+    invoke-direct {v3, v0, v4}, Lcom/google/firebase/messaging/p;-><init>(Loq/q;I)V
+
+    .line 85
+    .line 86
+    .line 87
+    iput-object v3, v2, Loq/a;->f:Loq/e;
+
+    .line 88
+    .line 89
+    const/4 v0, 0x2
+
+    .line 90
+    invoke-virtual {v2, v0}, Loq/a;->c(I)V
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {v2}, Loq/a;->b()Loq/b;
+
+    .line 94
+    .line 95
+    .line 96
     move-result-object v0
 
+    .line 97
+    const-string v2, "23.1.0"
+
+    .line 98
+    .line 99
+    invoke-static {v1, v2}, Ldm/a;->l(Ljava/lang/String;Ljava/lang/String;)Loq/b;
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object v1
+
+    .line 103
+    filled-new-array {v0, v1}, [Loq/b;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object v0
+
+    .line 107
+    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object v0
+
+    .line 111
     return-object v0
 .end method

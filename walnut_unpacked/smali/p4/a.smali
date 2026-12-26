@@ -1,322 +1,510 @@
 .class public final Lp4/a;
-.super Ljava/lang/Object;
-.source "ManifestValidator.java"
+.super Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# instance fields
+.field public final synthetic a:Lm6/p0;
 
 
 # direct methods
-.method public static a(Landroid/app/Application;Ljava/lang/Class;)V
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/content/pm/PackageManager$NameNotFoundException;
-        }
-    .end annotation
+.method public constructor <init>(Lm6/p0;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    move-result-object v0
+    iput-object p1, p0, Lp4/a;->a:Lm6/p0;
 
     .line 2
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v1, 0x1
-
     .line 3
-    invoke-virtual {v0, p0, v1}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
-
-    move-result-object p0
+    invoke-direct {p0}, Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;-><init>()V
 
     .line 4
-    iget-object p0, p0, Landroid/content/pm/PackageInfo;->activities:[Landroid/content/pm/ActivityInfo;
-
     .line 5
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    .line 6
+    return-void
+.end method
 
-    move-result-object p1
+
+# virtual methods
+.method public final onAuthenticationError(ILjava/lang/CharSequence;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lp4/a;->a:Lm6/p0;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lm6/p0;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Llp/m;
 
     .line 6
-    array-length v0, p0
-
-    const/4 v1, 0x0
-
-    :goto_0
-    const-string v2, ""
-
-    const-string v3, "com.clevertap.android.sdk."
-
-    if-ge v1, v0, :cond_1
-
-    aget-object v4, p0, v1
-
     .line 7
-    iget-object v4, v4, Landroid/content/pm/ActivityInfo;->name:Ljava/lang/String;
-
-    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
+    iget-object v0, v0, Llp/m;->i:Ljava/lang/Object;
 
     .line 8
-    new-instance p0, Ljava/lang/StringBuilder;
+    .line 9
+    check-cast v0, Lr/t;
 
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 10
+    .line 11
+    invoke-virtual {v0, p1, p2}, Lr/t;->a(ILjava/lang/CharSequence;)V
 
-    invoke-virtual {p1, v3, v2}, Ljava/lang/String;->replaceFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
 
+.method public final onAuthenticationFailed()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lp4/a;->a:Lm6/p0;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lm6/p0;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Llp/m;
+
+    .line 6
+    .line 7
+    iget-object v0, v0, Llp/m;->i:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    check-cast v0, Lr/t;
+
+    .line 10
+    .line 11
+    iget-object v0, v0, Lr/t;->a:Ljava/lang/ref/WeakReference;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    if-eqz v1, :cond_1
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v1
+
+    .line 23
+    check-cast v1, Lr/u;
+
+    .line 24
+    .line 25
+    iget-boolean v1, v1, Lr/u;->l:Z
+
+    .line 26
+    .line 27
+    if-eqz v1, :cond_1
+
+    .line 28
+    .line 29
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    check-cast v0, Lr/u;
+
+    .line 34
+    .line 35
+    iget-object v1, v0, Lr/u;->s:Landroidx/lifecycle/j0;
+
+    .line 36
+    .line 37
+    if-nez v1, :cond_0
+
+    .line 38
+    .line 39
+    new-instance v1, Landroidx/lifecycle/j0;
+
+    .line 40
+    .line 41
+    invoke-direct {v1}, Landroidx/lifecycle/j0;-><init>()V
+
+    .line 42
+    .line 43
+    .line 44
+    iput-object v1, v0, Lr/u;->s:Landroidx/lifecycle/j0;
+
+    .line 45
+    .line 46
+    :cond_0
+    iget-object v0, v0, Lr/u;->s:Landroidx/lifecycle/j0;
+
+    .line 47
+    .line 48
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 49
+    .line 50
+    invoke-static {v0, v1}, Lr/u;->j(Landroidx/lifecycle/j0;Ljava/lang/Object;)V
+
+    .line 51
+    .line 52
+    .line 53
+    :cond_1
+    return-void
+.end method
+
+.method public final onAuthenticationHelp(ILjava/lang/CharSequence;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lp4/a;->a:Lm6/p0;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lm6/p0;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p1, Llp/m;
+
+    .line 6
+    .line 7
+    iget-object p1, p1, Llp/m;->i:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    check-cast p1, Lr/t;
+
+    .line 10
+    .line 11
+    iget-object p1, p1, Lr/t;->a:Ljava/lang/ref/WeakReference;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    if-eqz v0, :cond_1
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 23
+    check-cast p1, Lr/u;
 
-    const-string p1, " is present"
+    .line 24
+    .line 25
+    iget-object v0, p1, Lr/u;->r:Landroidx/lifecycle/j0;
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 26
+    .line 27
+    if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 28
+    .line 29
+    new-instance v0, Landroidx/lifecycle/j0;
 
-    move-result-object p0
+    .line 30
+    .line 31
+    invoke-direct {v0}, Landroidx/lifecycle/j0;-><init>()V
 
-    invoke-static {p0}, Lx3/a0;->b(Ljava/lang/String;)V
+    .line 32
+    .line 33
+    .line 34
+    iput-object v0, p1, Lr/u;->r:Landroidx/lifecycle/j0;
 
-    return-void
-
+    .line 35
+    .line 36
     :cond_0
-    add-int/lit8 v1, v1, 0x1
+    iget-object p1, p1, Lr/u;->r:Landroidx/lifecycle/j0;
 
+    .line 37
+    .line 38
+    invoke-static {p1, p2}, Lr/u;->j(Landroidx/lifecycle/j0;Ljava/lang/Object;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_1
+    return-void
+.end method
+
+.method public final onAuthenticationSucceeded(Landroid/hardware/fingerprint/FingerprintManager$AuthenticationResult;)V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$AuthenticationResult;->getCryptoObject()Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    if-nez p1, :cond_0
+
+    .line 7
+    .line 8
     goto :goto_0
 
     .line 9
-    :cond_1
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p1, v3, v2}, Ljava/lang/String;->replaceFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, " not present"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lx3/a0;->b(Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public static b(Landroid/app/Application;Ljava/lang/String;)V
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/content/pm/PackageManager$NameNotFoundException;
-        }
-    .end annotation
-
-    .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    move-result-object v0
-
-    .line 2
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v1, 0x2
-
-    .line 3
-    invoke-virtual {v0, p0, v1}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
-
-    move-result-object p0
-
-    .line 4
-    iget-object p0, p0, Landroid/content/pm/PackageInfo;->receivers:[Landroid/content/pm/ActivityInfo;
-
-    .line 5
-    array-length v0, p0
-
-    const/4 v1, 0x0
-
-    :goto_0
-    const-string v2, ""
-
-    const-string v3, "com.clevertap.android."
-
-    if-ge v1, v0, :cond_1
-
-    aget-object v4, p0, v1
-
-    .line 6
-    iget-object v4, v4, Landroid/content/pm/ActivityInfo;->name:Ljava/lang/String;
-
-    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
-
-    .line 7
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p1, v3, v2}, Ljava/lang/String;->replaceFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, " is present"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lx3/a0;->b(Ljava/lang/String;)V
-
-    return-void
-
     :cond_0
-    add-int/lit8 v1, v1, 0x1
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;->getCipher()Ljavax/crypto/Cipher;
 
-    goto :goto_0
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
 
-    .line 8
-    :cond_1
-    new-instance p0, Ljava/lang/StringBuilder;
+    .line 13
+    if-eqz v1, :cond_1
 
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 14
+    .line 15
+    new-instance v1, Llp/q;
 
-    invoke-virtual {p1, v3, v2}, Ljava/lang/String;->replaceFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;->getCipher()Ljavax/crypto/Cipher;
 
+    .line 18
+    .line 19
+    .line 20
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 21
+    invoke-direct {v1, p1}, Llp/q;-><init>(Ljavax/crypto/Cipher;)V
 
-    const-string p1, " not present"
+    .line 22
+    .line 23
+    .line 24
+    goto :goto_1
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 25
+    :cond_1
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;->getSignature()Ljava/security/Signature;
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
 
-    move-result-object p0
+    .line 29
+    if-eqz v1, :cond_2
 
-    invoke-static {p0}, Lx3/a0;->b(Ljava/lang/String;)V
+    .line 30
+    .line 31
+    new-instance v1, Llp/q;
 
-    return-void
-.end method
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;->getSignature()Ljava/security/Signature;
 
-.method public static c(Landroid/app/Application;Ljava/lang/String;)V
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/content/pm/PackageManager$NameNotFoundException;
-        }
-    .end annotation
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p1
 
-    .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    .line 37
+    invoke-direct {v1, p1}, Llp/q;-><init>(Ljava/security/Signature;)V
 
-    move-result-object v0
+    .line 38
+    .line 39
+    .line 40
+    goto :goto_1
 
-    .line 2
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    .line 41
+    :cond_2
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;->getMac()Ljavax/crypto/Mac;
 
-    move-result-object p0
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v1
 
-    const/4 v1, 0x4
+    .line 45
+    if-eqz v1, :cond_3
 
-    .line 3
-    invoke-virtual {v0, p0, v1}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+    .line 46
+    .line 47
+    new-instance v1, Llp/q;
 
-    move-result-object p0
+    .line 48
+    .line 49
+    invoke-virtual {p1}, Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;->getMac()Ljavax/crypto/Mac;
 
-    .line 4
-    iget-object p0, p0, Landroid/content/pm/PackageInfo;->services:[Landroid/content/pm/ServiceInfo;
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p1
 
-    .line 5
-    array-length v0, p0
+    .line 53
+    invoke-direct {v1, p1}, Llp/q;-><init>(Ljavax/crypto/Mac;)V
 
-    const/4 v1, 0x0
+    .line 54
+    .line 55
+    .line 56
+    goto :goto_1
 
+    .line 57
+    :cond_3
     :goto_0
-    const-string v2, ""
+    move-object v1, v0
 
-    const-string v3, "com.clevertap.android.sdk."
+    .line 58
+    :goto_1
+    iget-object p1, p0, Lp4/a;->a:Lm6/p0;
 
-    if-ge v1, v0, :cond_1
+    .line 59
+    .line 60
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    aget-object v4, p0, v1
+    .line 61
+    .line 62
+    .line 63
+    if-nez v1, :cond_4
 
-    .line 6
-    iget-object v4, v4, Landroid/content/pm/ServiceInfo;->name:Ljava/lang/String;
+    .line 64
+    .line 65
+    goto :goto_2
 
-    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    .line 66
+    :cond_4
+    iget-object v2, v1, Llp/q;->i:Ljava/lang/Object;
 
-    move-result v4
+    .line 67
+    .line 68
+    check-cast v2, Ljavax/crypto/Cipher;
 
-    if-eqz v4, :cond_0
+    .line 69
+    .line 70
+    if-eqz v2, :cond_5
 
-    .line 7
-    new-instance p0, Ljava/lang/StringBuilder;
+    .line 71
+    .line 72
+    new-instance v0, Lw7/i;
 
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 73
+    .line 74
+    invoke-direct {v0, v2}, Lw7/i;-><init>(Ljavax/crypto/Cipher;)V
 
-    invoke-virtual {p1, v3, v2}, Ljava/lang/String;->replaceFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 75
+    .line 76
+    .line 77
+    goto :goto_2
 
-    move-result-object p1
+    .line 78
+    :cond_5
+    iget-object v2, v1, Llp/q;->e:Ljava/lang/Object;
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 79
+    .line 80
+    check-cast v2, Ljava/security/Signature;
 
-    const-string p1, " is present"
+    .line 81
+    .line 82
+    if-eqz v2, :cond_6
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 83
+    .line 84
+    new-instance v0, Lw7/i;
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 85
+    .line 86
+    invoke-direct {v0, v2}, Lw7/i;-><init>(Ljava/lang/Object;)V
 
-    move-result-object p0
+    .line 87
+    .line 88
+    .line 89
+    goto :goto_2
 
-    invoke-static {p0}, Lx3/a0;->b(Ljava/lang/String;)V
+    .line 90
+    :cond_6
+    iget-object v1, v1, Llp/q;->v:Ljava/lang/Object;
 
-    return-void
+    .line 91
+    .line 92
+    check-cast v1, Ljavax/crypto/Mac;
 
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
+    .line 93
+    .line 94
+    if-eqz v1, :cond_7
 
-    goto :goto_0
+    .line 95
+    .line 96
+    new-instance v0, Lw7/i;
 
-    .line 8
-    :cond_1
-    new-instance p0, Ljava/lang/StringBuilder;
+    .line 97
+    .line 98
+    invoke-direct {v0, v1}, Lw7/i;-><init>(Ljavax/crypto/Mac;)V
 
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 99
+    .line 100
+    .line 101
+    :cond_7
+    :goto_2
+    new-instance v1, Lr/p;
 
-    invoke-virtual {p1, v3, v2}, Ljava/lang/String;->replaceFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 102
+    .line 103
+    const/4 v2, 0x2
 
-    move-result-object p1
+    .line 104
+    invoke-direct {v1, v0, v2}, Lr/p;-><init>(Lw7/i;I)V
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 105
+    .line 106
+    .line 107
+    iget-object p1, p1, Lm6/p0;->e:Ljava/lang/Object;
 
-    const-string p1, " not present"
+    .line 108
+    .line 109
+    check-cast p1, Llp/m;
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 110
+    .line 111
+    iget-object p1, p1, Llp/m;->i:Ljava/lang/Object;
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 112
+    .line 113
+    check-cast p1, Lr/t;
 
-    move-result-object p0
+    .line 114
+    .line 115
+    invoke-virtual {p1, v1}, Lr/t;->b(Lr/p;)V
 
-    invoke-static {p0}, Lx3/a0;->b(Ljava/lang/String;)V
-
+    .line 116
+    .line 117
+    .line 118
     return-void
 .end method

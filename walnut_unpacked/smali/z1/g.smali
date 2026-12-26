@@ -1,620 +1,432 @@
 .class public final Lz1/g;
-.super Ljava/lang/Object;
-.source "Trackers.java"
-
-# interfaces
-.implements Lh4/a;
-
-
-# static fields
-.field public static t:Lz1/g;
+.super Lz1/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public p:Ljava/lang/Object;
+.field public final b:F
 
-.field public q:Ljava/lang/Object;
+.field public final c:F
 
-.field public r:Ljava/lang/Object;
+.field public final d:I
 
-.field public s:Ljava/lang/Object;
+.field public final e:I
 
 
 # direct methods
-.method public synthetic constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    new-instance v0, Lm/d;
-
-    invoke-direct {v0}, Lm/d;-><init>()V
-
-    iput-object v0, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    .line 3
-    new-instance v0, Lm/d;
-
-    invoke-direct {v0}, Lm/d;-><init>()V
-
-    iput-object v0, p0, Lz1/g;->q:Ljava/lang/Object;
-
-    .line 4
-    new-instance v0, Lm/d;
-
-    invoke-direct {v0}, Lm/d;-><init>()V
-
-    iput-object v0, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    const/16 v0, 0x20
-
-    new-array v0, v0, [Lm/h;
-
-    .line 5
-    iput-object v0, p0, Lz1/g;->s:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Lcom/clevertap/android/sdk/CleverTapInstanceConfig;Lcom/clevertap/android/sdk/b;Lp4/c;)V
-    .locals 4
-
-    .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 7
-    iput-object p2, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    .line 8
-    new-instance v0, Lh4/d;
-
-    invoke-direct {v0, p1, p2, p3}, Lh4/d;-><init>(Landroid/content/Context;Lcom/clevertap/android/sdk/CleverTapInstanceConfig;Lcom/clevertap/android/sdk/b;)V
-
-    iput-object v0, p0, Lz1/g;->q:Ljava/lang/Object;
-
-    .line 9
-    iput-object p4, p0, Lz1/g;->s:Ljava/lang/Object;
-
-    .line 10
-    invoke-virtual {v0}, Lh4/d;->c()Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 11
-    new-instance p2, Lh4/b;
-
-    const-string p3, ","
-
-    invoke-virtual {p1, p3}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p2, p1}, Lh4/b;-><init>([Ljava/lang/String;)V
-
-    .line 12
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string p4, "ConfigurableIdentityRepoPrefIdentitySet ["
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p4, "]"
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p3
-
-    const-string v0, "ON_USER_LOGIN"
-
-    invoke-virtual {p1, v0, p3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 13
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    .line 14
-    iget-object p1, p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->F:[Ljava/lang/String;
-
-    .line 15
-    new-instance p3, Lh4/b;
-
-    invoke-direct {p3, p1}, Lh4/b;-><init>([Ljava/lang/String;)V
-
-    .line 16
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "ConfigurableIdentityRepoConfigIdentitySet ["
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v0, v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 17
-    invoke-virtual {p2}, Lh4/b;->a()Z
-
-    move-result p1
-
-    const-string v1, "], [Config:"
-
-    if-eqz p1, :cond_0
-
-    invoke-virtual {p3}, Lh4/b;->a()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    invoke-virtual {p2, p3}, Lh4/b;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_0
-
-    const/16 p1, 0x213
-
-    const/4 v2, 0x0
-
-    new-array v2, v2, [Ljava/lang/String;
-
-    const/4 v3, -0x1
-
-    .line 18
-    invoke-static {p1, v3, v2}, Ltc/d;->q(II[Ljava/lang/String;)Lp4/b;
-
-    move-result-object p1
-
-    .line 19
-    iget-object v2, p0, Lz1/g;->s:Ljava/lang/Object;
-
-    check-cast v2, Lp4/c;
-
-    invoke-virtual {v2, p1}, Lp4/c;->b(Lp4/b;)V
-
-    .line 20
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "ConfigurableIdentityRepopushing error due to mismatch [Pref:"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v0, v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_0
-
-    .line 21
-    :cond_0
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "ConfigurableIdentityRepoNo error found while comparing [Pref:"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v0, v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 22
-    :goto_0
-    invoke-virtual {p2}, Lh4/b;->a()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_1
-
-    .line 23
-    iput-object p2, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    .line 24
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    const-string p3, "ConfigurableIdentityRepoIdentity Set activated from Pref["
-
-    .line 25
-    invoke-static {p3}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p3
-
-    .line 26
-    iget-object v1, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    check-cast v1, Lh4/b;
-
-    invoke-virtual {p3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p3
-
-    invoke-virtual {p1, v0, p3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_1
-
-    .line 27
-    :cond_1
-    invoke-virtual {p3}, Lh4/b;->a()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_2
-
-    .line 28
-    iput-object p3, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    .line 29
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    const-string p3, "ConfigurableIdentityRepoIdentity Set activated from Config["
-
-    .line 30
-    invoke-static {p3}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p3
-
-    .line 31
-    iget-object v1, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    check-cast v1, Lh4/b;
-
-    invoke-virtual {p3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p3
-
-    invoke-virtual {p1, v0, p3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_1
-
-    .line 32
-    :cond_2
-    new-instance p1, Lh4/b;
-
-    sget-object p3, Lx3/q;->b:Ljava/util/HashSet;
-
-    invoke-direct {p1, p3}, Lh4/b;-><init>(Ljava/util/HashSet;)V
-
-    .line 33
-    iput-object p1, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    .line 34
-    iget-object p1, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    const-string p3, "ConfigurableIdentityRepoIdentity Set activated from Default["
-
-    .line 35
-    invoke-static {p3}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p3
-
-    .line 36
-    iget-object v1, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    check-cast v1, Lh4/b;
-
-    invoke-virtual {p3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p3
-
-    invoke-virtual {p1, v0, p3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 37
-    :goto_1
-    invoke-virtual {p2}, Lh4/b;->a()Z
-
-    move-result p1
-
-    if-nez p1, :cond_3
-
-    .line 38
-    iget-object p1, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    check-cast p1, Lh4/b;
-
-    invoke-virtual {p1}, Lh4/b;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 39
-    iget-object p2, p0, Lz1/g;->q:Ljava/lang/Object;
-
-    check-cast p2, Lh4/d;
-
-    .line 40
-    iget-object p3, p2, Lh4/d;->q:Ljava/lang/Object;
-
-    check-cast p3, Landroid/content/Context;
-
-    iget-object v1, p2, Lh4/d;->p:Ljava/lang/Object;
-
-    check-cast v1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    const/4 v2, 0x0
-
-    .line 41
-    invoke-static {p3, v2}, Lx3/d0;->g(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
-
-    move-result-object p3
-
-    .line 42
-    invoke-interface {p3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p3
-
-    const-string v2, "SP_KEY_PROFILE_IDENTITIES"
-
-    invoke-static {v1, v2}, Lx3/d0;->n(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-interface {p3, v1, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p3
-
-    .line 43
-    invoke-static {p3}, Lx3/d0;->k(Landroid/content/SharedPreferences$Editor;)V
-
-    .line 44
-    iget-object p2, p2, Lh4/d;->p:Ljava/lang/Object;
-
-    check-cast p2, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "saveIdentityKeysForAccount:"
-
-    invoke-virtual {p3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p3
-
-    invoke-virtual {p2, v0, p3}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 45
-    iget-object p2, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    check-cast p2, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "ConfigurableIdentityRepoSaving Identity Keys in Pref["
-
-    invoke-virtual {p3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p2, v0, p1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
-    :cond_3
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Landroid/content/Context;Le2/a;)V
-    .locals 1
-
-    .line 55
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 56
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    .line 57
-    new-instance v0, Lz1/a;
-
-    invoke-direct {v0, p1, p2}, Lz1/a;-><init>(Landroid/content/Context;Le2/a;)V
-
-    iput-object v0, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    .line 58
-    new-instance v0, Lz1/b;
-
-    invoke-direct {v0, p1, p2}, Lz1/b;-><init>(Landroid/content/Context;Le2/a;)V
-
-    iput-object v0, p0, Lz1/g;->q:Ljava/lang/Object;
-
-    .line 59
-    new-instance v0, Lz1/e;
-
-    invoke-direct {v0, p1, p2}, Lz1/e;-><init>(Landroid/content/Context;Le2/a;)V
-
-    iput-object v0, p0, Lz1/g;->r:Ljava/lang/Object;
-
-    .line 60
-    new-instance v0, Lz1/f;
-
-    invoke-direct {v0, p1, p2}, Lz1/f;-><init>(Landroid/content/Context;Le2/a;)V
-
-    iput-object v0, p0, Lz1/g;->s:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public static declared-synchronized c(Landroid/content/Context;Le2/a;)Lz1/g;
+.method public constructor <init>(FFIII)V
     .locals 2
 
-    const-class v0, Lz1/g;
-
-    monitor-enter v0
-
     .line 1
-    :try_start_0
-    sget-object v1, Lz1/g;->t:Lz1/g;
-
-    if-nez v1, :cond_0
+    and-int/lit8 v0, p5, 0x2
 
     .line 2
-    new-instance v1, Lz1/g;
-
-    invoke-direct {v1, p0, p1}, Lz1/g;-><init>(Landroid/content/Context;Le2/a;)V
-
-    sput-object v1, Lz1/g;->t:Lz1/g;
-
     .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/high16 p2, 0x40800000    # 4.0f
+
+    .line 6
+    .line 7
     :cond_0
-    sget-object p0, Lz1/g;->t:Lz1/g;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    and-int/lit8 v0, p5, 0x4
 
-    monitor-exit v0
+    .line 8
+    .line 9
+    const/4 v1, 0x0
 
-    return-object p0
+    .line 10
+    if-eqz v0, :cond_1
 
-    :catchall_0
-    move-exception p0
+    .line 11
+    .line 12
+    move p3, v1
 
-    monitor-exit v0
+    .line 13
+    :cond_1
+    and-int/lit8 p5, p5, 0x8
 
-    throw p0
+    .line 14
+    .line 15
+    if-eqz p5, :cond_2
+
+    .line 16
+    .line 17
+    move p4, v1
+
+    .line 18
+    :cond_2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 19
+    .line 20
+    .line 21
+    iput p1, p0, Lz1/g;->b:F
+
+    .line 22
+    .line 23
+    iput p2, p0, Lz1/g;->c:F
+
+    .line 24
+    .line 25
+    iput p3, p0, Lz1/g;->d:I
+
+    .line 26
+    .line 27
+    iput p4, p0, Lz1/g;->e:I
+
+    .line 28
+    .line 29
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;)Z
-    .locals 4
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lz1/g;->p:Ljava/lang/Object;
-
-    check-cast v0, Lh4/b;
+    if-ne p0, p1, :cond_0
 
     .line 2
-    iget-object v0, v0, Lh4/b;->a:Ljava/util/HashSet;
+    .line 3
+    goto :goto_0
 
-    invoke-static {v0, p1}, Lx3/e0;->a(Ljava/util/Collection;Ljava/lang/String;)Z
+    .line 4
+    :cond_0
+    instance-of v0, p1, Lz1/g;
 
+    .line 5
+    .line 6
+    if-nez v0, :cond_1
+
+    .line 7
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_1
+    check-cast p1, Lz1/g;
+
+    .line 10
+    .line 11
+    iget v0, p1, Lz1/g;->b:F
+
+    .line 12
+    .line 13
+    iget v1, p0, Lz1/g;->b:F
+
+    .line 14
+    .line 15
+    cmpg-float v0, v1, v0
+
+    .line 16
+    .line 17
+    if-nez v0, :cond_2
+
+    .line 18
+    .line 19
+    iget v0, p0, Lz1/g;->c:F
+
+    .line 20
+    .line 21
+    iget v1, p1, Lz1/g;->c:F
+
+    .line 22
+    .line 23
+    cmpg-float v0, v0, v1
+
+    .line 24
+    .line 25
+    if-nez v0, :cond_2
+
+    .line 26
+    .line 27
+    iget v0, p0, Lz1/g;->d:I
+
+    .line 28
+    .line 29
+    iget v1, p1, Lz1/g;->d:I
+
+    .line 30
+    .line 31
+    if-ne v0, v1, :cond_2
+
+    .line 32
+    .line 33
+    iget v0, p0, Lz1/g;->e:I
+
+    .line 34
+    .line 35
+    iget p1, p1, Lz1/g;->e:I
+
+    .line 36
+    .line 37
+    if-ne v0, p1, :cond_2
+
+    .line 38
+    .line 39
+    :goto_0
+    const/4 p1, 0x1
+
+    .line 40
+    return p1
+
+    .line 41
+    :cond_2
+    :goto_1
+    const/4 p1, 0x0
+
+    .line 42
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lz1/g;->b:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 4
+    .line 5
+    .line 6
     move-result v0
 
-    .line 3
-    iget-object v1, p0, Lz1/g;->r:Ljava/lang/Object;
+    .line 7
+    const/16 v1, 0x1f
 
-    check-cast v1, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    .line 10
+    iget v2, p0, Lz1/g;->c:F
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    .line 11
+    .line 12
+    invoke-static {v0, v2, v1}, Lx/v;->c(IFI)I
 
-    const-string v3, "ConfigurableIdentityRepoisIdentity [Key: "
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 16
+    iget v2, p0, Lz1/g;->d:I
 
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 17
+    .line 18
+    invoke-static {v2, v0, v1}, Lx/v;->d(III)I
 
-    const-string p1, " , Value: "
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
 
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 22
+    iget v2, p0, Lz1/g;->e:I
 
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    .line 23
+    .line 24
+    invoke-static {v2, v0, v1}, Lx/v;->d(III)I
 
-    const-string p1, "]"
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
 
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string v2, "ON_USER_LOGIN"
-
-    invoke-virtual {v1, v2, p1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->c(Ljava/lang/String;Ljava/lang/String;)V
-
+    .line 28
     return v0
 .end method
 
-.method public final b()Lh4/b;
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 6
 
-    iget-object v0, p0, Lz1/g;->p:Ljava/lang/Object;
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    check-cast v0, Lh4/b;
+    .line 2
+    .line 3
+    const-string v1, "Stroke(width="
 
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lz1/g;->b:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", miter="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget v1, p0, Lz1/g;->c:F
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", cap="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v1, "Unknown"
+
+    .line 29
+    .line 30
+    const/4 v2, 0x2
+
+    .line 31
+    const-string v3, "Round"
+
+    .line 32
+    .line 33
+    const/4 v4, 0x1
+
+    .line 34
+    iget v5, p0, Lz1/g;->d:I
+
+    .line 35
+    .line 36
+    if-nez v5, :cond_0
+
+    .line 37
+    .line 38
+    const-string v5, "Butt"
+
+    .line 39
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :cond_0
+    if-ne v5, v4, :cond_1
+
+    .line 42
+    .line 43
+    move-object v5, v3
+
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :cond_1
+    if-ne v5, v2, :cond_2
+
+    .line 46
+    .line 47
+    const-string v5, "Square"
+
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_2
+    move-object v5, v1
+
+    .line 51
+    :goto_0
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 52
+    .line 53
+    .line 54
+    const-string v5, ", join="
+
+    .line 55
+    .line 56
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    .line 59
+    iget v5, p0, Lz1/g;->e:I
+
+    .line 60
+    .line 61
+    if-nez v5, :cond_3
+
+    .line 62
+    .line 63
+    const-string v1, "Miter"
+
+    .line 64
+    .line 65
+    goto :goto_1
+
+    .line 66
+    :cond_3
+    if-ne v5, v4, :cond_4
+
+    .line 67
+    .line 68
+    move-object v1, v3
+
+    .line 69
+    goto :goto_1
+
+    .line 70
+    :cond_4
+    if-ne v5, v2, :cond_5
+
+    .line 71
+    .line 72
+    const-string v1, "Bevel"
+
+    .line 73
+    .line 74
+    :cond_5
+    :goto_1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 75
+    .line 76
+    .line 77
+    const-string v1, ", pathEffect=null)"
+
+    .line 78
+    .line 79
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v0
+
+    .line 86
     return-object v0
 .end method

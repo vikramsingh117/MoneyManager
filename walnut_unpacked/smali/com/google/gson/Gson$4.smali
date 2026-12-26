@@ -1,87 +1,111 @@
 .class Lcom/google/gson/Gson$4;
-.super Lcom/google/gson/TypeAdapter;
-.source "Gson.java"
+.super Lcom/google/gson/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lcom/google/gson/TypeAdapter<",
-        "Ljava/util/concurrent/atomic/AtomicLong;",
-        ">;"
+        "Lcom/google/gson/v;"
     }
 .end annotation
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/gson/TypeAdapter;
+.field public final synthetic a:Lcom/google/gson/v;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/gson/TypeAdapter;)V
+.method public constructor <init>(Lcom/google/gson/v;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/google/gson/Gson$4;->a:Lcom/google/gson/TypeAdapter;
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/google/gson/Gson$4;->a:Lcom/google/gson/v;
 
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ltg/a;)Ljava/lang/Object;
+.method public final b(Lys/a;)Ljava/lang/Object;
     .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/google/gson/Gson$4;->a:Lcom/google/gson/TypeAdapter;
-
-    invoke-virtual {v0, p1}, Lcom/google/gson/TypeAdapter;->b(Ltg/a;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Number;
+    iget-object v0, p0, Lcom/google/gson/Gson$4;->a:Lcom/google/gson/v;
 
     .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lcom/google/gson/v;->b(Lys/a;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    check-cast p1, Ljava/lang/Number;
+
+    .line 8
+    .line 9
     new-instance v0, Ljava/util/concurrent/atomic/AtomicLong;
 
+    .line 10
+    .line 11
     invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
+    .line 12
+    .line 13
+    .line 14
     move-result-wide v1
 
+    .line 15
     invoke-direct {v0, v1, v2}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
+    .line 16
+    .line 17
+    .line 18
     return-object v0
 .end method
 
-.method public final c(Ltg/b;Ljava/lang/Object;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final c(Lys/b;Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
     check-cast p2, Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 2
-    iget-object v0, p0, Lcom/google/gson/Gson$4;->a:Lcom/google/gson/TypeAdapter;
-
+    .line 3
     invoke-virtual {p2}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
-    move-result-wide v1
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
 
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    .line 7
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
+    .line 8
+    .line 9
+    .line 10
     move-result-object p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/google/gson/TypeAdapter;->c(Ltg/b;Ljava/lang/Object;)V
+    .line 11
+    iget-object v0, p0, Lcom/google/gson/Gson$4;->a:Lcom/google/gson/v;
 
+    .line 12
+    .line 13
+    invoke-virtual {v0, p1, p2}, Lcom/google/gson/v;->c(Lys/b;Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method

@@ -1,199 +1,329 @@
-.class public final Ll0/k;
+.class public final synthetic Ll0/k;
 .super Ljava/lang/Object;
-.source "TextViewOnReceiveContentListener.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lh0/s;
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Ll0/w;
+
+.field public final synthetic i:Lyu/y;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Ll0/w;Lyu/y;I)V
     .locals 0
 
+    .line 1
+    iput p3, p0, Ll0/k;->d:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Ll0/k;->e:Ll0/w;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Ll0/k;->i:Lyu/y;
+
+    .line 6
+    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/View;Lh0/c;)Lh0/c;
-    .locals 9
-
-    const-string v0, "ReceiveContent"
-
-    const/4 v1, 0x3
+.method public final invoke()Ljava/lang/Object;
+    .locals 4
 
     .line 1
-    invoke-static {v0, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
+    iget v0, p0, Ll0/k;->d:I
 
     .line 2
-    invoke-static {p2}, Ljava/util/Objects;->toString(Ljava/lang/Object;)Ljava/lang/String;
-
     .line 3
-    :cond_0
-    iget-object v0, p2, Lh0/c;->a:Lh0/c$e;
-
-    invoke-interface {v0}, Lh0/c$e;->a()I
-
-    move-result v0
-
-    const/4 v1, 0x2
-
-    if-ne v0, v1, :cond_1
-
-    return-object p2
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    :cond_1
-    iget-object v0, p2, Lh0/c;->a:Lh0/c$e;
-
-    invoke-interface {v0}, Lh0/c$e;->b()Landroid/content/ClipData;
-
-    move-result-object v0
-
     .line 5
-    iget-object p2, p2, Lh0/c;->a:Lh0/c$e;
-
-    invoke-interface {p2}, Lh0/c$e;->c()I
-
-    move-result p2
-
     .line 6
-    check-cast p1, Landroid/widget/TextView;
+    iget-object v0, p0, Ll0/k;->e:Ll0/w;
 
     .line 7
-    invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/text/Editable;
-
     .line 8
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
+    invoke-virtual {v0}, Ll0/w;->d()Z
 
     .line 9
-    :goto_0
-    invoke-virtual {v0}, Landroid/content/ClipData;->getItemCount()I
-
-    move-result v5
-
-    if-ge v3, v5, :cond_6
-
     .line 10
-    invoke-virtual {v0, v3}, Landroid/content/ClipData;->getItemAt(I)Landroid/content/ClipData$Item;
-
-    move-result-object v5
-
-    const/4 v6, 0x1
-
-    and-int/lit8 v7, p2, 0x1
-
-    if-eqz v7, :cond_2
-
     .line 11
-    invoke-virtual {v5, p1}, Landroid/content/ClipData$Item;->coerceToText(Landroid/content/Context;)Ljava/lang/CharSequence;
-
-    move-result-object v5
+    move-result v1
 
     .line 12
-    instance-of v7, v5, Landroid/text/Spanned;
-
-    if-eqz v7, :cond_3
-
-    invoke-interface {v5}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    goto :goto_1
+    if-eqz v1, :cond_0
 
     .line 13
-    :cond_2
-    invoke-virtual {v5, p1}, Landroid/content/ClipData$Item;->coerceToStyledText(Landroid/content/Context;)Ljava/lang/CharSequence;
-
-    move-result-object v5
-
-    :cond_3
-    :goto_1
-    if-eqz v5, :cond_5
-
-    if-nez v4, :cond_4
-
     .line 14
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionStart(Ljava/lang/CharSequence;)I
-
-    move-result v4
+    new-instance v1, Ll0/l;
 
     .line 15
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
-
-    move-result v7
-
     .line 16
-    invoke-static {v4, v7}, Ljava/lang/Math;->min(II)I
-
-    move-result v8
-
-    invoke-static {v2, v8}, Ljava/lang/Math;->max(II)I
-
-    move-result v8
+    const/4 v2, 0x1
 
     .line 17
-    invoke-static {v4, v7}, Ljava/lang/Math;->max(II)I
-
-    move-result v4
-
-    invoke-static {v2, v4}, Ljava/lang/Math;->max(II)I
-
-    move-result v4
+    const/4 v3, 0x0
 
     .line 18
-    invoke-static {v1, v4}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
+    invoke-direct {v1, v0, v3, v2}, Ll0/l;-><init>(Ll0/w;Lkotlin/coroutines/Continuation;I)V
 
     .line 19
-    invoke-interface {v1, v8, v4, v5}, Landroid/text/Editable;->replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
-
-    const/4 v4, 0x1
-
-    goto :goto_2
-
     .line 20
-    :cond_4
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
-
-    move-result v6
-
-    const-string v7, "\n"
-
-    invoke-interface {v1, v6, v7}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
-
     .line 21
-    invoke-static {v1}, Landroid/text/Selection;->getSelectionEnd(Ljava/lang/CharSequence;)I
+    const/4 v0, 0x3
 
-    move-result v6
+    .line 22
+    iget-object v2, p0, Ll0/k;->i:Lyu/y;
 
-    invoke-interface {v1, v6, v5}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
+    .line 23
+    .line 24
+    invoke-static {v2, v3, v3, v1, v0}, Lyu/b0;->y(Lyu/y;Lkotlin/coroutines/CoroutineContext;Lyu/z;Lkotlin/jvm/functions/Function2;I)Lyu/r1;
 
-    :cond_5
-    :goto_2
-    add-int/lit8 v3, v3, 0x1
+    .line 25
+    .line 26
+    .line 27
+    const/4 v0, 0x1
 
+    .line 28
     goto :goto_0
 
-    :cond_6
-    const/4 p1, 0x0
+    .line 29
+    :cond_0
+    const/4 v0, 0x0
 
-    return-object p1
+    .line 30
+    :goto_0
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    return-object v0
+
+    .line 35
+    :pswitch_0
+    iget-object v0, p0, Ll0/k;->e:Ll0/w;
+
+    .line 36
+    .line 37
+    invoke-virtual {v0}, Ll0/w;->b()Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    if-eqz v1, :cond_1
+
+    .line 42
+    .line 43
+    new-instance v1, Ll0/l;
+
+    .line 44
+    .line 45
+    const/4 v2, 0x0
+
+    .line 46
+    const/4 v3, 0x0
+
+    .line 47
+    invoke-direct {v1, v0, v3, v2}, Ll0/l;-><init>(Ll0/w;Lkotlin/coroutines/Continuation;I)V
+
+    .line 48
+    .line 49
+    .line 50
+    const/4 v0, 0x3
+
+    .line 51
+    iget-object v2, p0, Ll0/k;->i:Lyu/y;
+
+    .line 52
+    .line 53
+    invoke-static {v2, v3, v3, v1, v0}, Lyu/b0;->y(Lyu/y;Lkotlin/coroutines/CoroutineContext;Lyu/z;Lkotlin/jvm/functions/Function2;I)Lyu/r1;
+
+    .line 54
+    .line 55
+    .line 56
+    const/4 v0, 0x1
+
+    .line 57
+    goto :goto_1
+
+    .line 58
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 59
+    :goto_1
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    return-object v0
+
+    .line 64
+    :pswitch_1
+    iget-object v0, p0, Ll0/k;->e:Ll0/w;
+
+    .line 65
+    .line 66
+    invoke-virtual {v0}, Ll0/w;->d()Z
+
+    .line 67
+    .line 68
+    .line 69
+    move-result v1
+
+    .line 70
+    if-eqz v1, :cond_2
+
+    .line 71
+    .line 72
+    new-instance v1, Ll0/l;
+
+    .line 73
+    .line 74
+    const/4 v2, 0x1
+
+    .line 75
+    const/4 v3, 0x0
+
+    .line 76
+    invoke-direct {v1, v0, v3, v2}, Ll0/l;-><init>(Ll0/w;Lkotlin/coroutines/Continuation;I)V
+
+    .line 77
+    .line 78
+    .line 79
+    const/4 v0, 0x3
+
+    .line 80
+    iget-object v2, p0, Ll0/k;->i:Lyu/y;
+
+    .line 81
+    .line 82
+    invoke-static {v2, v3, v3, v1, v0}, Lyu/b0;->y(Lyu/y;Lkotlin/coroutines/CoroutineContext;Lyu/z;Lkotlin/jvm/functions/Function2;I)Lyu/r1;
+
+    .line 83
+    .line 84
+    .line 85
+    const/4 v0, 0x1
+
+    .line 86
+    goto :goto_2
+
+    .line 87
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 88
+    :goto_2
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v0
+
+    .line 92
+    return-object v0
+
+    .line 93
+    :pswitch_2
+    iget-object v0, p0, Ll0/k;->e:Ll0/w;
+
+    .line 94
+    .line 95
+    invoke-virtual {v0}, Ll0/w;->b()Z
+
+    .line 96
+    .line 97
+    .line 98
+    move-result v1
+
+    .line 99
+    if-eqz v1, :cond_3
+
+    .line 100
+    .line 101
+    new-instance v1, Ll0/l;
+
+    .line 102
+    .line 103
+    const/4 v2, 0x0
+
+    .line 104
+    const/4 v3, 0x0
+
+    .line 105
+    invoke-direct {v1, v0, v3, v2}, Ll0/l;-><init>(Ll0/w;Lkotlin/coroutines/Continuation;I)V
+
+    .line 106
+    .line 107
+    .line 108
+    const/4 v0, 0x3
+
+    .line 109
+    iget-object v2, p0, Ll0/k;->i:Lyu/y;
+
+    .line 110
+    .line 111
+    invoke-static {v2, v3, v3, v1, v0}, Lyu/b0;->y(Lyu/y;Lkotlin/coroutines/CoroutineContext;Lyu/z;Lkotlin/jvm/functions/Function2;I)Lyu/r1;
+
+    .line 112
+    .line 113
+    .line 114
+    const/4 v0, 0x1
+
+    .line 115
+    goto :goto_3
+
+    .line 116
+    :cond_3
+    const/4 v0, 0x0
+
+    .line 117
+    :goto_3
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object v0
+
+    .line 121
+    return-object v0
+
+    .line 122
+    nop
+
+    .line 123
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

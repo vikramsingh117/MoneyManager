@@ -1,319 +1,218 @@
-.class public final Lc/u;
-.super Ljava/lang/Object;
-.source "TwilightCalculator.java"
-
-
-# static fields
-.field public static d:Lc/u;
-
-
-# instance fields
-.field public a:J
-
-.field public b:J
-
-.field public c:I
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+.class public Lc/u;
+.super Lc/t;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public final a(JDD)V
-    .locals 15
-
-    move-object v0, p0
-
-    const-wide v1, 0xdc6d62da00L
-
-    sub-long v3, p1, v1
-
-    long-to-float v3, v3
-
-    const v4, 0x4ca4cb80    # 8.64E7f
-
-    div-float/2addr v3, v4
-
-    const v4, 0x3c8ceb25
-
-    mul-float v4, v4, v3
-
-    const v5, 0x40c7ae92
-
-    add-float/2addr v4, v5
-
-    float-to-double v5, v4
+.method public f0(Lc/g0;Lc/g0;Landroid/view/Window;Landroid/view/View;ZZ)V
+    .locals 1
+    .param p1    # Lc/g0;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lc/g0;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Landroid/view/Window;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Landroid/view/View;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
 
     .line 1
-    invoke-static {v5, v6}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v7
-
-    const-wide v9, 0x3fa11c5fc0000000L    # 0.03341960161924362
-
-    mul-double v7, v7, v9
-
-    add-double/2addr v7, v5
-
-    const/high16 v9, 0x40000000    # 2.0f
-
-    mul-float v9, v9, v4
-
-    float-to-double v9, v9
+    const-string v0, "statusBarStyle"
 
     .line 2
-    invoke-static {v9, v10}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v9
-
-    const-wide v11, 0x3f36e05b00000000L    # 3.4906598739326E-4
-
-    mul-double v9, v9, v11
-
-    add-double/2addr v9, v7
-
-    const/high16 v7, 0x40400000    # 3.0f
-
-    mul-float v4, v4, v7
-
-    float-to-double v7, v4
-
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v7
-
-    const-wide v11, 0x3ed5f61cc0000000L    # 5.236000106378924E-6
-
-    mul-double v7, v7, v11
-
-    add-double/2addr v7, v9
-
-    const-wide v9, 0x3ffcbed85e1ce332L    # 1.796593063
-
-    add-double/2addr v7, v9
-
-    const-wide v9, 0x400921fb54442d18L    # Math.PI
-
-    add-double/2addr v7, v9
-
-    move-wide/from16 v9, p5
-
-    neg-double v9, v9
-
-    const-wide v11, 0x4076800000000000L    # 360.0
-
-    div-double/2addr v9, v11
-
-    const v4, 0x3a6bedfa    # 9.0E-4f
-
-    sub-float/2addr v3, v4
-
-    float-to-double v11, v3
-
-    sub-double/2addr v11, v9
-
     .line 3
-    invoke-static {v11, v12}, Ljava/lang/Math;->round(D)J
-
-    move-result-wide v11
-
-    long-to-float v3, v11
-
-    add-float/2addr v3, v4
-
-    float-to-double v3, v3
-
-    add-double/2addr v3, v9
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    invoke-static {v5, v6}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v5
-
-    const-wide v9, 0x3f75b573eab367a1L    # 0.0053
-
-    mul-double v5, v5, v9
-
-    add-double/2addr v5, v3
-
-    const-wide/high16 v3, 0x4000000000000000L    # 2.0
-
-    mul-double v3, v3, v7
-
     .line 5
-    invoke-static {v3, v4}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v3
-
-    const-wide v9, -0x4083bcd35a858794L    # -0.0069
-
-    mul-double v3, v3, v9
-
-    add-double/2addr v3, v5
-
     .line 6
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v5
-
-    const-wide v7, 0x3fda31a380000000L    # 0.4092797040939331
-
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v7
-
-    mul-double v7, v7, v5
-
-    invoke-static {v7, v8}, Ljava/lang/Math;->asin(D)D
-
-    move-result-wide v5
-
-    const-wide v7, 0x3f91df46a0000000L    # 0.01745329238474369
-
-    mul-double v7, v7, p3
-
-    const-wide v9, -0x4045311600000000L    # -0.10471975803375244
+    const-string v0, "navigationBarStyle"
 
     .line 7
-    invoke-static {v9, v10}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v9
-
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v11
-
     .line 8
-    invoke-static {v5, v6}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v13
-
-    mul-double v13, v13, v11
-
-    sub-double/2addr v9, v13
-
-    invoke-static {v7, v8}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v7
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v5
-
-    mul-double v5, v5, v7
-
-    div-double/2addr v9, v5
-
-    const/4 v5, 0x1
-
-    const-wide/16 v6, -0x1
-
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
-
-    cmpl-double v8, v9, v11
-
-    if-ltz v8, :cond_0
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    iput v5, v0, Lc/u;->c:I
-
     .line 10
-    iput-wide v6, v0, Lc/u;->a:J
-
     .line 11
-    iput-wide v6, v0, Lc/u;->b:J
-
-    return-void
-
-    :cond_0
-    const-wide/high16 v11, -0x4010000000000000L    # -1.0
-
-    const/4 v8, 0x0
-
-    cmpg-double v13, v9, v11
-
-    if-gtz v13, :cond_1
+    const-string v0, "window"
 
     .line 12
-    iput v8, v0, Lc/u;->c:I
-
     .line 13
-    iput-wide v6, v0, Lc/u;->a:J
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
-    iput-wide v6, v0, Lc/u;->b:J
-
-    return-void
-
     .line 15
-    :cond_1
-    invoke-static {v9, v10}, Ljava/lang/Math;->acos(D)D
-
-    move-result-wide v6
-
-    const-wide v9, 0x401921fb54442d18L    # 6.283185307179586
-
-    div-double/2addr v6, v9
-
-    double-to-float v6, v6
-
-    float-to-double v6, v6
-
-    add-double v9, v3, v6
-
-    const-wide v11, 0x4194997000000000L    # 8.64E7
-
-    mul-double v9, v9, v11
-
     .line 16
-    invoke-static {v9, v10}, Ljava/lang/Math;->round(D)J
-
-    move-result-wide v9
-
-    add-long/2addr v9, v1
-
-    iput-wide v9, v0, Lc/u;->a:J
-
-    sub-double/2addr v3, v6
-
-    mul-double v3, v3, v11
+    const-string v0, "view"
 
     .line 17
-    invoke-static {v3, v4}, Ljava/lang/Math;->round(D)J
-
-    move-result-wide v3
-
-    add-long/2addr v3, v1
-
-    iput-wide v3, v0, Lc/u;->b:J
-
-    cmp-long v1, v3, p1
-
-    if-gez v1, :cond_2
-
     .line 18
-    iget-wide v1, v0, Lc/u;->a:J
-
-    cmp-long v3, v1, p1
-
-    if-lez v3, :cond_2
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
-    iput v8, v0, Lc/u;->c:I
+    .line 20
+    .line 21
+    const/4 v0, 0x0
 
+    .line 22
+    invoke-static {p3, v0}, Lip/f0;->E(Landroid/view/Window;Z)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p3, v0}, Landroid/view/Window;->setStatusBarColor(I)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {p3, v0}, Landroid/view/Window;->setNavigationBarColor(I)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-static {p3}, La2/h;->u(Landroid/view/Window;)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-static {p3}, La2/h;->D(Landroid/view/Window;)V
+
+    .line 41
+    .line 42
+    .line 43
+    new-instance p1, Lmh/d;
+
+    .line 44
+    .line 45
+    invoke-direct {p1, p4}, Lmh/d;-><init>(Landroid/view/View;)V
+
+    .line 46
+    .line 47
+    .line 48
+    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 49
+    .line 50
+    const/16 p4, 0x23
+
+    .line 51
+    .line 52
+    if-lt p2, p4, :cond_0
+
+    .line 53
+    .line 54
+    new-instance p2, Ly4/x1;
+
+    .line 55
+    .line 56
+    const/4 p4, 0x1
+
+    .line 57
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 58
+    .line 59
+    .line 60
     goto :goto_0
 
-    .line 20
-    :cond_2
-    iput v5, v0, Lc/u;->c:I
+    .line 61
+    :cond_0
+    const/16 p4, 0x1e
 
+    .line 62
+    .line 63
+    if-lt p2, p4, :cond_1
+
+    .line 64
+    .line 65
+    new-instance p2, Ly4/v1;
+
+    .line 66
+    .line 67
+    const/4 p4, 0x1
+
+    .line 68
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_0
+
+    .line 72
+    :cond_1
+    const/16 p4, 0x1a
+
+    .line 73
+    .line 74
+    if-lt p2, p4, :cond_2
+
+    .line 75
+    .line 76
+    new-instance p2, Ly4/w1;
+
+    .line 77
+    .line 78
+    const/4 p4, 0x0
+
+    .line 79
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 80
+    .line 81
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :cond_2
+    new-instance p2, Ly4/v1;
+
+    .line 84
+    .line 85
+    const/4 p4, 0x0
+
+    .line 86
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 87
+    .line 88
+    .line 89
     :goto_0
+    xor-int/lit8 p1, p5, 0x1
+
+    .line 90
+    .line 91
+    invoke-virtual {p2, p1}, Ln6/w;->F(Z)V
+
+    .line 92
+    .line 93
+    .line 94
+    xor-int/lit8 p1, p6, 0x1
+
+    .line 95
+    .line 96
+    invoke-virtual {p2, p1}, Ln6/w;->E(Z)V
+
+    .line 97
+    .line 98
+    .line 99
     return-void
 .end method

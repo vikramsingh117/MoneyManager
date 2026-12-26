@@ -1,230 +1,71 @@
 .class public final Lk0/c;
-.super Landroid/view/inputmethod/InputConnectionWrapper;
-.source "InputConnectionCompat.java"
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic a:Lk0/d;
+.field public d:Lou/c0;
+
+.field public synthetic e:Ljava/lang/Object;
+
+.field public final synthetic i:Lk0/d;
+
+.field public v:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/inputmethod/InputConnection;Lk0/d;)V
+.method public constructor <init>(Lk0/d;Lfu/c;)V
     .locals 0
 
-    iput-object p2, p0, Lk0/c;->a:Lk0/d;
+    .line 1
+    iput-object p1, p0, Lk0/c;->i:Lk0/d;
 
-    const/4 p2, 0x0
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
 
-    invoke-direct {p0, p1, p2}, Landroid/view/inputmethod/InputConnectionWrapper;-><init>(Landroid/view/inputmethod/InputConnection;Z)V
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final performPrivateCommand(Ljava/lang/String;Landroid/os/Bundle;)Z
-    .locals 11
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lk0/c;->a:Lk0/d;
-
-    const/4 v1, 0x1
-
-    const/4 v2, 0x0
-
-    if-nez p2, :cond_0
-
-    goto/16 :goto_8
-
-    :cond_0
-    const-string v3, "androidx.core.view.inputmethod.InputConnectionCompat.COMMIT_CONTENT"
+    iput-object p1, p0, Lk0/c;->e:Ljava/lang/Object;
 
     .line 2
-    invoke-static {v3, p1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
-
-    const/4 v3, 0x0
-
-    goto :goto_0
-
-    :cond_1
-    const-string v3, "android.support.v13.view.inputmethod.InputConnectionCompat.COMMIT_CONTENT"
-
     .line 3
-    invoke-static {v3, p1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_a
-
-    const/4 v3, 0x1
-
-    :goto_0
-    const/4 v4, 0x0
-
-    if-eqz v3, :cond_2
-
-    :try_start_0
-    const-string v5, "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_RESULT_RECEIVER"
-
-    goto :goto_1
-
-    :cond_2
-    const-string v5, "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_RESULT_RECEIVER"
+    iget p1, p0, Lk0/c;->v:I
 
     .line 4
-    :goto_1
-    invoke-virtual {p2, v5}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/os/ResultReceiver;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
-
-    if-eqz v3, :cond_3
-
-    :try_start_1
-    const-string v6, "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_URI"
-
-    goto :goto_2
-
-    :cond_3
-    const-string v6, "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_URI"
-
     .line 5
-    :goto_2
-    invoke-virtual {p2, v6}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    move-result-object v6
-
-    check-cast v6, Landroid/net/Uri;
-
-    if-eqz v3, :cond_4
-
-    const-string v7, "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_DESCRIPTION"
-
-    goto :goto_3
-
-    :cond_4
-    const-string v7, "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_DESCRIPTION"
+    const/high16 v0, -0x80000000
 
     .line 6
-    :goto_3
-    invoke-virtual {p2, v7}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    move-result-object v7
-
-    check-cast v7, Landroid/content/ClipDescription;
-
-    if-eqz v3, :cond_5
-
-    const-string v8, "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_LINK_URI"
-
-    goto :goto_4
-
-    :cond_5
-    const-string v8, "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_LINK_URI"
-
     .line 7
-    :goto_4
-    invoke-virtual {p2, v8}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    move-result-object v8
-
-    check-cast v8, Landroid/net/Uri;
-
-    if-eqz v3, :cond_6
-
-    const-string v9, "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_FLAGS"
-
-    goto :goto_5
-
-    :cond_6
-    const-string v9, "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_FLAGS"
+    or-int/2addr p1, v0
 
     .line 8
-    :goto_5
-    invoke-virtual {p2, v9}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
-
-    move-result v9
-
-    if-eqz v3, :cond_7
-
-    const-string v3, "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_OPTS"
-
-    goto :goto_6
-
-    :cond_7
-    const-string v3, "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_OPTS"
+    iput p1, p0, Lk0/c;->v:I
 
     .line 9
-    :goto_6
-    invoke-virtual {p2, v3}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/os/Bundle;
-
-    if-eqz v6, :cond_8
-
-    if-eqz v7, :cond_8
-
     .line 10
-    new-instance v10, Lk0/e;
-
-    invoke-direct {v10, v6, v7, v8}, Lk0/e;-><init>(Landroid/net/Uri;Landroid/content/ClipDescription;Landroid/net/Uri;)V
+    iget-object p1, p0, Lk0/c;->i:Lk0/d;
 
     .line 11
-    check-cast v0, Landroidx/appcompat/widget/p;
-
-    invoke-virtual {v0, v10, v9, v3}, Landroidx/appcompat/widget/p;->a(Lk0/e;ILandroid/os/Bundle;)Z
-
-    move-result v2
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    :cond_8
-    if-eqz v5, :cond_a
-
     .line 12
-    invoke-virtual {v5, v2, v4}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
-
-    goto :goto_8
-
-    :catchall_0
-    move-exception p1
-
-    goto :goto_7
-
-    :catchall_1
-    move-exception p1
-
-    move-object v5, v4
-
-    :goto_7
-    if-eqz v5, :cond_9
-
-    invoke-virtual {v5, v2, v4}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
+    invoke-virtual {p1, p0}, Lk0/d;->f(Lfu/c;)Ljava/lang/Object;
 
     .line 13
-    :cond_9
-    throw p1
-
-    :cond_a
-    :goto_8
-    if-eqz v2, :cond_b
-
-    return v1
-
     .line 14
-    :cond_b
-    invoke-super {p0, p1, p2}, Landroid/view/inputmethod/InputConnectionWrapper;->performPrivateCommand(Ljava/lang/String;Landroid/os/Bundle;)Z
+    .line 15
+    move-result-object p1
 
-    move-result p1
-
-    return p1
+    .line 16
+    return-object p1
 .end method

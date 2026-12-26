@@ -1,20 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:icon="@drawable/ic_search_white_24dp" android:id="@id/action_search" android:visible="true" android:orderInCategory="25" android:title="@string/search_title" app:showAsAction="ifRoom|collapseActionView" />
-    <item android:icon="@drawable/ic_action_place_dark" android:id="@id/action_night_mode" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Dark Mode" app:showAsAction="never" />
-    <item android:id="@id/action_testsms" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Test SMS" app:showAsAction="never" />
-    <item android:id="@id/action_testsmsauto" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Test SMS Auto" app:showAsAction="never" />
-    <item android:id="@id/action_set_next_txn_status" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Set Next Txn Status" app:showAsAction="never" />
-    <item android:id="@id/action_set_token_refresh_time" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Set Token Refresh Time" app:showAsAction="never" />
-    <item android:id="@id/action_battery_optimize" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Battery Optimize" app:showAsAction="never" />
+    <item android:id="@id/action_testsms" android:orderInCategory="100" android:title="Test SMS" app:showAsAction="never" />
+    <item android:id="@id/action_testsmsauto" android:orderInCategory="100" android:title="Test SMS Auto" app:showAsAction="never" />
+    <item android:id="@id/action_set_next_txn_status" android:orderInCategory="100" android:title="Set Next Txn Status" app:showAsAction="never" />
+    <item android:id="@id/action_set_token_refresh_time" android:orderInCategory="100" android:title="Set Token Refresh Time" app:showAsAction="never" />
     <item android:id="@id/action_weeklysummary" android:visible="false" android:orderInCategory="100" android:title="Weekly Summary" app:showAsAction="never" />
     <item android:id="@id/action_dailysummary" android:visible="false" android:orderInCategory="100" android:title="Daily Summary" app:showAsAction="never" />
     <item android:id="@id/action_test_recurring_monthly" android:visible="false" android:orderInCategory="100" android:title="Monthly Recurring txn " app:showAsAction="never" />
     <item android:id="@id/action_test_recurring_quarterly" android:visible="false" android:orderInCategory="100" android:title="Quarterly Recurring txn" app:showAsAction="never" />
     <item android:id="@id/action_test_recurring_yearly" android:visible="false" android:orderInCategory="100" android:title="Yearly Recurring txn" app:showAsAction="never" />
     <item android:id="@id/backupStatus" android:visible="false" android:orderInCategory="100" android:title="@string/action_backup_status" app:showAsAction="never" />
-    <item android:id="@id/push_notification" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Test Notification Push" app:showAsAction="never" />
-    <item android:id="@id/set_salary_amount" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Set Salary Amount" app:showAsAction="never" />
-    <item android:id="@id/delete_day_zero_data" android:visible="@bool/DEBUGAPP" android:orderInCategory="100" android:title="Delete DayZero Data" app:showAsAction="never" />
+    <item android:id="@id/push_notification" android:orderInCategory="100" android:title="Test Notification Push" app:showAsAction="never" />
+    <item android:id="@id/set_salary_amount" android:orderInCategory="100" android:title="Set Salary Amount" app:showAsAction="never" />
+    <item android:id="@id/delete_day_zero_data" android:orderInCategory="100" android:title="Delete DayZero Data" app:showAsAction="never" />
+    <item android:id="@id/reset_in_app_review" android:orderInCategory="100" android:title="Reset InAppReview" app:showAsAction="never" />
+    <item android:id="@id/reset_upswingfd_config" android:orderInCategory="100" android:title="Reset UpswingFd Config" app:showAsAction="never" />
+    <item android:id="@id/mock_device_integrity" android:orderInCategory="100" android:title="Mock Device Integrity" app:showAsAction="never" />
+    <item android:id="@id/bill_Notification" android:orderInCategory="100" android:title="Bill notification" app:showAsAction="never" />
+    <item android:id="@id/reset_pfm" android:orderInCategory="100" android:title="Reset PFM - Experimental" app:showAsAction="never" />
 </menu>

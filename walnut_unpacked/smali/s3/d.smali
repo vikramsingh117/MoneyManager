@@ -1,41 +1,15 @@
 .class public final Ls3/d;
-.super Ls3/e;
-.source "DrawableImageViewTarget.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ls3/e<",
-        "Landroid/graphics/drawable/Drawable;",
-        ">;"
-    }
-.end annotation
-
-
-# direct methods
-.method public constructor <init>(Landroid/widget/ImageView;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Ls3/e;-><init>(Landroid/widget/ImageView;)V
-
-    return-void
-.end method
+# interfaces
+.implements Le1/e0;
 
 
 # virtual methods
-.method public final m(Ljava/lang/Object;)V
-    .locals 1
+.method public final a()V
+    .locals 0
 
     .line 1
-    check-cast p1, Landroid/graphics/drawable/Drawable;
-
-    .line 2
-    iget-object v0, p0, Ls3/j;->q:Landroid/view/View;
-
-    check-cast v0, Landroid/widget/ImageView;
-
-    invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
     return-void
 .end method

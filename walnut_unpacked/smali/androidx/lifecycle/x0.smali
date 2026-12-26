@@ -1,184 +1,205 @@
 .class public final Landroidx/lifecycle/x0;
 .super Ljava/lang/Object;
-.source "ViewModelLazy.kt"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lqi/c;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<VM:",
-        "Landroidx/lifecycle/w0;",
-        ">",
-        "Ljava/lang/Object;",
-        "Lqi/c<",
-        "TVM;>;"
-    }
-.end annotation
+.implements Landroidx/lifecycle/y;
+.implements Ljava/lang/AutoCloseable;
 
 
 # instance fields
-.field public final p:Lhj/b;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lhj/b<",
-            "TVM;>;"
-        }
-    .end annotation
-.end field
+.field public final d:Ljava/lang/String;
 
-.field public final q:Laj/a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Laj/a<",
-            "Landroidx/lifecycle/z0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final e:Landroidx/lifecycle/w0;
 
-.field public final r:Laj/a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Laj/a<",
-            "Landroidx/lifecycle/y0$b;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final s:Laj/a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Laj/a<",
-            "Lu0/a;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public t:Landroidx/lifecycle/w0;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "TVM;"
-        }
-    .end annotation
-.end field
+.field public i:Z
 
 
 # direct methods
-.method public constructor <init>(Lhj/b;Laj/a;Laj/a;Laj/a;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lhj/b<",
-            "TVM;>;",
-            "Laj/a<",
-            "+",
-            "Landroidx/lifecycle/z0;",
-            ">;",
-            "Laj/a<",
-            "+",
-            "Landroidx/lifecycle/y0$b;",
-            ">;",
-            "Laj/a<",
-            "+",
-            "Lu0/a;",
-            ">;)V"
-        }
-    .end annotation
+.method public constructor <init>(Ljava/lang/String;Landroidx/lifecycle/w0;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "key"
 
     .line 2
-    iput-object p1, p0, Landroidx/lifecycle/x0;->p:Lhj/b;
-
     .line 3
-    iput-object p2, p0, Landroidx/lifecycle/x0;->q:Laj/a;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    iput-object p3, p0, Landroidx/lifecycle/x0;->r:Laj/a;
-
     .line 5
-    iput-object p4, p0, Landroidx/lifecycle/x0;->s:Laj/a;
+    .line 6
+    const-string v0, "handle"
 
+    .line 7
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
+    iput-object p1, p0, Landroidx/lifecycle/x0;->d:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    iput-object p2, p0, Landroidx/lifecycle/x0;->e:Landroidx/lifecycle/w0;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final getValue()Ljava/lang/Object;
-    .locals 4
+.method public final b(Landroidx/lifecycle/a0;Landroidx/lifecycle/r;)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/x0;->t:Landroidx/lifecycle/w0;
-
-    if-nez v0, :cond_0
+    const-string v0, "source"
 
     .line 2
-    iget-object v0, p0, Landroidx/lifecycle/x0;->r:Laj/a;
-
-    invoke-interface {v0}, Laj/a;->invoke()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Landroidx/lifecycle/y0$b;
-
     .line 3
-    iget-object v1, p0, Landroidx/lifecycle/x0;->q:Laj/a;
-
-    invoke-interface {v1}, Laj/a;->invoke()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroidx/lifecycle/z0;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    new-instance v2, Landroidx/lifecycle/y0;
-
     .line 5
-    iget-object v3, p0, Landroidx/lifecycle/x0;->s:Laj/a;
-
-    invoke-interface {v3}, Laj/a;->invoke()Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lu0/a;
-
     .line 6
-    invoke-direct {v2, v1, v0, v3}, Landroidx/lifecycle/y0;-><init>(Landroidx/lifecycle/z0;Landroidx/lifecycle/y0$b;Lu0/a;)V
+    const-string v0, "event"
 
     .line 7
-    iget-object v0, p0, Landroidx/lifecycle/x0;->p:Lhj/b;
-
-    const-string v1, "<this>"
-
     .line 8
-    invoke-static {v0, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    check-cast v0, Lbj/c;
-
-    invoke-interface {v0}, Lbj/c;->a()Ljava/lang/Class;
-
-    move-result-object v0
-
-    const-string v1, "null cannot be cast to non-null type java.lang.Class<T of kotlin.jvm.JvmClassMappingKt.<get-java>>"
-
-    invoke-static {v0, v1}, Lq6/a;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 10
-    invoke-virtual {v2, v0}, Landroidx/lifecycle/y0;->a(Ljava/lang/Class;)Landroidx/lifecycle/w0;
-
-    move-result-object v0
-
     .line 11
-    iput-object v0, p0, Landroidx/lifecycle/x0;->t:Landroidx/lifecycle/w0;
+    sget-object v0, Landroidx/lifecycle/r;->ON_DESTROY:Landroidx/lifecycle/r;
 
+    .line 12
+    .line 13
+    if-ne p2, v0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 p2, 0x0
+
+    .line 16
+    iput-boolean p2, p0, Landroidx/lifecycle/x0;->i:Z
+
+    .line 17
+    .line 18
+    invoke-interface {p1}, Landroidx/lifecycle/a0;->s()Lan/y1;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    invoke-virtual {p1, p0}, Lan/y1;->A(Landroidx/lifecycle/z;)V
+
+    .line 23
+    .line 24
+    .line 25
     :cond_0
-    return-object v0
+    return-void
+.end method
+
+.method public final c(Lan/y1;Lw7/e;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "registry"
+
+    .line 2
+    .line 3
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "lifecycle"
+
+    .line 7
+    .line 8
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-boolean v0, p0, Landroidx/lifecycle/x0;->i:Z
+
+    .line 12
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 v0, 0x1
+
+    .line 16
+    iput-boolean v0, p0, Landroidx/lifecycle/x0;->i:Z
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, p0}, Lan/y1;->j(Landroidx/lifecycle/z;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object p1, p0, Landroidx/lifecycle/x0;->e:Landroidx/lifecycle/w0;
+
+    .line 22
+    .line 23
+    iget-object p1, p1, Landroidx/lifecycle/w0;->b:La3/y;
+
+    .line 24
+    .line 25
+    iget-object p1, p1, La3/y;->d:Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    check-cast p1, Lc/h;
+
+    .line 28
+    .line 29
+    iget-object v0, p0, Landroidx/lifecycle/x0;->d:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    invoke-virtual {p2, v0, p1}, Lw7/e;->C(Ljava/lang/String;Lv6/c;)V
+
+    .line 32
+    .line 33
+    .line 34
+    return-void
+
+    .line 35
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 36
+    .line 37
+    const-string p2, "Already attached to lifecycleOwner"
+
+    .line 38
+    .line 39
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    throw p1
+.end method
+
+.method public final close()V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

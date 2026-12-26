@@ -1,79 +1,118 @@
-.class public final synthetic Ln7/a;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final enum Ln7/a;
+.super Ljava/lang/Enum;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final synthetic p:Ln7/b;
+# static fields
+.field public static final enum d:Ln7/a;
 
-.field public final synthetic q:Ln7/b$a;
+.field public static final enum e:Ln7/a;
 
-.field public final synthetic r:Lcom/daamitt/walnut/app/components/w369/W369MerchantItem;
+.field public static final synthetic i:[Ln7/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln7/b;Ln7/b$a;Lcom/daamitt/walnut/app/components/w369/W369MerchantItem;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    new-instance v0, Ln7/a;
 
-    iput-object p1, p0, Ln7/a;->p:Ln7/b;
+    .line 2
+    .line 3
+    const-string v1, "EXPONENTIAL"
 
-    iput-object p2, p0, Ln7/a;->q:Ln7/b$a;
+    .line 4
+    .line 5
+    const/4 v2, 0x0
 
-    iput-object p3, p0, Ln7/a;->r:Lcom/daamitt/walnut/app/components/w369/W369MerchantItem;
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Ln7/a;->d:Ln7/a;
+
+    .line 10
+    .line 11
+    new-instance v1, Ln7/a;
+
+    .line 12
+    .line 13
+    const-string v2, "LINEAR"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Ln7/a;->e:Ln7/a;
+
+    .line 20
+    .line 21
+    filled-new-array {v0, v1}, [Ln7/a;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    sput-object v0, Ln7/a;->i:[Ln7/a;
+
+    .line 26
+    .line 27
     return-void
 .end method
 
-
-# virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 4
-
-    iget-object p1, p0, Ln7/a;->p:Ln7/b;
-
-    iget-object v0, p0, Ln7/a;->q:Ln7/b$a;
-
-    iget-object v1, p0, Ln7/a;->r:Lcom/daamitt/walnut/app/components/w369/W369MerchantItem;
-
-    const-string v2, "this$0"
+.method public static valueOf(Ljava/lang/String;)Ln7/a;
+    .locals 1
 
     .line 1
-    invoke-static {p1, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "this$1"
-
-    invoke-static {v0, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "$merchantItem"
-
-    invoke-static {v1, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    const-class v0, Ln7/a;
 
     .line 2
-    iget-object p1, p1, Ln7/b;->v:Laj/q;
-
     .line 3
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$a0;->f()I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    move-result v2
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    .line 7
+    check-cast p0, Ln7/a;
 
-    move-result-object v2
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    iget-object v0, v0, Ln7/b$a;->J:Lr7/s;
+.method public static values()[Ln7/a;
+    .locals 1
 
-    iget-object v0, v0, Lr7/s;->b:Landroid/widget/ImageView;
+    .line 1
+    sget-object v0, Ln7/a;->i:[Ln7/a;
 
-    const-string v3, "binding.ivInfographic"
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    invoke-static {v0, v3}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    invoke-interface {p1, v2, v1, v0}, Laj/q;->h(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .line 7
+    check-cast v0, [Ln7/a;
 
-    return-void
+    .line 8
+    .line 9
+    return-object v0
 .end method

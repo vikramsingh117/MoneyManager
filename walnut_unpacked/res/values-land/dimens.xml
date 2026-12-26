@@ -19,6 +19,9 @@
     <dimen name="mtrl_calendar_text_input_padding_top">32.0dp</dimen>
     <dimen name="mtrl_calendar_title_baseline_to_top">24.0dp</dimen>
     <dimen name="mtrl_calendar_title_baseline_to_top_fullscreen">32.0dp</dimen>
+    <dimen name="txt_size_inapp_footer_button">16.0sp</dimen>
+    <dimen name="txt_size_inapp_footer_message">14.0sp</dimen>
+    <dimen name="txt_size_inapp_footer_title">18.0sp</dimen>
     <dimen name="txt_size_inapp_half_message">18.0sp</dimen>
     <dimen name="txt_size_inapp_half_title">24.0sp</dimen>
     <dimen name="txt_size_inapp_title">24.0sp</dimen>

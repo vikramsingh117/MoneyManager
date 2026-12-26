@@ -1,75 +1,34 @@
 .class public final Ljg/g;
 .super Ljava/lang/Object;
-.source "ScreenTraceUtil.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static final a:Lcg/a;
+# instance fields
+.field public final a:Landroid/content/Intent;
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method public constructor <init>(Landroid/content/Intent;)V
     .locals 1
 
-    invoke-static {}, Lcg/a;->d()Lcg/a;
-
-    move-result-object v0
-
-    sput-object v0, Ljg/g;->a:Lcg/a;
-
-    return-void
-.end method
-
-.method public static a(Lcom/google/firebase/perf/metrics/Trace;Ldg/a;)Lcom/google/firebase/perf/metrics/Trace;
-    .locals 3
-
     .line 1
-    iget v0, p1, Ldg/a;->a:I
-
-    if-lez v0, :cond_0
-
-    int-to-long v0, v0
-
-    const-string v2, "_fr_tot"
+    const-string v0, "intent"
 
     .line 2
-    invoke-virtual {p0, v2, v0, v1}, Lcom/google/firebase/perf/metrics/Trace;->putMetric(Ljava/lang/String;J)V
-
     .line 3
-    :cond_0
-    iget v0, p1, Ldg/a;->b:I
-
-    if-lez v0, :cond_1
-
-    int-to-long v0, v0
-
-    const-string v2, "_fr_slo"
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    invoke-virtual {p0, v2, v0, v1}, Lcom/google/firebase/perf/metrics/Trace;->putMetric(Ljava/lang/String;J)V
-
     .line 5
-    :cond_1
-    iget p1, p1, Ldg/a;->c:I
-
-    if-lez p1, :cond_2
-
-    int-to-long v0, p1
-
-    const-string p1, "_fr_fzn"
-
     .line 6
-    invoke-virtual {p0, p1, v0, v1}, Lcom/google/firebase/perf/metrics/Trace;->putMetric(Ljava/lang/String;J)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    :cond_2
-    sget-object p1, Ljg/g;->a:Lcg/a;
-
     .line 8
-    iget-object v0, p0, Lcom/google/firebase/perf/metrics/Trace;->s:Ljava/lang/String;
-
     .line 9
-    invoke-virtual {p1}, Lcg/a;->a()V
+    iput-object p1, p0, Ljg/g;->a:Landroid/content/Intent;
 
-    return-object p0
+    .line 10
+    .line 11
+    return-void
 .end method

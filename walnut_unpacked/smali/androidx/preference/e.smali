@@ -1,66 +1,35 @@
 .class public final Landroidx/preference/e;
 .super Ljava/lang/Object;
-.source "PreferenceGroupAdapter.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Landroidx/preference/Preference$c;
-
-
-# instance fields
-.field public final synthetic p:Landroidx/preference/PreferenceGroup;
-
-.field public final synthetic q:Landroidx/preference/d;
-
-
-# direct methods
-.method public constructor <init>(Landroidx/preference/d;Landroidx/preference/PreferenceGroup;)V
-    .locals 0
-
-    iput-object p1, p0, Landroidx/preference/e;->q:Landroidx/preference/d;
-
-    iput-object p2, p0, Landroidx/preference/e;->p:Landroidx/preference/PreferenceGroup;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+.implements Landroid/os/Parcelable$Creator;
 
 
 # virtual methods
-.method public final c(Landroidx/preference/Preference;)Z
-    .locals 2
+.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget-object p1, p0, Landroidx/preference/e;->p:Landroidx/preference/PreferenceGroup;
-
-    const v0, 0x7fffffff
-
-    invoke-virtual {p1, v0}, Landroidx/preference/PreferenceGroup;->c0(I)V
+    new-instance v0, Landroidx/preference/PreferenceGroup$SavedState;
 
     .line 2
-    iget-object p1, p0, Landroidx/preference/e;->q:Landroidx/preference/d;
-
     .line 3
-    iget-object v0, p1, Landroidx/preference/d;->w:Landroid/os/Handler;
-
-    iget-object v1, p1, Landroidx/preference/d;->x:Landroidx/preference/d$a;
-
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+    invoke-direct {v0, p1}, Landroidx/preference/PreferenceGroup$SavedState;-><init>(Landroid/os/Parcel;)V
 
     .line 4
-    iget-object v0, p1, Landroidx/preference/d;->w:Landroid/os/Handler;
-
-    iget-object p1, p1, Landroidx/preference/d;->x:Landroidx/preference/d$a;
-
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
     .line 5
-    iget-object p1, p0, Landroidx/preference/e;->p:Landroidx/preference/PreferenceGroup;
-
     .line 6
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    return-object v0
+.end method
 
-    const/4 p1, 0x1
+.method public final newArray(I)[Ljava/lang/Object;
+    .locals 0
 
-    return p1
+    .line 1
+    new-array p1, p1, [Landroidx/preference/PreferenceGroup$SavedState;
+
+    .line 2
+    .line 3
+    return-object p1
 .end method

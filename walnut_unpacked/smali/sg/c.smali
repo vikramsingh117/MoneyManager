@@ -1,233 +1,251 @@
-.class public final Lsg/c;
-.super Lsg/b;
-.source "UnsafeReflectionAccessor.java"
+.class public final synthetic Lsg/c;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# static fields
-.field public static d:Ljava/lang/Class;
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
 
 
 # instance fields
-.field public final b:Ljava/lang/Object;
+.field public final synthetic A:Ljava/lang/String;
 
-.field public final c:Ljava/lang/reflect/Field;
+.field public final synthetic B:Lkotlin/jvm/functions/Function0;
+
+.field public final synthetic C:Lkotlin/jvm/functions/Function0;
+
+.field public final synthetic D:Lkotlin/jvm/functions/Function0;
+
+.field public final synthetic E:I
+
+.field public final synthetic F:I
+
+.field public final synthetic G:I
+
+.field public final synthetic d:Lq1/q;
+
+.field public final synthetic e:Ljava/lang/String;
+
+.field public final synthetic i:Ljava/lang/String;
+
+.field public final synthetic v:Ljava/lang/String;
+
+.field public final synthetic w:Z
+
+.field public final synthetic x:Ljava/lang/Integer;
+
+.field public final synthetic y:Ljava/lang/Integer;
+
+.field public final synthetic z:Ljava/lang/Integer;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method public synthetic constructor <init>(Lq1/q;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;III)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Lsg/b;-><init>()V
-
-    const/4 v0, 0x0
-
-    :try_start_0
-    const-string v1, "sun.misc.Unsafe"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
-
-    move-result-object v1
-
-    sput-object v1, Lsg/c;->d:Ljava/lang/Class;
-
-    const-string v2, "theUnsafe"
-
     .line 3
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v1
-
-    const/4 v2, 0x1
-
     .line 4
-    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    iput-object p1, p0, Lsg/c;->d:Lq1/q;
 
     .line 5
-    invoke-virtual {v1, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-object v1, v0
-
     .line 6
-    :goto_0
-    iput-object v1, p0, Lsg/c;->b:Ljava/lang/Object;
+    iput-object p2, p0, Lsg/c;->e:Ljava/lang/String;
 
     .line 7
-    :try_start_1
-    const-class v1, Ljava/lang/reflect/AccessibleObject;
-
-    const-string v2, "override"
-
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v0
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 8
-    :catch_1
-    iput-object v0, p0, Lsg/c;->c:Ljava/lang/reflect/Field;
+    iput-object p3, p0, Lsg/c;->i:Ljava/lang/String;
 
+    .line 9
+    .line 10
+    iput-object p4, p0, Lsg/c;->v:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    iput-boolean p5, p0, Lsg/c;->w:Z
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lsg/c;->x:Ljava/lang/Integer;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lsg/c;->y:Ljava/lang/Integer;
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Lsg/c;->z:Ljava/lang/Integer;
+
+    .line 19
+    .line 20
+    iput-object p9, p0, Lsg/c;->A:Ljava/lang/String;
+
+    .line 21
+    .line 22
+    iput-object p10, p0, Lsg/c;->B:Lkotlin/jvm/functions/Function0;
+
+    .line 23
+    .line 24
+    iput-object p11, p0, Lsg/c;->C:Lkotlin/jvm/functions/Function0;
+
+    .line 25
+    .line 26
+    iput-object p12, p0, Lsg/c;->D:Lkotlin/jvm/functions/Function0;
+
+    .line 27
+    .line 28
+    iput p13, p0, Lsg/c;->E:I
+
+    .line 29
+    .line 30
+    iput p14, p0, Lsg/c;->F:I
+
+    .line 31
+    .line 32
+    iput p15, p0, Lsg/c;->G:I
+
+    .line 33
+    .line 34
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/reflect/AccessibleObject;)V
-    .locals 10
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 18
 
     .line 1
-    iget-object v0, p0, Lsg/c;->b:Ljava/lang/Object;
-
-    const/4 v1, 0x1
-
-    const/4 v2, 0x0
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lsg/c;->c:Ljava/lang/reflect/Field;
-
-    if-eqz v0, :cond_0
+    move-object/from16 v0, p0
 
     .line 2
-    :try_start_0
-    sget-object v0, Lsg/c;->d:Ljava/lang/Class;
-
-    const-string v3, "objectFieldOffset"
-
-    new-array v4, v1, [Ljava/lang/Class;
-
-    const-class v5, Ljava/lang/reflect/Field;
-
-    aput-object v5, v4, v2
-
-    invoke-virtual {v0, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v0
-
     .line 3
-    iget-object v3, p0, Lsg/c;->b:Ljava/lang/Object;
-
-    new-array v4, v1, [Ljava/lang/Object;
-
-    iget-object v5, p0, Lsg/c;->c:Ljava/lang/reflect/Field;
-
-    aput-object v5, v4, v2
-
-    invoke-virtual {v0, v3, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Long;
-
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide v3
+    move-object/from16 v13, p1
 
     .line 4
-    sget-object v0, Lsg/c;->d:Ljava/lang/Class;
-
-    const-string v5, "putBoolean"
-
-    const/4 v6, 0x3
-
-    new-array v7, v6, [Ljava/lang/Class;
-
-    const-class v8, Ljava/lang/Object;
-
-    aput-object v8, v7, v2
-
-    sget-object v8, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    aput-object v8, v7, v1
-
-    sget-object v8, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
-
-    const/4 v9, 0x2
-
-    aput-object v8, v7, v9
-
-    invoke-virtual {v0, v5, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v0
-
     .line 5
-    iget-object v5, p0, Lsg/c;->b:Ljava/lang/Object;
-
-    new-array v6, v6, [Ljava/lang/Object;
-
-    aput-object p1, v6, v2
-
-    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v3
-
-    aput-object v3, v6, v1
-
-    sget-object v3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    aput-object v3, v6, v9
-
-    invoke-virtual {v0, v5, v6}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    const/4 v2, 0x1
-
-    goto :goto_0
-
-    :catch_0
-    nop
-
-    :cond_0
-    :goto_0
-    if-nez v2, :cond_1
+    check-cast v13, Le1/p;
 
     .line 6
-    :try_start_1
-    invoke-virtual {p1, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_1
-    .catch Ljava/lang/SecurityException; {:try_start_1 .. :try_end_1} :catch_1
-
-    goto :goto_1
-
-    :catch_1
-    move-exception v0
-
     .line 7
-    new-instance v1, Lcom/google/gson/JsonIOException;
+    move-object/from16 v1, p2
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    .line 8
+    .line 9
+    check-cast v1, Ljava/lang/Integer;
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v3, "Gson couldn\'t modify fields for "
+    .line 12
+    .line 13
+    .line 14
+    iget v1, v0, Lsg/c;->E:I
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 15
+    .line 16
+    or-int/lit8 v1, v1, 0x1
 
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    .line 17
+    .line 18
+    invoke-static {v1}, Le1/b;->u(I)I
 
-    const-string p1, "\nand sun.misc.Unsafe not found.\nEither write a custom type adapter, or make fields accessible, or include sun.misc.Unsafe."
+    .line 19
+    .line 20
+    .line 21
+    move-result v14
 
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 22
+    iget v1, v0, Lsg/c;->F:I
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 23
+    .line 24
+    invoke-static {v1}, Le1/b;->u(I)I
 
-    move-result-object p1
+    .line 25
+    .line 26
+    .line 27
+    move-result v15
 
-    invoke-direct {v1, p1, v0}, Lcom/google/gson/JsonIOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    .line 28
+    iget-object v1, v0, Lsg/c;->d:Lq1/q;
 
-    throw v1
+    .line 29
+    .line 30
+    iget-object v2, v0, Lsg/c;->e:Ljava/lang/String;
 
-    :cond_1
-    :goto_1
-    return-void
+    .line 31
+    .line 32
+    iget-object v3, v0, Lsg/c;->i:Ljava/lang/String;
+
+    .line 33
+    .line 34
+    iget-object v4, v0, Lsg/c;->v:Ljava/lang/String;
+
+    .line 35
+    .line 36
+    iget-boolean v5, v0, Lsg/c;->w:Z
+
+    .line 37
+    .line 38
+    iget-object v6, v0, Lsg/c;->x:Ljava/lang/Integer;
+
+    .line 39
+    .line 40
+    iget-object v7, v0, Lsg/c;->y:Ljava/lang/Integer;
+
+    .line 41
+    .line 42
+    iget-object v8, v0, Lsg/c;->z:Ljava/lang/Integer;
+
+    .line 43
+    .line 44
+    iget-object v9, v0, Lsg/c;->A:Ljava/lang/String;
+
+    .line 45
+    .line 46
+    iget-object v10, v0, Lsg/c;->B:Lkotlin/jvm/functions/Function0;
+
+    .line 47
+    .line 48
+    iget-object v11, v0, Lsg/c;->C:Lkotlin/jvm/functions/Function0;
+
+    .line 49
+    .line 50
+    iget-object v12, v0, Lsg/c;->D:Lkotlin/jvm/functions/Function0;
+
+    .line 51
+    .line 52
+    move-object/from16 v16, v1
+
+    .line 53
+    .line 54
+    iget v1, v0, Lsg/c;->G:I
+
+    .line 55
+    .line 56
+    move-object/from16 v17, v16
+
+    .line 57
+    .line 58
+    move/from16 v16, v1
+
+    .line 59
+    .line 60
+    move-object/from16 v1, v17
+
+    .line 61
+    .line 62
+    invoke-static/range {v1 .. v16}, Lcw/g;->f(Lq1/q;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Le1/p;III)V
+
+    .line 63
+    .line 64
+    .line 65
+    sget-object v1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 66
+    .line 67
+    return-object v1
 .end method

@@ -1,183 +1,123 @@
-.class public final Lk2/b;
-.super Ljava/lang/Object;
-.source "ImageAssetManager.java"
+.class public final enum Lk2/b;
+.super Ljava/lang/Enum;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final e:Ljava/lang/Object;
+.field public static final enum d:Lk2/b;
 
+.field public static final enum e:Lk2/b;
 
-# instance fields
-.field public final a:Landroid/content/Context;
-
-.field public final b:Ljava/lang/String;
-
-.field public c:Lg2/b;
-
-.field public final d:Ljava/util/Map;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Lg2/e0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final synthetic i:[Lk2/b;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Ljava/lang/Object;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, Lk2/b;->e:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/graphics/drawable/Drawable$Callback;Ljava/lang/String;Lg2/b;Ljava/util/Map;)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/graphics/drawable/Drawable$Callback;",
-            "Ljava/lang/String;",
-            "Lg2/b;",
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Lg2/e0;",
-            ">;)V"
-        }
-    .end annotation
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lk2/b;
 
     .line 2
-    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    invoke-virtual {p2}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    add-int/lit8 v0, v0, -0x1
-
-    invoke-virtual {p2, v0}, Ljava/lang/String;->charAt(I)C
-
-    move-result v0
-
-    const/16 v1, 0x2f
-
-    if-eq v0, v1, :cond_0
-
     .line 3
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    iput-object p2, p0, Lk2/b;->b:Ljava/lang/String;
-
-    goto :goto_0
+    const-string v1, "Lsq2"
 
     .line 4
-    :cond_0
-    iput-object p2, p0, Lk2/b;->b:Ljava/lang/String;
-
     .line 5
-    :goto_0
-    instance-of p2, p1, Landroid/view/View;
-
-    if-nez p2, :cond_1
-
-    const-string p1, "LottieDrawable must be inside of a view for images to work."
+    const/4 v2, 0x0
 
     .line 6
-    invoke-static {p1}, Ls2/c;->b(Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    new-instance p1, Ljava/util/HashMap;
-
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
-
-    iput-object p1, p0, Lk2/b;->d:Ljava/util/Map;
-
-    const/4 p1, 0x0
-
     .line 8
-    iput-object p1, p0, Lk2/b;->a:Landroid/content/Context;
-
-    return-void
-
     .line 9
-    :cond_1
-    check-cast p1, Landroid/view/View;
-
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lk2/b;->a:Landroid/content/Context;
+    sput-object v0, Lk2/b;->d:Lk2/b;
 
     .line 10
-    iput-object p4, p0, Lk2/b;->d:Ljava/util/Map;
-
     .line 11
-    iput-object p3, p0, Lk2/b;->c:Lg2/b;
+    new-instance v1, Lk2/b;
 
+    .line 12
+    .line 13
+    const-string v2, "Impulse"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lk2/b;->e:Lk2/b;
+
+    .line 20
+    .line 21
+    filled-new-array {v0, v1}, [Lk2/b;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    sput-object v0, Lk2/b;->i:[Lk2/b;
+
+    .line 26
+    .line 27
+    invoke-static {v0}, Lyp/b;->v([Ljava/lang/Enum;)Lgu/b;
+
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(Ljava/lang/String;Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
-    .locals 2
+.method public static valueOf(Ljava/lang/String;)Lk2/b;
+    .locals 1
 
     .line 1
-    sget-object v0, Lk2/b;->e:Ljava/lang/Object;
-
-    monitor-enter v0
+    const-class v0, Lk2/b;
 
     .line 2
-    :try_start_0
-    iget-object v1, p0, Lk2/b;->d:Ljava/util/Map;
-
-    invoke-interface {v1, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lg2/e0;
-
     .line 3
-    iput-object p2, p1, Lg2/e0;->d:Landroid/graphics/Bitmap;
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
-    monitor-exit v0
-
-    return-object p2
-
-    :catchall_0
-    move-exception p1
-
     .line 5
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 6
+    move-result-object p0
 
-    throw p1
+    .line 7
+    check-cast p0, Lk2/b;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lk2/b;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lk2/b;->i:[Lk2/b;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lk2/b;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

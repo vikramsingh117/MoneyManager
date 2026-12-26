@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:startColor="@color/transparent" android:endColor="@color/pl_linear_gradient_top_next_payment" android:angle="90.0" />
+            <corners android:radius="24.0dp" />
+            <padding android:top="1.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="24.0dp" />
+            <solid android:color="@color/pl_next_payment_lvl1" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,40 +1,31 @@
 .class public final Ld0/a;
 .super Ljava/lang/Object;
-.source "CallbackWithHandler.java"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic p:Lcd/a;
+.field public final a:Ljava/lang/Float;
 
-.field public final synthetic q:Landroid/graphics/Typeface;
+.field public final b:Ly/j;
 
 
 # direct methods
-.method public constructor <init>(Lcd/a;Landroid/graphics/Typeface;)V
+.method public constructor <init>(Ljava/lang/Float;Ly/j;)V
     .locals 0
 
-    iput-object p1, p0, Ld0/a;->p:Lcd/a;
-
-    iput-object p2, p0, Ld0/a;->q:Landroid/graphics/Typeface;
-
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    return-void
-.end method
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Ld0/a;->a:Ljava/lang/Float;
 
+    .line 5
+    .line 6
+    iput-object p2, p0, Ld0/a;->b:Ly/j;
 
-# virtual methods
-.method public final run()V
-    .locals 2
-
-    iget-object v0, p0, Ld0/a;->p:Lcd/a;
-
-    iget-object v1, p0, Ld0/a;->q:Landroid/graphics/Typeface;
-
-    invoke-virtual {v0, v1}, Lcd/a;->k(Landroid/graphics/Typeface;)V
-
+    .line 7
+    .line 8
     return-void
 .end method

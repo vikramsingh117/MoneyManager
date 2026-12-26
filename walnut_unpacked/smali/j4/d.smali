@@ -1,177 +1,294 @@
 .class public final Lj4/d;
 .super Ljava/lang/Object;
-.source "ProductConfigSettings.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Ljava/util/concurrent/Callable<",
-        "Ljava/lang/Void;",
-        ">;"
-    }
-.end annotation
+.implements Landroid/app/Application$ActivityLifecycleCallbacks;
 
 
 # instance fields
-.field public final synthetic p:Lo4/b;
+.field public d:Ljava/lang/Object;
 
-.field public final synthetic q:Lj4/e;
+.field public e:Landroid/app/Activity;
+
+.field public final i:I
+
+.field public v:Z
+
+.field public w:Z
+
+.field public x:Z
 
 
 # direct methods
-.method public constructor <init>(Lj4/e;Lo4/b;)V
-    .locals 0
+.method public constructor <init>(Landroid/app/Activity;)V
+    .locals 1
 
-    iput-object p1, p0, Lj4/d;->q:Lj4/e;
-
-    iput-object p2, p0, Lj4/d;->p:Lo4/b;
-
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-boolean v0, p0, Lj4/d;->v:Z
+
+    .line 6
+    .line 7
+    iput-boolean v0, p0, Lj4/d;->w:Z
+
+    .line 8
+    .line 9
+    iput-boolean v0, p0, Lj4/d;->x:Z
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Lj4/d;->e:Landroid/app/Activity;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    iput p1, p0, Lj4/d;->i:I
+
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
-    .end annotation
+.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
 
     .line 1
-    monitor-enter p0
+    return-void
+.end method
+
+.method public final onActivityDestroyed(Landroid/app/Activity;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lj4/d;->e:Landroid/app/Activity;
 
     .line 2
-    :try_start_0
-    iget-object v0, p0, Lj4/d;->q:Lj4/e;
-
-    invoke-virtual {v0}, Lj4/e;->b()Ljava/lang/String;
-
-    move-result-object v0
-
     .line 3
-    iget-object v1, p0, Lj4/d;->p:Lo4/b;
-
-    invoke-virtual {v1, v0}, Lo4/b;->a(Ljava/lang/String;)V
+    if-ne v0, p1, :cond_0
 
     .line 4
-    iget-object v1, p0, Lj4/d;->q:Lj4/e;
-
     .line 5
-    iget-object v1, v1, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
+    const/4 p1, 0x0
 
     .line 6
-    invoke-virtual {v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lj4/d;->q:Lj4/e;
+    iput-object p1, p0, Lj4/d;->e:Landroid/app/Activity;
 
     .line 7
-    iget-object v2, v2, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 8
-    invoke-static {v2}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v2
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v4, "Deleted settings file"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v1, v2, v0}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v0
-
-    goto :goto_1
-
-    :catch_0
-    move-exception v0
+    const/4 p1, 0x1
 
     .line 9
-    :try_start_1
-    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+    iput-boolean p1, p0, Lj4/d;->w:Z
 
     .line 10
-    iget-object v1, p0, Lj4/d;->q:Lj4/e;
-
     .line 11
-    iget-object v1, v1, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
+    :cond_0
+    return-void
+.end method
+
+.method public final onActivityPaused(Landroid/app/Activity;)V
+    .locals 4
+
+    .line 1
+    iget-boolean v0, p0, Lj4/d;->w:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-boolean v0, p0, Lj4/d;->x:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    iget-boolean v0, p0, Lj4/d;->v:Z
+
+    .line 10
+    .line 11
+    if-nez v0, :cond_1
 
     .line 12
-    invoke-virtual {v1}, Lcom/clevertap/android/sdk/CleverTapInstanceConfig;->b()Lx3/a0;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lj4/d;->q:Lj4/e;
-
     .line 13
-    iget-object v2, v2, Lj4/e;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
+    iget-object v0, p0, Lj4/d;->d:Ljava/lang/Object;
 
     .line 14
-    invoke-static {v2}, La1/e;->w(Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)Ljava/lang/String;
-
-    move-result-object v2
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v4, "Error while resetting settings"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 15
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getLocalizedMessage()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
+    :try_start_0
+    sget-object v1, Lj4/e;->c:Ljava/lang/reflect/Field;
 
     .line 16
-    invoke-virtual {v1, v2, v0}, Lx3/a0;->i(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 17
-    :goto_0
-    monitor-exit p0
-
-    const/4 v0, 0x0
-
-    return-object v0
+    invoke-virtual {v1, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
-    :goto_1
-    monitor-exit p0
+    .line 19
+    .line 20
+    move-result-object v1
+
+    .line 21
+    if-ne v1, v0, :cond_1
+
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 27
+    iget v2, p0, Lj4/d;->i:I
+
+    .line 28
+    .line 29
+    if-eq v0, v2, :cond_0
+
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_0
+    :try_start_1
+    sget-object v0, Lj4/e;->b:Ljava/lang/reflect/Field;
+
+    .line 33
+    .line 34
+    invoke-virtual {v0, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    sget-object v0, Lj4/e;->g:Landroid/os/Handler;
+
+    .line 39
+    .line 40
+    new-instance v2, Lj4/c;
+
+    .line 41
+    .line 42
+    const/4 v3, 0x1
+
+    .line 43
+    invoke-direct {v2, v3, p1, v1}, Lj4/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v0, v2}, Landroid/os/Handler;->postAtFrontOfQueue(Ljava/lang/Runnable;)Z
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    throw v0
+    .line 47
+    .line 48
+    .line 49
+    const/4 p1, 0x1
+
+    .line 50
+    iput-boolean p1, p0, Lj4/d;->x:Z
+
+    .line 51
+    .line 52
+    const/4 p1, 0x0
+
+    .line 53
+    iput-object p1, p0, Lj4/d;->d:Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    return-void
+
+    .line 56
+    :catchall_0
+    move-exception p1
+
+    .line 57
+    const-string v0, "ActivityRecreator"
+
+    .line 58
+    .line 59
+    const-string v1, "Exception while fetching field values"
+
+    .line 60
+    .line 61
+    invoke-static {v0, v1, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 62
+    .line 63
+    .line 64
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public final onActivityResumed(Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onActivityStarted(Landroid/app/Activity;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lj4/d;->e:Landroid/app/Activity;
+
+    .line 2
+    .line 3
+    if-ne v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p1, 0x1
+
+    .line 6
+    iput-boolean p1, p0, Lj4/d;->v:Z
+
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final onActivityStopped(Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

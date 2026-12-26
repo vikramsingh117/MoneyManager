@@ -1,69 +1,130 @@
-.class public final synthetic Lmf/g;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
+.class public final Lmf/g;
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljf/c;
+.implements Lkotlin/jvm/functions/Function0;
 
 
-# static fields
-.field public static final synthetic a:Lmf/g;
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Lmf/h;
 
 
 # direct methods
-.method public static synthetic constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lmf/g;
-
-    invoke-direct {v0}, Lmf/g;-><init>()V
-
-    sput-object v0, Lmf/g;->a:Lmf/g;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>()V
+.method public synthetic constructor <init>(Lmf/h;I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    iput p2, p0, Lmf/g;->d:I
 
+    .line 2
+    .line 3
+    iput-object p1, p0, Lmf/g;->e:Lmf/h;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final invoke()Ljava/lang/Object;
     .locals 1
 
-    check-cast p2, Ljf/d;
-
     .line 1
-    new-instance p2, Lcom/google/firebase/encoders/EncodingException;
-
-    const-string v0, "Couldn\'t find encoder for type "
+    iget v0, p0, Lmf/g;->d:I
 
     .line 2
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 3
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lmf/g;->e:Lmf/h;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->b0()Lr5/x;
+
+    .line 9
+    .line 10
+    .line 11
     move-result-object v0
 
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 12
+    invoke-virtual {v0}, Lc/o;->f()Landroidx/lifecycle/i1;
 
-    move-result-object p1
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
 
-    invoke-virtual {p1}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
+    .line 16
+    return-object v0
 
-    move-result-object p1
+    .line 17
+    :pswitch_0
+    iget-object v0, p0, Lmf/g;->e:Lmf/h;
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->b0()Lr5/x;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
 
-    move-result-object p1
+    .line 23
+    invoke-virtual {v0}, Lc/o;->g()Ly5/d;
 
-    invoke-direct {p2, p1}, Lcom/google/firebase/encoders/EncodingException;-><init>(Ljava/lang/String;)V
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
 
-    throw p2
+    .line 27
+    return-object v0
+
+    .line 28
+    :pswitch_1
+    iget-object v0, p0, Lmf/g;->e:Lmf/h;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->b0()Lr5/x;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    invoke-virtual {v0}, Lc/o;->h()Landroidx/lifecycle/k1;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    return-object v0
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

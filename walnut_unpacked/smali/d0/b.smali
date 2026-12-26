@@ -1,40 +1,8 @@
-.class public final Ld0/b;
+.class public interface abstract Ld0/b;
 .super Ljava/lang/Object;
-.source "CallbackWithHandler.java"
-
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic p:Lcd/a;
-
-.field public final synthetic q:I
-
-
-# direct methods
-.method public constructor <init>(Lcd/a;I)V
-    .locals 0
-
-    iput-object p1, p0, Ld0/b;->p:Lcd/a;
-
-    iput p2, p0, Ld0/b;->q:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
-
-    iget-object v0, p0, Ld0/b;->p:Lcd/a;
-
-    iget v1, p0, Ld0/b;->q:I
-
-    invoke-virtual {v0, v1}, Lcd/a;->j(I)V
-
-    return-void
+.method public abstract r(Lc0/c1;Ljava/lang/Float;Ljava/lang/Float;Lkotlin/jvm/functions/Function1;Ld0/f;)Ljava/lang/Object;
 .end method

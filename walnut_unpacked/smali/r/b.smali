@@ -1,24 +1,27 @@
-.class public final Lr/b;
+.class public abstract Lr/b;
 .super Ljava/lang/Object;
-.source "SharedValues.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>()V
+.method public static a(Lr/d;)Landroid/hardware/biometrics/BiometricPrompt$AuthenticationCallback;
     .locals 1
+    .param p0    # Lr/d;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lr/a;
 
     .line 2
-    new-instance v0, Landroid/util/SparseIntArray;
-
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
-
     .line 3
-    new-instance v0, Ljava/util/HashMap;
+    invoke-direct {v0, p0}, Lr/a;-><init>(Lr/d;)V
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    return-void
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
 .end method

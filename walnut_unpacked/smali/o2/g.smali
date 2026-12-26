@@ -1,35 +1,25 @@
 .class public final Lo2/g;
-.super Lo2/b;
-.source "NullLayer.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# instance fields
+.field public final a:Lkotlin/jvm/functions/Function0;
 
 
 # direct methods
-.method public constructor <init>(Lg2/d0;Lo2/f;)V
-    .locals 0
-
-    invoke-direct {p0, p1, p2}, Lo2/b;-><init>(Lg2/d0;Lo2/f;)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+.method public constructor <init>(Lkotlin/jvm/functions/Function0;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2, p3}, Lo2/b;->b(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
-
-    const/4 p2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-virtual {p1, p2, p2, p2, p2}, Landroid/graphics/RectF;->set(FFFF)V
+    .line 3
+    .line 4
+    iput-object p1, p0, Lo2/g;->a:Lkotlin/jvm/functions/Function0;
 
-    return-void
-.end method
-
-.method public final m(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
-    .locals 0
-
+    .line 5
+    .line 6
     return-void
 .end method

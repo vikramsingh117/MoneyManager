@@ -1,27 +1,3 @@
 .class public interface abstract Lj4/a;
 .super Ljava/lang/Object;
-.source "CTProductConfigConstants.java"
-
-
-# static fields
-.field public static final a:J
-
-
-# direct methods
-.method public static constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    sget-object v0, Ljava/util/concurrent/TimeUnit;->MINUTES:Ljava/util/concurrent/TimeUnit;
-
-    const-wide/16 v1, 0xc
-
-    .line 2
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/TimeUnit;->toSeconds(J)J
-
-    move-result-wide v0
-
-    sput-wide v0, Lj4/a;->a:J
-
-    return-void
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"

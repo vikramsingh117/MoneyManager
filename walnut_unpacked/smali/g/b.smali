@@ -1,16 +1,29 @@
-.class public interface abstract Lg/b;
+.class public final Lg/b;
 .super Ljava/lang/Object;
-.source "CollapsibleActionView.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
+# static fields
+.field public static final a:Lg/b;
 
 
-# virtual methods
-.method public abstract c()V
-.end method
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-.method public abstract e()V
+    .line 1
+    new-instance v0, Lg/b;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lg/b;->a:Lg/b;
+
+    .line 7
+    .line 8
+    return-void
 .end method

@@ -1,125 +1,226 @@
 .class public final Landroidx/lifecycle/g0;
-.super Ljava/lang/Object;
-.source "CoroutineLiveData.kt"
+.super Landroidx/lifecycle/h0;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Landroidx/lifecycle/f0;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "Landroidx/lifecycle/f0<",
-        "TT;>;"
-    }
-.end annotation
+.implements Landroidx/lifecycle/y;
 
 
 # instance fields
-.field public a:Landroidx/lifecycle/h;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroidx/lifecycle/h<",
-            "TT;>;"
-        }
-    .end annotation
-.end field
+.field public final w:Landroidx/lifecycle/a0;
 
-.field public final b:Lti/f;
+.field public final synthetic x:Landroidx/lifecycle/j0;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/h;Lti/f;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroidx/lifecycle/h<",
-            "TT;>;",
-            "Lti/f;",
-            ")V"
-        }
-    .end annotation
-
-    const-string v0, "target"
-
-    invoke-static {p1, v0}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "context"
-
-    invoke-static {p2, v0}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+.method public constructor <init>(Landroidx/lifecycle/j0;Landroidx/lifecycle/a0;Landroidx/lifecycle/k0;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Landroidx/lifecycle/g0;->x:Landroidx/lifecycle/j0;
 
     .line 2
-    iput-object p1, p0, Landroidx/lifecycle/g0;->a:Landroidx/lifecycle/h;
-
     .line 3
-    sget-object p1, Lkj/n0;->a:Lqj/c;
+    invoke-direct {p0, p1, p3}, Landroidx/lifecycle/h0;-><init>(Landroidx/lifecycle/j0;Landroidx/lifecycle/k0;)V
 
     .line 4
-    sget-object p1, Lpj/l;->a:Lkj/m1;
-
     .line 5
-    invoke-virtual {p1}, Lkj/m1;->o()Lkj/m1;
+    .line 6
+    iput-object p2, p0, Landroidx/lifecycle/g0;->w:Landroidx/lifecycle/a0;
 
-    move-result-object p1
-
-    invoke-interface {p2, p1}, Lti/f;->u(Lti/f;)Lti/f;
-
-    move-result-object p1
-
-    iput-object p1, p0, Landroidx/lifecycle/g0;->b:Lti/f;
-
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/Object;Lti/d;)Ljava/lang/Object;
-    .locals 3
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NullSafeMutableLiveData"
-        }
-    .end annotation
+.method public final b(Landroidx/lifecycle/a0;Landroidx/lifecycle/r;)V
+    .locals 2
 
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TT;",
-            "Lti/d<",
-            "-",
-            "Lqi/i;",
-            ">;)",
-            "Ljava/lang/Object;"
-        }
-    .end annotation
+    .line 1
+    iget-object p1, p0, Landroidx/lifecycle/g0;->w:Landroidx/lifecycle/a0;
 
-    iget-object v0, p0, Landroidx/lifecycle/g0;->b:Lti/f;
+    .line 2
+    .line 3
+    invoke-interface {p1}, Landroidx/lifecycle/a0;->s()Lan/y1;
 
-    new-instance v1, Landroidx/lifecycle/g0$a;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p2
 
-    const/4 v2, 0x0
+    .line 7
+    invoke-virtual {p2}, Lan/y1;->p()Landroidx/lifecycle/s;
 
-    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/g0$a;-><init>(Landroidx/lifecycle/g0;Ljava/lang/Object;Lti/d;)V
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p2
 
-    invoke-static {v0, v1, p2}, Lcg/b;->f(Lti/f;Laj/p;Lti/d;)Ljava/lang/Object;
+    .line 11
+    sget-object v0, Landroidx/lifecycle/s;->d:Landroidx/lifecycle/s;
 
-    move-result-object p1
+    .line 12
+    .line 13
+    if-ne p2, v0, :cond_0
 
-    sget-object p2, Lui/a;->p:Lui/a;
+    .line 14
+    .line 15
+    iget-object p1, p0, Landroidx/lifecycle/g0;->x:Landroidx/lifecycle/j0;
 
-    if-ne p1, p2, :cond_0
+    .line 16
+    .line 17
+    iget-object p2, p0, Landroidx/lifecycle/h0;->d:Landroidx/lifecycle/k0;
 
-    return-object p1
+    .line 18
+    .line 19
+    invoke-virtual {p1, p2}, Landroidx/lifecycle/j0;->i(Landroidx/lifecycle/k0;)V
 
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
     :cond_0
-    sget-object p1, Lqi/i;->a:Lqi/i;
+    const/4 v0, 0x0
 
-    return-object p1
+    .line 24
+    :goto_0
+    if-eq v0, p2, :cond_1
+
+    .line 25
+    .line 26
+    invoke-virtual {p0}, Landroidx/lifecycle/g0;->e()Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    invoke-virtual {p0, v0}, Landroidx/lifecycle/h0;->a(Z)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-interface {p1}, Landroidx/lifecycle/a0;->s()Lan/y1;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    invoke-virtual {v0}, Lan/y1;->p()Landroidx/lifecycle/s;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    move-object v1, v0
+
+    .line 42
+    move-object v0, p2
+
+    .line 43
+    move-object p2, v1
+
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :cond_1
+    return-void
+.end method
+
+.method public final c()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/lifecycle/g0;->w:Landroidx/lifecycle/a0;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroidx/lifecycle/a0;->s()Lan/y1;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-virtual {v0, p0}, Lan/y1;->A(Landroidx/lifecycle/z;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final d(Landroidx/lifecycle/a0;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/lifecycle/g0;->w:Landroidx/lifecycle/a0;
+
+    .line 2
+    .line 3
+    if-ne v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p1, 0x1
+
+    .line 6
+    return p1
+
+    .line 7
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 8
+    return p1
+.end method
+
+.method public final e()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Landroidx/lifecycle/g0;->w:Landroidx/lifecycle/a0;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroidx/lifecycle/a0;->s()Lan/y1;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-virtual {v0}, Lan/y1;->p()Landroidx/lifecycle/s;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sget-object v1, Landroidx/lifecycle/s;->v:Landroidx/lifecycle/s;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Landroidx/lifecycle/s;->a(Landroidx/lifecycle/s;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    return v0
 .end method

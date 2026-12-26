@@ -1,36 +1,33 @@
-.class public final Ln2/f;
+.class public abstract Ln2/f;
 .super Ljava/lang/Object;
-.source "Mask.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:Lm2/g;
-
-.field public final c:Lm2/d;
-
-.field public final d:Z
+# static fields
+.field public static final a:Lo2/g;
 
 
 # direct methods
-.method public constructor <init>(ILm2/g;Lm2/d;Z)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Ln2/e;->e:Ln2/e;
 
     .line 2
-    iput p1, p0, Ln2/f;->a:I
-
     .line 3
-    iput-object p2, p0, Ln2/f;->b:Lm2/g;
+    new-instance v1, Lo2/g;
 
     .line 4
-    iput-object p3, p0, Ln2/f;->c:Lm2/d;
-
     .line 5
-    iput-boolean p4, p0, Ln2/f;->d:Z
+    invoke-direct {v1, v0}, Lo2/g;-><init>(Lkotlin/jvm/functions/Function0;)V
 
+    .line 6
+    .line 7
+    .line 8
+    sput-object v1, Ln2/f;->a:Lo2/g;
+
+    .line 9
+    .line 10
     return-void
 .end method

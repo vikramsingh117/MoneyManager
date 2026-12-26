@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="horizontal" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:layout_gravity="center_vertical" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_warning" android:tint="@color/icon_tint" />
-    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/secondary_text_color" android:layout_gravity="center_vertical" android:id="@id/tvDeleteGroupWarning" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/delete_leave_group_info" />
-</LinearLayout>

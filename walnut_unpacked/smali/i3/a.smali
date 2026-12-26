@@ -1,126 +1,150 @@
 .class public final Li3/a;
 .super Ljava/lang/Object;
-.source "BitmapDrawableDecoder.java"
-
-# interfaces
-.implements Lz2/i;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<DataType:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "Lz2/i<",
-        "TDataType;",
-        "Landroid/graphics/drawable/BitmapDrawable;",
-        ">;"
-    }
-.end annotation
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Lz2/i;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lz2/i<",
-            "TDataType;",
-            "Landroid/graphics/Bitmap;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final b:Landroid/content/res/Resources;
+.field public final a:Ljava/util/Locale;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/res/Resources;Lz2/i;)V
+.method public constructor <init>(Ljava/util/Locale;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/res/Resources;",
-            "Lz2/i<",
-            "TDataType;",
-            "Landroid/graphics/Bitmap;",
-            ">;)V"
-        }
-    .end annotation
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Li3/a;->b:Landroid/content/res/Resources;
-
     .line 3
-    iput-object p2, p0, Li3/a;->a:Lz2/i;
+    .line 4
+    iput-object p1, p0, Li3/a;->a:Ljava/util/Locale;
 
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Lz2/g;)Z
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TDataType;",
-            "Lz2/g;",
-            ")Z"
-        }
-    .end annotation
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+    .line 1
+    const/4 v0, 0x0
 
-    iget-object v0, p0, Li3/a;->a:Lz2/i;
+    .line 2
+    if-nez p1, :cond_0
 
-    invoke-interface {v0, p1, p2}, Lz2/i;->a(Ljava/lang/Object;Lz2/g;)Z
+    .line 3
+    .line 4
+    return v0
 
+    .line 5
+    :cond_0
+    instance-of v1, p1, Li3/a;
+
+    .line 6
+    .line 7
+    if-nez v1, :cond_1
+
+    .line 8
+    .line 9
+    return v0
+
+    .line 10
+    :cond_1
+    if-ne p0, p1, :cond_2
+
+    .line 11
+    .line 12
+    const/4 p1, 0x1
+
+    .line 13
+    return p1
+
+    .line 14
+    :cond_2
+    iget-object v0, p0, Li3/a;->a:Ljava/util/Locale;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    check-cast p1, Li3/a;
+
+    .line 21
+    .line 22
+    iget-object p1, p1, Li3/a;->a:Ljava/util/Locale;
+
+    .line 23
+    .line 24
+    invoke-virtual {p1}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 29
+    .line 30
+    .line 31
     move-result p1
 
+    .line 32
     return p1
 .end method
 
-.method public final b(Ljava/lang/Object;IILz2/g;)Lb3/v;
+.method public final hashCode()I
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TDataType;II",
-            "Lz2/g;",
-            ")",
-            "Lb3/v<",
-            "Landroid/graphics/drawable/BitmapDrawable;",
-            ">;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
-    iget-object v0, p0, Li3/a;->a:Lz2/i;
-
-    invoke-interface {v0, p1, p2, p3, p4}, Lz2/i;->b(Ljava/lang/Object;IILz2/g;)Lb3/v;
-
-    move-result-object p1
+    iget-object v0, p0, Li3/a;->a:Ljava/util/Locale;
 
     .line 2
-    iget-object p2, p0, Li3/a;->b:Landroid/content/res/Resources;
+    .line 3
+    invoke-virtual {v0}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
 
-    invoke-static {p2, p1}, Li3/t;->e(Landroid/content/res/Resources;Lb3/v;)Lb3/v;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    move-result-object p1
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
-    return-object p1
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Li3/a;->a:Ljava/util/Locale;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
 .end method

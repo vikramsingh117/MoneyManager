@@ -1,1862 +1,573 @@
-.class public final Ly0/d;
+.class public final synthetic Ly0/d;
 .super Ljava/lang/Object;
-.source "MultiDexExtractor.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljava/io/Closeable;
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Ly0/d$a;
-    }
-.end annotation
+.implements Lkotlin/jvm/functions/Function1;
 
 
 # instance fields
-.field public final p:Ljava/io/File;
+.field public final synthetic d:I
 
-.field public final q:J
-
-.field public final r:Ljava/io/File;
-
-.field public final s:Ljava/io/RandomAccessFile;
-
-.field public final t:Ljava/nio/channels/FileChannel;
-
-.field public final u:Ljava/nio/channels/FileLock;
+.field public final synthetic e:Ly0/e;
 
 
 # direct methods
-.method public constructor <init>(Ljava/io/File;Ljava/io/File;)V
-    .locals 4
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public synthetic constructor <init>(Ly0/e;I)V
+    .locals 0
 
     .line 1
+    iput p2, p0, Ly0/d;->d:I
+
+    iput-object p1, p0, Ly0/d;->e:Ly0/e;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-string v0, "MultiDexExtractor("
-
-    .line 2
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 3
-    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ")"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "MultiDex"
-
-    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 4
-    iput-object p1, p0, Ly0/d;->p:Ljava/io/File;
-
-    .line 5
-    iput-object p2, p0, Ly0/d;->r:Ljava/io/File;
-
-    .line 6
-    invoke-static {p1}, Ly0/d;->d(Ljava/io/File;)J
-
-    move-result-wide v2
-
-    iput-wide v2, p0, Ly0/d;->q:J
-
-    .line 7
-    new-instance p1, Ljava/io/File;
-
-    const-string v0, "MultiDex.lock"
-
-    invoke-direct {p1, p2, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 8
-    new-instance p2, Ljava/io/RandomAccessFile;
-
-    const-string v0, "rw"
-
-    invoke-direct {p2, p1, v0}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    iput-object p2, p0, Ly0/d;->s:Ljava/io/RandomAccessFile;
-
-    .line 9
-    :try_start_0
-    invoke-virtual {p2}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
-
-    move-result-object p2
-
-    iput-object p2, p0, Ly0/d;->t:Ljava/nio/channels/FileChannel;
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_5
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_4
-    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_3
-
-    .line 10
-    :try_start_1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "Blocking on lock "
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 11
-    invoke-virtual {p2}, Ljava/nio/channels/FileChannel;->lock()Ljava/nio/channels/FileLock;
-
-    move-result-object p2
-
-    iput-object p2, p0, Ly0/d;->u:Ljava/nio/channels/FileLock;
-    :try_end_1
-    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_2
-    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Ljava/lang/Error; {:try_start_1 .. :try_end_1} :catch_0
-
-    .line 12
-    :try_start_2
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, " locked"
-
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {v1, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    return-void
-
-    :catch_0
-    move-exception p1
-
-    goto :goto_0
-
-    :catch_1
-    move-exception p1
-
-    goto :goto_0
-
-    :catch_2
-    move-exception p1
-
-    .line 13
-    :goto_0
-    iget-object p2, p0, Ly0/d;->t:Ljava/nio/channels/FileChannel;
-
-    invoke-static {p2}, Ly0/d;->a(Ljava/io/Closeable;)V
-
-    .line 14
-    throw p1
-    :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_5
-    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_4
-    .catch Ljava/lang/Error; {:try_start_2 .. :try_end_2} :catch_3
-
-    :catch_3
-    move-exception p1
-
-    goto :goto_1
-
-    :catch_4
-    move-exception p1
-
-    goto :goto_1
-
-    :catch_5
-    move-exception p1
-
-    .line 15
-    :goto_1
-    iget-object p2, p0, Ly0/d;->s:Ljava/io/RandomAccessFile;
-
-    invoke-static {p2}, Ly0/d;->a(Ljava/io/Closeable;)V
-
-    .line 16
-    throw p1
-.end method
-
-.method public static a(Ljava/io/Closeable;)V
-    .locals 2
-
-    .line 1
-    :try_start_0
-    invoke-interface {p0}, Ljava/io/Closeable;->close()V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    const-string v0, "MultiDex"
-
-    const-string v1, "Failed to close resource"
-
-    .line 2
-    invoke-static {v0, v1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :goto_0
     return-void
 .end method
 
-.method public static b(Ljava/util/zip/ZipFile;Ljava/util/zip/ZipEntry;Ljava/io/File;Ljava/lang/String;)V
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;,
-            Ljava/io/FileNotFoundException;
-        }
-    .end annotation
-
-    .line 1
-    invoke-virtual {p0, p1}, Ljava/util/zip/ZipFile;->getInputStream(Ljava/util/zip/ZipEntry;)Ljava/io/InputStream;
-
-    move-result-object p0
-
-    const-string v0, "tmp-"
+.method public synthetic constructor <init>(Ly0/e;Landroidx/compose/ui/semantics/SemanticsConfiguration;)V
+    .locals 0
 
     .line 2
-    invoke-static {v0, p3}, Landroidx/fragment/app/w0;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    const/4 p2, 0x3
 
-    move-result-object p3
+    iput p2, p0, Ly0/d;->d:I
 
-    .line 3
-    invoke-virtual {p2}, Ljava/io/File;->getParentFile()Ljava/io/File;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object v0
-
-    const-string v1, ".zip"
-
-    .line 4
-    invoke-static {p3, v1, v0}, Ljava/io/File;->createTempFile(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)Ljava/io/File;
-
-    move-result-object p3
-
-    const-string v0, "Extracting "
-
-    .line 5
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 6
-    invoke-virtual {p3}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "MultiDex"
-
-    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 7
-    :try_start_0
-    new-instance v0, Ljava/util/zip/ZipOutputStream;
-
-    new-instance v2, Ljava/io/BufferedOutputStream;
-
-    new-instance v3, Ljava/io/FileOutputStream;
-
-    invoke-direct {v3, p3}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
-
-    invoke-direct {v2, v3}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;)V
-
-    invoke-direct {v0, v2}, Ljava/util/zip/ZipOutputStream;-><init>(Ljava/io/OutputStream;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
-
-    .line 8
-    :try_start_1
-    new-instance v2, Ljava/util/zip/ZipEntry;
-
-    const-string v3, "classes.dex"
-
-    invoke-direct {v2, v3}, Ljava/util/zip/ZipEntry;-><init>(Ljava/lang/String;)V
-
-    .line 9
-    invoke-virtual {p1}, Ljava/util/zip/ZipEntry;->getTime()J
-
-    move-result-wide v3
-
-    invoke-virtual {v2, v3, v4}, Ljava/util/zip/ZipEntry;->setTime(J)V
-
-    .line 10
-    invoke-virtual {v0, v2}, Ljava/util/zip/ZipOutputStream;->putNextEntry(Ljava/util/zip/ZipEntry;)V
-
-    const/16 p1, 0x4000
-
-    new-array p1, p1, [B
-
-    .line 11
-    invoke-virtual {p0, p1}, Ljava/io/InputStream;->read([B)I
-
-    move-result v2
-
-    :goto_0
-    const/4 v3, -0x1
-
-    if-eq v2, v3, :cond_0
-
-    const/4 v3, 0x0
-
-    .line 12
-    invoke-virtual {v0, p1, v3, v2}, Ljava/util/zip/ZipOutputStream;->write([BII)V
-
-    .line 13
-    invoke-virtual {p0, p1}, Ljava/io/InputStream;->read([B)I
-
-    move-result v2
-
-    goto :goto_0
-
-    .line 14
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/zip/ZipOutputStream;->closeEntry()V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 15
-    :try_start_2
-    invoke-virtual {v0}, Ljava/util/zip/ZipOutputStream;->close()V
-
-    .line 16
-    invoke-virtual {p3}, Ljava/io/File;->setReadOnly()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_2
-
-    .line 17
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v0, "Renaming to "
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {v1, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 18
-    invoke-virtual {p3, p2}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
-
-    move-result p1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    if-eqz p1, :cond_1
-
-    .line 19
-    invoke-static {p0}, Ly0/d;->a(Ljava/io/Closeable;)V
-
-    .line 20
-    invoke-virtual {p3}, Ljava/io/File;->delete()Z
-
-    return-void
-
-    .line 21
-    :cond_1
-    :try_start_3
-    new-instance p1, Ljava/io/IOException;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "Failed to rename \""
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "\" to \""
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 22
-    invoke-virtual {p2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p2, "\""
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
-    .line 23
-    :cond_2
-    new-instance p1, Ljava/io/IOException;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "Failed to mark readonly \""
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "\" (tmp of \""
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 24
-    invoke-virtual {p2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p2, "\")"
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
-    :catchall_0
-    move-exception p1
-
-    .line 25
-    invoke-virtual {v0}, Ljava/util/zip/ZipOutputStream;->close()V
-
-    throw p1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    :catchall_1
-    move-exception p1
-
-    .line 26
-    invoke-static {p0}, Ly0/d;->a(Ljava/io/Closeable;)V
-
-    .line 27
-    invoke-virtual {p3}, Ljava/io/File;->delete()Z
-
-    throw p1
-.end method
-
-.method public static c(Ljava/io/File;)J
-    .locals 4
-
-    invoke-virtual {p0}, Ljava/io/File;->lastModified()J
-
-    move-result-wide v0
-
-    const-wide/16 v2, -0x1
-
-    cmp-long p0, v0, v2
-
-    if-nez p0, :cond_0
-
-    const-wide/16 v2, 0x1
-
-    sub-long/2addr v0, v2
-
-    :cond_0
-    return-wide v0
-.end method
-
-.method public static d(Ljava/io/File;)J
-    .locals 10
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    .line 1
-    new-instance v0, Ljava/io/RandomAccessFile;
-
-    const-string v1, "r"
-
-    invoke-direct {v0, p0, v1}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 2
-    :try_start_0
-    invoke-static {v0}, Ly0/e;->a(Ljava/io/RandomAccessFile;)Ly0/e$a;
-
-    move-result-object p0
-
-    .line 3
-    new-instance v1, Ljava/util/zip/CRC32;
-
-    invoke-direct {v1}, Ljava/util/zip/CRC32;-><init>()V
-
-    .line 4
-    iget-wide v2, p0, Ly0/e$a;->b:J
-
-    .line 5
-    iget-wide v4, p0, Ly0/e$a;->a:J
-
-    invoke-virtual {v0, v4, v5}, Ljava/io/RandomAccessFile;->seek(J)V
-
-    const-wide/16 v4, 0x4000
-
-    .line 6
-    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->min(JJ)J
-
-    move-result-wide v6
-
-    long-to-int p0, v6
-
-    const/16 v6, 0x4000
-
-    new-array v6, v6, [B
-
-    const/4 v7, 0x0
-
-    .line 7
-    invoke-virtual {v0, v6, v7, p0}, Ljava/io/RandomAccessFile;->read([BII)I
-
-    move-result p0
-
-    :goto_0
-    const/4 v8, -0x1
-
-    if-eq p0, v8, :cond_1
-
-    .line 8
-    invoke-virtual {v1, v6, v7, p0}, Ljava/util/zip/CRC32;->update([BII)V
-
-    int-to-long v8, p0
-
-    sub-long/2addr v2, v8
-
-    const-wide/16 v8, 0x0
-
-    cmp-long p0, v2, v8
-
-    if-nez p0, :cond_0
-
-    goto :goto_1
-
-    .line 9
-    :cond_0
-    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->min(JJ)J
-
-    move-result-wide v8
-
-    long-to-int p0, v8
-
-    .line 10
-    invoke-virtual {v0, v6, v7, p0}, Ljava/io/RandomAccessFile;->read([BII)I
-
-    move-result p0
-
-    goto :goto_0
-
-    .line 11
-    :cond_1
-    :goto_1
-    invoke-virtual {v1}, Ljava/util/zip/CRC32;->getValue()J
-
-    move-result-wide v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 12
-    invoke-virtual {v0}, Ljava/io/RandomAccessFile;->close()V
-
-    const-wide/16 v3, -0x1
-
-    cmp-long p0, v1, v3
-
-    if-nez p0, :cond_2
-
-    const-wide/16 v3, 0x1
-
-    sub-long/2addr v1, v3
-
-    :cond_2
-    return-wide v1
-
-    :catchall_0
-    move-exception p0
-
-    invoke-virtual {v0}, Ljava/io/RandomAccessFile;->close()V
-
-    throw p0
-.end method
-
-.method public static h(Landroid/content/Context;JJLjava/util/List;)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Ljava/lang/String;",
-            "JJ",
-            "Ljava/util/List<",
-            "Ly0/d$a;",
-            ">;)V"
-        }
-    .end annotation
-
-    const-string v0, "multidex.version"
-
-    const/4 v1, 0x4
-
-    .line 1
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    .line 2
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p0
-
-    const-string v0, "timestamp"
-
-    .line 3
-    invoke-interface {p0, v0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
-
-    const-string p1, "crc"
-
-    .line 4
-    invoke-interface {p0, p1, p3, p4}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
-
-    .line 5
-    invoke-interface {p5}, Ljava/util/List;->size()I
-
-    move-result p1
-
-    add-int/lit8 p1, p1, 0x1
-
-    const-string p2, "dex.number"
-
-    invoke-interface {p0, p2, p1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
-
-    .line 6
-    invoke-interface {p5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    move-result-object p1
-
-    const/4 p2, 0x2
-
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result p3
-
-    if-eqz p3, :cond_0
-
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object p3
-
-    check-cast p3, Ly0/d$a;
-
-    .line 7
-    new-instance p4, Ljava/lang/StringBuilder;
-
-    invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string p5, ""
-
-    invoke-virtual {p4, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v0, "dex.crc."
-
-    invoke-virtual {p4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p4
-
-    iget-wide v0, p3, Ly0/d$a;->p:J
-
-    invoke-interface {p0, p4, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
-
-    .line 8
-    new-instance p4, Ljava/lang/StringBuilder;
-
-    invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p4, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p5, "dex.time."
-
-    invoke-virtual {p4, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p4
-
-    invoke-virtual {p3}, Ljava/io/File;->lastModified()J
-
-    move-result-wide v0
-
-    invoke-interface {p0, p4, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
-
-    add-int/lit8 p2, p2, 0x1
-
-    goto :goto_0
-
-    .line 9
-    :cond_0
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+    iput-object p1, p0, Ly0/d;->e:Ly0/e;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final close()V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
 
     .line 1
-    iget-object v0, p0, Ly0/d;->u:Ljava/nio/channels/FileLock;
-
-    invoke-virtual {v0}, Ljava/nio/channels/FileLock;->release()V
+    iget v0, p0, Ly0/d;->d:I
 
     .line 2
-    iget-object v0, p0, Ly0/d;->t:Ljava/nio/channels/FileChannel;
-
-    invoke-virtual {v0}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
-
     .line 3
-    iget-object v0, p0, Ly0/d;->s:Ljava/io/RandomAccessFile;
-
-    invoke-virtual {v0}, Ljava/io/RandomAccessFile;->close()V
-
-    return-void
-.end method
-
-.method public final e(Landroid/content/Context;Z)Ljava/util/List;
-    .locals 11
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Ljava/lang/String;",
-            "Z)",
-            "Ljava/util/List<",
-            "+",
-            "Ljava/io/File;",
-            ">;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    const-string v0, "MultiDexExtractor.load("
-
-    .line 1
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 2
-    iget-object v1, p0, Ly0/d;->p:Ljava/io/File;
-
-    invoke-virtual {v1}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ""
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ")"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "MultiDex"
-
-    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 3
-    iget-object v0, p0, Ly0/d;->u:Ljava/nio/channels/FileLock;
-
-    invoke-virtual {v0}, Ljava/nio/channels/FileLock;->isValid()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    if-nez p2, :cond_2
+    const/4 v1, 0x1
 
     .line 4
-    iget-object v0, p0, Ly0/d;->p:Ljava/io/File;
-
-    iget-wide v2, p0, Ly0/d;->q:J
-
-    const/4 v4, 0x4
-
-    const-string v5, "multidex.version"
+    const/4 v2, 0x0
 
     .line 5
-    invoke-virtual {p1, v5, v4}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v4
-
-    const-wide/16 v5, -0x1
-
-    const-string v7, "timestamp"
+    iget-object v3, p0, Ly0/d;->e:Ly0/e;
 
     .line 6
-    invoke-interface {v4, v7, v5, v6}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
-    move-result-wide v7
-
-    invoke-static {v0}, Ly0/d;->c(Ljava/io/File;)J
-
-    move-result-wide v9
-
-    cmp-long v0, v7, v9
-
-    if-nez v0, :cond_1
-
-    const-string v0, "crc"
-
     .line 7
-    invoke-interface {v4, v0, v5, v6}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
-    move-result-wide v4
-
-    cmp-long v0, v4, v2
-
-    if-eqz v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 v0, 0x1
-
-    :goto_1
-    if-nez v0, :cond_2
+    packed-switch v0, :pswitch_data_0
 
     .line 8
-    :try_start_0
-    invoke-virtual {p0, p1}, Ly0/d;->f(Landroid/content/Context;)Ljava/util/List;
-
-    move-result-object p1
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_4
-
-    :catch_0
-    move-exception p2
-
-    const-string v0, "Failed to reload existing extracted secondary dex files, falling back to fresh extraction"
-
     .line 9
-    invoke-static {v1, v0, p2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
     .line 10
-    invoke-virtual {p0}, Ly0/d;->g()Ljava/util/List;
-
-    move-result-object p2
+    check-cast p1, La3/g;
 
     .line 11
-    iget-object v0, p0, Ly0/d;->p:Ljava/io/File;
-
-    invoke-static {v0}, Ly0/d;->c(Ljava/io/File;)J
-
-    move-result-wide v3
-
-    iget-wide v5, p0, Ly0/d;->q:J
-
-    move-object v2, p1
-
-    move-object v7, p2
-
-    invoke-static/range {v2 .. v7}, Ly0/d;->h(Landroid/content/Context;JJLjava/util/List;)V
-
-    goto :goto_3
-
-    :cond_2
-    if-eqz p2, :cond_3
-
-    const-string p2, "Forced extraction must be performed."
-
     .line 12
-    invoke-static {v1, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto :goto_2
-
-    :cond_3
-    const-string p2, "Detected that extraction must be performed."
+    iget-boolean v0, v3, Ly0/e;->L:Z
 
     .line 13
-    invoke-static {v1, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
     .line 14
-    :goto_2
-    invoke-virtual {p0}, Ly0/d;->g()Ljava/util/List;
-
-    move-result-object p2
+    if-nez v0, :cond_0
 
     .line 15
-    iget-object v0, p0, Ly0/d;->p:Ljava/io/File;
-
-    invoke-static {v0}, Ly0/d;->c(Ljava/io/File;)J
-
-    move-result-wide v3
-
-    iget-wide v5, p0, Ly0/d;->q:J
-
-    move-object v2, p1
-
-    move-object v7, p2
-
-    invoke-static/range {v2 .. v7}, Ly0/d;->h(Landroid/content/Context;JJLjava/util/List;)V
-
-    :goto_3
-    move-object p1, p2
-
-    :goto_4
-    const-string p2, "load found "
-
     .line 16
-    invoke-static {p2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p2
+    move v1, v2
 
     .line 17
-    invoke-interface {p1}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, " secondary dex files"
-
-    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-static {v1, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    return-object p1
+    goto/16 :goto_0
 
     .line 18
-    :cond_4
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string p2, "MultiDexExtractor was closed"
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-.end method
-
-.method public final f(Landroid/content/Context;)Ljava/util/List;
-    .locals 16
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Ljava/lang/String;",
-            ")",
-            "Ljava/util/List<",
-            "Ly0/d$a;",
-            ">;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    move-object/from16 v0, p0
-
-    const-string v1, "MultiDex"
-
-    const-string v2, "loading existing secondary dex files"
-
-    .line 1
-    invoke-static {v1, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 2
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    iget-object v2, v0, Ly0/d;->p:Ljava/io/File;
-
-    invoke-virtual {v2}, Ljava/io/File;->getName()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v2, ".classes"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "multidex.version"
-
-    const/4 v3, 0x4
-
-    move-object/from16 v4, p1
-
-    .line 3
-    invoke-virtual {v4, v2, v3}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    const-string v3, "dex.number"
-
-    const/4 v4, 0x1
-
-    .line 4
-    invoke-interface {v2, v3, v4}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
-
-    move-result v3
-
-    .line 5
-    new-instance v4, Ljava/util/ArrayList;
-
-    add-int/lit8 v5, v3, -0x1
-
-    invoke-direct {v4, v5}, Ljava/util/ArrayList;-><init>(I)V
-
-    const/4 v5, 0x2
-
-    :goto_0
-    if-gt v5, v3, :cond_2
-
-    const-string v6, ".zip"
-
-    .line 6
-    invoke-static {v1, v5, v6}, Landroidx/fragment/app/x0;->g(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v6
-
-    .line 7
-    new-instance v7, Ly0/d$a;
-
-    iget-object v8, v0, Ly0/d;->r:Ljava/io/File;
-
-    invoke-direct {v7, v8, v6}, Ly0/d$a;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 8
-    invoke-virtual {v7}, Ljava/io/File;->isFile()Z
-
-    move-result v6
-
-    if-eqz v6, :cond_1
-
-    .line 9
-    invoke-static {v7}, Ly0/d;->d(Ljava/io/File;)J
-
-    move-result-wide v8
-
-    iput-wide v8, v7, Ly0/d$a;->p:J
-
-    .line 10
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v8, ""
-
-    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v9, "dex.crc."
-
-    invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    const-wide/16 v9, -0x1
-
-    invoke-interface {v2, v6, v9, v10}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
-    move-result-wide v11
-
-    .line 11
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v13, "dex.time."
-
-    invoke-virtual {v6, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-interface {v2, v6, v9, v10}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
-    move-result-wide v9
-
-    .line 12
-    invoke-virtual {v7}, Ljava/io/File;->lastModified()J
-
-    move-result-wide v13
-
-    cmp-long v6, v9, v13
-
-    if-nez v6, :cond_0
-
-    move-object v6, v1
-
-    .line 13
-    iget-wide v0, v7, Ly0/d$a;->p:J
-
-    cmp-long v15, v11, v0
-
-    if-nez v15, :cond_0
-
-    .line 14
-    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    add-int/lit8 v5, v5, 0x1
-
-    move-object/from16 v0, p0
-
-    move-object v1, v6
-
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    new-instance v0, Ljava/io/IOException;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "Invalid extracted dex: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v2, " (key \""
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v2, "\"), expected modification time: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v2, ", modification time: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v13, v14}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v2, ", expected crc: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v2, ", file crc: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-wide v2, v7, Ly0/d$a;->p:J
-
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    .line 16
-    :cond_1
-    new-instance v0, Ljava/io/IOException;
-
-    const-string v1, "Missing extracted secondary dex file \'"
-
-    .line 17
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    .line 18
-    invoke-virtual {v7}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v2, "\'"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_2
-    return-object v4
-.end method
-
-.method public final g()Ljava/util/List;
-    .locals 13
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/List<",
-            "Ly0/d$a;",
-            ">;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    const-string v0, "Failed to close resource"
-
-    .line 1
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    iget-object v2, p0, Ly0/d;->p:Ljava/io/File;
-
-    invoke-virtual {v2}, Ljava/io/File;->getName()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v2, ".classes"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 2
-    iget-object v2, p0, Ly0/d;->r:Ljava/io/File;
-
-    new-instance v3, Ly0/c;
-
-    invoke-direct {v3}, Ly0/c;-><init>()V
-
-    invoke-virtual {v2, v3}, Ljava/io/File;->listFiles(Ljava/io/FileFilter;)[Ljava/io/File;
-
-    move-result-object v2
-
-    const-string v3, "MultiDex"
-
-    if-nez v2, :cond_0
-
-    const-string v2, "Failed to list secondary dex dir content ("
-
-    .line 3
-    invoke-static {v2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    .line 4
-    iget-object v4, p0, Ly0/d;->r:Ljava/io/File;
-
-    invoke-virtual {v4}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v4, ")."
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-static {v3, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto :goto_2
-
-    .line 5
-    :cond_0
-    array-length v4, v2
-
-    const/4 v5, 0x0
-
-    :goto_0
-    if-ge v5, v4, :cond_2
-
-    aget-object v6, v2, v5
-
-    const-string v7, "Trying to delete old file "
-
-    .line 6
-    invoke-static {v7}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v7
-
-    .line 7
-    invoke-virtual {v6}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v8
-
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v8, " of size "
-
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 8
-    invoke-virtual {v6}, Ljava/io/File;->length()J
-
-    move-result-wide v8
-
-    invoke-virtual {v7, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    .line 9
-    invoke-static {v3, v7}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 10
-    invoke-virtual {v6}, Ljava/io/File;->delete()Z
-
-    move-result v7
-
-    if-nez v7, :cond_1
-
-    const-string v7, "Failed to delete old file "
-
-    .line 11
-    invoke-static {v7}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v7
-
-    .line 12
-    invoke-virtual {v6}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-static {v3, v6}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto :goto_1
-
-    :cond_1
-    const-string v7, "Deleted old file "
-
-    .line 13
-    invoke-static {v7}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v7
-
-    .line 14
-    invoke-virtual {v6}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-static {v3, v6}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    :goto_1
-    add-int/lit8 v5, v5, 0x1
-
-    goto :goto_0
-
-    .line 15
-    :cond_2
-    :goto_2
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    .line 16
-    new-instance v4, Ljava/util/zip/ZipFile;
-
-    iget-object v5, p0, Ly0/d;->p:Ljava/io/File;
-
-    invoke-direct {v4, v5}, Ljava/util/zip/ZipFile;-><init>(Ljava/io/File;)V
-
-    const/4 v5, 0x2
-
-    :try_start_0
-    const-string v6, "classes2.dex"
-
-    .line 17
-    invoke-virtual {v4, v6}, Ljava/util/zip/ZipFile;->getEntry(Ljava/lang/String;)Ljava/util/zip/ZipEntry;
-
-    move-result-object v6
-
-    :goto_3
-    if-eqz v6, :cond_7
-
-    .line 18
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v8, ".zip"
-
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
     .line 19
-    new-instance v8, Ly0/d$a;
-
-    iget-object v9, p0, Ly0/d;->r:Ljava/io/File;
-
-    invoke-direct {v8, v9, v7}, Ly0/d$a;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    :cond_0
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
 
     .line 20
-    invoke-virtual {v2, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 21
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v9, "Extraction is needed for file "
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v3, v7}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    const/4 v7, 0x0
-
-    const/4 v9, 0x0
-
-    :cond_3
-    :goto_4
-    const/4 v10, 0x3
-
-    if-ge v7, v10, :cond_5
-
-    if-nez v9, :cond_5
-
-    add-int/lit8 v7, v7, 0x1
+    iget-object v0, v0, Lp0/r0;->e:Lg3/b0;
 
     .line 22
-    invoke-static {v4, v6, v8, v1}, Ly0/d;->b(Ljava/util/zip/ZipFile;Ljava/util/zip/ZipEntry;Ljava/io/File;Ljava/lang/String;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 23
-    :try_start_1
-    invoke-static {v8}, Ly0/d;->d(Ljava/io/File;)J
-
-    move-result-wide v9
-
-    iput-wide v9, v8, Ly0/d$a;->p:J
-    :try_end_1
-    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    const/4 v9, 0x1
-
-    goto :goto_5
-
-    :catch_0
-    move-exception v9
+    if-eqz v0, :cond_1
 
     .line 24
-    :try_start_2
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v11, "Failed to read crc from "
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v8}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object v11
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v10
-
-    invoke-static {v3, v10, v9}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    const/4 v9, 0x0
-
     .line 25
-    :goto_5
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v11, "Extraction "
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    if-eqz v9, :cond_4
-
-    const-string v11, "succeeded"
-
-    goto :goto_6
-
-    :cond_4
-    const-string v11, "failed"
-
-    :goto_6
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v11, " \'"
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v4, Lg3/i;
 
     .line 26
-    invoke-virtual {v8}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object v11
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v11, "\': length "
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 27
-    invoke-virtual {v8}, Ljava/io/File;->length()J
-
-    move-result-wide v11
-
-    invoke-virtual {v10, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v11, " - crc: "
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-wide v11, v8, Ly0/d$a;->p:J
-
-    invoke-virtual {v10, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v10
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
     .line 28
-    invoke-static {v3, v10}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    if-nez v9, :cond_3
-
     .line 29
-    invoke-virtual {v8}, Ljava/io/File;->delete()Z
-
     .line 30
-    invoke-virtual {v8}, Ljava/io/File;->exists()Z
-
-    move-result v10
-
-    if-eqz v10, :cond_3
+    new-instance v5, Lg3/a;
 
     .line 31
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v11, "Failed to delete corrupted secondary dex \'"
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 32
-    invoke-virtual {v8}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    move-result-object v11
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v11, "\'"
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v10
+    invoke-direct {v5, p1, v1}, Lg3/a;-><init>(La3/g;I)V
 
     .line 33
-    invoke-static {v3, v10}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto/16 :goto_4
-
-    :cond_5
-    if-eqz v9, :cond_6
-
-    add-int/lit8 v5, v5, 0x1
-
     .line 34
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v7, "classes"
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v7, ".dex"
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v4, v6}, Ljava/util/zip/ZipFile;->getEntry(Ljava/lang/String;)Ljava/util/zip/ZipEntry;
-
-    move-result-object v6
-
-    goto/16 :goto_3
-
     .line 35
-    :cond_6
-    new-instance v1, Ljava/io/IOException;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "Could not create zip file "
-
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 p1, 0x2
 
     .line 36
-    invoke-virtual {v8}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v6, " for secondary dex ("
-
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v5, ")"
-
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw v1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    new-array p1, p1, [Lg3/g;
 
     .line 37
-    :cond_7
-    :try_start_3
-    invoke-virtual {v4}, Ljava/util/zip/ZipFile;->close()V
-    :try_end_3
-    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_1
-
-    goto :goto_7
-
-    :catch_1
-    move-exception v1
-
     .line 38
-    invoke-static {v3, v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :goto_7
-    return-object v2
-
-    :catchall_0
-    move-exception v1
+    aput-object v4, p1, v2
 
     .line 39
-    :try_start_4
-    invoke-virtual {v4}, Ljava/util/zip/ZipFile;->close()V
-    :try_end_4
-    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_2
-
-    goto :goto_8
-
-    :catch_2
-    move-exception v2
-
     .line 40
-    invoke-static {v3, v0, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    aput-object v5, p1, v1
 
     .line 41
-    :goto_8
-    throw v1
+    .line 42
+    invoke-static {p1}, Lkotlin/collections/z;->i([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p1
+
+    .line 46
+    iget-object v2, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 47
+    .line 48
+    iget-object v3, v2, Lp0/r0;->d:Lio/sentry/internal/debugmeta/c;
+
+    .line 49
+    .line 50
+    iget-object v2, v2, Lp0/r0;->v:Lp0/v;
+
+    .line 51
+    .line 52
+    invoke-virtual {v3, p1}, Lio/sentry/internal/debugmeta/c;->e(Ljava/util/List;)Lg3/v;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p1
+
+    .line 56
+    const/4 v3, 0x0
+
+    .line 57
+    invoke-virtual {v0, v3, p1}, Lg3/b0;->a(Lg3/v;Lg3/v;)V
+
+    .line 58
+    .line 59
+    .line 60
+    invoke-virtual {v2, p1}, Lp0/v;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    .line 63
+    goto :goto_0
+
+    .line 64
+    :cond_1
+    iget-object v0, v3, Ly0/e;->J:Lg3/v;
+
+    .line 65
+    .line 66
+    iget-object v4, v0, Lg3/v;->a:La3/g;
+
+    .line 67
+    .line 68
+    iget-object v4, v4, La3/g;->e:Ljava/lang/String;
+
+    .line 69
+    .line 70
+    iget-wide v5, v0, Lg3/v;->b:J
+
+    .line 71
+    .line 72
+    sget v0, La3/t0;->c:I
+
+    .line 73
+    .line 74
+    const/16 v0, 0x20
+
+    .line 75
+    .line 76
+    shr-long v7, v5, v0
+
+    .line 77
+    .line 78
+    long-to-int v7, v7
+
+    .line 79
+    const-wide v8, 0xffffffffL
+
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    and-long/2addr v5, v8
+
+    .line 85
+    long-to-int v5, v5
+
+    .line 86
+    const-string v6, "<this>"
+
+    .line 87
+    .line 88
+    invoke-static {v4, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 89
+    .line 90
+    .line 91
+    const-string v6, "replacement"
+
+    .line 92
+    .line 93
+    invoke-static {p1, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 94
+    .line 95
+    .line 96
+    if-lt v5, v7, :cond_2
+
+    .line 97
+    .line 98
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    .line 99
+    .line 100
+    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 101
+    .line 102
+    .line 103
+    invoke-virtual {v6, v4, v2, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
+
+    .line 104
+    .line 105
+    .line 106
+    const-string v2, "append(...)"
+
+    .line 107
+    .line 108
+    invoke-static {v6, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 109
+    .line 110
+    .line 111
+    invoke-virtual {v6, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
+
+    .line 112
+    .line 113
+    .line 114
+    invoke-interface {v4}, Ljava/lang/CharSequence;->length()I
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v7
+
+    .line 118
+    invoke-virtual {v6, v4, v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
+
+    .line 119
+    .line 120
+    .line 121
+    invoke-static {v6, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 122
+    .line 123
+    .line 124
+    invoke-virtual {v6}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object v2
+
+    .line 128
+    iget-object v4, v3, Ly0/e;->J:Lg3/v;
+
+    .line 129
+    .line 130
+    iget-wide v4, v4, Lg3/v;->b:J
+
+    .line 131
+    .line 132
+    shr-long/2addr v4, v0
+
+    .line 133
+    long-to-int v0, v4
+
+    .line 134
+    iget-object p1, p1, La3/g;->e:Ljava/lang/String;
+
+    .line 135
+    .line 136
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    .line 137
+    .line 138
+    .line 139
+    move-result p1
+
+    .line 140
+    add-int/2addr p1, v0
+
+    .line 141
+    invoke-static {p1, p1}, La3/r;->b(II)J
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-wide v4
+
+    .line 145
+    iget-object p1, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 146
+    .line 147
+    iget-object p1, p1, Lp0/r0;->v:Lp0/v;
+
+    .line 148
+    .line 149
+    new-instance v0, Lg3/v;
+
+    .line 150
+    .line 151
+    const/4 v3, 0x4
+
+    .line 152
+    invoke-direct {v0, v2, v4, v5, v3}, Lg3/v;-><init>(Ljava/lang/String;JI)V
+
+    .line 153
+    .line 154
+    .line 155
+    invoke-virtual {p1, v0}, Lp0/v;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 156
+    .line 157
+    .line 158
+    :goto_0
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 159
+    .line 160
+    .line 161
+    move-result-object p1
+
+    .line 162
+    return-object p1
+
+    .line 163
+    :cond_2
+    new-instance p1, Ljava/lang/IndexOutOfBoundsException;
+
+    .line 164
+    .line 165
+    const-string v0, ") is less than start index ("
+
+    .line 166
+    .line 167
+    const-string v1, ")."
+
+    .line 168
+    .line 169
+    const-string v2, "End index ("
+
+    .line 170
+    .line 171
+    invoke-static {v5, v7, v2, v0, v1}, Lcom/google/crypto/tink/shaded/protobuf/q0;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 172
+    .line 173
+    .line 174
+    move-result-object v0
+
+    .line 175
+    invoke-direct {p1, v0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 176
+    .line 177
+    .line 178
+    throw p1
+
+    .line 179
+    :pswitch_0
+    check-cast p1, La3/g;
+
+    .line 180
+    .line 181
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 182
+    .line 183
+    iget-object p1, p1, La3/g;->e:Ljava/lang/String;
+
+    .line 184
+    .line 185
+    iget-boolean v1, v3, Ly0/e;->L:Z
+
+    .line 186
+    .line 187
+    invoke-static {v0, p1, v1}, Ly0/e;->S0(Lp0/r0;Ljava/lang/String;Z)V
+
+    .line 188
+    .line 189
+    .line 190
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 191
+    .line 192
+    return-object p1
+
+    .line 193
+    :pswitch_1
+    check-cast p1, Ljava/util/List;
+
+    .line 194
+    .line 195
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 196
+    .line 197
+    invoke-virtual {v0}, Lp0/r0;->d()Lp0/l1;
+
+    .line 198
+    .line 199
+    .line 200
+    move-result-object v0
+
+    .line 201
+    if-eqz v0, :cond_3
+
+    .line 202
+    .line 203
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 204
+    .line 205
+    invoke-virtual {v0}, Lp0/r0;->d()Lp0/l1;
+
+    .line 206
+    .line 207
+    .line 208
+    move-result-object v0
+
+    .line 209
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->c(Ljava/lang/Object;)V
+
+    .line 210
+    .line 211
+    .line 212
+    iget-object v0, v0, Lp0/l1;->a:La3/r0;
+
+    .line 213
+    .line 214
+    invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 215
+    .line 216
+    .line 217
+    goto :goto_1
+
+    .line 218
+    :cond_3
+    move v1, v2
+
+    .line 219
+    :goto_1
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 220
+    .line 221
+    .line 222
+    move-result-object p1
+
+    .line 223
+    return-object p1
+
+    .line 224
+    :pswitch_2
+    check-cast p1, La3/g;
+
+    .line 225
+    .line 226
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 227
+    .line 228
+    iget-object v0, v0, Lp0/r0;->t:Le1/w0;
+
+    .line 229
+    .line 230
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 231
+    .line 232
+    check-cast v0, Le1/d2;
+
+    .line 233
+    .line 234
+    invoke-virtual {v0, v1}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 235
+    .line 236
+    .line 237
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 238
+    .line 239
+    iget-object v0, v0, Lp0/r0;->s:Le1/w0;
+
+    .line 240
+    .line 241
+    check-cast v0, Le1/d2;
+
+    .line 242
+    .line 243
+    invoke-virtual {v0, v1}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 244
+    .line 245
+    .line 246
+    iget-object v0, v3, Ly0/e;->K:Lp0/r0;
+
+    .line 247
+    .line 248
+    iget-object p1, p1, La3/g;->e:Ljava/lang/String;
+
+    .line 249
+    .line 250
+    iget-boolean v2, v3, Ly0/e;->L:Z
+
+    .line 251
+    .line 252
+    invoke-static {v0, p1, v2}, Ly0/e;->S0(Lp0/r0;Ljava/lang/String;Z)V
+
+    .line 253
+    .line 254
+    .line 255
+    return-object v1
+
+    .line 256
+    nop
+
+    .line 257
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

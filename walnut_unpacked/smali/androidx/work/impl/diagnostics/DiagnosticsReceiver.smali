@@ -1,6 +1,6 @@
 .class public Landroidx/work/impl/diagnostics/DiagnosticsReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "DiagnosticsReceiver.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
@@ -8,135 +8,168 @@
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method static constructor <clinit>()V
     .locals 1
 
+    .line 1
     const-string v0, "DiagnosticsRcvr"
 
-    invoke-static {v0}, Ls1/h;->e(Ljava/lang/String;)Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-static {v0}, Ln7/w;->e(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
+    .line 7
     sput-object v0, Landroidx/work/impl/diagnostics/DiagnosticsReceiver;->a:Ljava/lang/String;
 
+    .line 8
+    .line 9
     return-void
 .end method
 
 .method public constructor <init>()V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
 .method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
-    .locals 8
-
-    if-nez p2, :cond_0
-
-    return-void
+    .locals 2
 
     .line 1
-    :cond_0
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object p2
-
-    const/4 v0, 0x0
-
-    new-array v1, v0, [Ljava/lang/Throwable;
-
-    invoke-virtual {p2, v1}, Ls1/h;->a([Ljava/lang/Throwable;)V
+    const-string v0, "workerClass"
 
     .line 2
-    :try_start_0
-    invoke-static {p1}, Lt1/k;->d(Landroid/content/Context;)Lt1/k;
-
-    move-result-object v3
-
     .line 3
-    const-class p1, Landroidx/work/impl/workers/DiagnosticsWorker;
+    const-class v1, Landroidx/work/impl/workers/DiagnosticsWorker;
 
     .line 4
-    new-instance p2, Ls1/j$a;
-
-    invoke-direct {p2, p1}, Ls1/j$a;-><init>(Ljava/lang/Class;)V
-
-    invoke-virtual {p2}, Ls1/o$a;->a()Ls1/o;
-
-    move-result-object p1
-
-    check-cast p1, Ls1/j;
-
     .line 5
-    invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    if-nez p2, :cond_0
 
     .line 6
-    invoke-static {p1}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object v6
-
     .line 7
-    invoke-interface {v6}, Ljava/util/List;->isEmpty()Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
+    return-void
 
     .line 8
-    new-instance p1, Lt1/g;
-
-    const/4 v5, 0x2
-
-    const/4 v4, 0x0
-
-    const/4 v7, 0x0
-
-    move-object v2, p1
+    :cond_0
+    invoke-static {}, Ln7/w;->c()Ln7/w;
 
     .line 9
-    invoke-direct/range {v2 .. v7}, Lt1/g;-><init>(Lt1/k;Ljava/lang/String;ILjava/util/List;Ljava/util/List;)V
-
     .line 10
-    invoke-virtual {p1}, Lt1/g;->W()Ls1/k;
-
-    goto :goto_0
-
     .line 11
-    :cond_1
-    new-instance p1, Ljava/lang/IllegalArgumentException;
+    move-result-object p2
 
-    const-string p2, "enqueue needs at least one WorkRequest."
+    .line 12
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 13
+    .line 14
+    .line 15
+    :try_start_0
+    const-string p2, "context"
 
-    throw p1
+    .line 16
+    .line 17
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-static {p1}, Lo7/q;->Q(Landroid/content/Context;)Lo7/q;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+
+    .line 24
+    const-string p2, "getInstance(context)"
+
+    .line 25
+    .line 26
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 30
+    .line 31
+    .line 32
+    new-instance p2, Ln7/z;
+
+    .line 33
+    .line 34
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-direct {p2, v1}, Lah/e;-><init>(Ljava/lang/Class;)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p2}, Lah/e;->b()Ln7/k0;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p2
+
+    .line 44
+    check-cast p2, Ln7/a0;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1, p2}, Ln7/j0;->q(Ln7/a0;)V
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 47
+    .line 48
+    .line 49
+    return-void
+
+    .line 50
     :catch_0
     move-exception p1
 
-    .line 12
-    invoke-static {}, Ls1/h;->c()Ls1/h;
+    .line 51
+    invoke-static {}, Ln7/w;->c()Ln7/w;
 
+    .line 52
+    .line 53
+    .line 54
     move-result-object p2
 
-    sget-object v1, Landroidx/work/impl/diagnostics/DiagnosticsReceiver;->a:Ljava/lang/String;
+    .line 55
+    sget-object v0, Landroidx/work/impl/diagnostics/DiagnosticsReceiver;->a:Ljava/lang/String;
 
-    const/4 v2, 0x1
+    .line 56
+    .line 57
+    const-string v1, "WorkManager is not initialized"
 
-    new-array v2, v2, [Ljava/lang/Throwable;
+    .line 58
+    .line 59
+    invoke-virtual {p2, v0, v1, p1}, Ln7/w;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    aput-object p1, v2, v0
-
-    const-string p1, "WorkManager is not initialized"
-
-    invoke-virtual {p2, v1, p1, v2}, Ls1/h;->b(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
-
-    :goto_0
+    .line 60
+    .line 61
+    .line 62
     return-void
 .end method

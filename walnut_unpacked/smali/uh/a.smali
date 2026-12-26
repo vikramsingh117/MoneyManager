@@ -1,540 +1,249 @@
-.class public final Luh/a;
+.class public final synthetic Luh/a;
 .super Ljava/lang/Object;
-.source "CompositeDisposable.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Luh/b;
-.implements Lwh/b;
+.implements Lkotlin/jvm/functions/Function0;
 
 
 # instance fields
-.field public p:Lji/i;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lji/i<",
-            "Luh/b;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic d:I
 
-.field public volatile q:Z
+.field public final synthetic e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;I)V
     .locals 0
 
+    .line 1
+    iput p2, p0, Luh/a;->d:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Luh/a;->e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
+
+    .line 4
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Luh/b;)Z
-    .locals 7
-
-    const-string v0, "disposables is null"
+.method public final invoke()Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    iget v0, p0, Luh/a;->d:I
 
     .line 2
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    return v1
-
     .line 3
-    :cond_0
-    monitor-enter p0
+    iget-object v1, p0, Luh/a;->e:Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;
 
     .line 4
-    :try_start_0
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    if-eqz v0, :cond_1
-
     .line 5
-    monitor-exit p0
-
-    return v1
+    packed-switch v0, :pswitch_data_0
 
     .line 6
-    :cond_1
-    iget-object v0, p0, Luh/a;->p:Lji/i;
-
-    if-eqz v0, :cond_6
-
     .line 7
-    iget-object v2, v0, Lji/i;->d:[Ljava/lang/Object;
-
     .line 8
-    iget v3, v0, Lji/i;->a:I
+    sget v0, Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;->X:I
 
     .line 9
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
-
-    move-result v4
-
-    invoke-static {v4}, Lji/i;->b(I)I
-
-    move-result v4
-
-    and-int/2addr v4, v3
-
     .line 10
-    aget-object v5, v2, v4
-
-    const/4 v6, 0x1
-
-    if-nez v5, :cond_2
-
-    goto :goto_0
+    const v0, 0x7f13030f
 
     .line 11
-    :cond_2
-    invoke-virtual {v5, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_3
-
     .line 12
-    invoke-virtual {v0, v4, v2, v3}, Lji/i;->c(I[Ljava/lang/Object;I)V
-
-    goto :goto_1
-
-    :cond_3
-    add-int/2addr v4, v6
-
-    and-int/2addr v4, v3
-
     .line 13
-    aget-object v5, v2, v4
-
-    if-nez v5, :cond_4
-
-    :goto_0
-    const/4 p1, 0x0
-
-    goto :goto_2
+    invoke-virtual {v1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     .line 14
-    :cond_4
-    invoke-virtual {v5, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_3
-
     .line 15
-    invoke-virtual {v0, v4, v2, v3}, Lji/i;->c(I[Ljava/lang/Object;I)V
-
-    :goto_1
-    const/4 p1, 0x1
-
-    :goto_2
-    if-nez p1, :cond_5
-
-    goto :goto_3
-
     .line 16
-    :cond_5
-    monitor-exit p0
-
-    return v6
+    move-result-object v0
 
     .line 17
-    :cond_6
-    :goto_3
-    monitor-exit p0
-
-    return v1
-
-    :catchall_0
-    move-exception p1
+    const v2, 0x7f13030e
 
     .line 18
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 19
+    .line 20
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    throw p1
-.end method
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
 
-.method public final b(Luh/b;)Z
-    .locals 1
+    .line 24
+    const-string v3, "getString(...)"
 
-    const-string v0, "disposable is null"
+    .line 25
+    .line 26
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    .line 27
+    .line 28
+    .line 29
+    const v3, 0x7f130466
 
-    .line 2
-    iget-boolean v0, p0, Luh/a;->q:Z
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    if-nez v0, :cond_2
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v3
 
-    .line 3
-    monitor-enter p0
+    .line 36
+    const-string v4, "subTitle"
 
-    .line 4
-    :try_start_0
-    iget-boolean v0, p0, Luh/a;->q:Z
+    .line 37
+    .line 38
+    const-string v5, "title"
 
-    if-nez v0, :cond_1
+    .line 39
+    .line 40
+    invoke-static {v2, v4, v5, v0}, Lcom/google/crypto/tink/shaded/protobuf/q0;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/os/Bundle;
 
-    .line 5
-    iget-object v0, p0, Luh/a;->p:Lji/i;
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
 
-    if-nez v0, :cond_0
+    .line 44
+    const-string v4, "sub_title"
 
-    .line 6
-    new-instance v0, Lji/i;
+    .line 45
+    .line 46
+    invoke-virtual {v0, v4, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {v0}, Lji/i;-><init>()V
+    .line 47
+    .line 48
+    .line 49
+    const-string v2, "ok_button_text"
 
-    .line 7
-    iput-object v0, p0, Luh/a;->p:Lji/i;
+    .line 50
+    .line 51
+    invoke-virtual {v0, v2, v3}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 8
-    :cond_0
-    invoke-virtual {v0, p1}, Lji/i;->a(Ljava/lang/Object;)Z
+    .line 52
+    .line 53
+    .line 54
+    new-instance v2, Led/j;
 
-    const/4 p1, 0x1
+    .line 55
+    .line 56
+    invoke-direct {v2}, Led/j;-><init>()V
 
-    .line 9
-    monitor-exit p0
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v2, v0}, Landroidx/fragment/app/Fragment;->f0(Landroid/os/Bundle;)V
 
-    return p1
-
-    .line 10
-    :cond_1
-    monitor-exit p0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p1
-
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
-
-    .line 11
-    :cond_2
-    :goto_0
-    invoke-interface {p1}, Luh/b;->dispose()V
-
-    const/4 p1, 0x0
-
-    return p1
-.end method
-
-.method public final c(Luh/b;)Z
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Luh/a;->a(Luh/b;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    invoke-interface {p1}, Luh/b;->dispose()V
-
-    const/4 p1, 0x1
-
-    return p1
-
-    :cond_0
-    const/4 p1, 0x0
-
-    return p1
-.end method
-
-.method public final d()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    .line 2
-    :cond_0
-    monitor-enter p0
-
-    .line 3
-    :try_start_0
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    if-eqz v0, :cond_1
-
-    .line 4
-    monitor-exit p0
-
-    return-void
-
-    .line 5
-    :cond_1
-    iget-object v0, p0, Luh/a;->p:Lji/i;
-
-    const/4 v1, 0x0
-
-    .line 6
-    iput-object v1, p0, Luh/a;->p:Lji/i;
-
-    .line 7
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 8
-    invoke-virtual {p0, v0}, Luh/a;->e(Lji/i;)V
-
-    return-void
-
-    :catchall_0
-    move-exception v0
-
-    .line 9
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw v0
-.end method
-
-.method public final dispose()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    .line 2
-    :cond_0
-    monitor-enter p0
-
-    .line 3
-    :try_start_0
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    if-eqz v0, :cond_1
-
-    .line 4
-    monitor-exit p0
-
-    return-void
-
-    :cond_1
+    .line 60
+    .line 61
+    .line 62
     const/4 v0, 0x1
 
-    .line 5
-    iput-boolean v0, p0, Luh/a;->q:Z
-
-    .line 6
-    iget-object v0, p0, Luh/a;->p:Lji/i;
-
-    const/4 v1, 0x0
-
-    .line 7
-    iput-object v1, p0, Luh/a;->p:Lji/i;
-
-    .line 8
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 9
-    invoke-virtual {p0, v0}, Luh/a;->e(Lji/i;)V
-
-    return-void
-
-    :catchall_0
-    move-exception v0
-
-    .line 10
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw v0
-.end method
-
-.method public final e(Lji/i;)V
-    .locals 6
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lji/i<",
-            "Luh/b;",
-            ">;)V"
-        }
-    .end annotation
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 1
-    iget-object p1, p1, Lji/i;->d:[Ljava/lang/Object;
-
-    .line 2
-    array-length v1, p1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    :goto_0
-    if-ge v3, v1, :cond_3
-
-    aget-object v4, p1, v3
-
-    .line 3
-    instance-of v5, v4, Luh/b;
-
-    if-eqz v5, :cond_2
-
-    .line 4
-    :try_start_0
-    check-cast v4, Luh/b;
-
-    invoke-interface {v4}, Luh/b;->dispose()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_1
-
-    :catchall_0
-    move-exception v4
-
-    .line 5
-    invoke-static {v4}, La1/e;->P(Ljava/lang/Throwable;)V
-
-    if-nez v0, :cond_1
-
-    .line 6
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 7
-    :cond_1
-    invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    :cond_2
-    :goto_1
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_0
-
-    :cond_3
-    if-eqz v0, :cond_5
-
-    .line 8
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    move-result p1
-
-    const/4 v1, 0x1
-
-    if-ne p1, v1, :cond_4
-
-    .line 9
-    invoke-interface {v0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Throwable;
-
-    invoke-static {p1}, Lji/f;->d(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
-
-    move-result-object p1
-
-    throw p1
-
-    .line 10
-    :cond_4
-    new-instance p1, Lio/reactivex/exceptions/CompositeException;
-
-    invoke-direct {p1, v0}, Lio/reactivex/exceptions/CompositeException;-><init>(Ljava/lang/Iterable;)V
-
-    throw p1
-
-    :cond_5
-    return-void
-.end method
-
-.method public final f()I
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    return v1
-
-    .line 2
-    :cond_0
-    monitor-enter p0
-
-    .line 3
-    :try_start_0
-    iget-boolean v0, p0, Luh/a;->q:Z
-
-    if-eqz v0, :cond_1
-
-    .line 4
-    monitor-exit p0
-
-    return v1
-
-    .line 5
-    :cond_1
-    iget-object v0, p0, Luh/a;->p:Lji/i;
-
-    if-eqz v0, :cond_2
-
-    .line 6
-    iget v1, v0, Lji/i;->b:I
-
-    .line 7
-    :cond_2
-    monitor-exit p0
-
-    return v1
-
-    :catchall_0
-    move-exception v0
-
-    .line 8
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw v0
+    .line 63
+    invoke-virtual {v2, v0}, Lr5/o;->o0(Z)V
+
+    .line 64
+    .line 65
+    .line 66
+    invoke-virtual {v1}, Lr5/x;->x()Lr5/j0;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v0
+
+    .line 70
+    const-string v1, "InformationBSD"
+
+    .line 71
+    .line 72
+    invoke-virtual {v2, v0, v1}, Lr5/o;->q0(Landroidx/fragment/app/e;Ljava/lang/String;)V
+
+    .line 73
+    .line 74
+    .line 75
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 76
+    .line 77
+    return-object v0
+
+    .line 78
+    :pswitch_0
+    sget v0, Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;->X:I
+
+    .line 79
+    .line 80
+    iget-object v0, v1, Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;->W:La3/y;
+
+    .line 81
+    .line 82
+    invoke-virtual {v0}, La3/y;->getValue()Ljava/lang/Object;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v0
+
+    .line 86
+    check-cast v0, Luh/n;
+
+    .line 87
+    .line 88
+    sget-object v1, Luh/g;->y:Luh/g;
+
+    .line 89
+    .line 90
+    invoke-virtual {v0, v1}, Luh/n;->k(Lh2/c;)V
+
+    .line 91
+    .line 92
+    .line 93
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 94
+    .line 95
+    return-object v0
+
+    .line 96
+    :pswitch_1
+    sget v0, Lcom/daamitt/walnut/app/pfm/ui/sms/inboxscreen/InboxComposeActivity;->X:I
+
+    .line 97
+    .line 98
+    invoke-virtual {v1}, Landroid/app/Activity;->finish()V
+
+    .line 99
+    .line 100
+    .line 101
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 102
+    .line 103
+    return-object v0
+
+    .line 104
+    nop
+
+    .line 105
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

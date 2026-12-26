@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="wrap_content">
-        <androidx.cardview.widget.CardView android:id="@id/ASLPromotionsCV" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="4.0dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="2.0dp" app:cardElevation="1.5dp" />
-    </androidx.coordinatorlayout.widget.CoordinatorLayout>
-</LinearLayout>

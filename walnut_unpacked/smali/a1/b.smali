@@ -1,129 +1,148 @@
-.class public final La1/b;
+.class public final synthetic La1/b;
 .super Ljava/lang/Object;
-.source "ChannelManager.kt"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements La1/a;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "La1/a<",
-        "TT;>;"
-    }
-.end annotation
+.implements Lkotlin/jvm/functions/Function2;
 
 
 # instance fields
-.field public final p:Ljava/util/ArrayDeque;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/ArrayDeque<",
-            "La1/c$c$b$c<",
-            "TT;>;>;"
-        }
-    .end annotation
-.end field
+.field public final synthetic d:La1/s;
 
-.field public final q:I
+.field public final synthetic e:Z
+
+.field public final synthetic i:Lm3/j;
+
+.field public final synthetic v:Z
+
+.field public final synthetic w:J
+
+.field public final synthetic x:F
+
+.field public final synthetic y:Lq1/q;
+
+.field public final synthetic z:I
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 2
+.method public synthetic constructor <init>(La1/s;ZLm3/j;ZJFLq1/q;I)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, La1/b;->q:I
-
     .line 2
-    new-instance v0, Ljava/util/ArrayDeque;
+    .line 3
+    .line 4
+    iput-object p1, p0, La1/b;->d:La1/s;
 
-    const/16 v1, 0xa
+    .line 5
+    .line 6
+    iput-boolean p2, p0, La1/b;->e:Z
 
-    if-le p1, v1, :cond_0
+    .line 7
+    .line 8
+    iput-object p3, p0, La1/b;->i:Lm3/j;
 
-    const/16 p1, 0xa
+    .line 9
+    .line 10
+    iput-boolean p4, p0, La1/b;->v:Z
 
-    :cond_0
-    invoke-direct {v0, p1}, Ljava/util/ArrayDeque;-><init>(I)V
+    .line 11
+    .line 12
+    iput-wide p5, p0, La1/b;->w:J
 
-    iput-object v0, p0, La1/b;->p:Ljava/util/ArrayDeque;
+    .line 13
+    .line 14
+    iput p7, p0, La1/b;->x:F
 
+    .line 15
+    .line 16
+    iput-object p8, p0, La1/b;->y:Lq1/q;
+
+    .line 17
+    .line 18
+    iput p9, p0, La1/b;->z:I
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(La1/c$c$b$c;)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "La1/c$c$b$c<",
-            "TT;>;)V"
-        }
-    .end annotation
-
-    const-string v0, "item"
-
-    invoke-static {p1, v0}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
 
     .line 1
-    :goto_0
-    iget-object v0, p0, La1/b;->p:Ljava/util/ArrayDeque;
+    move-object v8, p1
 
     .line 2
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->size()I
-
-    move-result v0
-
-    iget v1, p0, La1/b;->q:I
-
-    if-lt v0, v1, :cond_0
+    check-cast v8, Le1/p;
 
     .line 3
-    iget-object v0, p0, La1/b;->p:Ljava/util/ArrayDeque;
-
     .line 4
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->pollFirst()Ljava/lang/Object;
-
-    goto :goto_0
+    check-cast p2, Ljava/lang/Integer;
 
     .line 5
-    :cond_0
-    iget-object v0, p0, La1/b;->p:Ljava/util/ArrayDeque;
-
     .line 6
-    invoke-virtual {v0, p1}, Ljava/util/ArrayDeque;->offerLast(Ljava/lang/Object;)Z
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    return-void
-.end method
+    .line 7
+    .line 8
+    .line 9
+    iget p1, p0, La1/b;->z:I
 
-.method public final c()Ljava/util/Collection;
-    .locals 1
+    .line 10
+    .line 11
+    or-int/lit8 p1, p1, 0x1
 
-    iget-object v0, p0, La1/b;->p:Ljava/util/ArrayDeque;
+    .line 12
+    .line 13
+    invoke-static {p1}, Le1/b;->u(I)I
 
-    return-object v0
-.end method
+    .line 14
+    .line 15
+    .line 16
+    move-result v9
 
-.method public final isEmpty()Z
-    .locals 1
+    .line 17
+    iget-object v0, p0, La1/b;->d:La1/s;
 
-    .line 1
-    iget-object v0, p0, La1/b;->p:Ljava/util/ArrayDeque;
+    .line 18
+    .line 19
+    iget-boolean v1, p0, La1/b;->e:Z
 
-    .line 2
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->isEmpty()Z
+    .line 20
+    .line 21
+    iget-object v2, p0, La1/b;->i:Lm3/j;
 
-    move-result v0
+    .line 22
+    .line 23
+    iget-boolean v3, p0, La1/b;->v:Z
 
-    return v0
+    .line 24
+    .line 25
+    iget-wide v4, p0, La1/b;->w:J
+
+    .line 26
+    .line 27
+    iget v6, p0, La1/b;->x:F
+
+    .line 28
+    .line 29
+    iget-object v7, p0, La1/b;->y:Lq1/q;
+
+    .line 30
+    .line 31
+    invoke-static/range {v0 .. v9}, La1/v1;->d(La1/s;ZLm3/j;ZJFLq1/q;Le1/p;I)V
+
+    .line 32
+    .line 33
+    .line 34
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 35
+    .line 36
+    return-object p1
 .end method

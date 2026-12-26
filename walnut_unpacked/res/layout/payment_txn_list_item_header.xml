@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<TextView android:textSize="@dimen/MedText" android:gravity="center_vertical" android:id="@id/STLIHeader" android:background="@drawable/top_bordered_white_bg" android:paddingLeft="16.0dp" android:layout_width="match_parent" android:layout_height="60.0dp" android:textAllCaps="true"
-  xmlns:android="http://schemas.android.com/apk/res/android" />

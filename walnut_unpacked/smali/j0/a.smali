@@ -1,35 +1,99 @@
 .class public final Lj0/a;
 .super Ljava/lang/Object;
-.source "PathInterpolatorCompat.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# instance fields
+.field public final a:I
 
 
 # direct methods
-.method public static a(FF)Landroid/view/animation/PathInterpolator;
-    .locals 1
+.method public constructor <init>(I)V
+    .locals 0
 
-    new-instance v0, Landroid/view/animation/PathInterpolator;
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0, p0, p1}, Landroid/view/animation/PathInterpolator;-><init>(FF)V
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Lj0/a;->a:I
 
-    return-object v0
+    .line 5
+    .line 6
+    if-lez p1, :cond_0
+
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "Provided count should be larger than zero"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lf0/a;->a(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
 .end method
 
-.method public static b(FFFF)Landroid/view/animation/PathInterpolator;
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
-    new-instance v0, Landroid/view/animation/PathInterpolator;
+    .line 1
+    instance-of v0, p1, Lj0/a;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
 
-    return-object v0
+    .line 4
+    .line 5
+    check-cast p1, Lj0/a;
+
+    .line 6
+    .line 7
+    iget p1, p1, Lj0/a;->a:I
+
+    .line 8
+    .line 9
+    iget v0, p0, Lj0/a;->a:I
+
+    .line 10
+    .line 11
+    if-ne v0, p1, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p1, 0x1
+
+    .line 14
+    return p1
+
+    .line 15
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 16
+    return p1
 .end method
 
-.method public static c(Landroid/graphics/Path;)Landroid/view/animation/PathInterpolator;
+.method public final hashCode()I
     .locals 1
 
-    new-instance v0, Landroid/view/animation/PathInterpolator;
+    .line 1
+    iget v0, p0, Lj0/a;->a:I
 
-    invoke-direct {v0, p0}, Landroid/view/animation/PathInterpolator;-><init>(Landroid/graphics/Path;)V
+    .line 2
+    .line 3
+    neg-int v0, v0
 
-    return-object v0
+    .line 4
+    return v0
 .end method

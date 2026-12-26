@@ -1,1025 +1,776 @@
 .class public final Lw1/b;
 .super Ljava/lang/Object;
-.source "SystemJobScheduler.java"
-
-# interfaces
-.implements Lt1/e;
-
-
-# static fields
-.field public static final t:Ljava/lang/String;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final p:Landroid/content/Context;
-
-.field public final q:Landroid/app/job/JobScheduler;
-
-.field public final r:Lt1/k;
-
-.field public final s:Lw1/a;
+.field public final a:J
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    const-string v0, "SystemJobScheduler"
-
-    invoke-static {v0}, Ls1/h;->e(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, Lw1/b;->t:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Lt1/k;)V
-    .locals 2
-
-    const-string v0, "jobscheduler"
+.method public synthetic constructor <init>(J)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/app/job/JobScheduler;
-
-    new-instance v1, Lw1/a;
-
-    invoke-direct {v1, p1}, Lw1/a;-><init>(Landroid/content/Context;)V
-
-    .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
     .line 3
-    iput-object p1, p0, Lw1/b;->p:Landroid/content/Context;
-
     .line 4
-    iput-object p2, p0, Lw1/b;->r:Lt1/k;
+    iput-wide p1, p0, Lw1/b;->a:J
 
     .line 5
-    iput-object v0, p0, Lw1/b;->q:Landroid/app/job/JobScheduler;
-
     .line 6
-    iput-object v1, p0, Lw1/b;->s:Lw1/a;
-
     return-void
 .end method
 
-.method public static a(Landroid/app/job/JobScheduler;I)V
+.method public static a(FIJ)J
     .locals 6
 
     .line 1
-    :try_start_0
-    invoke-virtual {p0, p1}, Landroid/app/job/JobScheduler;->cancel(I)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
+    and-int/lit8 v0, p1, 0x1
 
     .line 2
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v0
-
-    sget-object v1, Lw1/b;->t:Ljava/lang/String;
-
     .line 3
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
-    move-result-object v2
-
-    const/4 v3, 0x1
-
-    new-array v4, v3, [Ljava/lang/Object;
+    const/16 v1, 0x20
 
     .line 4
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p1
-
-    const/4 v5, 0x0
-
-    aput-object p1, v4, v5
-
-    const-string p1, "Exception while trying to cancel job (%d)"
-
     .line 5
-    invoke-static {v2, p1, v4}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    new-array v2, v3, [Ljava/lang/Throwable;
-
-    aput-object p0, v2, v5
+    if-eqz v0, :cond_0
 
     .line 6
-    invoke-virtual {v0, v1, p1, v2}, Ls1/h;->b(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
+    .line 7
+    shr-long v2, p2, v1
 
-    :goto_0
-    return-void
-.end method
+    .line 8
+    .line 9
+    long-to-int v0, v2
 
-.method public static c(Landroid/content/Context;Landroid/app/job/JobScheduler;Ljava/lang/String;)Ljava/util/List;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Landroid/app/job/JobScheduler;",
-            "Ljava/lang/String;",
-            ")",
-            "Ljava/util/List<",
-            "Ljava/lang/Integer;",
-            ">;"
-        }
-    .end annotation
+    .line 10
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    .line 1
-    invoke-static {p0, p1}, Lw1/b;->e(Landroid/content/Context;Landroid/app/job/JobScheduler;)Ljava/util/List;
-
-    move-result-object p0
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x0
-
-    return-object p0
-
-    .line 2
-    :cond_0
-    new-instance p1, Ljava/util/ArrayList;
-
-    const/4 v0, 0x2
-
-    invoke-direct {p1, v0}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 3
-    check-cast p0, Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object p0
-
-    :cond_1
-    :goto_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
+    .line 11
+    .line 12
+    .line 13
     move-result v0
 
-    if-eqz v0, :cond_2
-
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/app/job/JobInfo;
-
-    .line 4
-    invoke-static {v0}, Lw1/b;->g(Landroid/app/job/JobInfo;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    .line 5
-    invoke-virtual {v0}, Landroid/app/job/JobInfo;->getId()I
-
-    move-result v0
-
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
+    .line 14
     goto :goto_0
 
-    :cond_2
-    return-object p1
-.end method
-
-.method public static e(Landroid/content/Context;Landroid/app/job/JobScheduler;)Ljava/util/List;
-    .locals 5
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Landroid/app/job/JobScheduler;",
-            ")",
-            "Ljava/util/List<",
-            "Landroid/app/job/JobInfo;",
-            ">;"
-        }
-    .end annotation
-
+    .line 15
+    :cond_0
     const/4 v0, 0x0
 
-    .line 1
-    :try_start_0
-    invoke-virtual {p1}, Landroid/app/job/JobScheduler;->getAllPendingJobs()Ljava/util/List;
-
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p1
-
-    .line 2
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v1
-
-    sget-object v2, Lw1/b;->t:Ljava/lang/String;
-
-    const/4 v3, 0x1
-
-    new-array v3, v3, [Ljava/lang/Throwable;
-
-    const/4 v4, 0x0
-
-    aput-object p1, v3, v4
-
-    const-string p1, "getAllPendingJobs() is not reliable on this device."
-
-    invoke-virtual {v1, v2, p1, v3}, Ls1/h;->b(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
-
-    move-object p1, v0
-
+    .line 16
     :goto_0
-    if-nez p1, :cond_0
+    and-int/lit8 p1, p1, 0x2
 
-    return-object v0
+    .line 17
+    .line 18
+    const-wide v2, 0xffffffffL
 
-    .line 3
-    :cond_0
-    new-instance v0, Ljava/util/ArrayList;
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    if-eqz p1, :cond_1
 
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    .line 24
+    .line 25
+    and-long p0, p2, v2
 
-    move-result v1
+    .line 26
+    .line 27
+    long-to-int p0, p0
 
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+    .line 28
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    .line 4
-    new-instance v1, Landroid/content/ComponentName;
+    .line 29
+    .line 30
+    .line 31
+    move-result p0
 
-    const-class v2, Landroidx/work/impl/background/systemjob/SystemJobService;
-
-    invoke-direct {v1, p0, v2}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 5
-    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    move-result-object p0
-
+    .line 32
     :cond_1
-    :goto_1
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
 
+    .line 33
+    .line 34
+    .line 35
     move-result p1
 
-    if-eqz p1, :cond_2
+    .line 36
+    int-to-long p1, p1
 
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    .line 37
+    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
 
-    move-result-object p1
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
 
-    check-cast p1, Landroid/app/job/JobInfo;
+    .line 41
+    int-to-long v4, p0
 
-    .line 6
-    invoke-virtual {p1}, Landroid/app/job/JobInfo;->getService()Landroid/content/ComponentName;
+    .line 42
+    shl-long p0, p1, v1
 
-    move-result-object v2
+    .line 43
+    .line 44
+    and-long p2, v4, v2
 
-    invoke-virtual {v1, v2}, Landroid/content/ComponentName;->equals(Ljava/lang/Object;)Z
+    .line 45
+    .line 46
+    or-long/2addr p0, p2
 
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    .line 7
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_2
-    return-object v0
+    .line 47
+    return-wide p0
 .end method
 
-.method public static g(Landroid/app/job/JobInfo;)Ljava/lang/String;
-    .locals 2
-
-    const-string v0, "EXTRA_WORK_SPEC_ID"
+.method public static final b(JJ)Z
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/app/job/JobInfo;->getExtras()Landroid/os/PersistableBundle;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
+    cmp-long p0, p0, p2
 
     .line 2
-    :try_start_0
-    invoke-virtual {p0, v0}, Landroid/os/BaseBundle;->containsKey(Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
     .line 3
-    invoke-virtual {p0, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+    if-nez p0, :cond_0
 
-    move-result-object p0
-    :try_end_0
-    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
+    .line 4
+    .line 5
+    const/4 p0, 0x1
 
-    return-object p0
+    .line 6
+    return p0
 
-    :catch_0
+    .line 7
     :cond_0
     const/4 p0, 0x0
 
+    .line 8
+    return p0
+.end method
+
+.method public static final c(J)F
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v0, p0, v0
+
+    .line 4
+    .line 5
+    long-to-int v0, v0
+
+    .line 6
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    const-wide v1, 0xffffffffL
+
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    and-long/2addr p0, v1
+
+    .line 16
+    long-to-int p0, p0
+
+    .line 17
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    mul-float/2addr v0, v0
+
+    .line 22
+    mul-float/2addr p0, p0
+
+    .line 23
+    add-float/2addr p0, v0
+
+    .line 24
+    float-to-double p0, p0
+
+    .line 25
+    invoke-static {p0, p1}, Ljava/lang/Math;->sqrt(D)D
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-wide p0
+
+    .line 29
+    double-to-float p0, p0
+
+    .line 30
+    return p0
+.end method
+
+.method public static final d(JJ)J
+    .locals 6
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v1, p0, v0
+
+    .line 4
+    .line 5
+    long-to-int v1, v1
+
+    .line 6
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v1
+
+    .line 10
+    shr-long v2, p2, v0
+
+    .line 11
+    .line 12
+    long-to-int v2, v2
+
+    .line 13
+    invoke-static {v2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    sub-float/2addr v1, v2
+
+    .line 18
+    const-wide v2, 0xffffffffL
+
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    and-long/2addr p0, v2
+
+    .line 24
+    long-to-int p0, p0
+
+    .line 25
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    and-long p1, p2, v2
+
+    .line 30
+    .line 31
+    long-to-int p1, p1
+
+    .line 32
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p1
+
+    .line 36
+    sub-float/2addr p0, p1
+
+    .line 37
+    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p1
+
+    .line 41
+    int-to-long p1, p1
+
+    .line 42
+    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+
+    .line 46
+    int-to-long v4, p0
+
+    .line 47
+    shl-long p0, p1, v0
+
+    .line 48
+    .line 49
+    and-long p2, v4, v2
+
+    .line 50
+    .line 51
+    or-long/2addr p0, p2
+
+    .line 52
+    return-wide p0
+.end method
+
+.method public static final e(JJ)J
+    .locals 5
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v1, p0, v0
+
+    .line 4
+    .line 5
+    long-to-int v1, v1
+
+    .line 6
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v1
+
+    .line 10
+    shr-long v2, p2, v0
+
+    .line 11
+    .line 12
+    long-to-int v2, v2
+
+    .line 13
+    invoke-static {v2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    add-float/2addr v2, v1
+
+    .line 18
+    const-wide v3, 0xffffffffL
+
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    and-long/2addr p0, v3
+
+    .line 24
+    long-to-int p0, p0
+
+    .line 25
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    and-long p1, p2, v3
+
+    .line 30
+    .line 31
+    long-to-int p1, p1
+
+    .line 32
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p1
+
+    .line 36
+    add-float/2addr p1, p0
+
+    .line 37
+    invoke-static {v2}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
+
+    .line 41
+    int-to-long p2, p0
+
+    .line 42
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+
+    .line 46
+    int-to-long p0, p0
+
+    .line 47
+    shl-long/2addr p2, v0
+
+    .line 48
+    and-long/2addr p0, v3
+
+    .line 49
+    or-long/2addr p0, p2
+
+    .line 50
+    return-wide p0
+.end method
+
+.method public static final f(FJ)J
+    .locals 6
+
+    .line 1
+    const/16 v0, 0x20
+
+    .line 2
+    .line 3
+    shr-long v1, p1, v0
+
+    .line 4
+    .line 5
+    long-to-int v1, v1
+
+    .line 6
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v1
+
+    .line 10
+    mul-float/2addr v1, p0
+
+    .line 11
+    const-wide v2, 0xffffffffL
+
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    and-long/2addr p1, v2
+
+    .line 17
+    long-to-int p1, p1
+
+    .line 18
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    mul-float/2addr p1, p0
+
+    .line 23
+    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    int-to-long v4, p0
+
+    .line 28
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result p0
+
+    .line 32
+    int-to-long p0, p0
+
+    .line 33
+    shl-long v0, v4, v0
+
+    .line 34
+    .line 35
+    and-long/2addr p0, v2
+
+    .line 36
+    or-long/2addr p0, v0
+
+    .line 37
+    return-wide p0
+.end method
+
+.method public static g(J)Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    const-wide v0, 0x7fffffff7fffffffL
+
+    .line 2
+    .line 3
+    .line 4
+    .line 5
+    .line 6
+    and-long/2addr v0, p0
+
+    .line 7
+    const-wide v2, 0x7fc000007fc00000L    # 2.247117487993712E307
+
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    cmp-long v0, v0, v2
+
+    .line 13
+    .line 14
+    if-eqz v0, :cond_0
+
+    .line 15
+    .line 16
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    const-string v1, "Offset("
+
+    .line 19
+    .line 20
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    const/16 v1, 0x20
+
+    .line 24
+    .line 25
+    shr-long v1, p0, v1
+
+    .line 26
+    .line 27
+    long-to-int v1, v1
+
+    .line 28
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    invoke-static {v1}, Lw7/f;->n0(F)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v1
+
+    .line 36
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    .line 39
+    const-string v1, ", "
+
+    .line 40
+    .line 41
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    const-wide v1, 0xffffffffL
+
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    and-long/2addr p0, v1
+
+    .line 50
+    long-to-int p0, p0
+
+    .line 51
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 52
+    .line 53
+    .line 54
+    move-result p0
+
+    .line 55
+    invoke-static {p0}, Lw7/f;->n0(F)Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p0
+
+    .line 59
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 60
+    .line 61
+    .line 62
+    const/16 p0, 0x29
+
+    .line 63
+    .line 64
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object p0
+
+    .line 71
+    return-object p0
+
+    .line 72
+    :cond_0
+    const-string p0, "Offset.Unspecified"
+
+    .line 73
+    .line 74
     return-object p0
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/String;)V
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lw1/b;->p:Landroid/content/Context;
-
-    iget-object v1, p0, Lw1/b;->q:Landroid/app/job/JobScheduler;
-
-    invoke-static {v0, v1, p1}, Lw1/b;->c(Landroid/content/Context;Landroid/app/job/JobScheduler;Ljava/lang/String;)Ljava/util/List;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
+    instance-of v0, p1, Lw1/b;
 
     .line 2
-    check-cast v0, Ljava/util/ArrayList;
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
     .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Integer;
-
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
-
-    move-result v1
+    if-nez v0, :cond_0
 
     .line 4
-    iget-object v2, p0, Lw1/b;->q:Landroid/app/job/JobScheduler;
-
-    invoke-static {v2, v1}, Lw1/b;->a(Landroid/app/job/JobScheduler;I)V
-
+    .line 5
     goto :goto_0
 
-    .line 5
+    .line 6
     :cond_0
-    iget-object v0, p0, Lw1/b;->r:Lt1/k;
-
-    .line 6
-    iget-object v0, v0, Lt1/k;->c:Landroidx/work/impl/WorkDatabase;
+    check-cast p1, Lw1/b;
 
     .line 7
-    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->q()Lb2/h;
-
-    move-result-object v0
-
     .line 8
-    check-cast v0, Lb2/i;
-
-    invoke-virtual {v0, p1}, Lb2/i;->c(Ljava/lang/String;)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final varargs d([Lb2/o;)V
-    .locals 10
-
-    .line 1
-    iget-object v0, p0, Lw1/b;->r:Lt1/k;
-
-    .line 2
-    iget-object v0, v0, Lt1/k;->c:Landroidx/work/impl/WorkDatabase;
-
-    .line 3
-    new-instance v1, Lc2/e;
-
-    invoke-direct {v1, v0}, Lc2/e;-><init>(Landroidx/work/impl/WorkDatabase;)V
-
-    .line 4
-    array-length v2, p1
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    :goto_0
-    if-ge v4, v2, :cond_7
-
-    aget-object v5, p1, v4
-
-    .line 5
-    invoke-virtual {v0}, Lc1/i0;->c()V
-
-    .line 6
-    :try_start_0
-    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->t()Lb2/p;
-
-    move-result-object v6
-
-    iget-object v7, v5, Lb2/o;->a:Ljava/lang/String;
-
-    check-cast v6, Lb2/q;
-
-    invoke-virtual {v6, v7}, Lb2/q;->h(Ljava/lang/String;)Lb2/o;
-
-    move-result-object v6
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    const-string v7, "Skipping scheduling "
-
-    if-nez v6, :cond_0
-
-    .line 7
-    :try_start_1
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v6
-
-    sget-object v8, Lw1/b;->t:Ljava/lang/String;
-
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v5, v5, Lb2/o;->a:Ljava/lang/String;
-
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v5, " because it\'s no longer in the DB"
-
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    new-array v7, v3, [Ljava/lang/Throwable;
-
-    invoke-virtual {v6, v8, v5, v7}, Ls1/h;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
-
-    .line 8
-    invoke-virtual {v0}, Lc1/i0;->m()V
-
-    goto/16 :goto_3
+    iget-wide v0, p1, Lw1/b;->a:J
 
     .line 9
-    :cond_0
-    iget-object v6, v6, Lb2/o;->b:Ls1/m;
-
-    sget-object v8, Ls1/m;->p:Ls1/m;
-
-    if-eq v6, v8, :cond_1
-
     .line 10
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v6
-
-    sget-object v8, Lw1/b;->t:Ljava/lang/String;
-
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v5, v5, Lb2/o;->a:Ljava/lang/String;
-
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v5, " because it is no longer enqueued"
-
-    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    new-array v7, v3, [Ljava/lang/Throwable;
-
-    invoke-virtual {v6, v8, v5, v7}, Ls1/h;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
+    iget-wide v2, p0, Lw1/b;->a:J
 
     .line 11
-    invoke-virtual {v0}, Lc1/i0;->m()V
-
-    goto/16 :goto_3
-
     .line 12
-    :cond_1
-    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->q()Lb2/h;
-
-    move-result-object v6
-
-    iget-object v7, v5, Lb2/o;->a:Ljava/lang/String;
+    cmp-long p1, v2, v0
 
     .line 13
-    check-cast v6, Lb2/i;
-
-    invoke-virtual {v6, v7}, Lb2/i;->a(Ljava/lang/String;)Lb2/g;
-
-    move-result-object v6
-
-    if-eqz v6, :cond_2
-
     .line 14
-    iget v7, v6, Lb2/g;->b:I
-
-    goto :goto_1
-
-    :cond_2
-    iget-object v7, p0, Lw1/b;->r:Lt1/k;
+    if-eqz p1, :cond_1
 
     .line 15
-    iget-object v7, v7, Lt1/k;->b:Landroidx/work/a;
-
     .line 16
-    invoke-static {v7}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v7, p0, Lw1/b;->r:Lt1/k;
+    :goto_0
+    const/4 p1, 0x0
 
     .line 17
-    iget-object v7, v7, Lt1/k;->b:Landroidx/work/a;
+    return p1
 
     .line 18
-    iget v7, v7, Landroidx/work/a;->g:I
+    :cond_1
+    const/4 p1, 0x1
 
     .line 19
-    invoke-virtual {v1, v7}, Lc2/e;->b(I)I
-
-    move-result v7
-
-    :goto_1
-    if-nez v6, :cond_3
-
-    .line 20
-    new-instance v6, Lb2/g;
-
-    iget-object v8, v5, Lb2/o;->a:Ljava/lang/String;
-
-    invoke-direct {v6, v8, v7}, Lb2/g;-><init>(Ljava/lang/String;I)V
-
-    .line 21
-    iget-object v8, p0, Lw1/b;->r:Lt1/k;
-
-    .line 22
-    iget-object v8, v8, Lt1/k;->c:Landroidx/work/impl/WorkDatabase;
-
-    .line 23
-    invoke-virtual {v8}, Landroidx/work/impl/WorkDatabase;->q()Lb2/h;
-
-    move-result-object v8
-
-    .line 24
-    check-cast v8, Lb2/i;
-
-    invoke-virtual {v8, v6}, Lb2/i;->b(Lb2/g;)V
-
-    .line 25
-    :cond_3
-    invoke-virtual {p0, v5, v7}, Lw1/b;->h(Lb2/o;I)V
-
-    .line 26
-    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v8, 0x17
-
-    if-ne v6, v8, :cond_6
-
-    .line 27
-    iget-object v6, p0, Lw1/b;->p:Landroid/content/Context;
-
-    iget-object v8, p0, Lw1/b;->q:Landroid/app/job/JobScheduler;
-
-    iget-object v9, v5, Lb2/o;->a:Ljava/lang/String;
-
-    invoke-static {v6, v8, v9}, Lw1/b;->c(Landroid/content/Context;Landroid/app/job/JobScheduler;Ljava/lang/String;)Ljava/util/List;
-
-    move-result-object v6
-
-    if-eqz v6, :cond_6
-
-    .line 28
-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v7
-
-    check-cast v6, Ljava/util/ArrayList;
-
-    invoke-virtual {v6, v7}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
-
-    move-result v7
-
-    if-ltz v7, :cond_4
-
-    .line 29
-    invoke-virtual {v6, v7}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 30
-    :cond_4
-    invoke-virtual {v6}, Ljava/util/ArrayList;->isEmpty()Z
-
-    move-result v7
-
-    if-nez v7, :cond_5
-
-    .line 31
-    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, Ljava/lang/Integer;
-
-    invoke-virtual {v6}, Ljava/lang/Integer;->intValue()I
-
-    move-result v6
-
-    goto :goto_2
-
-    .line 32
-    :cond_5
-    iget-object v6, p0, Lw1/b;->r:Lt1/k;
-
-    .line 33
-    iget-object v6, v6, Lt1/k;->b:Landroidx/work/a;
-
-    .line 34
-    invoke-static {v6}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v6, p0, Lw1/b;->r:Lt1/k;
-
-    .line 35
-    iget-object v6, v6, Lt1/k;->b:Landroidx/work/a;
-
-    .line 36
-    iget v6, v6, Landroidx/work/a;->g:I
-
-    .line 37
-    invoke-virtual {v1, v6}, Lc2/e;->b(I)I
-
-    move-result v6
-
-    .line 38
-    :goto_2
-    invoke-virtual {p0, v5, v6}, Lw1/b;->h(Lb2/o;I)V
-
-    .line 39
-    :cond_6
-    invoke-virtual {v0}, Lc1/i0;->m()V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 40
-    :goto_3
-    invoke-virtual {v0}, Lc1/i0;->i()V
-
-    add-int/lit8 v4, v4, 0x1
-
-    goto/16 :goto_0
-
-    :catchall_0
-    move-exception p1
-
-    invoke-virtual {v0}, Lc1/i0;->i()V
-
-    .line 41
-    throw p1
-
-    :cond_7
-    return-void
+    return p1
 .end method
 
-.method public final f()Z
-    .locals 1
+.method public final hashCode()I
+    .locals 2
 
-    const/4 v0, 0x1
+    .line 1
+    iget-wide v0, p0, Lw1/b;->a:J
 
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
     return v0
 .end method
 
-.method public final h(Lb2/o;I)V
-    .locals 8
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lw1/b;->s:Lw1/a;
-
-    invoke-virtual {v0, p1, p2}, Lw1/a;->a(Lb2/o;I)Landroid/app/job/JobInfo;
-
-    move-result-object v0
+    iget-wide v0, p0, Lw1/b;->a:J
 
     .line 2
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v1
-
-    sget-object v2, Lw1/b;->t:Ljava/lang/String;
-
-    const/4 v3, 0x2
-
-    new-array v4, v3, [Ljava/lang/Object;
-
-    iget-object v5, p1, Lb2/o;->a:Ljava/lang/String;
-
-    const/4 v6, 0x0
-
-    aput-object v5, v4, v6
-
     .line 3
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v5
-
-    const/4 v7, 0x1
-
-    aput-object v5, v4, v7
-
-    const-string v5, "Scheduling work ID %s Job ID %s"
-
-    invoke-static {v5, v4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    new-array v4, v6, [Ljava/lang/Throwable;
+    invoke-static {v0, v1}, Lw1/b;->g(J)Ljava/lang/String;
 
     .line 4
-    invoke-virtual {v1, v4}, Ls1/h;->a([Ljava/lang/Throwable;)V
-
     .line 5
-    :try_start_0
-    iget-object v1, p0, Lw1/b;->q:Landroid/app/job/JobScheduler;
-
-    invoke-virtual {v1, v0}, Landroid/app/job/JobScheduler;->schedule(Landroid/app/job/JobInfo;)I
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
     .line 6
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
     move-result-object v0
-
-    const-string v1, "Unable to schedule work ID %s"
-
-    new-array v4, v7, [Ljava/lang/Object;
-
-    iget-object v5, p1, Lb2/o;->a:Ljava/lang/String;
-
-    aput-object v5, v4, v6
 
     .line 7
-    invoke-static {v1, v4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    new-array v4, v6, [Ljava/lang/Throwable;
-
-    invoke-virtual {v0, v2, v1, v4}, Ls1/h;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
-
-    .line 8
-    iget-boolean v0, p1, Lb2/o;->q:Z
-
-    if-eqz v0, :cond_0
-
-    iget v0, p1, Lb2/o;->r:I
-
-    if-ne v0, v7, :cond_0
-
-    .line 9
-    iput-boolean v6, p1, Lb2/o;->q:Z
-
-    const-string v0, "Scheduling a non-expedited job (work ID %s)"
-
-    new-array v1, v7, [Ljava/lang/Object;
-
-    .line 10
-    iget-object v2, p1, Lb2/o;->a:Ljava/lang/String;
-
-    aput-object v2, v1, v6
-
-    invoke-static {v0, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 11
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v0
-
-    new-array v1, v6, [Ljava/lang/Throwable;
-
-    invoke-virtual {v0, v1}, Ls1/h;->a([Ljava/lang/Throwable;)V
-
-    .line 12
-    invoke-virtual {p0, p1, p2}, Lw1/b;->h(Lb2/o;I)V
-    :try_end_0
-    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p2
-
-    .line 13
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v0
-
-    sget-object v1, Lw1/b;->t:Ljava/lang/String;
-
-    new-array v2, v7, [Ljava/lang/Object;
-
-    aput-object p1, v2, v6
-
-    const-string p1, "Unable to schedule %s"
-
-    invoke-static {p1, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    new-array v2, v7, [Ljava/lang/Throwable;
-
-    aput-object p2, v2, v6
-
-    invoke-virtual {v0, v1, p1, v2}, Ls1/h;->b(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
-
-    :cond_0
-    :goto_0
-    return-void
-
-    :catch_0
-    move-exception p1
-
-    .line 14
-    iget-object p2, p0, Lw1/b;->p:Landroid/content/Context;
-
-    iget-object v0, p0, Lw1/b;->q:Landroid/app/job/JobScheduler;
-
-    invoke-static {p2, v0}, Lw1/b;->e(Landroid/content/Context;Landroid/app/job/JobScheduler;)Ljava/util/List;
-
-    move-result-object p2
-
-    if-eqz p2, :cond_1
-
-    .line 15
-    check-cast p2, Ljava/util/ArrayList;
-
-    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
-
-    move-result p2
-
-    goto :goto_1
-
-    :cond_1
-    const/4 p2, 0x0
-
-    .line 16
-    :goto_1
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
-    move-result-object v0
-
-    const/4 v1, 0x3
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    .line 17
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    aput-object p2, v1, v6
-
-    iget-object p2, p0, Lw1/b;->r:Lt1/k;
-
-    .line 18
-    iget-object p2, p2, Lt1/k;->c:Landroidx/work/impl/WorkDatabase;
-
-    .line 19
-    invoke-virtual {p2}, Landroidx/work/impl/WorkDatabase;->t()Lb2/p;
-
-    move-result-object p2
-
-    check-cast p2, Lb2/q;
-
-    invoke-virtual {p2}, Lb2/q;->e()Ljava/util/List;
-
-    move-result-object p2
-
-    check-cast p2, Ljava/util/ArrayList;
-
-    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
-
-    move-result p2
-
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    aput-object p2, v1, v7
-
-    iget-object p2, p0, Lw1/b;->r:Lt1/k;
-
-    .line 20
-    iget-object p2, p2, Lt1/k;->b:Landroidx/work/a;
-
-    .line 21
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v4, 0x17
-
-    if-ne v2, v4, :cond_2
-
-    .line 22
-    iget p2, p2, Landroidx/work/a;->h:I
-
-    div-int/2addr p2, v3
-
-    goto :goto_2
-
-    .line 23
-    :cond_2
-    iget p2, p2, Landroidx/work/a;->h:I
-
-    .line 24
-    :goto_2
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    aput-object p2, v1, v3
-
-    const-string p2, "JobScheduler 100 job limit exceeded.  We count %d WorkManager jobs in JobScheduler; we have %d tracked jobs in our DB; our Configuration limit is %d."
-
-    .line 25
-    invoke-static {v0, p2, v1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p2
-
-    .line 26
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v0
-
-    sget-object v1, Lw1/b;->t:Ljava/lang/String;
-
-    new-array v2, v6, [Ljava/lang/Throwable;
-
-    invoke-virtual {v0, v1, p2, v2}, Ls1/h;->b(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Throwable;)V
-
-    .line 27
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    invoke-direct {v0, p2, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw v0
+    return-object v0
 .end method

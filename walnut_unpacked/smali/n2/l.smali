@@ -1,130 +1,151 @@
 .class public final Ln2/l;
 .super Ljava/lang/Object;
-.source "ShapeData.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# instance fields
-.field public final a:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Ll2/a;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public b:Landroid/graphics/PointF;
-
-.field public c:Z
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, Ln2/l;->a:Ljava/util/ArrayList;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/graphics/PointF;ZLjava/util/List;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/graphics/PointF;",
-            "Z",
-            "Ljava/util/List<",
-            "Ll2/a;",
-            ">;)V"
-        }
-    .end annotation
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    iput-object p1, p0, Ln2/l;->b:Landroid/graphics/PointF;
-
-    .line 3
-    iput-boolean p2, p0, Ln2/l;->c:Z
-
-    .line 4
-    new-instance p1, Ljava/util/ArrayList;
-
-    invoke-direct {p1, p3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
-    iput-object p1, p0, Ln2/l;->a:Ljava/util/ArrayList;
-
-    return-void
-.end method
+# interfaces
+.implements Ln2/j;
 
 
 # virtual methods
-.method public final a(FF)V
+.method public final a(JJ)J
+    .locals 2
+
+    .line 1
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    int-to-long p2, p2
+
+    .line 8
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    int-to-long v0, p1
+
+    .line 13
+    const/16 p1, 0x20
+
+    .line 14
+    .line 15
+    shl-long p1, p2, p1
+
+    .line 16
+    .line 17
+    const-wide p3, 0xffffffffL
+
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    and-long/2addr p3, v0
+
+    .line 23
+    or-long/2addr p1, p3
+
+    .line 24
+    sget p3, Ln2/h1;->a:I
+
+    .line 25
+    .line 26
+    return-wide p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    if-ne p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    goto :goto_1
+
+    .line 4
+    :cond_0
+    instance-of p1, p1, Ln2/l;
+
+    .line 5
+    .line 6
+    if-nez p1, :cond_1
+
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_1
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 10
+    .line 11
+    invoke-static {p1, p1}, Ljava/lang/Float;->compare(FF)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    if-eqz p1, :cond_2
+
+    .line 16
+    .line 17
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 18
+    return p1
+
+    .line 19
+    :cond_2
+    :goto_1
+    const/4 p1, 0x1
+
+    .line 20
+    return p1
+.end method
+
+.method public final hashCode()I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ln2/l;->b:Landroid/graphics/PointF;
-
-    if-nez v0, :cond_0
+    const/high16 v0, 0x3f800000    # 1.0f
 
     .line 2
-    new-instance v0, Landroid/graphics/PointF;
-
-    invoke-direct {v0}, Landroid/graphics/PointF;-><init>()V
-
-    iput-object v0, p0, Ln2/l;->b:Landroid/graphics/PointF;
-
     .line 3
-    :cond_0
-    iget-object v0, p0, Ln2/l;->b:Landroid/graphics/PointF;
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
 
-    invoke-virtual {v0, p1, p2}, Landroid/graphics/PointF;->set(FF)V
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    return-void
+    .line 7
+    return v0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 3
-
-    const-string v0, "ShapeData{numCurves="
+    .locals 1
 
     .line 1
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
+    const-string v0, "FixedScale(value=1.0)"
 
     .line 2
-    iget-object v1, p0, Ln2/l;->a:Ljava/util/ArrayList;
-
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, "closed="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-boolean v1, p0, Ln2/l;->c:Z
-
-    const/16 v2, 0x7d
-
     .line 3
-    invoke-static {v0, v1, v2}, Lcom/appsflyer/internal/e;->b(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
-
-    move-result-object v0
-
     return-object v0
 .end method

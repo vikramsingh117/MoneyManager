@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="162.0dp" android:width="138.0dp" android:viewportWidth="138.0" android:viewportHeight="162.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$pyl_platform__0" android:pathData="M0,30L69,62V162L0,130V30Z" />
+    <path android:fillColor="@drawable/$pyl_platform__1" android:pathData="M137,30L69,62V162L137,130V30Z" />
+    <path android:fillColor="@drawable/$pyl_platform__2" android:pathData="M68.71,-0L137.42,30.71L68.71,62.42L0,30.71L68.71,-0Z" />
+    <path android:fillColor="@drawable/$pyl_platform__3" android:pathData="M116,32C116,36.42 96.23,48 70,48C43.77,48 21,36.42 21,32C21,27.58 42.27,17 68.5,17C94.73,17 116,27.58 116,32Z" android:fillAlpha="0.6" />
+    <path android:fillColor="@drawable/$pyl_platform__4" android:pathData="M93,27C93,29.65 81.14,36.6 65.4,36.6C49.66,36.6 36,29.65 36,27C36,24.35 48.76,18 64.5,18C80.24,18 93,24.35 93,27Z" android:fillAlpha="0.4" />
+</vector>

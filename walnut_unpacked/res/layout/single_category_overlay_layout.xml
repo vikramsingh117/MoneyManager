@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:id="@id/SCLCatContainer" android:background="@drawable/ripple" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="70.0dp"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ImageView android:layout_gravity="center" android:id="@id/SCLCatIcon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="center" />
-    <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@android:color/tertiary_text_light" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/SCLCatName" android:paddingTop="2.0dp" android:layout_width="70.0dp" android:layout_height="wrap_content" android:singleLine="true" />
-</LinearLayout>

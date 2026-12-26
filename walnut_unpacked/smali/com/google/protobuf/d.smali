@@ -1,58 +1,188 @@
-.class public abstract Lcom/google/protobuf/d;
-.super Ljava/lang/Object;
-.source "CodedInputStream.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lcom/google/protobuf/d$a;
-    }
-.end annotation
+.class public final Lcom/google/protobuf/d;
+.super Lcom/google/protobuf/e;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public a:I
+.field public final v:I
+
+.field public final w:I
 
 
 # direct methods
-.method public constructor <init>()V
+.method public constructor <init>([BII)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/16 v0, 0x64
+    invoke-direct {p0, p1}, Lcom/google/protobuf/e;-><init>([B)V
 
     .line 2
-    iput v0, p0, Lcom/google/protobuf/d;->a:I
+    .line 3
+    .line 4
+    add-int v0, p2, p3
 
+    .line 5
+    .line 6
+    array-length p1, p1
+
+    .line 7
+    invoke-static {p2, v0, p1}, Lcom/google/protobuf/e;->d(III)I
+
+    .line 8
+    .line 9
+    .line 10
+    iput p2, p0, Lcom/google/protobuf/d;->v:I
+
+    .line 11
+    .line 12
+    iput p3, p0, Lcom/google/protobuf/d;->w:I
+
+    .line 13
+    .line 14
     return-void
 .end method
 
-.method public static a([BIIZ)Lcom/google/protobuf/d;
+
+# virtual methods
+.method public final a(I)B
+    .locals 4
+
+    .line 1
+    add-int/lit8 v0, p1, 0x1
+
+    .line 2
+    .line 3
+    iget v1, p0, Lcom/google/protobuf/d;->w:I
+
+    .line 4
+    .line 5
+    sub-int v0, v1, v0
+
+    .line 6
+    .line 7
+    or-int/2addr v0, p1
+
+    .line 8
+    if-gez v0, :cond_1
+
+    .line 9
+    .line 10
+    if-gez p1, :cond_0
+
+    .line 11
+    .line 12
+    new-instance v0, Ljava/lang/ArrayIndexOutOfBoundsException;
+
+    .line 13
+    .line 14
+    const-string v1, "Index < 0: "
+
+    .line 15
+    .line 16
+    invoke-static {p1, v1}, Lio/sentry/d;->i(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    invoke-direct {v0, p1}, Ljava/lang/ArrayIndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    throw v0
+
+    .line 24
+    :cond_0
+    new-instance v0, Ljava/lang/ArrayIndexOutOfBoundsException;
+
+    .line 25
+    .line 26
+    const-string v2, "Index > length: "
+
+    .line 27
+    .line 28
+    const-string v3, ", "
+
+    .line 29
+    .line 30
+    invoke-static {v2, v3, p1, v1}, Lio/sentry/d;->n(Ljava/lang/String;Ljava/lang/String;II)Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-direct {v0, p1}, Ljava/lang/ArrayIndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    throw v0
+
+    .line 38
+    :cond_1
+    iget v0, p0, Lcom/google/protobuf/d;->v:I
+
+    .line 39
+    .line 40
+    add-int/2addr v0, p1
+
+    .line 41
+    iget-object p1, p0, Lcom/google/protobuf/e;->e:[B
+
+    .line 42
+    .line 43
+    aget-byte p1, p1, v0
+
+    .line 44
+    .line 45
+    return p1
+.end method
+
+.method public final f()I
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/google/protobuf/d$a;
-
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/google/protobuf/d$a;-><init>([BIIZ)V
+    iget v0, p0, Lcom/google/protobuf/d;->v:I
 
     .line 2
-    :try_start_0
-    invoke-virtual {v0, p2}, Lcom/google/protobuf/d$a;->b(I)I
-    :try_end_0
-    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object v0
-
-    :catch_0
-    move-exception p0
-
     .line 3
-    new-instance p1, Ljava/lang/IllegalArgumentException;
+    return v0
+.end method
 
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/Throwable;)V
+.method public final g(I)B
+    .locals 1
 
-    throw p1
+    .line 1
+    iget v0, p0, Lcom/google/protobuf/d;->v:I
+
+    .line 2
+    .line 3
+    add-int/2addr v0, p1
+
+    .line 4
+    iget-object p1, p0, Lcom/google/protobuf/e;->e:[B
+
+    .line 5
+    .line 6
+    aget-byte p1, p1, v0
+
+    .line 7
+    .line 8
+    return p1
+.end method
+
+.method public final size()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/google/protobuf/d;->w:I
+
+    .line 2
+    .line 3
+    return v0
 .end method

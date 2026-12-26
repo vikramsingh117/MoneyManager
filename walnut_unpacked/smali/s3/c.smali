@@ -1,129 +1,93 @@
-.class public abstract Ls3/c;
-.super Ljava/lang/Object;
-.source "CustomTarget.java"
+.class public final Ls3/c;
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ls3/i;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "Ls3/i<",
-        "TT;>;"
-    }
-.end annotation
+.implements Lkotlin/jvm/functions/Function0;
 
 
 # instance fields
-.field public final p:I
+.field public final synthetic d:Ls3/m;
 
-.field public final q:I
+.field public final synthetic e:Lkotlin/jvm/functions/Function0;
 
-.field public r:Lr3/c;
+.field public final synthetic i:Ls3/q;
+
+.field public final synthetic v:Ljava/lang/String;
+
+.field public final synthetic w:Lo3/m;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(Ls3/m;Lkotlin/jvm/functions/Function0;Ls3/q;Ljava/lang/String;Lo3/m;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/high16 v0, -0x80000000
+    iput-object p1, p0, Ls3/c;->d:Ls3/m;
 
     .line 2
-    invoke-static {v0, v0}, Lv3/j;->j(II)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
     .line 3
-    iput v0, p0, Ls3/c;->p:I
+    iput-object p2, p0, Ls3/c;->e:Lkotlin/jvm/functions/Function0;
 
     .line 4
-    iput v0, p0, Ls3/c;->q:I
-
-    return-void
-
     .line 5
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    iput-object p3, p0, Ls3/c;->i:Ls3/q;
 
-    const-string v1, "Width and height must both be > 0 or Target#SIZE_ORIGINAL, but given width: -2147483648 and height: -2147483648"
+    .line 6
+    .line 7
+    iput-object p4, p0, Ls3/c;->v:Ljava/lang/String;
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 8
+    .line 9
+    iput-object p5, p0, Ls3/c;->w:Lo3/m;
 
-    throw v0
+    .line 10
+    .line 11
+    const/4 p1, 0x0
+
+    .line 12
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 0
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
 
-    return-void
-.end method
+    .line 1
+    iget-object v0, p0, Ls3/c;->v:Ljava/lang/String;
 
-.method public final b()V
-    .locals 0
+    .line 2
+    .line 3
+    iget-object v1, p0, Ls3/c;->w:Lo3/m;
 
-    return-void
-.end method
+    .line 4
+    .line 5
+    iget-object v2, p0, Ls3/c;->d:Ls3/m;
 
-.method public final c(Ls3/h;)V
-    .locals 0
+    .line 6
+    .line 7
+    iget-object v3, p0, Ls3/c;->e:Lkotlin/jvm/functions/Function0;
 
-    return-void
-.end method
+    .line 8
+    .line 9
+    iget-object v4, p0, Ls3/c;->i:Ls3/q;
 
-.method public final d(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
+    .line 10
+    .line 11
+    invoke-virtual {v2, v3, v4, v0, v1}, Ls3/m;->j(Lkotlin/jvm/functions/Function0;Ls3/q;Ljava/lang/String;Lo3/m;)V
 
-    return-void
-.end method
+    .line 12
+    .line 13
+    .line 14
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
 
-.method public final e(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final f(Ls3/h;)V
-    .locals 2
-
-    iget v0, p0, Ls3/c;->p:I
-
-    iget v1, p0, Ls3/c;->q:I
-
-    invoke-interface {p1, v0, v1}, Ls3/h;->c(II)V
-
-    return-void
-.end method
-
-.method public final g()Lr3/c;
-    .locals 1
-
-    iget-object v0, p0, Ls3/c;->r:Lr3/c;
-
+    .line 15
+    .line 16
     return-object v0
-.end method
-
-.method public final j(Lr3/c;)V
-    .locals 0
-
-    iput-object p1, p0, Ls3/c;->r:Lr3/c;
-
-    return-void
-.end method
-
-.method public final k()V
-    .locals 0
-
-    return-void
 .end method

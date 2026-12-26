@@ -1,117 +1,112 @@
-.class public abstract Lcom/google/gson/internal/q;
-.super Ljava/lang/Object;
-.source "UnsafeAllocator.java"
+.class public final Lcom/google/gson/internal/q;
+.super Lcom/google/gson/internal/t;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# instance fields
+.field public final synthetic b:Ljava/lang/reflect/Method;
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>()V
+.method public constructor <init>(Ljava/lang/reflect/Method;I)V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    return-void
-.end method
-
-.method public static a(Ljava/lang/Class;)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;)V"
-        }
-    .end annotation
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Class;->getModifiers()I
-
-    move-result v0
-
     .line 2
-    invoke-static {v0}, Ljava/lang/reflect/Modifier;->isInterface(I)Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
     .line 3
-    invoke-static {v0}, Ljava/lang/reflect/Modifier;->isAbstract(I)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
     .line 4
-    :cond_0
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
-
-    const-string v1, "Abstract class can\'t be instantiated! Class name: "
+    iput-object p1, p0, Lcom/google/gson/internal/q;->b:Ljava/lang/reflect/Method;
 
     .line 5
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
     .line 6
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    iput p2, p0, Lcom/google/gson/internal/q;->c:I
 
     .line 7
-    :cond_1
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
-
-    const-string v1, "Interface can\'t be instantiated! Interface name: "
-
     .line 8
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public abstract b(Ljava/lang/Class;)Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Ljava/lang/Class<",
-            "TT;>;)TT;"
-        }
-    .end annotation
+.method public final a(Ljava/lang/Class;)Ljava/lang/Object;
+    .locals 2
 
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
-    .end annotation
+    .line 1
+    invoke-static {p1}, Lua/o;->g(Ljava/lang/Class;)Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    iget v0, p0, Lcom/google/gson/internal/q;->c:I
+
+    .line 8
+    .line 9
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    filled-new-array {p1, v0}, [Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    iget-object v0, p0, Lcom/google/gson/internal/q;->b:Ljava/lang/reflect/Method;
+
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    invoke-virtual {v0, v1, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+
+    .line 24
+    return-object p1
+
+    .line 25
+    :cond_0
+    new-instance p1, Ljava/lang/AssertionError;
+
+    .line 26
+    .line 27
+    const-string v1, "UnsafeAllocator is used for non-instantiable type: "
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    invoke-direct {p1, v0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    throw p1
 .end method

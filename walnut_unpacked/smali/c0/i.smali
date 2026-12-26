@@ -1,104 +1,71 @@
 .class public final Lc0/i;
 .super Ljava/lang/Object;
-.source "LocaleListPlatformWrapper.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lc0/h;
+.implements Lc0/i0;
 
 
 # instance fields
-.field public final a:Landroid/os/LocaleList;
+.field public a:Ly/t;
+
+.field public final b:Lc0/e1;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Ly/t;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Landroidx/compose/foundation/gestures/a;->c:Lc0/e1;
 
     .line 2
-    check-cast p1, Landroid/os/LocaleList;
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lc0/i;->a:Landroid/os/LocaleList;
+    .line 4
+    .line 5
+    .line 6
+    iput-object p1, p0, Lc0/i;->a:Ly/t;
 
+    .line 7
+    .line 8
+    iput-object v0, p0, Lc0/i;->b:Lc0/e1;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lc0/i;->a:Landroid/os/LocaleList;
-
-    invoke-virtual {v0}, Landroid/os/LocaleList;->toLanguageTags()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final b()Ljava/lang/Object;
-    .locals 1
-
-    iget-object v0, p0, Lc0/i;->a:Landroid/os/LocaleList;
-
-    return-object v0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    iget-object v0, p0, Lc0/i;->a:Landroid/os/LocaleList;
-
-    check-cast p1, Lc0/h;
-
-    invoke-interface {p1}, Lc0/h;->b()Ljava/lang/Object;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Landroid/os/LocaleList;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    return p1
-.end method
-
-.method public final get()Ljava/util/Locale;
+.method public final a(Lc0/r1;FLkotlin/coroutines/Continuation;)Ljava/lang/Object;
     .locals 2
 
-    iget-object v0, p0, Lc0/i;->a:Landroid/os/LocaleList;
+    .line 1
+    new-instance v0, Lc0/h;
 
+    .line 2
+    .line 3
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Landroid/os/LocaleList;->get(I)Ljava/util/Locale;
+    .line 4
+    invoke-direct {v0, p2, p0, p1, v1}, Lc0/h;-><init>(FLc0/i;Lc0/r1;Lkotlin/coroutines/Continuation;)V
 
-    move-result-object v0
+    .line 5
+    .line 6
+    .line 7
+    iget-object p1, p0, Lc0/i;->b:Lc0/e1;
 
-    return-object v0
-.end method
+    .line 8
+    .line 9
+    invoke-static {p1, v0, p3}, Lyu/b0;->G(Lkotlin/coroutines/CoroutineContext;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
-.method public final hashCode()I
-    .locals 1
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
 
-    iget-object v0, p0, Lc0/i;->a:Landroid/os/LocaleList;
-
-    invoke-virtual {v0}, Landroid/os/LocaleList;->hashCode()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lc0/i;->a:Landroid/os/LocaleList;
-
-    invoke-virtual {v0}, Landroid/os/LocaleList;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
+    .line 13
+    return-object p1
 .end method

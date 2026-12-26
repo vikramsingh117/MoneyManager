@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/pl_repayments_section_background" />
+            <corners android:topLeftRadius="24.0dp" android:topRightRadius="24.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:topLeftRadius="24.0dp" android:topRightRadius="24.0dp" />
+            <gradient android:startColor="#30ffffff" android:endColor="@color/transparent" android:angle="270.0" android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

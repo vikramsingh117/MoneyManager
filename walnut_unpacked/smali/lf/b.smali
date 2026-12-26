@@ -1,48 +1,69 @@
-.class public final synthetic Llf/b;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Ljf/e;
+.class public final Llf/b;
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static final synthetic a:Llf/b;
+# instance fields
+.field public synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:Llf/c;
+
+.field public i:I
 
 
 # direct methods
-.method public static synthetic constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Llf/b;
-
-    invoke-direct {v0}, Llf/b;-><init>()V
-
-    sput-object v0, Llf/b;->a:Llf/b;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>()V
+.method public constructor <init>(Llf/c;Lfu/c;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    iput-object p1, p0, Llf/b;->e:Llf/c;
 
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    check-cast p1, Ljava/lang/String;
+    .line 1
+    iput-object p1, p0, Llf/b;->d:Ljava/lang/Object;
 
-    check-cast p2, Ljf/f;
+    .line 2
+    .line 3
+    iget p1, p0, Llf/b;->i:I
 
-    sget-object v0, Llf/e;->e:Llf/e$a;
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
-    invoke-interface {p2, p1}, Ljf/f;->d(Ljava/lang/String;)Ljf/f;
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
 
-    return-void
+    .line 8
+    iput p1, p0, Llf/b;->i:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Llf/b;->e:Llf/c;
+
+    .line 11
+    .line 12
+    invoke-static {p1, p0}, Llf/c;->j(Llf/c;Lfu/c;)Ljava/io/Serializable;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    return-object p1
 .end method

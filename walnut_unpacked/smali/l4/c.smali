@@ -1,37 +1,93 @@
-.class public final Ll4/c;
+.class public abstract Ll4/c;
 .super Ljava/lang/Object;
-.source "FcmSdkHandlerImpl.java"
-
-# interfaces
-.implements Ll4/d;
-
-
-# instance fields
-.field public final a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
-.field public final b:Landroid/content/Context;
-
-.field public final c:Lk4/b;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>(Lk4/b;Landroid/content/Context;Lcom/clevertap/android/sdk/CleverTapInstanceConfig;)V
-    .locals 0
+.method public static a(Ljava/util/List;)Ljava/lang/String;
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     .line 2
-    iput-object p2, p0, Ll4/c;->b:Landroid/content/Context;
-
     .line 3
-    iput-object p3, p0, Ll4/c;->a:Lcom/clevertap/android/sdk/CleverTapInstanceConfig;
-
     .line 4
-    iput-object p1, p0, Ll4/c;->c:Lk4/b;
+    move-result-object p0
 
     .line 5
-    invoke-static {p2}, Lx3/b0;->c(Landroid/content/Context;)Lx3/b0;
+    const/4 v0, -0x1
 
-    return-void
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    if-eqz v2, :cond_1
+
+    .line 12
+    .line 13
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
+
+    .line 17
+    check-cast v2, Landroid/content/pm/ShortcutInfo;
+
+    .line 18
+    .line 19
+    invoke-virtual {v2}, Landroid/content/pm/ShortcutInfo;->getRank()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v3
+
+    .line 23
+    if-le v3, v0, :cond_0
+
+    .line 24
+    .line 25
+    invoke-virtual {v2}, Landroid/content/pm/ShortcutInfo;->getId()Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    invoke-virtual {v2}, Landroid/content/pm/ShortcutInfo;->getRank()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v1
+
+    .line 33
+    move v4, v1
+
+    .line 34
+    move-object v1, v0
+
+    .line 35
+    move v0, v4
+
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_1
+    return-object v1
 .end method

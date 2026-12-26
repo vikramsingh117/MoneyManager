@@ -1,58 +1,59 @@
 .class public final Lr1/d;
 .super Ljava/lang/Object;
-.source "ViewPager2.java"
-
-# interfaces
-.implements Landroidx/recyclerview/widget/RecyclerView$o;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public final b(Landroid/view/View;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object p1
-
-    check-cast p1, Landroidx/recyclerview/widget/RecyclerView$n;
-
-    .line 2
-    iget v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    const/4 v1, -0x1
-
-    if-ne v0, v1, :cond_0
-
-    iget p1, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    if-ne p1, v1, :cond_0
-
-    return-void
-
-    .line 3
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string v0, "Pages must fill the whole ViewPager2 (use match_parent)"
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-.end method
-
-.method public final d(Landroid/view/View;)V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 0
 
-    return-void
+    .line 1
+    instance-of p1, p1, Lr1/d;
+
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    return p1
+
+    .line 7
+    :cond_0
+    const/4 p1, 0x1
+
+    .line 8
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "AndroidContentDataType(androidAutofillType=1)"
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

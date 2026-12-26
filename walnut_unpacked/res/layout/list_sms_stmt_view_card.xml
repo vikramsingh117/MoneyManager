@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView android:layout_width="@dimen/horizontal_card_width_default" android:layout_height="@dimen/reminders_horizontal_card_height_default" app:cardBackgroundColor="@color/pfm_cards_background_color" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:cardUseCompatPadding="true"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <include layout="@layout/internal_list_sms_stmt_view" />
-</androidx.cardview.widget.CardView>

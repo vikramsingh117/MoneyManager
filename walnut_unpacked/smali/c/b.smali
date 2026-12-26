@@ -1,26 +1,101 @@
-.class public final Lc/b;
+.class public abstract Lc/b;
 .super Ljava/lang/Object;
-.source "AlertController.java"
-
-# interfaces
-.implements Landroidx/core/widget/NestedScrollView$c;
-
-
-# instance fields
-.field public final synthetic a:Landroid/view/View;
-
-.field public final synthetic b:Landroid/view/View;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;Landroid/view/View;)V
+.method public static a(Landroid/view/accessibility/AccessibilityNodeInfo;)I
     .locals 0
 
-    iput-object p1, p0, Lc/b;->a:Landroid/view/View;
+    .line 1
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getChecked()I
 
-    iput-object p2, p0, Lc/b;->b:Landroid/view/View;
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 5
+    return p0
+.end method
 
+.method public static b(Landroid/window/BackEvent;)J
+    .locals 2
+
+    .line 1
+    const-string v0, "backEvent"
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroid/window/BackEvent;->getFrameTimeMillis()J
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-wide v0
+
+    .line 10
+    return-wide v0
+.end method
+
+.method public static c(Landroid/view/accessibility/AccessibilityNodeInfo;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getExpandedState()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static d(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getSupplementalDescription()Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static e(Landroid/view/accessibility/AccessibilityNodeInfo;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isFieldRequired()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static f(Landroid/app/ActivityOptions;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/ActivityOptions;->setAllowPassThroughOnTouchOutside(Z)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method

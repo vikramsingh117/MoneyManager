@@ -1,65 +1,50 @@
-.class public final Lq2/k;
+.class public final synthetic Lq2/k;
 .super Ljava/lang/Object;
-.source "DropShadowEffectParser.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# static fields
-.field public static final f:Lr2/c$a;
-
-.field public static final g:Lr2/c$a;
+# interfaces
+.implements Landroid/view/ViewTreeObserver$OnScrollChangedListener;
 
 
 # instance fields
-.field public a:Lm2/a;
-
-.field public b:Lm2/b;
-
-.field public c:Lm2/b;
-
-.field public d:Lm2/b;
-
-.field public e:Lm2/b;
+.field public final synthetic a:Landroidx/compose/ui/platform/AndroidComposeView;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 2
-
-    const-string v0, "ef"
+.method public synthetic constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;)V
+    .locals 0
 
     .line 1
-    filled-new-array {v0}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/k;->f:Lr2/c$a;
-
-    const-string v0, "nm"
-
-    const-string v1, "v"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    filled-new-array {v0, v1}, [Ljava/lang/String;
+    .line 3
+    .line 4
+    iput-object p1, p0, Lq2/k;->a:Landroidx/compose/ui/platform/AndroidComposeView;
 
-    move-result-object v0
-
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/k;->g:Lr2/c$a;
-
+    .line 5
+    .line 6
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+# virtual methods
+.method public final onScrollChanged()V
+    .locals 1
 
+    .line 1
+    sget-object v0, Landroidx/compose/ui/platform/AndroidComposeView;->Z0:Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lq2/k;->a:Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroidx/compose/ui/platform/AndroidComposeView;->I()V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method

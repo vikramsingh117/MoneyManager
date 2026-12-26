@@ -1,69 +1,89 @@
 .class public final Lc0/d;
 .super Ljava/lang/Object;
-.source "ExecutorCompat.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljava/util/concurrent/Executor;
-
-
-# instance fields
-.field public final p:Landroid/os/Handler;
-
-
-# direct methods
-.method public constructor <init>(Landroid/os/Handler;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    iput-object p1, p0, Lc0/d;->p:Landroid/os/Handler;
-
-    return-void
-.end method
+.implements Lc0/c;
 
 
 # virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 2
+.method public final a(FFF)F
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lc0/d;->p:Landroid/os/Handler;
+    add-float/2addr p2, p1
 
     .line 2
-    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    sub-float/2addr p2, p1
 
     .line 3
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    return-void
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
 
     .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    cmpg-float v0, p2, p3
+
+    .line 8
+    .line 9
+    if-gtz v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    goto :goto_0
+
+    .line 13
     :cond_0
-    new-instance p1, Ljava/util/concurrent/RejectedExecutionException;
+    const/4 v0, 0x0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    .line 14
+    :goto_0
+    const v1, 0x3e99999a    # 0.3f
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 15
+    .line 16
+    .line 17
+    mul-float/2addr v1, p3
 
-    iget-object v1, p0, Lc0/d;->p:Landroid/os/Handler;
+    .line 18
+    const/4 v2, 0x0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    .line 19
+    mul-float/2addr v2, p2
 
-    const-string v1, " is shutting down"
+    .line 20
+    sub-float/2addr v1, v2
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 21
+    sub-float v2, p3, v1
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 22
+    .line 23
+    if-eqz v0, :cond_1
 
-    move-result-object v0
+    .line 24
+    .line 25
+    cmpg-float v0, v2, p2
 
-    invoke-direct {p1, v0}, Ljava/util/concurrent/RejectedExecutionException;-><init>(Ljava/lang/String;)V
+    .line 26
+    .line 27
+    if-gez v0, :cond_1
 
-    throw p1
+    .line 28
+    .line 29
+    sub-float v1, p3, p2
+
+    .line 30
+    .line 31
+    :cond_1
+    sub-float/2addr p1, v1
+
+    .line 32
+    return p1
 .end method

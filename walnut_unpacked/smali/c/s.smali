@@ -1,154 +1,232 @@
-.class public final Lc/s;
-.super Ljava/lang/Object;
-.source "ResourcesFlusher.java"
+.class public Lc/s;
+.super Lfm/f;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static a:Ljava/lang/reflect/Field;
-
-.field public static b:Z
-
-.field public static c:Ljava/lang/Class;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/Class<",
-            "*>;"
-        }
-    .end annotation
-.end field
-
-.field public static d:Z
-
-.field public static e:Ljava/lang/reflect/Field;
-
-.field public static f:Z
-
-.field public static g:Ljava/lang/reflect/Field;
-
-.field public static h:Z
-
-
-# direct methods
-.method public static a(Ljava/lang/Object;)V
-    .locals 4
+# virtual methods
+.method public f0(Lc/g0;Lc/g0;Landroid/view/Window;Landroid/view/View;ZZ)V
+    .locals 1
+    .param p1    # Lc/g0;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lc/g0;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Landroid/view/Window;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Landroid/view/View;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
 
     .line 1
-    sget-boolean v0, Lc/s;->d:Z
-
-    const/4 v1, 0x1
-
-    const-string v2, "ResourcesFlusher"
-
-    if-nez v0, :cond_0
-
-    :try_start_0
-    const-string v0, "android.content.res.ThemedResourceCache"
+    const-string v0, "statusBarStyle"
 
     .line 2
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
-
-    move-result-object v0
-
-    sput-object v0, Lc/s;->c:Ljava/lang/Class;
-    :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    const-string v3, "Could not find ThemedResourceCache class"
-
     .line 3
-    invoke-static {v2, v3, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    :goto_0
-    sput-boolean v1, Lc/s;->d:Z
-
     .line 5
-    :cond_0
-    sget-object v0, Lc/s;->c:Ljava/lang/Class;
-
-    if-nez v0, :cond_1
-
-    return-void
-
     .line 6
-    :cond_1
-    sget-boolean v3, Lc/s;->f:Z
-
-    if-nez v3, :cond_2
-
-    :try_start_1
-    const-string v3, "mUnthemedEntries"
+    const-string v0, "navigationBarStyle"
 
     .line 7
-    invoke-virtual {v0, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v0
-
-    sput-object v0, Lc/s;->e:Ljava/lang/reflect/Field;
-
     .line 8
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_1 .. :try_end_1} :catch_1
-
-    goto :goto_1
-
-    :catch_1
-    move-exception v0
-
-    const-string v3, "Could not retrieve ThemedResourceCache#mUnthemedEntries field"
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    invoke-static {v2, v3, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
     .line 10
-    :goto_1
-    sput-boolean v1, Lc/s;->f:Z
-
     .line 11
-    :cond_2
-    sget-object v0, Lc/s;->e:Ljava/lang/reflect/Field;
-
-    if-nez v0, :cond_3
-
-    return-void
-
-    :cond_3
-    const/4 v1, 0x0
+    const-string v0, "window"
 
     .line 12
-    :try_start_2
-    invoke-virtual {v0, p0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Landroid/util/LongSparseArray;
-    :try_end_2
-    .catch Ljava/lang/IllegalAccessException; {:try_start_2 .. :try_end_2} :catch_2
-
-    move-object v1, p0
-
-    goto :goto_2
-
-    :catch_2
-    move-exception p0
-
-    const-string v0, "Could not retrieve value from ThemedResourceCache#mUnthemedEntries"
-
     .line 13
-    invoke-static {v2, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :goto_2
-    if-eqz v1, :cond_4
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
-    invoke-virtual {v1}, Landroid/util/LongSparseArray;->clear()V
+    .line 15
+    .line 16
+    const-string v0, "view"
 
+    .line 17
+    .line 18
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    invoke-static {p3, v0}, Lip/f0;->E(Landroid/view/Window;Z)V
+
+    .line 23
+    .line 24
+    .line 25
+    if-eqz p5, :cond_0
+
+    .line 26
+    .line 27
+    iget p1, p1, Lc/g0;->b:I
+
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    iget p1, p1, Lc/g0;->a:I
+
+    .line 31
+    .line 32
+    :goto_0
+    invoke-virtual {p3, p1}, Landroid/view/Window;->setStatusBarColor(I)V
+
+    .line 33
+    .line 34
+    .line 35
+    if-eqz p6, :cond_1
+
+    .line 36
+    .line 37
+    iget p1, p2, Lc/g0;->b:I
+
+    .line 38
+    .line 39
+    goto :goto_1
+
+    .line 40
+    :cond_1
+    iget p1, p2, Lc/g0;->a:I
+
+    .line 41
+    .line 42
+    :goto_1
+    invoke-virtual {p3, p1}, Landroid/view/Window;->setNavigationBarColor(I)V
+
+    .line 43
+    .line 44
+    .line 45
+    new-instance p1, Lmh/d;
+
+    .line 46
+    .line 47
+    invoke-direct {p1, p4}, Lmh/d;-><init>(Landroid/view/View;)V
+
+    .line 48
+    .line 49
+    .line 50
+    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 51
+    .line 52
+    const/16 p4, 0x23
+
+    .line 53
+    .line 54
+    if-lt p2, p4, :cond_2
+
+    .line 55
+    .line 56
+    new-instance p2, Ly4/x1;
+
+    .line 57
+    .line 58
+    const/4 p4, 0x1
+
+    .line 59
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 60
+    .line 61
+    .line 62
+    goto :goto_2
+
+    .line 63
+    :cond_2
+    const/16 p4, 0x1e
+
+    .line 64
+    .line 65
+    if-lt p2, p4, :cond_3
+
+    .line 66
+    .line 67
+    new-instance p2, Ly4/v1;
+
+    .line 68
+    .line 69
+    const/4 p4, 0x1
+
+    .line 70
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 71
+    .line 72
+    .line 73
+    goto :goto_2
+
+    .line 74
+    :cond_3
+    const/16 p4, 0x1a
+
+    .line 75
+    .line 76
+    if-lt p2, p4, :cond_4
+
+    .line 77
+    .line 78
+    new-instance p2, Ly4/w1;
+
+    .line 79
+    .line 80
+    const/4 p4, 0x0
+
+    .line 81
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 82
+    .line 83
+    .line 84
+    goto :goto_2
+
+    .line 85
     :cond_4
+    new-instance p2, Ly4/v1;
+
+    .line 86
+    .line 87
+    const/4 p4, 0x0
+
+    .line 88
+    invoke-direct {p2, p3, p1, p4}, Ly4/v1;-><init>(Landroid/view/Window;Lmh/d;I)V
+
+    .line 89
+    .line 90
+    .line 91
+    :goto_2
+    xor-int/lit8 p1, p5, 0x1
+
+    .line 92
+    .line 93
+    invoke-virtual {p2, p1}, Ln6/w;->F(Z)V
+
+    .line 94
+    .line 95
+    .line 96
+    xor-int/lit8 p1, p6, 0x1
+
+    .line 97
+    .line 98
+    invoke-virtual {p2, p1}, Ln6/w;->E(Z)V
+
+    .line 99
+    .line 100
+    .line 101
     return-void
 .end method

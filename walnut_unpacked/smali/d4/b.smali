@@ -1,6 +1,6 @@
 .class public final Ld4/b;
 .super Ljava/lang/Object;
-.source "GifFrame.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
@@ -10,7 +10,7 @@
 
 .field public c:I
 
-.field public d:Z
+.field public d:I
 
 .field public e:I
 
@@ -18,20 +18,8 @@
 
 .field public g:I
 
-.field public h:I
+.field public h:Z
 
-.field public i:[I
+.field public i:Z
 
 .field public j:I
-
-.field public k:Z
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method

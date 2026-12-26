@@ -1,163 +1,65 @@
-.class public abstract Lcom/bumptech/glide/load/data/l;
+.class public final Lcom/bumptech/glide/load/data/l;
 .super Ljava/lang/Object;
-.source "LocalUriFetcher.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lcom/bumptech/glide/load/data/d;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "Lcom/bumptech/glide/load/data/d<",
-        "TT;>;"
-    }
-.end annotation
+.implements Lcom/bumptech/glide/load/data/e;
 
 
 # instance fields
-.field public final p:Landroid/net/Uri;
-
-.field public final q:Landroid/content/ContentResolver;
-
-.field public r:Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "TT;"
-        }
-    .end annotation
-.end field
+.field public final a:Lia/f;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/ContentResolver;Landroid/net/Uri;)V
+.method public constructor <init>(Lia/f;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lcom/bumptech/glide/load/data/l;->q:Landroid/content/ContentResolver;
-
     .line 3
-    iput-object p2, p0, Lcom/bumptech/glide/load/data/l;->p:Landroid/net/Uri;
+    .line 4
+    iput-object p1, p0, Lcom/bumptech/glide/load/data/l;->a:Lia/f;
 
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()V
+.method public final a()Ljava/lang/Class;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/bumptech/glide/load/data/l;->r:Ljava/lang/Object;
-
-    if-eqz v0, :cond_0
+    const-class v0, Ljava/io/InputStream;
 
     .line 2
-    :try_start_0
-    invoke-virtual {p0, v0}, Lcom/bumptech/glide/load/data/l;->c(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    :catch_0
-    :cond_0
-    return-void
-.end method
-
-.method public abstract c(Ljava/lang/Object;)V
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TT;)V"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-.end method
-
-.method public final cancel()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public abstract d(Landroid/net/Uri;Landroid/content/ContentResolver;)Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/net/Uri;",
-            "Landroid/content/ContentResolver;",
-            ")TT;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/FileNotFoundException;
-        }
-    .end annotation
-.end method
-
-.method public final e()Lz2/a;
-    .locals 1
-
-    sget-object v0, Lz2/a;->p:Lz2/a;
-
+    .line 3
     return-object v0
 .end method
 
-.method public final f(Lcom/bumptech/glide/j;Lcom/bumptech/glide/load/data/d$a;)V
+.method public final b(Ljava/lang/Object;)Lcom/bumptech/glide/load/data/f;
     .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/bumptech/glide/j;",
-            "Lcom/bumptech/glide/load/data/d$a<",
-            "-TT;>;)V"
-        }
-    .end annotation
 
     .line 1
-    :try_start_0
-    iget-object p1, p0, Lcom/bumptech/glide/load/data/l;->p:Landroid/net/Uri;
-
-    iget-object v0, p0, Lcom/bumptech/glide/load/data/l;->q:Landroid/content/ContentResolver;
-
-    invoke-virtual {p0, p1, v0}, Lcom/bumptech/glide/load/data/l;->d(Landroid/net/Uri;Landroid/content/ContentResolver;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/bumptech/glide/load/data/l;->r:Ljava/lang/Object;
+    check-cast p1, Ljava/io/InputStream;
 
     .line 2
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d$a;->d(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p1
-
-    const/4 v0, 0x3
-
-    const-string v1, "LocalUriFetcher"
-
     .line 3
-    invoke-static {v1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    new-instance v0, Lcom/bumptech/glide/load/data/h;
 
     .line 4
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d$a;->c(Ljava/lang/Exception;)V
+    .line 5
+    iget-object v1, p0, Lcom/bumptech/glide/load/data/l;->a:Lia/f;
 
-    :goto_0
-    return-void
+    .line 6
+    .line 7
+    invoke-direct {v0, p1, v1}, Lcom/bumptech/glide/load/data/h;-><init>(Ljava/io/InputStream;Lia/f;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
 .end method

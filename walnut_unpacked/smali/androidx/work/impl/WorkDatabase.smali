@@ -1,58 +1,45 @@
 .class public abstract Landroidx/work/impl/WorkDatabase;
-.super Lc1/i0;
-.source "WorkDatabase.java"
+.super Ln6/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static final n:J
-
-.field public static final synthetic o:I
+# annotations
+.annotation runtime Lkotlin/Metadata;
+.end annotation
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 3
-
-    sget-object v0, Ljava/util/concurrent/TimeUnit;->DAYS:Ljava/util/concurrent/TimeUnit;
-
-    const-wide/16 v1, 0x1
-
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/TimeUnit;->toMillis(J)J
-
-    move-result-wide v0
-
-    sput-wide v0, Landroidx/work/impl/WorkDatabase;->n:J
-
-    return-void
-.end method
-
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lc1/i0;-><init>()V
+    .line 1
+    invoke-direct {p0}, Ln6/v;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
-.method public abstract o()Lb2/b;
+.method public abstract A()Lw7/i;
 .end method
 
-.method public abstract p()Lb2/e;
+.method public abstract B()Lw7/l;
 .end method
 
-.method public abstract q()Lb2/h;
+.method public abstract C()Lw7/m;
 .end method
 
-.method public abstract r()Lb2/k;
+.method public abstract D()Lw7/t;
 .end method
 
-.method public abstract s()Lb2/m;
+.method public abstract E()Lw7/v;
 .end method
 
-.method public abstract t()Lb2/p;
+.method public abstract y()Lw7/c;
 .end method
 
-.method public abstract u()Lb2/s;
+.method public abstract z()Lw7/e;
 .end method

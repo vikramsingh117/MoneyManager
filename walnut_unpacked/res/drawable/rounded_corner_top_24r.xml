@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:startColor="@color/transparent" android:endColor="@color/pl_linear_gradient_top_only_color" android:angle="90.0" />
+            <corners android:radius="24.0dp" />
+            <padding android:top="1.0dp" />
+            <corners android:topLeftRadius="24.0dp" android:topRightRadius="24.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/pl_months_completed" />
+            <corners android:topLeftRadius="24.0dp" android:topRightRadius="24.0dp" />
+        </shape>
+    </item>
+</layer-list>

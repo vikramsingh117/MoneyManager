@@ -1,14 +1,84 @@
 .class public Lcom/google/firebase/provider/FirebaseInitProvider;
 .super Landroid/content/ContentProvider;
-.source "FirebaseInitProvider.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# static fields
+.field public static final d:Lyp/a;
+
+.field public static final e:Ljava/util/concurrent/atomic/AtomicBoolean;
 
 
 # direct methods
+.method static constructor <clinit>()V
+    .locals 7
+
+    .line 1
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v1
+
+    .line 5
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v3
+
+    .line 9
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-wide v5
+
+    .line 13
+    new-instance v0, Lyp/a;
+
+    .line 14
+    .line 15
+    invoke-direct/range {v0 .. v6}, Lyp/a;-><init>(JJJ)V
+
+    .line 16
+    .line 17
+    .line 18
+    sput-object v0, Lcom/google/firebase/provider/FirebaseInitProvider;->d:Lyp/a;
+
+    .line 19
+    .line 20
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 21
+    .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
+    .line 24
+    .line 25
+    .line 26
+    sput-object v0, Lcom/google/firebase/provider/FirebaseInitProvider;->e:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 27
+    .line 28
+    return-void
+.end method
+
 .method public constructor <init>()V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Landroid/content/ContentProvider;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
@@ -17,59 +87,88 @@
 .method public final attachInfo(Landroid/content/Context;Landroid/content/pm/ProviderInfo;)V
     .locals 2
 
+    .line 1
     const-string v0, "FirebaseInitProvider ProviderInfo cannot be null."
 
-    .line 1
-    invoke-static {p2, v0}, Lz9/k;->j(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 2
-    iget-object v0, p2, Landroid/content/pm/ProviderInfo;->authority:Ljava/lang/String;
-
-    const-string v1, "com.google.firebase.firebaseinitprovider"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
     .line 3
-    invoke-super {p0, p1, p2}, Landroid/content/ContentProvider;->attachInfo(Landroid/content/Context;Landroid/content/pm/ProviderInfo;)V
-
-    return-void
+    invoke-static {p2, v0}, Lwl/v;->i(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
+    .line 5
+    .line 6
+    const-string v0, "com.google.firebase.firebaseinitprovider"
+
+    .line 7
+    .line 8
+    iget-object v1, p2, Landroid/content/pm/ProviderInfo;->authority:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    if-nez v0, :cond_0
+
+    .line 15
+    .line 16
+    invoke-super {p0, p1, p2}, Landroid/content/ContentProvider;->attachInfo(Landroid/content/Context;Landroid/content/pm/ProviderInfo;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
     :cond_0
     new-instance p1, Ljava/lang/IllegalStateException;
 
+    .line 21
+    .line 22
     const-string p2, "Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application\'s build.gradle."
 
+    .line 23
+    .line 24
     invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 25
+    .line 26
+    .line 27
     throw p1
 .end method
 
 .method public final delete(Landroid/net/Uri;Ljava/lang/String;[Ljava/lang/String;)I
     .locals 0
 
+    .line 1
     const/4 p1, 0x0
 
+    .line 2
     return p1
 .end method
 
 .method public final getType(Landroid/net/Uri;)Ljava/lang/String;
     .locals 0
 
+    .line 1
     const/4 p1, 0x0
 
+    .line 2
     return-object p1
 .end method
 
 .method public final insert(Landroid/net/Uri;Landroid/content/ContentValues;)Landroid/net/Uri;
     .locals 0
 
+    .line 1
     const/4 p1, 0x0
 
+    .line 2
     return-object p1
 .end method
 
@@ -77,117 +176,114 @@
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
-
-    move-result-object v0
+    sget-object v0, Lcom/google/firebase/provider/FirebaseInitProvider;->e:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 2
-    sget-object v1, Lhe/d;->j:Ljava/lang/Object;
-
-    monitor-enter v1
-
     .line 3
-    :try_start_0
-    sget-object v2, Lhe/d;->l:Ll/a;
-
-    const-string v3, "[DEFAULT]"
-
-    invoke-virtual {v2, v3}, Ll/g;->containsKey(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_0
+    const/4 v1, 0x1
 
     .line 4
-    invoke-static {}, Lhe/d;->c()Lhe/d;
-
-    move-result-object v0
-
-    monitor-exit v1
-
-    goto :goto_0
+    const/4 v2, 0x0
 
     .line 5
-    :cond_0
-    invoke-static {v0}, Lhe/e;->a(Landroid/content/Context;)Lhe/e;
-
-    move-result-object v2
-
-    if-nez v2, :cond_1
-
-    const-string v0, "FirebaseApp"
-
-    const-string v2, "Default FirebaseApp failed to initialize because no default options were found. This usually means that com.google.gms:google-services was not applied to your gradle project."
+    :try_start_0
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
     .line 6
-    invoke-static {v0, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    const/4 v0, 0x0
-
     .line 7
-    monitor-exit v1
-
-    goto :goto_0
-
     .line 8
-    :cond_1
-    invoke-static {v0, v2}, Lhe/d;->f(Landroid/content/Context;Lhe/e;)Lhe/d;
+    invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
-    move-result-object v0
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
 
-    monitor-exit v1
+    .line 12
+    invoke-static {v1}, Lyp/g;->f(Landroid/content/Context;)Lyp/g;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_0
-    if-nez v0, :cond_2
+    .line 16
+    const-string v3, "FirebaseInitProvider"
 
-    const-string v0, "FirebaseInitProvider"
+    .line 17
+    .line 18
+    if-nez v1, :cond_0
 
+    .line 19
+    .line 20
+    :try_start_1
     const-string v1, "FirebaseApp initialization unsuccessful"
 
-    .line 9
-    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    .line 21
+    .line 22
+    invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
+    .line 23
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :catchall_0
+    move-exception v1
+
+    .line 27
     goto :goto_1
 
-    :cond_2
-    const-string v0, "FirebaseInitProvider"
-
+    .line 28
+    :cond_0
     const-string v1, "FirebaseApp initialization successful"
 
-    .line 10
-    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    :goto_1
-    const/4 v0, 0x0
-
-    return v0
-
-    :catchall_0
-    move-exception v0
-
-    .line 11
-    :try_start_1
-    monitor-exit v1
+    .line 29
+    .line 30
+    invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    throw v0
+    .line 31
+    .line 32
+    .line 33
+    :goto_0
+    invoke-virtual {v0, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 34
+    .line 35
+    .line 36
+    return v2
+
+    .line 37
+    :goto_1
+    invoke-virtual {v0, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 38
+    .line 39
+    .line 40
+    throw v1
 .end method
 
 .method public final query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
     .locals 0
 
+    .line 1
     const/4 p1, 0x0
 
+    .line 2
     return-object p1
 .end method
 
 .method public final update(Landroid/net/Uri;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
     .locals 0
 
+    .line 1
     const/4 p1, 0x0
 
+    .line 2
     return p1
 .end method

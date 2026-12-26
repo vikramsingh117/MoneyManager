@@ -1,34 +1,19 @@
-.class public final synthetic Ll8/f;
+.class public final Ll8/f;
 .super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ll7/x;
-
-
-# instance fields
-.field public final synthetic a:Lcom/github/mikephil/charting/charts/PieChart;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/github/mikephil/charting/charts/PieChart;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Ll8/f;->a:Lcom/github/mikephil/charting/charts/PieChart;
-
-    return-void
-.end method
+.implements Landroidx/lifecycle/a0;
 
 
 # virtual methods
-.method public final a(Landroid/graphics/Typeface;)V
+.method public final s()Lan/y1;
     .locals 1
 
-    iget-object v0, p0, Ll8/f;->a:Lcom/github/mikephil/charting/charts/PieChart;
+    .line 1
+    sget-object v0, Ll8/g;->i:Ll8/g;
 
-    invoke-virtual {v0, p1}, Lcom/github/mikephil/charting/charts/PieChart;->setCenterTextTypeface(Landroid/graphics/Typeface;)V
-
-    return-void
+    .line 2
+    .line 3
+    return-object v0
 .end method

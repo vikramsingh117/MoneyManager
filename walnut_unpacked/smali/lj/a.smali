@@ -1,42 +1,42 @@
-.class public final synthetic Llj/a;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Lkj/p0;
+.class public final Llj/a;
+.super Lm6/g1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic p:Llj/b;
-
-.field public final synthetic q:Ljava/lang/Runnable;
+.field public final u:Ldf/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(Llj/b;Ljava/lang/Runnable;)V
-    .locals 0
+.method public constructor <init>(Ldf/d;)V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    const-string v0, "binding"
 
-    iput-object p1, p0, Llj/a;->p:Llj/b;
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object p2, p0, Llj/a;->q:Ljava/lang/Runnable;
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p1, Ldf/d;->b:Landroid/view/ViewGroup;
 
-    return-void
-.end method
+    .line 7
+    .line 8
+    check-cast v0, Landroidx/constraintlayout/widget/ConstraintLayout;
 
+    .line 9
+    .line 10
+    invoke-direct {p0, v0}, Lm6/g1;-><init>(Landroid/view/View;)V
 
-# virtual methods
-.method public final dispose()V
-    .locals 2
+    .line 11
+    .line 12
+    .line 13
+    iput-object p1, p0, Llj/a;->u:Ldf/d;
 
-    iget-object v0, p0, Llj/a;->p:Llj/b;
-
-    iget-object v1, p0, Llj/a;->q:Ljava/lang/Runnable;
-
-    iget-object v0, v0, Llj/b;->r:Landroid/os/Handler;
-
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
-
+    .line 14
+    .line 15
     return-void
 .end method

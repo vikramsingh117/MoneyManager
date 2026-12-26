@@ -1,30 +1,8 @@
 .class public interface abstract Lh1/c;
 .super Ljava/lang/Object;
-.source "SupportSQLiteOpenHelper.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ljava/io/Closeable;
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lh1/c$c;,
-        Lh1/c$b;,
-        Lh1/c$a;
-    }
-.end annotation
-
-
-# virtual methods
-.method public abstract L0()Lh1/b;
-.end method
-
-.method public abstract close()V
-.end method
-
-.method public abstract getDatabaseName()Ljava/lang/String;
-.end method
-
-.method public abstract setWriteAheadLoggingEnabled(Z)V
-.end method
+.implements Ljava/util/Set;
+.implements Ljava/util/Collection;
+.implements Lpu/a;

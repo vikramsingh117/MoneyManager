@@ -1,13 +1,3 @@
 .class public final Lcom/google/gson/stream/MalformedJsonException;
 .super Ljava/io/IOException;
-.source "MalformedJsonException.java"
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    return-void
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"

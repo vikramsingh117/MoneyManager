@@ -1,0 +1,149 @@
+.class public abstract synthetic Lkw/k0;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# static fields
+.field public static final synthetic a:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 5
+
+    .line 1
+    invoke-static {}, Lkw/z;->values()[Lkw/z;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    array-length v0, v0
+
+    .line 6
+    new-array v0, v0, [I
+
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    const/4 v2, 0x1
+
+    .line 10
+    :try_start_0
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 11
+    .line 12
+    :catch_0
+    const/4 v1, 0x2
+
+    .line 13
+    :try_start_1
+    sget-object v3, Lkw/z;->d:Lkw/z;
+
+    .line 14
+    .line 15
+    aput v1, v0, v2
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 16
+    .line 17
+    :catch_1
+    const/4 v3, 0x3
+
+    .line 18
+    :try_start_2
+    sget-object v4, Lkw/z;->d:Lkw/z;
+
+    .line 19
+    .line 20
+    aput v3, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 21
+    .line 22
+    :catch_2
+    :try_start_3
+    sget-object v4, Lkw/z;->d:Lkw/z;
+
+    .line 23
+    .line 24
+    const/4 v4, 0x4
+
+    .line 25
+    aput v4, v0, v3
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 26
+    .line 27
+    :catch_3
+    invoke-static {}, Lone/upswing/sdk/partner/UpswingTheme;->values()[Lone/upswing/sdk/partner/UpswingTheme;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    array-length v0, v0
+
+    .line 32
+    new-array v0, v0, [I
+
+    .line 33
+    .line 34
+    :try_start_4
+    sget-object v3, Lone/upswing/sdk/partner/UpswingTheme;->LIGHT:Lone/upswing/sdk/partner/UpswingTheme;
+
+    .line 35
+    .line 36
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v3
+
+    .line 40
+    aput v2, v0, v3
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    .line 41
+    .line 42
+    :catch_4
+    :try_start_5
+    sget-object v2, Lone/upswing/sdk/partner/UpswingTheme;->DARK:Lone/upswing/sdk/partner/UpswingTheme;
+
+    .line 43
+    .line 44
+    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v2
+
+    .line 48
+    aput v1, v0, v2
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    .line 49
+    .line 50
+    :catch_5
+    sput-object v0, Lkw/k0;->a:[I
+
+    .line 51
+    .line 52
+    return-void
+.end method

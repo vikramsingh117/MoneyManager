@@ -1,303 +1,140 @@
 .class public final Ly/h;
-.super Ly/g;
-.source "WrappedDrawableApi21.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static w:Ljava/lang/reflect/Method;
+# instance fields
+.field public final a:Ly/f1;
+
+.field public final b:Ljava/lang/Object;
+
+.field public final c:J
+
+.field public final d:Lkotlin/jvm/functions/Function0;
+
+.field public final e:Le1/w0;
+
+.field public f:Ly/o;
+
+.field public g:J
+
+.field public h:J
+
+.field public final i:Le1/w0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/drawable/Drawable;)V
+.method public constructor <init>(Ljava/lang/Object;Ly/f1;Ly/o;JLjava/lang/Object;JLkotlin/jvm/functions/Function0;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Ly/g;-><init>(Landroid/graphics/drawable/Drawable;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-virtual {p0}, Ly/h;->e()V
-
-    return-void
-.end method
-
-.method public constructor <init>(Ly/i;Landroid/content/res/Resources;)V
-    .locals 0
-
     .line 3
-    invoke-direct {p0, p1, p2}, Ly/g;-><init>(Ly/i;Landroid/content/res/Resources;)V
-
     .line 4
-    invoke-virtual {p0}, Ly/h;->e()V
+    iput-object p2, p0, Ly/h;->a:Ly/f1;
 
+    .line 5
+    .line 6
+    iput-object p6, p0, Ly/h;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    iput-wide p7, p0, Ly/h;->c:J
+
+    .line 9
+    .line 10
+    iput-object p9, p0, Ly/h;->d:Lkotlin/jvm/functions/Function0;
+
+    .line 11
+    .line 12
+    invoke-static {p1}, Landroidx/compose/runtime/d;->h(Ljava/lang/Object;)Le1/w0;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    iput-object p1, p0, Ly/h;->e:Le1/w0;
+
+    .line 17
+    .line 18
+    invoke-static {p3}, Ly/d;->j(Ly/o;)Ly/o;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    iput-object p1, p0, Ly/h;->f:Ly/o;
+
+    .line 23
+    .line 24
+    iput-wide p4, p0, Ly/h;->g:J
+
+    .line 25
+    .line 26
+    const-wide/high16 p1, -0x8000000000000000L
+
+    .line 27
+    .line 28
+    iput-wide p1, p0, Ly/h;->h:J
+
+    .line 29
+    .line 30
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 31
+    .line 32
+    invoke-static {p1}, Landroidx/compose/runtime/d;->h(Ljava/lang/Object;)Le1/w0;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p1
+
+    .line 36
+    iput-object p1, p0, Ly/h;->i:Le1/w0;
+
+    .line 37
+    .line 38
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()Z
-    .locals 3
+.method public final a()V
+    .locals 2
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/4 v1, 0x0
-
-    const/16 v2, 0x15
-
-    if-ne v0, v2, :cond_1
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     .line 2
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
     .line 3
-    instance-of v2, v0, Landroid/graphics/drawable/GradientDrawable;
-
-    if-nez v2, :cond_0
-
-    instance-of v2, v0, Landroid/graphics/drawable/DrawableContainer;
-
-    if-nez v2, :cond_0
-
-    instance-of v2, v0, Landroid/graphics/drawable/InsetDrawable;
-
-    if-nez v2, :cond_0
-
-    instance-of v0, v0, Landroid/graphics/drawable/RippleDrawable;
-
-    if-eqz v0, :cond_1
-
-    :cond_0
-    const/4 v1, 0x1
-
-    :cond_1
-    return v1
-.end method
-
-.method public final e()V
-    .locals 3
-
-    .line 1
-    sget-object v0, Ly/h;->w:Ljava/lang/reflect/Method;
-
-    if-nez v0, :cond_0
-
-    .line 2
-    :try_start_0
-    const-class v0, Landroid/graphics/drawable/Drawable;
-
-    const-string v1, "isProjected"
-
-    const/4 v2, 0x0
-
-    new-array v2, v2, [Ljava/lang/Class;
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v0
-
-    sput-object v0, Ly/h;->w:Ljava/lang/reflect/Method;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    const-string v1, "WrappedDrawableApi21"
-
-    const-string v2, "Failed to retrieve Drawable#isProjected() method"
-
-    .line 3
-    invoke-static {v1, v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :cond_0
-    :goto_0
-    return-void
-.end method
-
-.method public final getDirtyBounds()Landroid/graphics/Rect;
-    .locals 1
-
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getDirtyBounds()Landroid/graphics/Rect;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getOutline(Landroid/graphics/Outline;)V
-    .locals 1
-
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->getOutline(Landroid/graphics/Outline;)V
-
-    return-void
-.end method
-
-.method public final isProjected()Z
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    sget-object v2, Ly/h;->w:Ljava/lang/reflect/Method;
-
-    if-eqz v2, :cond_0
-
-    :try_start_0
-    new-array v3, v1, [Ljava/lang/Object;
-
-    .line 2
-    invoke-virtual {v2, v0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    return v0
-
-    :catch_0
-    move-exception v0
-
-    const-string v2, "WrappedDrawableApi21"
-
-    const-string v3, "Error calling Drawable#isProjected() method"
-
-    .line 3
-    invoke-static {v2, v3, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :cond_0
-    return v1
-.end method
-
-.method public final setHotspot(FF)V
-    .locals 1
-
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1, p2}, Landroid/graphics/drawable/Drawable;->setHotspot(FF)V
-
-    return-void
-.end method
-
-.method public final setHotspotBounds(IIII)V
-    .locals 1
-
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->setHotspotBounds(IIII)V
-
-    return-void
-.end method
-
-.method public final setState([I)Z
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Ly/g;->setState([I)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
-
-    const/4 p1, 0x1
-
-    return p1
-
-    :cond_0
-    const/4 p1, 0x0
-
-    return p1
-.end method
-
-.method public final setTint(I)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Ly/h;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    invoke-super {p0, p1}, Ly/g;->setTint(I)V
-
-    goto :goto_0
-
-    .line 3
-    :cond_0
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setTint(I)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final setTintList(Landroid/content/res/ColorStateList;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Ly/h;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    invoke-super {p0, p1}, Ly/g;->setTintList(Landroid/content/res/ColorStateList;)V
-
-    goto :goto_0
-
-    .line 3
-    :cond_0
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final setTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Ly/h;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    invoke-super {p0, p1}, Ly/g;->setTintMode(Landroid/graphics/PorterDuff$Mode;)V
-
-    goto :goto_0
-
-    .line 3
-    :cond_0
-    iget-object v0, p0, Ly/g;->u:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setTintMode(Landroid/graphics/PorterDuff$Mode;)V
-
-    :goto_0
+    iget-object v1, p0, Ly/h;->i:Le1/w0;
+
+    .line 4
+    .line 5
+    check-cast v1, Le1/d2;
+
+    .line 6
+    .line 7
+    invoke-virtual {v1, v0}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iget-object v0, p0, Ly/h;->d:Lkotlin/jvm/functions/Function0;
+
+    .line 11
+    .line 12
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method

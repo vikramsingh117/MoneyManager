@@ -1,79 +1,59 @@
 .class public final Lm3/g;
 .super Ljava/lang/Object;
-.source "GifFrameResourceDecoder.java"
-
-# interfaces
-.implements Lz2/i;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lz2/i<",
-        "Lx2/a;",
-        "Landroid/graphics/Bitmap;",
-        ">;"
-    }
-.end annotation
-
-
-# instance fields
-.field public final a:Lc3/c;
-
-
-# direct methods
-.method public constructor <init>(Lc3/c;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    iput-object p1, p0, Lm3/g;->a:Lc3/c;
-
-    return-void
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public final bridge synthetic a(Ljava/lang/Object;Lz2/g;)Z
+.method public final equals(Ljava/lang/Object;)Z
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
-    check-cast p1, Lx2/a;
+    .line 1
+    instance-of p1, p1, Lm3/g;
 
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    return p1
+
+    .line 7
+    :cond_0
     const/4 p1, 0x1
 
+    .line 8
     return p1
 .end method
 
-.method public final b(Ljava/lang/Object;IILz2/g;)Lb3/v;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final hashCode()I
+    .locals 1
 
     .line 1
-    check-cast p1, Lx2/a;
+    const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p1}, Lx2/a;->b()Landroid/graphics/Bitmap;
-
-    move-result-object p1
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 3
-    iget-object p2, p0, Lm3/g;->a:Lc3/c;
+    .line 4
+    .line 5
+    move-result v0
 
-    invoke-static {p1, p2}, Li3/e;->e(Landroid/graphics/Bitmap;Lc3/c;)Li3/e;
+    .line 6
+    return v0
+.end method
 
-    move-result-object p1
+.method public final toString()Ljava/lang/String;
+    .locals 1
 
-    return-object p1
+    .line 1
+    const-string v0, "Mode(value=0)"
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

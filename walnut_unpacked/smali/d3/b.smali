@@ -1,32 +1,143 @@
 .class public final Ld3/b;
-.super Ljava/lang/Object;
-.source "DiskCacheAdapter.java"
+.super Landroid/text/style/MetricAffectingSpan;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-# interfaces
-.implements Ld3/a;
+
+# instance fields
+.field public final synthetic d:I
+
+.field public final e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    iput p1, p0, Ld3/b;->d:I
 
+    .line 2
+    .line 3
+    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object p2, p0, Ld3/b;->e:Ljava/lang/Object;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lz2/e;Ld3/a$b;)V
-    .locals 0
+.method public final updateDrawState(Landroid/text/TextPaint;)V
+    .locals 1
 
+    .line 1
+    iget v0, p0, Ld3/b;->d:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Ld3/b;->e:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast v0, Landroid/graphics/Typeface;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    .line 11
+    .line 12
+    .line 13
     return-void
+
+    .line 14
+    :pswitch_0
+    iget-object v0, p0, Ld3/b;->e:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast v0, Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setFontFeatureSettings(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final b(Lz2/e;)Ljava/io/File;
-    .locals 0
+.method public final updateMeasureState(Landroid/text/TextPaint;)V
+    .locals 1
 
-    const/4 p1, 0x0
+    .line 1
+    iget v0, p0, Ld3/b;->d:I
 
-    return-object p1
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Ld3/b;->e:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast v0, Landroid/graphics/Typeface;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :pswitch_0
+    iget-object v0, p0, Ld3/b;->e:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast v0, Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setFontFeatureSettings(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

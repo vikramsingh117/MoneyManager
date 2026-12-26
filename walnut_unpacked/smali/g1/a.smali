@@ -1,1266 +1,610 @@
 .class public final Lg1/a;
 .super Ljava/lang/Object;
-.source "EncryptedSharedPreferences.java"
-
-# interfaces
-.implements Landroid/content/SharedPreferences;
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lg1/a$a;,
-        Lg1/a$c;,
-        Lg1/a$b;
-    }
-.end annotation
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Landroid/content/SharedPreferences;
-
-.field public final b:Ljava/util/ArrayList;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final c:Ljava/lang/String;
-
-.field public final d:Lxd/a;
-
-.field public final e:Lxd/c;
+.field public final a:Lv/g0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/SharedPreferences;Lxd/a;Lxd/c;)V
-    .locals 1
+.method public synthetic constructor <init>(Lv/g0;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-string v0, "secret_shared_prefs"
-
     .line 2
-    iput-object v0, p0, Lg1/a;->c:Ljava/lang/String;
-
     .line 3
-    iput-object p1, p0, Lg1/a;->a:Landroid/content/SharedPreferences;
-
     .line 4
-    iput-object p2, p0, Lg1/a;->d:Lxd/a;
+    iput-object p1, p0, Lg1/a;->a:Lv/g0;
 
     .line 5
-    iput-object p3, p0, Lg1/a;->e:Lxd/c;
-
     .line 6
-    new-instance p1, Ljava/util/ArrayList;
-
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object p1, p0, Lg1/a;->b:Ljava/util/ArrayList;
-
     return-void
 .end method
 
-.method public static a(Landroid/content/Context;Lg1/b;Lg1/a$b;Lg1/a$c;)Landroid/content/SharedPreferences;
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/security/GeneralSecurityException;,
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    const-string v0, "secret_shared_prefs"
+.method public static final a(Lv/g0;)Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    iget-object p1, p1, Lg1/b;->a:Ljava/lang/String;
+    const/4 v0, 0x0
 
     .line 2
-    sget v1, Lae/b;->a:I
+    invoke-virtual {p0, v0}, Lv/g0;->g(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 3
-    new-instance v1, Lae/a;
-
-    invoke-direct {v1}, Lae/a;-><init>()V
-
-    const/4 v2, 0x1
-
-    invoke-static {v1, v2}, Lxd/q;->f(Lxd/g;Z)V
-
     .line 4
-    new-instance v1, Lae/c;
-
-    invoke-direct {v1}, Lae/c;-><init>()V
-
-    invoke-static {v1}, Lxd/q;->g(Lxd/n;)V
-
     .line 5
-    invoke-static {}, Lyd/a;->a()V
+    move-result-object v1
 
     .line 6
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p0
+    if-nez v1, :cond_0
 
     .line 7
-    new-instance v1, Lbe/a$a;
-
-    invoke-direct {v1}, Lbe/a$a;-><init>()V
-
     .line 8
-    iget-object p2, p2, Lg1/a$b;->p:Lxd/f;
+    return-object v0
 
     .line 9
-    iput-object p2, v1, Lbe/a$a;->e:Lxd/f;
-
-    const-string p2, "__androidx_security_crypto_encrypted_prefs_key_keyset__"
+    :cond_0
+    instance-of v2, v1, Lv/c0;
 
     .line 10
-    invoke-virtual {v1, p0, p2}, Lbe/a$a;->d(Landroid/content/Context;Ljava/lang/String;)Lbe/a$a;
-
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "android-keystore://"
-
-    invoke-virtual {p2, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    const-string v2, "android-keystore://"
-
     .line 11
-    invoke-virtual {p2, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_4
 
     .line 12
-    iput-object p2, v1, Lbe/a$a;->c:Ljava/lang/String;
-
     .line 13
-    invoke-virtual {v1}, Lbe/a$a;->a()Lbe/a;
-
-    move-result-object p2
+    check-cast v1, Lv/c0;
 
     .line 14
-    monitor-enter p2
-
     .line 15
-    :try_start_0
-    iget-object v1, p2, Lbe/a;->b:Lxd/i;
-
-    invoke-virtual {v1}, Lxd/i;->b()Lxd/h;
-
-    move-result-object v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
-
-    monitor-exit p2
+    invoke-virtual {v1}, Lv/c0;->g()Z
 
     .line 16
-    new-instance p2, Lbe/a$a;
-
-    invoke-direct {p2}, Lbe/a$a;-><init>()V
-
     .line 17
-    iget-object p3, p3, Lg1/a$c;->p:Lxd/f;
-
     .line 18
-    iput-object p3, p2, Lbe/a$a;->e:Lxd/f;
-
-    const-string p3, "__androidx_security_crypto_encrypted_prefs_value_keyset__"
+    move-result v2
 
     .line 19
-    invoke-virtual {p2, p0, p3}, Lbe/a$a;->d(Landroid/content/Context;Ljava/lang/String;)Lbe/a$a;
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "android-keystore://"
-
-    invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string p3, "android-keystore://"
+    if-nez v2, :cond_3
 
     .line 20
-    invoke-virtual {p1, p3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result p3
-
-    if-eqz p3, :cond_0
-
     .line 21
-    iput-object p1, p2, Lbe/a$a;->c:Ljava/lang/String;
+    iget v2, v1, Lv/c0;->b:I
 
     .line 22
-    invoke-virtual {p2}, Lbe/a$a;->a()Lbe/a;
-
-    move-result-object p1
-
     .line 23
-    monitor-enter p1
+    const/4 v3, 0x1
 
     .line 24
-    :try_start_1
-    iget-object p2, p1, Lbe/a;->b:Lxd/i;
-
-    invoke-virtual {p2}, Lxd/i;->b()Lxd/h;
-
-    move-result-object p2
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    monitor-exit p1
+    sub-int/2addr v2, v3
 
     .line 25
-    const-class p1, Lxd/c;
-
-    invoke-virtual {v1, p1}, Lxd/h;->b(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lxd/c;
+    invoke-virtual {v1, v2}, Lv/c0;->e(I)Ljava/lang/Object;
 
     .line 26
-    const-class p3, Lxd/a;
-
-    invoke-virtual {p2, p3}, Lxd/h;->b(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Lxd/a;
-
     .line 27
-    new-instance p3, Lg1/a;
-
-    const/4 v1, 0x0
-
     .line 28
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    invoke-direct {p3, p0, p2, p1}, Lg1/a;-><init>(Landroid/content/SharedPreferences;Lxd/a;Lxd/c;)V
-
-    return-object p3
-
-    :catchall_0
-    move-exception p0
+    move-result-object v4
 
     .line 29
-    monitor-exit p1
-
-    throw p0
+    invoke-virtual {v1, v2}, Lv/c0;->j(I)Ljava/lang/Object;
 
     .line 30
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
+    .line 31
+    .line 32
+    const-string v2, "null cannot be cast to non-null type V of androidx.compose.runtime.collection.MultiValueMap"
 
-    const-string p1, "key URI must start with android-keystore://"
+    .line 33
+    .line 34
+    invoke-static {v4, v2}, Lkotlin/jvm/internal/Intrinsics;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v1}, Lv/c0;->g()Z
 
+    .line 38
+    .line 39
+    .line 40
+    move-result v2
+
+    .line 41
+    if-eqz v2, :cond_1
+
+    .line 42
+    .line 43
+    invoke-virtual {p0, v0}, Lv/g0;->k(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_1
+    iget v2, v1, Lv/c0;->b:I
+
+    .line 47
+    .line 48
+    if-ne v2, v3, :cond_2
+
+    .line 49
+    .line 50
+    invoke-virtual {v1}, Lv/c0;->d()Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v1
+
+    .line 54
+    invoke-virtual {p0, v0, v1}, Lv/g0;->m(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 55
+    .line 56
+    .line 57
+    :cond_2
+    return-object v4
+
+    .line 58
+    :cond_3
+    new-instance p0, Ljava/util/NoSuchElementException;
+
+    .line 59
+    .line 60
+    const-string v0, "List is empty."
+
+    .line 61
+    .line 62
+    invoke-direct {p0, v0}, Ljava/util/NoSuchElementException;-><init>(Ljava/lang/String;)V
+
+    .line 63
+    .line 64
+    .line 65
     throw p0
 
-    :catchall_1
-    move-exception p0
+    .line 66
+    :cond_4
+    invoke-virtual {p0, v0}, Lv/g0;->k(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 67
+    .line 68
+    .line 69
+    return-object v1
+.end method
+
+.method public static final b(Lv/g0;)Lv/c0;
+    .locals 15
+
+    .line 1
+    invoke-virtual {p0}, Lv/g0;->i()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    sget-object p0, Lv/l0;->b:Lv/c0;
+
+    .line 8
+    .line 9
+    const-string v0, "null cannot be cast to non-null type androidx.collection.ObjectList<E of androidx.collection.ObjectListKt.emptyObjectList>"
+
+    .line 10
+    .line 11
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p0
+
+    .line 15
+    :cond_0
+    new-instance v0, Lv/c0;
+
+    .line 16
+    .line 17
+    invoke-direct {v0}, Lv/c0;-><init>()V
+
+    .line 18
+    .line 19
+    .line 20
+    iget-object v1, p0, Lv/g0;->c:[Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    iget-object p0, p0, Lv/g0;->a:[J
+
+    .line 23
+    .line 24
+    array-length v2, p0
+
+    .line 25
+    add-int/lit8 v2, v2, -0x2
+
+    .line 26
+    .line 27
+    if-ltz v2, :cond_7
+
+    .line 28
+    .line 29
+    const/4 v3, 0x0
+
+    .line 30
+    move v4, v3
 
     .line 31
-    monitor-exit p2
-
-    throw p0
+    :goto_0
+    aget-wide v5, p0, v4
 
     .line 32
+    .line 33
+    not-long v7, v5
+
+    .line 34
+    const/4 v9, 0x7
+
+    .line 35
+    shl-long/2addr v7, v9
+
+    .line 36
+    and-long/2addr v7, v5
+
+    .line 37
+    const-wide v9, -0x7f7f7f7f7f7f7f80L    # -2.937446524422997E-306
+
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    and-long/2addr v7, v9
+
+    .line 43
+    cmp-long v7, v7, v9
+
+    .line 44
+    .line 45
+    if-eqz v7, :cond_6
+
+    .line 46
+    .line 47
+    sub-int v7, v4, v2
+
+    .line 48
+    .line 49
+    not-int v7, v7
+
+    .line 50
+    ushr-int/lit8 v7, v7, 0x1f
+
+    .line 51
+    .line 52
+    const/16 v8, 0x8
+
+    .line 53
+    .line 54
+    rsub-int/lit8 v7, v7, 0x8
+
+    .line 55
+    .line 56
+    move v9, v3
+
+    .line 57
+    :goto_1
+    if-ge v9, v7, :cond_5
+
+    .line 58
+    .line 59
+    const-wide/16 v10, 0xff
+
+    .line 60
+    .line 61
+    and-long/2addr v10, v5
+
+    .line 62
+    const-wide/16 v12, 0x80
+
+    .line 63
+    .line 64
+    cmp-long v10, v10, v12
+
+    .line 65
+    .line 66
+    if-gez v10, :cond_4
+
+    .line 67
+    .line 68
+    shl-int/lit8 v10, v4, 0x3
+
+    .line 69
+    .line 70
+    add-int/2addr v10, v9
+
+    .line 71
+    aget-object v10, v1, v10
+
+    .line 72
+    .line 73
+    instance-of v11, v10, Lv/c0;
+
+    .line 74
+    .line 75
+    if-eqz v11, :cond_3
+
+    .line 76
+    .line 77
+    check-cast v10, Lv/c0;
+
+    .line 78
+    .line 79
+    const-string v11, "elements"
+
+    .line 80
+    .line 81
+    invoke-static {v10, v11}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-static {v10, v11}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-virtual {v10}, Lv/c0;->g()Z
+
+    .line 88
+    .line 89
+    .line 90
+    move-result v11
+
+    .line 91
+    if-eqz v11, :cond_1
+
+    .line 92
+    .line 93
+    goto :goto_2
+
+    .line 94
     :cond_1
-    new-instance p0, Ljava/lang/IllegalArgumentException;
+    iget v11, v0, Lv/c0;->b:I
 
-    const-string p1, "key URI must start with android-keystore://"
+    .line 95
+    .line 96
+    iget v12, v10, Lv/c0;->b:I
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 97
+    .line 98
+    add-int/2addr v11, v12
 
-    throw p0
+    .line 99
+    iget-object v12, v0, Lv/c0;->a:[Ljava/lang/Object;
+
+    .line 100
+    .line 101
+    array-length v13, v12
+
+    .line 102
+    if-ge v13, v11, :cond_2
+
+    .line 103
+    .line 104
+    invoke-virtual {v0, v11, v12}, Lv/c0;->l(I[Ljava/lang/Object;)V
+
+    .line 105
+    .line 106
+    .line 107
+    :cond_2
+    iget-object v11, v0, Lv/c0;->a:[Ljava/lang/Object;
+
+    .line 108
+    .line 109
+    iget-object v12, v10, Lv/c0;->a:[Ljava/lang/Object;
+
+    .line 110
+    .line 111
+    iget v13, v0, Lv/c0;->b:I
+
+    .line 112
+    .line 113
+    iget v14, v10, Lv/c0;->b:I
+
+    .line 114
+    .line 115
+    invoke-static {v13, v3, v14, v12, v11}, Lkotlin/collections/u;->f(III[Ljava/lang/Object;[Ljava/lang/Object;)V
+
+    .line 116
+    .line 117
+    .line 118
+    iget v11, v0, Lv/c0;->b:I
+
+    .line 119
+    .line 120
+    iget v10, v10, Lv/c0;->b:I
+
+    .line 121
+    .line 122
+    add-int/2addr v11, v10
+
+    .line 123
+    iput v11, v0, Lv/c0;->b:I
+
+    .line 124
+    .line 125
+    goto :goto_2
+
+    .line 126
+    :cond_3
+    const-string v11, "null cannot be cast to non-null type V of androidx.compose.runtime.collection.MultiValueMap"
+
+    .line 127
+    .line 128
+    invoke-static {v10, v11}, Lkotlin/jvm/internal/Intrinsics;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 129
+    .line 130
+    .line 131
+    invoke-virtual {v0, v10}, Lv/c0;->a(Ljava/lang/Object;)V
+
+    .line 132
+    .line 133
+    .line 134
+    :cond_4
+    :goto_2
+    shr-long/2addr v5, v8
+
+    .line 135
+    add-int/lit8 v9, v9, 0x1
+
+    .line 136
+    .line 137
+    goto :goto_1
+
+    .line 138
+    :cond_5
+    if-ne v7, v8, :cond_7
+
+    .line 139
+    .line 140
+    :cond_6
+    if-eq v4, v2, :cond_7
+
+    .line 141
+    .line 142
+    add-int/lit8 v4, v4, 0x1
+
+    .line 143
+    .line 144
+    goto :goto_0
+
+    .line 145
+    :cond_7
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/String;)Ljava/lang/String;
-    .locals 3
-
-    if-nez p1, :cond_0
-
-    const-string p1, "__NULL__"
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    :cond_0
-    :try_start_0
-    iget-object v0, p0, Lg1/a;->e:Lxd/c;
-
-    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    instance-of v0, p1, Lg1/a;
 
     .line 2
-    invoke-virtual {p1, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
-
-    move-result-object p1
-
-    iget-object v1, p0, Lg1/a;->c:Ljava/lang/String;
-
     .line 3
-    invoke-virtual {v1}, Ljava/lang/String;->getBytes()[B
-
-    move-result-object v1
-
-    .line 4
-    invoke-interface {v0, p1, v1}, Lxd/c;->a([B[B)[B
-
-    move-result-object p1
-
-    .line 5
-    sget-object v0, Lge/e;->a:Ljava/nio/charset/Charset;
-    :try_end_0
-    .catch Ljava/security/GeneralSecurityException; {:try_start_0 .. :try_end_0} :catch_1
-
-    .line 6
-    :try_start_1
-    new-instance v0, Ljava/lang/String;
-
-    invoke-static {p1}, Lge/e;->b([B)[B
-
-    move-result-object p1
-
-    const-string v1, "US-ASCII"
-
-    invoke-direct {v0, p1, v1}, Ljava/lang/String;-><init>([BLjava/lang/String;)V
-    :try_end_1
-    .catch Ljava/io/UnsupportedEncodingException; {:try_start_1 .. :try_end_1} :catch_0
-    .catch Ljava/security/GeneralSecurityException; {:try_start_1 .. :try_end_1} :catch_1
-
-    return-object v0
-
-    :catch_0
-    move-exception p1
-
-    .line 7
-    :try_start_2
-    new-instance v0, Ljava/lang/AssertionError;
-
-    invoke-direct {v0, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
-
-    throw v0
-    :try_end_2
-    .catch Ljava/security/GeneralSecurityException; {:try_start_2 .. :try_end_2} :catch_1
-
-    :catch_1
-    move-exception p1
-
-    .line 8
-    new-instance v0, Ljava/lang/SecurityException;
-
-    const-string v1, "Could not encrypt key. "
-
-    .line 9
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    .line 10
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1, p1}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw v0
-.end method
-
-.method public final c(Ljava/lang/String;[B)Landroid/util/Pair;
-    .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "[B)",
-            "Landroid/util/Pair<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/security/GeneralSecurityException;
-        }
-    .end annotation
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->b(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 2
-    iget-object v0, p0, Lg1/a;->d:Lxd/a;
-
-    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
-    invoke-virtual {p1, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
-
-    move-result-object v1
-
-    invoke-interface {v0, p2, v1}, Lxd/a;->a([B[B)[B
-
-    move-result-object p2
-
-    .line 3
-    new-instance v0, Landroid/util/Pair;
-
-    sget-object v1, Lge/e;->a:Ljava/nio/charset/Charset;
-
-    .line 4
-    :try_start_0
-    new-instance v1, Ljava/lang/String;
-
-    invoke-static {p2}, Lge/e;->b([B)[B
-
-    move-result-object p2
-
-    const-string v2, "US-ASCII"
-
-    invoke-direct {v1, p2, v2}, Ljava/lang/String;-><init>([BLjava/lang/String;)V
-    :try_end_0
-    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 5
-    invoke-direct {v0, p1, v1}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    return-object v0
-
-    :catch_0
-    move-exception p1
-
-    .line 6
-    new-instance p2, Ljava/lang/AssertionError;
-
-    invoke-direct {p2, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
-
-    throw p2
-.end method
-
-.method public final contains(Ljava/lang/String;)Z
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->e(Ljava/lang/String;)Z
-
-    move-result v0
-
     if-nez v0, :cond_0
 
-    .line 2
-    invoke-virtual {p0, p1}, Lg1/a;->b(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 3
-    iget-object v0, p0, Lg1/a;->a:Landroid/content/SharedPreferences;
-
-    invoke-interface {v0, p1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
-
-    move-result p1
-
-    return p1
-
     .line 4
-    :cond_0
-    new-instance v0, Ljava/lang/SecurityException;
-
-    const-string v1, " is a reserved key for the encryption keyset."
-
     .line 5
-    invoke-static {p1, v1}, Landroidx/fragment/app/w0;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
+    goto :goto_0
 
     .line 6
-    invoke-direct {v0, p1}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-.end method
-
-.method public final d(Ljava/lang/String;)Ljava/lang/Object;
-    .locals 9
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->e(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_12
-
-    const-string v0, "__NULL__"
-
-    if-nez p1, :cond_0
-
-    move-object p1, v0
-
-    .line 2
     :cond_0
-    :try_start_0
-    invoke-virtual {p0, p1}, Lg1/a;->b(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 3
-    iget-object v1, p0, Lg1/a;->a:Landroid/content/SharedPreferences;
-
-    const/4 v2, 0x0
-
-    invoke-interface {v1, p1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_11
-
-    .line 4
-    invoke-static {v1}, Lge/e;->a(Ljava/lang/String;)[B
-
-    move-result-object v1
-
-    .line 5
-    iget-object v3, p0, Lg1/a;->d:Lxd/a;
-
-    sget-object v4, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
-    invoke-virtual {p1, v4}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
-
-    move-result-object p1
-
-    invoke-interface {v3, v1, p1}, Lxd/a;->b([B[B)[B
-
-    move-result-object p1
-
-    .line 6
-    invoke-static {p1}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
-
-    move-result-object p1
-
-    const/4 v1, 0x0
+    check-cast p1, Lg1/a;
 
     .line 7
-    invoke-virtual {p1, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
-
     .line 8
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->getInt()I
-
-    move-result v3
-
-    const/4 v4, 0x2
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x4
-
-    const/4 v7, 0x5
-
-    const/4 v8, 0x1
-
-    if-eqz v3, :cond_6
-
-    if-eq v3, v8, :cond_5
-
-    if-eq v3, v4, :cond_4
-
-    if-eq v3, v5, :cond_3
-
-    if-eq v3, v6, :cond_2
-
-    if-eq v3, v7, :cond_1
-
-    const/4 v3, 0x0
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v3, 0x6
-
-    goto :goto_0
-
-    :cond_2
-    const/4 v3, 0x5
-
-    goto :goto_0
-
-    :cond_3
-    const/4 v3, 0x4
-
-    goto :goto_0
-
-    :cond_4
-    const/4 v3, 0x3
-
-    goto :goto_0
-
-    :cond_5
-    const/4 v3, 0x2
-
-    goto :goto_0
-
-    :cond_6
-    const/4 v3, 0x1
+    iget-object p1, p1, Lg1/a;->a:Lv/g0;
 
     .line 9
-    :goto_0
-    invoke-static {v3}, Lm/g;->b(I)I
-
-    move-result v3
-
-    if-eqz v3, :cond_f
-
-    if-eq v3, v8, :cond_c
-
-    if-eq v3, v4, :cond_b
-
-    if-eq v3, v5, :cond_a
-
-    if-eq v3, v6, :cond_9
-
-    if-eq v3, v7, :cond_7
-
-    goto/16 :goto_2
-
     .line 10
-    :cond_7
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->get()B
-
-    move-result p1
-
-    if-eqz p1, :cond_8
-
-    const/4 v1, 0x1
-
-    :cond_8
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v2
-
-    goto/16 :goto_2
+    iget-object v0, p0, Lg1/a;->a:Lv/g0;
 
     .line 11
-    :cond_9
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->getFloat()F
-
-    move-result p1
-
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v2
-
-    goto/16 :goto_2
-
     .line 12
-    :cond_a
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->getLong()J
-
-    move-result-wide v0
-
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v2
-
-    goto :goto_2
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 13
-    :cond_b
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->getInt()I
-
-    move-result p1
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    goto :goto_2
-
     .line 14
-    :cond_c
-    new-instance v3, Ll/c;
-
     .line 15
-    invoke-direct {v3, v1}, Ll/c;-><init>(I)V
+    move-result p1
 
     .line 16
-    :goto_1
-    invoke-virtual {p1}, Ljava/nio/Buffer;->hasRemaining()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_d
+    if-nez p1, :cond_1
 
     .line 17
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->getInt()I
-
-    move-result v4
-
     .line 18
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->slice()Ljava/nio/ByteBuffer;
-
-    move-result-object v5
-
-    .line 19
-    invoke-virtual {v5, v4}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
-
-    .line 20
-    invoke-virtual {p1}, Ljava/nio/Buffer;->position()I
-
-    move-result v6
-
-    add-int/2addr v6, v4
-
-    invoke-virtual {p1, v6}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
-
-    .line 21
-    sget-object v4, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
-    invoke-virtual {v4, v5}, Ljava/nio/charset/Charset;->decode(Ljava/nio/ByteBuffer;)Ljava/nio/CharBuffer;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Ljava/nio/CharBuffer;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v3, v4}, Ll/c;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    .line 22
-    :cond_d
-    iget p1, v3, Ll/c;->r:I
-
-    if-ne p1, v8, :cond_e
-
-    .line 23
-    iget-object p1, v3, Ll/c;->q:[Ljava/lang/Object;
-
-    aget-object p1, p1, v1
-
-    .line 24
-    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_e
-
-    goto :goto_2
-
-    :cond_e
-    move-object v2, v3
-
-    goto :goto_2
-
-    .line 25
-    :cond_f
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->getInt()I
-
-    move-result v1
-
-    .line 26
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->slice()Ljava/nio/ByteBuffer;
-
-    move-result-object v3
-
-    .line 27
-    invoke-virtual {p1, v1}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
-
-    .line 28
-    sget-object p1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
-    invoke-virtual {p1, v3}, Ljava/nio/charset/Charset;->decode(Ljava/nio/ByteBuffer;)Ljava/nio/CharBuffer;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/nio/CharBuffer;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 29
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-    :try_end_0
-    .catch Ljava/security/GeneralSecurityException; {:try_start_0 .. :try_end_0} :catch_0
-
-    if-eqz v0, :cond_10
-
-    goto :goto_2
-
-    :cond_10
-    move-object v2, p1
-
-    :cond_11
-    :goto_2
-    return-object v2
-
-    :catch_0
-    move-exception p1
-
-    .line 30
-    new-instance v0, Ljava/lang/SecurityException;
-
-    const-string v1, "Could not decrypt value. "
-
-    .line 31
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    .line 32
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1, p1}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw v0
-
-    .line 33
-    :cond_12
-    new-instance v0, Ljava/lang/SecurityException;
-
-    const-string v1, " is a reserved key for the encryption keyset."
-
-    .line 34
-    invoke-static {p1, v1}, Landroidx/fragment/app/w0;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 35
-    invoke-direct {v0, p1}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-.end method
-
-.method public final e(Ljava/lang/String;)Z
-    .locals 1
-
-    const-string v0, "__androidx_security_crypto_encrypted_prefs_key_keyset__"
-
-    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    const-string v0, "__androidx_security_crypto_encrypted_prefs_value_keyset__"
-
-    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
+    :goto_0
     const/4 p1, 0x0
 
+    .line 19
     return p1
 
+    .line 20
     :cond_1
-    :goto_0
     const/4 p1, 0x1
 
+    .line 21
     return p1
 .end method
 
-.method public final edit()Landroid/content/SharedPreferences$Editor;
-    .locals 2
-
-    new-instance v0, Lg1/a$a;
-
-    iget-object v1, p0, Lg1/a;->a:Landroid/content/SharedPreferences;
-
-    invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v1
-
-    invoke-direct {v0, p0, v1}, Lg1/a$a;-><init>(Lg1/a;Landroid/content/SharedPreferences$Editor;)V
-
-    return-object v0
-.end method
-
-.method public final getAll()Ljava/util/Map;
-    .locals 5
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "*>;"
-        }
-    .end annotation
+.method public final hashCode()I
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    iget-object v0, p0, Lg1/a;->a:Lv/g0;
 
     .line 2
-    iget-object v1, p0, Lg1/a;->a:Landroid/content/SharedPreferences;
-
-    invoke-interface {v1}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v1
-
-    :cond_0
-    :goto_0
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Ljava/util/Map$Entry;
-
     .line 3
-    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Ljava/lang/String;
-
-    invoke-virtual {p0, v3}, Lg1/a;->e(Ljava/lang/String;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_0
+    invoke-virtual {v0}, Lv/g0;->hashCode()I
 
     .line 4
-    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/String;
-
     .line 5
-    :try_start_0
-    iget-object v3, p0, Lg1/a;->e:Lxd/c;
-
     .line 6
-    invoke-static {v2}, Lge/e;->a(Ljava/lang/String;)[B
-
-    move-result-object v2
-
-    iget-object v4, p0, Lg1/a;->c:Ljava/lang/String;
-
-    .line 7
-    invoke-virtual {v4}, Ljava/lang/String;->getBytes()[B
-
-    move-result-object v4
-
-    .line 8
-    invoke-interface {v3, v2, v4}, Lxd/c;->b([B[B)[B
-
-    move-result-object v2
-
-    .line 9
-    new-instance v3, Ljava/lang/String;
-
-    sget-object v4, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
-    invoke-direct {v3, v2, v4}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
-
-    const-string v2, "__NULL__"
-
-    .line 10
-    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-    :try_end_0
-    .catch Ljava/security/GeneralSecurityException; {:try_start_0 .. :try_end_0} :catch_0
-
-    if-eqz v2, :cond_1
-
-    const/4 v3, 0x0
-
-    .line 11
-    :cond_1
-    invoke-virtual {p0, v3}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    .line 12
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    .line 13
-    new-instance v1, Ljava/lang/SecurityException;
-
-    const-string v2, "Could not decrypt key. "
-
-    .line 14
-    invoke-static {v2}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    .line 15
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2, v0}, Ljava/lang/SecurityException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw v1
-
-    :cond_2
-    return-object v0
-.end method
-
-.method public final getBoolean(Ljava/lang/String;Z)Z
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    instance-of v0, p1, Ljava/lang/Boolean;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, Ljava/lang/Boolean;
-
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p2
-
-    :cond_0
-    return p2
-.end method
-
-.method public final getFloat(Ljava/lang/String;F)F
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    instance-of v0, p1, Ljava/lang/Float;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p2
-
-    :cond_0
-    return p2
-.end method
-
-.method public final getInt(Ljava/lang/String;I)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    instance-of v0, p1, Ljava/lang/Integer;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, Ljava/lang/Integer;
-
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    move-result p2
-
-    :cond_0
-    return p2
-.end method
-
-.method public final getLong(Ljava/lang/String;J)J
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    instance-of v0, p1, Ljava/lang/Long;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, Ljava/lang/Long;
-
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide p2
-
-    :cond_0
-    return-wide p2
-.end method
-
-.method public final getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    instance-of v0, p1, Ljava/lang/String;
-
-    if-eqz v0, :cond_0
-
-    move-object p2, p1
-
-    check-cast p2, Ljava/lang/String;
-
-    :cond_0
-    return-object p2
-.end method
-
-.method public final getStringSet(Ljava/lang/String;Ljava/util/Set;)Ljava/util/Set;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;)",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-
-    .line 1
-    invoke-virtual {p0, p1}, Lg1/a;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    .line 2
-    instance-of v0, p1, Ljava/util/Set;
-
-    if-eqz v0, :cond_0
-
-    .line 3
-    check-cast p1, Ljava/util/Set;
-
-    goto :goto_0
-
-    .line 4
-    :cond_0
-    new-instance p1, Ll/c;
-
-    const/4 v0, 0x0
-
-    .line 5
-    invoke-direct {p1, v0}, Ll/c;-><init>(I)V
-
-    .line 6
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Set;->size()I
-
     move-result v0
 
-    if-lez v0, :cond_1
-
-    move-object p2, p1
-
-    :cond_1
-    return-object p2
+    .line 7
+    return v0
 .end method
 
-.method public final registerOnSharedPreferenceChangeListener(Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;)V
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    iget-object v0, p0, Lg1/a;->b:Ljava/util/ArrayList;
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    .line 2
+    .line 3
+    const-string v1, "MultiValueMap(map="
 
-    return-void
-.end method
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.method public final unregisterOnSharedPreferenceChangeListener(Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;)V
-    .locals 1
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lg1/a;->a:Lv/g0;
 
-    iget-object v0, p0, Lg1/a;->b:Ljava/util/ArrayList;
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    .line 11
+    .line 12
+    .line 13
+    const/16 v1, 0x29
 
-    return-void
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    return-object v0
 .end method

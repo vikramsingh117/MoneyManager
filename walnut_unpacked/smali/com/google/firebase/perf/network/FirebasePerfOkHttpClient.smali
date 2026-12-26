@@ -1,171 +1,253 @@
 .class public Lcom/google/firebase/perf/network/FirebasePerfOkHttpClient;
 .super Ljava/lang/Object;
-.source "FirebasePerfOkHttpClient.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public static a(Lokhttp3/Response;Ldg/b;JJ)V
+.method public static a(Lokhttp3/Response;Lcs/d;JJ)V
     .locals 6
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
     invoke-virtual {p0}, Lokhttp3/Response;->request()Lokhttp3/Request;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
+    .line 5
     if-nez v0, :cond_0
 
+    .line 6
+    .line 7
     return-void
 
-    .line 2
+    .line 8
     :cond_0
     invoke-virtual {v0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
+    .line 9
+    .line 10
+    .line 11
     move-result-object v1
 
+    .line 12
     invoke-virtual {v1}, Lokhttp3/HttpUrl;->url()Ljava/net/URL;
 
+    .line 13
+    .line 14
+    .line 15
     move-result-object v1
 
+    .line 16
     invoke-virtual {v1}, Ljava/net/URL;->toString()Ljava/lang/String;
 
+    .line 17
+    .line 18
+    .line 19
     move-result-object v1
 
-    invoke-virtual {p1, v1}, Ldg/b;->l(Ljava/lang/String;)Ldg/b;
+    .line 20
+    invoke-virtual {p1, v1}, Lcs/d;->j(Ljava/lang/String;)V
 
-    .line 3
+    .line 21
+    .line 22
+    .line 23
     invoke-virtual {v0}, Lokhttp3/Request;->method()Ljava/lang/String;
 
+    .line 24
+    .line 25
+    .line 26
     move-result-object v1
 
-    invoke-virtual {p1, v1}, Ldg/b;->c(Ljava/lang/String;)Ldg/b;
+    .line 27
+    invoke-virtual {p1, v1}, Lcs/d;->c(Ljava/lang/String;)V
 
-    .line 4
+    .line 28
+    .line 29
+    .line 30
     invoke-virtual {v0}, Lokhttp3/Request;->body()Lokhttp3/RequestBody;
 
+    .line 31
+    .line 32
+    .line 33
     move-result-object v1
 
+    .line 34
     const-wide/16 v2, -0x1
 
+    .line 35
+    .line 36
     if-eqz v1, :cond_1
 
-    .line 5
+    .line 37
+    .line 38
     invoke-virtual {v0}, Lokhttp3/Request;->body()Lokhttp3/RequestBody;
 
+    .line 39
+    .line 40
+    .line 41
     move-result-object v0
 
+    .line 42
     invoke-virtual {v0}, Lokhttp3/RequestBody;->contentLength()J
 
+    .line 43
+    .line 44
+    .line 45
     move-result-wide v0
 
+    .line 46
     cmp-long v4, v0, v2
 
+    .line 47
+    .line 48
     if-eqz v4, :cond_1
 
-    .line 6
-    invoke-virtual {p1, v0, v1}, Ldg/b;->e(J)Ldg/b;
+    .line 49
+    .line 50
+    invoke-virtual {p1, v0, v1}, Lcs/d;->e(J)V
 
-    .line 7
+    .line 51
+    .line 52
+    .line 53
     :cond_1
     invoke-virtual {p0}, Lokhttp3/Response;->body()Lokhttp3/ResponseBody;
 
+    .line 54
+    .line 55
+    .line 56
     move-result-object v0
 
+    .line 57
     if-eqz v0, :cond_3
 
-    .line 8
+    .line 58
+    .line 59
     invoke-virtual {v0}, Lokhttp3/ResponseBody;->contentLength()J
 
+    .line 60
+    .line 61
+    .line 62
     move-result-wide v4
 
+    .line 63
     cmp-long v1, v4, v2
 
+    .line 64
+    .line 65
     if-eqz v1, :cond_2
 
-    .line 9
-    invoke-virtual {p1, v4, v5}, Ldg/b;->i(J)Ldg/b;
+    .line 66
+    .line 67
+    invoke-virtual {p1, v4, v5}, Lcs/d;->h(J)V
 
-    .line 10
+    .line 68
+    .line 69
+    .line 70
     :cond_2
     invoke-virtual {v0}, Lokhttp3/ResponseBody;->contentType()Lokhttp3/MediaType;
 
+    .line 71
+    .line 72
+    .line 73
     move-result-object v0
 
+    .line 74
     if-eqz v0, :cond_3
 
-    .line 11
+    .line 75
+    .line 76
     invoke-virtual {v0}, Lokhttp3/MediaType;->toString()Ljava/lang/String;
 
+    .line 77
+    .line 78
+    .line 79
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Ldg/b;->h(Ljava/lang/String;)Ldg/b;
+    .line 80
+    invoke-virtual {p1, v0}, Lcs/d;->g(Ljava/lang/String;)V
 
-    .line 12
+    .line 81
+    .line 82
+    .line 83
     :cond_3
     invoke-virtual {p0}, Lokhttp3/Response;->code()I
 
+    .line 84
+    .line 85
+    .line 86
     move-result p0
 
-    invoke-virtual {p1, p0}, Ldg/b;->d(I)Ldg/b;
+    .line 87
+    invoke-virtual {p1, p0}, Lcs/d;->d(I)V
 
-    .line 13
-    invoke-virtual {p1, p2, p3}, Ldg/b;->g(J)Ldg/b;
+    .line 88
+    .line 89
+    .line 90
+    invoke-virtual {p1, p2, p3}, Lcs/d;->f(J)V
 
-    .line 14
-    invoke-virtual {p1, p4, p5}, Ldg/b;->j(J)Ldg/b;
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {p1, p4, p5}, Lcs/d;->i(J)V
 
-    .line 15
-    invoke-virtual {p1}, Ldg/b;->b()Lkg/h;
+    .line 94
+    .line 95
+    .line 96
+    invoke-virtual {p1}, Lcs/d;->b()V
 
+    .line 97
+    .line 98
+    .line 99
     return-void
 .end method
 
 .method public static enqueue(Lokhttp3/Call;Lokhttp3/Callback;)V
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/Keep;
     .end annotation
 
     .line 1
     new-instance v3, Lcom/google/firebase/perf/util/Timer;
 
+    .line 2
+    .line 3
     invoke-direct {v3}, Lcom/google/firebase/perf/util/Timer;-><init>()V
 
-    .line 2
-    iget-wide v4, v3, Lcom/google/firebase/perf/util/Timer;->p:J
-
-    .line 3
-    new-instance v6, Lfg/g;
-
     .line 4
-    sget-object v2, Lig/f;->H:Lig/f;
+    .line 5
+    .line 6
+    iget-wide v4, v3, Lcom/google/firebase/perf/util/Timer;->d:J
 
-    move-object v0, v6
+    .line 7
+    .line 8
+    new-instance v0, Lan/v4;
 
+    .line 9
+    .line 10
+    sget-object v2, Lhs/f;->K:Lhs/f;
+
+    .line 11
+    .line 12
     move-object v1, p1
 
-    .line 5
-    invoke-direct/range {v0 .. v5}, Lfg/g;-><init>(Lokhttp3/Callback;Lig/f;Lcom/google/firebase/perf/util/Timer;J)V
+    .line 13
+    invoke-direct/range {v0 .. v5}, Lan/v4;-><init>(Lokhttp3/Callback;Lhs/f;Lcom/google/firebase/perf/util/Timer;J)V
 
-    .line 6
-    invoke-interface {p0, v6}, Lokhttp3/Call;->enqueue(Lokhttp3/Callback;)V
+    .line 14
+    .line 15
+    .line 16
+    invoke-interface {p0, v0}, Lokhttp3/Call;->enqueue(Lokhttp3/Callback;)V
 
+    .line 17
+    .line 18
+    .line 19
     return-void
 .end method
 
 .method public static execute(Lokhttp3/Call;)Lokhttp3/Response;
-    .locals 11
+    .locals 8
     .annotation build Landroidx/annotation/Keep;
     .end annotation
 
@@ -176,102 +258,157 @@
     .end annotation
 
     .line 1
-    sget-object v0, Lig/f;->H:Lig/f;
+    sget-object v0, Lhs/f;->K:Lhs/f;
 
     .line 2
-    new-instance v7, Ldg/b;
-
-    invoke-direct {v7, v0}, Ldg/b;-><init>(Lig/f;)V
-
     .line 3
-    new-instance v0, Lcom/google/firebase/perf/util/Timer;
-
-    invoke-direct {v0}, Lcom/google/firebase/perf/util/Timer;-><init>()V
+    new-instance v2, Lcs/d;
 
     .line 4
-    iget-wide v8, v0, Lcom/google/firebase/perf/util/Timer;->p:J
-
     .line 5
+    invoke-direct {v2, v0}, Lcs/d;-><init>(Lhs/f;)V
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v7, Lcom/google/firebase/perf/util/Timer;
+
+    .line 9
+    .line 10
+    invoke-direct {v7}, Lcom/google/firebase/perf/util/Timer;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-wide v3, v7, Lcom/google/firebase/perf/util/Timer;->d:J
+
+    .line 14
+    .line 15
     :try_start_0
     invoke-interface {p0}, Lokhttp3/Call;->execute()Lokhttp3/Response;
 
-    move-result-object v10
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
 
-    .line 6
-    invoke-virtual {v0}, Lcom/google/firebase/perf/util/Timer;->b()J
+    .line 19
+    invoke-virtual {v7}, Lcom/google/firebase/perf/util/Timer;->a()J
 
+    .line 20
+    .line 21
+    .line 22
     move-result-wide v5
 
-    move-object v1, v10
-
-    move-object v2, v7
-
-    move-wide v3, v8
-
-    .line 7
-    invoke-static/range {v1 .. v6}, Lcom/google/firebase/perf/network/FirebasePerfOkHttpClient;->a(Lokhttp3/Response;Ldg/b;JJ)V
+    .line 23
+    invoke-static/range {v1 .. v6}, Lcom/google/firebase/perf/network/FirebasePerfOkHttpClient;->a(Lokhttp3/Response;Lcs/d;JJ)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v10
+    .line 24
+    .line 25
+    .line 26
+    return-object v1
 
+    .line 27
     :catch_0
-    move-exception v1
+    move-exception v0
 
-    .line 8
+    .line 28
     invoke-interface {p0}, Lokhttp3/Call;->request()Lokhttp3/Request;
 
+    .line 29
+    .line 30
+    .line 31
     move-result-object p0
 
+    .line 32
     if-eqz p0, :cond_1
 
-    .line 9
+    .line 33
+    .line 34
     invoke-virtual {p0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
-    move-result-object v2
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v1
 
-    if-eqz v2, :cond_0
+    .line 38
+    if-eqz v1, :cond_0
 
-    .line 10
-    invoke-virtual {v2}, Lokhttp3/HttpUrl;->url()Ljava/net/URL;
+    .line 39
+    .line 40
+    invoke-virtual {v1}, Lokhttp3/HttpUrl;->url()Ljava/net/URL;
 
-    move-result-object v2
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v1
 
-    invoke-virtual {v2}, Ljava/net/URL;->toString()Ljava/lang/String;
+    .line 44
+    invoke-virtual {v1}, Ljava/net/URL;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v1
 
-    invoke-virtual {v7, v2}, Ldg/b;->l(Ljava/lang/String;)Ldg/b;
+    .line 48
+    invoke-virtual {v2, v1}, Lcs/d;->j(Ljava/lang/String;)V
 
-    .line 11
+    .line 49
+    .line 50
+    .line 51
     :cond_0
     invoke-virtual {p0}, Lokhttp3/Request;->method()Ljava/lang/String;
 
-    move-result-object v2
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v1
 
-    if-eqz v2, :cond_1
+    .line 55
+    if-eqz v1, :cond_1
 
-    .line 12
+    .line 56
+    .line 57
     invoke-virtual {p0}, Lokhttp3/Request;->method()Ljava/lang/String;
 
+    .line 58
+    .line 59
+    .line 60
     move-result-object p0
 
-    invoke-virtual {v7, p0}, Ldg/b;->c(Ljava/lang/String;)Ldg/b;
+    .line 61
+    invoke-virtual {v2, p0}, Lcs/d;->c(Ljava/lang/String;)V
 
-    .line 13
+    .line 62
+    .line 63
+    .line 64
     :cond_1
-    invoke-virtual {v7, v8, v9}, Ldg/b;->g(J)Ldg/b;
+    invoke-virtual {v2, v3, v4}, Lcs/d;->f(J)V
 
-    .line 14
-    invoke-virtual {v0}, Lcom/google/firebase/perf/util/Timer;->b()J
+    .line 65
+    .line 66
+    .line 67
+    invoke-virtual {v7}, Lcom/google/firebase/perf/util/Timer;->a()J
 
-    move-result-wide v2
+    .line 68
+    .line 69
+    .line 70
+    move-result-wide v3
 
-    invoke-virtual {v7, v2, v3}, Ldg/b;->j(J)Ldg/b;
+    .line 71
+    invoke-virtual {v2, v3, v4}, Lcs/d;->i(J)V
 
-    .line 15
-    invoke-static {v7}, Lfg/h;->c(Ldg/b;)V
+    .line 72
+    .line 73
+    .line 74
+    invoke-static {v2}, Les/g;->c(Lcs/d;)V
 
-    .line 16
-    throw v1
+    .line 75
+    .line 76
+    .line 77
+    throw v0
 .end method

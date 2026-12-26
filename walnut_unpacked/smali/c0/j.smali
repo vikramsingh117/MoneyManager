@@ -1,134 +1,171 @@
 .class public final Lc0/j;
 .super Ljava/lang/Object;
-.source "TraceCompat.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lc0/c1;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lc0/j$a;
-    }
-.end annotation
-
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
-
-
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final synthetic a:Lc0/k;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 10
+.method public constructor <init>(Lc0/k;)V
+    .locals 0
 
     .line 1
-    const-class v0, Ljava/lang/String;
-
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v2, 0x1d
-
-    if-ge v1, v2, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    :try_start_0
-    const-class v1, Landroid/os/Trace;
-
-    const-string v2, "TRACE_TAG_APP"
-
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
     .line 3
-    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
-
     .line 4
-    const-class v1, Landroid/os/Trace;
-
-    const-string v2, "isTagEnabled"
-
-    const/4 v3, 0x1
-
-    new-array v4, v3, [Ljava/lang/Class;
-
-    sget-object v5, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    const/4 v6, 0x0
-
-    aput-object v5, v4, v6
-
-    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    iput-object p1, p0, Lc0/j;->a:Lc0/k;
 
     .line 5
-    const-class v1, Landroid/os/Trace;
+    .line 6
+    return-void
+.end method
 
-    const-string v2, "asyncTraceBegin"
 
-    const/4 v4, 0x3
+# virtual methods
+.method public final a(F)F
+    .locals 6
 
-    new-array v7, v4, [Ljava/lang/Class;
+    .line 1
+    invoke-static {p1}, Ljava/lang/Float;->isNaN(F)Z
 
-    aput-object v5, v7, v6
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
 
-    aput-object v0, v7, v3
-
-    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    const/4 v9, 0x2
-
-    aput-object v8, v7, v9
-
-    invoke-virtual {v1, v2, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    .line 5
+    const/4 v1, 0x0
 
     .line 6
-    const-class v1, Landroid/os/Trace;
-
-    const-string v2, "asyncTraceEnd"
-
-    new-array v7, v4, [Ljava/lang/Class;
-
-    aput-object v5, v7, v6
-
-    aput-object v0, v7, v3
-
-    aput-object v8, v7, v9
-
-    invoke-virtual {v1, v2, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    if-eqz v0, :cond_0
 
     .line 7
-    const-class v1, Landroid/os/Trace;
+    .line 8
+    return v1
 
-    const-string v2, "traceCounter"
+    .line 9
+    :cond_0
+    iget-object v0, p0, Lc0/j;->a:Lc0/k;
 
-    new-array v4, v4, [Ljava/lang/Class;
+    .line 10
+    .line 11
+    iget-object v2, v0, Lc0/k;->a:Lkotlin/jvm/functions/Function1;
 
-    aput-object v5, v4, v6
+    .line 12
+    .line 13
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    aput-object v0, v4, v3
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
 
-    aput-object v8, v4, v9
+    .line 17
+    invoke-interface {v2, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
 
+    .line 21
+    check-cast p1, Ljava/lang/Number;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p1
+
+    .line 27
+    iget-object v2, v0, Lc0/k;->e:Le1/w0;
+
+    .line 28
+    .line 29
+    cmpl-float v3, p1, v1
+
+    .line 30
+    .line 31
+    const/4 v4, 0x0
+
+    .line 32
+    const/4 v5, 0x1
+
+    .line 33
+    if-lez v3, :cond_1
+
+    .line 34
+    .line 35
+    move v3, v5
+
+    .line 36
     goto :goto_0
 
-    :catch_0
-    move-exception v0
+    .line 37
+    :cond_1
+    move v3, v4
 
-    const-string v1, "TraceCompat"
-
-    const-string v2, "Unable to initialize via reflection."
-
-    .line 8
-    invoke-static {v1, v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :cond_0
+    .line 38
     :goto_0
-    return-void
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v3
+
+    .line 42
+    check-cast v2, Le1/d2;
+
+    .line 43
+    .line 44
+    invoke-virtual {v2, v3}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 45
+    .line 46
+    .line 47
+    iget-object v0, v0, Lc0/k;->f:Le1/w0;
+
+    .line 48
+    .line 49
+    cmpg-float v1, p1, v1
+
+    .line 50
+    .line 51
+    if-gez v1, :cond_2
+
+    .line 52
+    .line 53
+    move v4, v5
+
+    .line 54
+    :cond_2
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v1
+
+    .line 58
+    check-cast v0, Le1/d2;
+
+    .line 59
+    .line 60
+    invoke-virtual {v0, v1}, Le1/d2;->setValue(Ljava/lang/Object;)V
+
+    .line 61
+    .line 62
+    .line 63
+    return p1
 .end method

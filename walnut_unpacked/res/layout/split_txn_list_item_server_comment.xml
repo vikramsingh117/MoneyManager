@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="horizontal" android:id="@id/STLIContainer" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="16.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:textSize="@dimen/TinySmallestText" android:textColor="@color/secondary_text_color" android:gravity="center" android:id="@id/STLIComment" android:background="@drawable/split_txn_server_comment_list_item_bg" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="false" />
-</LinearLayout>

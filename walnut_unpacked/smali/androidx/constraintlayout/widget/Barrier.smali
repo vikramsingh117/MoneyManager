@@ -1,26 +1,48 @@
 .class public Landroidx/constraintlayout/widget/Barrier;
-.super Landroidx/constraintlayout/widget/b;
-.source "Barrier.java"
+.super Lf4/b;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public x:I
+.field public A:I
 
-.field public y:I
+.field public B:Lc4/a;
 
-.field public z:Lo/a;
+.field public z:I
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;)V
-    .locals 0
+    .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Landroidx/constraintlayout/widget/b;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+
+    const/16 v0, 0x20
+
+    .line 2
+    new-array v0, v0, [I
+
+    iput-object v0, p0, Lf4/b;->d:[I
+
+    .line 3
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    iput-object v0, p0, Lf4/b;->y:Ljava/util/HashMap;
+
+    .line 4
+    iput-object p1, p0, Lf4/b;->i:Landroid/content/Context;
+
+    const/4 p1, 0x0
+
+    .line 5
+    invoke-virtual {p0, p1}, Landroidx/constraintlayout/widget/Barrier;->h(Landroid/util/AttributeSet;)V
 
     const/16 p1, 0x8
 
-    .line 2
+    .line 6
     invoke-super {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     return-void
@@ -29,12 +51,12 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 0
 
-    .line 3
-    invoke-direct {p0, p1, p2}, Landroidx/constraintlayout/widget/b;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .line 7
+    invoke-direct {p0, p1, p2}, Lf4/b;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     const/16 p1, 0x8
 
-    .line 4
+    .line 8
     invoke-super {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     return-void
@@ -46,11 +68,14 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
     .line 2
-    iget-boolean v0, v0, Lo/a;->u0:Z
+    .line 3
+    iget-boolean v0, v0, Lc4/a;->u0:Z
 
+    .line 4
+    .line 5
     return v0
 .end method
 
@@ -58,202 +83,307 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
     .line 2
-    iget v0, v0, Lo/a;->v0:I
+    .line 3
+    iget v0, v0, Lc4/a;->v0:I
 
+    .line 4
+    .line 5
     return v0
 .end method
 
 .method public getType()I
     .locals 1
 
-    iget v0, p0, Landroidx/constraintlayout/widget/Barrier;->x:I
+    .line 1
+    iget v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:I
 
+    .line 2
+    .line 3
     return v0
 .end method
 
-.method public final j(Landroid/util/AttributeSet;)V
+.method public final h(Landroid/util/AttributeSet;)V
     .locals 6
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/constraintlayout/widget/b;->j(Landroid/util/AttributeSet;)V
+    invoke-super {p0, p1}, Lf4/b;->h(Landroid/util/AttributeSet;)V
 
     .line 2
-    new-instance v0, Lo/a;
+    .line 3
+    .line 4
+    new-instance v0, Lc4/a;
 
-    invoke-direct {v0}, Lo/a;-><init>()V
+    .line 5
+    .line 6
+    invoke-direct {v0}, Lc4/a;-><init>()V
 
-    iput-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
+    .line 10
+    .line 11
     if-eqz p1, :cond_4
 
-    .line 3
+    .line 12
+    .line 13
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
+    .line 14
+    .line 15
+    .line 16
     move-result-object v0
 
-    sget-object v1, Landroidx/constraintlayout/widget/R$styleable;->ConstraintLayout_Layout:[I
+    .line 17
+    sget-object v1, Lf4/q;->b:[I
 
+    .line 18
+    .line 19
     invoke-virtual {v0, p1, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
+    .line 20
+    .line 21
+    .line 22
     move-result-object p1
 
-    .line 4
+    .line 23
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->getIndexCount()I
 
+    .line 24
+    .line 25
+    .line 26
     move-result v0
 
+    .line 27
     const/4 v1, 0x0
 
-    const/4 v2, 0x0
+    .line 28
+    move v2, v1
 
+    .line 29
     :goto_0
     if-ge v2, v0, :cond_3
 
-    .line 5
+    .line 30
+    .line 31
     invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->getIndex(I)I
 
+    .line 32
+    .line 33
+    .line 34
     move-result v3
 
-    .line 6
-    sget v4, Landroidx/constraintlayout/widget/R$styleable;->ConstraintLayout_Layout_barrierDirection:I
+    .line 35
+    const/16 v4, 0x1a
 
+    .line 36
+    .line 37
     if-ne v3, v4, :cond_0
 
-    .line 7
+    .line 38
+    .line 39
     invoke-virtual {p1, v3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
+    .line 40
+    .line 41
+    .line 42
     move-result v3
 
+    .line 43
     invoke-virtual {p0, v3}, Landroidx/constraintlayout/widget/Barrier;->setType(I)V
 
+    .line 44
+    .line 45
+    .line 46
     goto :goto_1
 
-    .line 8
+    .line 47
     :cond_0
-    sget v4, Landroidx/constraintlayout/widget/R$styleable;->ConstraintLayout_Layout_barrierAllowsGoneWidgets:I
+    const/16 v4, 0x19
 
+    .line 48
+    .line 49
     if-ne v3, v4, :cond_1
 
-    .line 9
-    iget-object v4, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    .line 50
+    .line 51
+    iget-object v4, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
+    .line 52
+    .line 53
     const/4 v5, 0x1
 
+    .line 54
     invoke-virtual {p1, v3, v5}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
+    .line 55
+    .line 56
+    .line 57
     move-result v3
 
-    .line 10
-    iput-boolean v3, v4, Lo/a;->u0:Z
+    .line 58
+    iput-boolean v3, v4, Lc4/a;->u0:Z
 
+    .line 59
+    .line 60
     goto :goto_1
 
-    .line 11
+    .line 61
     :cond_1
-    sget v4, Landroidx/constraintlayout/widget/R$styleable;->ConstraintLayout_Layout_barrierMargin:I
+    const/16 v4, 0x1b
 
+    .line 62
+    .line 63
     if-ne v3, v4, :cond_2
 
-    .line 12
+    .line 64
+    .line 65
     invoke-virtual {p1, v3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
+    .line 66
+    .line 67
+    .line 68
     move-result v3
 
-    .line 13
-    iget-object v4, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    .line 69
+    iget-object v4, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
-    .line 14
-    iput v3, v4, Lo/a;->v0:I
+    .line 70
+    .line 71
+    iput v3, v4, Lc4/a;->v0:I
 
+    .line 72
+    .line 73
     :cond_2
     :goto_1
     add-int/lit8 v2, v2, 0x1
 
+    .line 74
+    .line 75
     goto :goto_0
 
-    .line 15
+    .line 76
     :cond_3
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    .line 16
+    .line 77
+    .line 78
+    .line 79
     :cond_4
-    iget-object p1, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    iget-object p1, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
-    iput-object p1, p0, Landroidx/constraintlayout/widget/b;->s:Lo/a;
+    .line 80
+    .line 81
+    iput-object p1, p0, Lf4/b;->v:Lc4/i;
 
-    .line 17
-    invoke-virtual {p0}, Landroidx/constraintlayout/widget/b;->m()V
+    .line 82
+    .line 83
+    invoke-virtual {p0}, Lf4/b;->k()V
 
+    .line 84
+    .line 85
+    .line 86
     return-void
 .end method
 
-.method public final k(Lo/d;Z)V
+.method public final i(Lc4/d;Z)V
     .locals 5
 
     .line 1
-    iget v0, p0, Landroidx/constraintlayout/widget/Barrier;->x:I
+    iget v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:I
 
     .line 2
-    iput v0, p0, Landroidx/constraintlayout/widget/Barrier;->y:I
-
-    const/4 v1, 0x1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x6
-
-    const/4 v4, 0x5
-
-    if-eqz p2, :cond_1
-
-    if-ne v0, v4, :cond_0
-
     .line 3
-    iput v1, p0, Landroidx/constraintlayout/widget/Barrier;->y:I
-
-    goto :goto_0
-
-    :cond_0
-    if-ne v0, v3, :cond_3
+    iput v0, p0, Landroidx/constraintlayout/widget/Barrier;->A:I
 
     .line 4
-    iput v2, p0, Landroidx/constraintlayout/widget/Barrier;->y:I
+    .line 5
+    const/4 v1, 0x0
 
+    .line 6
+    const/4 v2, 0x6
+
+    .line 7
+    const/4 v3, 0x1
+
+    .line 8
+    const/4 v4, 0x5
+
+    .line 9
+    if-eqz p2, :cond_1
+
+    .line 10
+    .line 11
+    if-ne v0, v4, :cond_0
+
+    .line 12
+    .line 13
+    iput v3, p0, Landroidx/constraintlayout/widget/Barrier;->A:I
+
+    .line 14
+    .line 15
     goto :goto_0
 
+    .line 16
+    :cond_0
+    if-ne v0, v2, :cond_3
+
+    .line 17
+    .line 18
+    iput v1, p0, Landroidx/constraintlayout/widget/Barrier;->A:I
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
     :cond_1
     if-ne v0, v4, :cond_2
 
-    .line 5
-    iput v2, p0, Landroidx/constraintlayout/widget/Barrier;->y:I
+    .line 22
+    .line 23
+    iput v1, p0, Landroidx/constraintlayout/widget/Barrier;->A:I
 
+    .line 24
+    .line 25
     goto :goto_0
 
+    .line 26
     :cond_2
-    if-ne v0, v3, :cond_3
+    if-ne v0, v2, :cond_3
 
-    .line 6
-    iput v1, p0, Landroidx/constraintlayout/widget/Barrier;->y:I
+    .line 27
+    .line 28
+    iput v3, p0, Landroidx/constraintlayout/widget/Barrier;->A:I
 
-    .line 7
+    .line 29
+    .line 30
     :cond_3
     :goto_0
-    instance-of p2, p1, Lo/a;
+    instance-of p2, p1, Lc4/a;
 
+    .line 31
+    .line 32
     if-eqz p2, :cond_4
 
-    .line 8
-    check-cast p1, Lo/a;
+    .line 33
+    .line 34
+    check-cast p1, Lc4/a;
 
-    .line 9
-    iget p2, p0, Landroidx/constraintlayout/widget/Barrier;->y:I
+    .line 35
+    .line 36
+    iget p2, p0, Landroidx/constraintlayout/widget/Barrier;->A:I
 
-    .line 10
-    iput p2, p1, Lo/a;->t0:I
+    .line 37
+    .line 38
+    iput p2, p1, Lc4/a;->t0:I
 
+    .line 39
+    .line 40
     :cond_4
     return-void
 .end method
@@ -262,11 +392,14 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
     .line 2
-    iput-boolean p1, v0, Lo/a;->u0:Z
+    .line 3
+    iput-boolean p1, v0, Lc4/a;->u0:Z
 
+    .line 4
+    .line 5
     return-void
 .end method
 
@@ -276,30 +409,48 @@
     .line 1
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
+    .line 5
     invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
+    .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
+    .line 9
     iget v0, v0, Landroid/util/DisplayMetrics;->density:F
 
+    .line 10
+    .line 11
     int-to-float p1, p1
 
-    mul-float p1, p1, v0
+    .line 12
+    mul-float/2addr p1, v0
 
+    .line 13
     const/high16 v0, 0x3f000000    # 0.5f
 
+    .line 14
+    .line 15
     add-float/2addr p1, v0
 
+    .line 16
     float-to-int p1, p1
 
-    .line 2
-    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    .line 17
+    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
-    .line 3
-    iput p1, v0, Lo/a;->v0:I
+    .line 18
+    .line 19
+    iput p1, v0, Lc4/a;->v0:I
 
+    .line 20
+    .line 21
     return-void
 .end method
 
@@ -307,18 +458,24 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->z:Lo/a;
+    iget-object v0, p0, Landroidx/constraintlayout/widget/Barrier;->B:Lc4/a;
 
     .line 2
-    iput p1, v0, Lo/a;->v0:I
+    .line 3
+    iput p1, v0, Lc4/a;->v0:I
 
+    .line 4
+    .line 5
     return-void
 .end method
 
 .method public setType(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/constraintlayout/widget/Barrier;->x:I
+    .line 1
+    iput p1, p0, Landroidx/constraintlayout/widget/Barrier;->z:I
 
+    .line 2
+    .line 3
     return-void
 .end method

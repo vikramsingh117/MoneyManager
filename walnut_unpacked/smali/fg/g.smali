@@ -1,157 +1,269 @@
 .class public final Lfg/g;
-.super Ljava/lang/Object;
-.source "InstrumentOkHttpEnqueueCallback.java"
-
-# interfaces
-.implements Lokhttp3/Callback;
+.super Lxq/t1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final p:Lokhttp3/Callback;
+.field public final h:I
 
-.field public final q:Ldg/b;
+.field public final i:I
 
-.field public final r:Lcom/google/firebase/perf/util/Timer;
-
-.field public final s:J
+.field public final j:Landroid/content/Intent;
 
 
 # direct methods
-.method public constructor <init>(Lokhttp3/Callback;Lig/f;Lcom/google/firebase/perf/util/Timer;J)V
+.method public constructor <init>(IILandroid/content/Intent;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lfg/g;->p:Lokhttp3/Callback;
-
     .line 3
-    new-instance p1, Ldg/b;
-
-    invoke-direct {p1, p2}, Ldg/b;-><init>(Lig/f;)V
-
     .line 4
-    iput-object p1, p0, Lfg/g;->q:Ldg/b;
+    iput p1, p0, Lfg/g;->h:I
 
     .line 5
-    iput-wide p4, p0, Lfg/g;->s:J
-
     .line 6
-    iput-object p3, p0, Lfg/g;->r:Lcom/google/firebase/perf/util/Timer;
+    iput p2, p0, Lfg/g;->i:I
 
+    .line 7
+    .line 8
+    iput-object p3, p0, Lfg/g;->j:Landroid/content/Intent;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onFailure(Lokhttp3/Call;Ljava/io/IOException;)V
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lfg/g;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lfg/g;
+
+    .line 12
+    .line 13
+    iget v1, p0, Lfg/g;->h:I
+
+    .line 14
+    .line 15
+    iget v3, p1, Lfg/g;->h:I
+
+    .line 16
+    .line 17
+    if-eq v1, v3, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    iget v1, p0, Lfg/g;->i:I
+
+    .line 21
+    .line 22
+    iget v3, p1, Lfg/g;->i:I
+
+    .line 23
+    .line 24
+    if-eq v1, v3, :cond_3
+
+    .line 25
+    .line 26
+    return v2
+
+    .line 27
+    :cond_3
+    iget-object v1, p0, Lfg/g;->j:Landroid/content/Intent;
+
+    .line 28
+    .line 29
+    iget-object p1, p1, Lfg/g;->j:Landroid/content/Intent;
+
+    .line 30
+    .line 31
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p1
+
+    .line 35
+    if-nez p1, :cond_4
+
+    .line 36
+    .line 37
+    return v2
+
+    .line 38
+    :cond_4
+    return v0
+.end method
+
+.method public final hashCode()I
     .locals 3
 
     .line 1
-    invoke-interface {p1}, Lokhttp3/Call;->request()Lokhttp3/Request;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
+    iget v0, p0, Lfg/g;->h:I
 
     .line 2
-    invoke-virtual {v0}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
     .line 3
-    iget-object v2, p0, Lfg/g;->q:Ldg/b;
-
-    invoke-virtual {v1}, Lokhttp3/HttpUrl;->url()Ljava/net/URL;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/net/URL;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v2, v1}, Ldg/b;->l(Ljava/lang/String;)Ldg/b;
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
     .line 4
-    :cond_0
-    invoke-virtual {v0}, Lokhttp3/Request;->method()Ljava/lang/String;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_1
-
     .line 5
-    iget-object v1, p0, Lfg/g;->q:Ldg/b;
-
-    invoke-virtual {v0}, Lokhttp3/Request;->method()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v1, v0}, Ldg/b;->c(Ljava/lang/String;)Ldg/b;
-
     .line 6
-    :cond_1
-    iget-object v0, p0, Lfg/g;->q:Ldg/b;
-
-    iget-wide v1, p0, Lfg/g;->s:J
-
-    invoke-virtual {v0, v1, v2}, Ldg/b;->g(J)Ldg/b;
+    move-result v0
 
     .line 7
-    iget-object v0, p0, Lfg/g;->q:Ldg/b;
-
-    iget-object v1, p0, Lfg/g;->r:Lcom/google/firebase/perf/util/Timer;
-
-    invoke-virtual {v1}, Lcom/google/firebase/perf/util/Timer;->b()J
-
-    move-result-wide v1
-
-    invoke-virtual {v0, v1, v2}, Ldg/b;->j(J)Ldg/b;
+    const/16 v1, 0x1f
 
     .line 8
-    iget-object v0, p0, Lfg/g;->q:Ldg/b;
-
-    invoke-static {v0}, Lfg/h;->c(Ldg/b;)V
-
     .line 9
-    iget-object v0, p0, Lfg/g;->p:Lokhttp3/Callback;
+    mul-int/2addr v0, v1
 
-    invoke-interface {v0, p1, p2}, Lokhttp3/Callback;->onFailure(Lokhttp3/Call;Ljava/io/IOException;)V
+    .line 10
+    iget v2, p0, Lfg/g;->i:I
 
-    return-void
+    .line 11
+    .line 12
+    invoke-static {v2, v0, v1}, Lx/v;->d(III)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget-object v1, p0, Lfg/g;->j:Landroid/content/Intent;
+
+    .line 17
+    .line 18
+    if-nez v1, :cond_0
+
+    .line 19
+    .line 20
+    const/4 v1, 0x0
+
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    :goto_0
+    add-int/2addr v0, v1
+
+    .line 27
+    return v0
 .end method
 
-.method public final onResponse(Lokhttp3/Call;Lokhttp3/Response;)V
-    .locals 7
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lfg/g;->r:Lcom/google/firebase/perf/util/Timer;
-
-    invoke-virtual {v0}, Lcom/google/firebase/perf/util/Timer;->b()J
-
-    move-result-wide v5
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
-    iget-object v2, p0, Lfg/g;->q:Ldg/b;
-
-    iget-wide v3, p0, Lfg/g;->s:J
-
-    move-object v1, p2
-
-    invoke-static/range {v1 .. v6}, Lcom/google/firebase/perf/network/FirebasePerfOkHttpClient;->a(Lokhttp3/Response;Ldg/b;JJ)V
-
     .line 3
-    iget-object v0, p0, Lfg/g;->p:Lokhttp3/Callback;
+    const-string v1, "OnActivityResult(requestCode="
 
-    invoke-interface {v0, p1, p2}, Lokhttp3/Callback;->onResponse(Lokhttp3/Call;Lokhttp3/Response;)V
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    return-void
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lfg/g;->h:I
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", resultCode="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget v1, p0, Lfg/g;->i:I
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", intent="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v1, p0, Lfg/g;->j:Landroid/content/Intent;
+
+    .line 29
+    .line 30
+    const/16 v2, 0x29
+
+    .line 31
+    .line 32
+    invoke-static {v0, v1, v2}, Lcom/google/crypto/tink/shaded/protobuf/q0;->m(Ljava/lang/StringBuilder;Landroid/content/Intent;C)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    return-object v0
 .end method

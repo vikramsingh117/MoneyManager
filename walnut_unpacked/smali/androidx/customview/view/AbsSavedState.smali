@@ -1,6 +1,6 @@
 .class public abstract Landroidx/customview/view/AbsSavedState;
 .super Ljava/lang/Object;
-.source "AbsSavedState.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -25,31 +25,47 @@
     .end annotation
 .end field
 
-.field public static final q:Landroidx/customview/view/AbsSavedState;
+.field public static final e:Landroidx/customview/view/AbsSavedState;
 
 
 # instance fields
-.field public final p:Landroid/os/Parcelable;
+.field public final d:Landroid/os/Parcelable;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
     .line 1
     new-instance v0, Landroidx/customview/view/AbsSavedState$1;
 
-    invoke-direct {v0}, Landroidx/customview/view/AbsSavedState$1;-><init>()V
-
-    sput-object v0, Landroidx/customview/view/AbsSavedState;->q:Landroidx/customview/view/AbsSavedState;
-
     .line 2
-    new-instance v0, Landroidx/customview/view/AbsSavedState$a;
+    .line 3
+    invoke-direct {v0}, Landroidx/customview/view/AbsSavedState;-><init>()V
 
-    invoke-direct {v0}, Landroidx/customview/view/AbsSavedState$a;-><init>()V
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Landroidx/customview/view/AbsSavedState;->e:Landroidx/customview/view/AbsSavedState;
 
+    .line 7
+    .line 8
+    new-instance v0, Lo1/n;
+
+    .line 9
+    .line 10
+    const/4 v1, 0x2
+
+    .line 11
+    invoke-direct {v0, v1}, Lo1/n;-><init>(I)V
+
+    .line 12
+    .line 13
+    .line 14
     sput-object v0, Landroidx/customview/view/AbsSavedState;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 15
+    .line 16
     return-void
 .end method
 
@@ -62,7 +78,7 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-object v0, p0, Landroidx/customview/view/AbsSavedState;->p:Landroid/os/Parcelable;
+    iput-object v0, p0, Landroidx/customview/view/AbsSavedState;->d:Landroid/os/Parcelable;
 
     return-void
 .end method
@@ -84,10 +100,10 @@
 
     .line 8
     :cond_0
-    sget-object p1, Landroidx/customview/view/AbsSavedState;->q:Landroidx/customview/view/AbsSavedState;
+    sget-object p1, Landroidx/customview/view/AbsSavedState;->e:Landroidx/customview/view/AbsSavedState;
 
     :goto_0
-    iput-object p1, p0, Landroidx/customview/view/AbsSavedState;->p:Landroid/os/Parcelable;
+    iput-object p1, p0, Landroidx/customview/view/AbsSavedState;->d:Landroid/os/Parcelable;
 
     return-void
 .end method
@@ -101,7 +117,7 @@
     if-eqz p1, :cond_1
 
     .line 4
-    sget-object v0, Landroidx/customview/view/AbsSavedState;->q:Landroidx/customview/view/AbsSavedState;
+    sget-object v0, Landroidx/customview/view/AbsSavedState;->e:Landroidx/customview/view/AbsSavedState;
 
     if-eq p1, v0, :cond_0
 
@@ -111,7 +127,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    iput-object p1, p0, Landroidx/customview/view/AbsSavedState;->p:Landroid/os/Parcelable;
+    iput-object p1, p0, Landroidx/customview/view/AbsSavedState;->d:Landroid/os/Parcelable;
 
     return-void
 
@@ -131,17 +147,25 @@
 .method public final describeContents()I
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
     return v0
 .end method
 
 .method public writeToParcel(Landroid/os/Parcel;I)V
     .locals 1
 
-    iget-object v0, p0, Landroidx/customview/view/AbsSavedState;->p:Landroid/os/Parcelable;
+    .line 1
+    iget-object v0, p0, Landroidx/customview/view/AbsSavedState;->d:Landroid/os/Parcelable;
 
+    .line 2
+    .line 3
     invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
 
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

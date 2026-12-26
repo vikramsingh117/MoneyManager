@@ -1,6 +1,6 @@
 .class public interface abstract annotation Landroidx/annotation/Keep;
 .super Ljava/lang/Object;
-.source "Keep.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Ljava/lang/annotation/Annotation;
@@ -20,4 +20,7 @@
         .enum Ljava/lang/annotation/ElementType;->METHOD:Ljava/lang/annotation/ElementType;,
         .enum Ljava/lang/annotation/ElementType;->FIELD:Ljava/lang/annotation/ElementType;
     }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
 .end annotation

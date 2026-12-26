@@ -1,6 +1,6 @@
 .class final Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;
-.super Lcom/google/gson/TypeAdapter;
-.source "MapTypeAdapterFactory.java"
+.super Lcom/google/gson/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
@@ -20,806 +20,620 @@
         "V:",
         "Ljava/lang/Object;",
         ">",
-        "Lcom/google/gson/TypeAdapter<",
-        "Ljava/util/Map<",
-        "TK;TV;>;>;"
+        "Lcom/google/gson/v;"
     }
 .end annotation
 
 
 # instance fields
-.field public final a:Lcom/google/gson/TypeAdapter;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/gson/TypeAdapter<",
-            "TK;>;"
-        }
-    .end annotation
-.end field
+.field public final a:Lcom/google/gson/v;
 
-.field public final b:Lcom/google/gson/TypeAdapter;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/gson/TypeAdapter<",
-            "TV;>;"
-        }
-    .end annotation
-.end field
+.field public final b:Lcom/google/gson/v;
 
-.field public final c:Lcom/google/gson/internal/k;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/gson/internal/k<",
-            "+",
-            "Ljava/util/Map<",
-            "TK;TV;>;>;"
-        }
-    .end annotation
-.end field
-
-.field public final synthetic d:Lcom/google/gson/internal/bind/MapTypeAdapterFactory;
+.field public final c:Lcom/google/gson/internal/m;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/gson/internal/bind/MapTypeAdapterFactory;Lcom/google/gson/Gson;Ljava/lang/reflect/Type;Lcom/google/gson/TypeAdapter;Ljava/lang/reflect/Type;Lcom/google/gson/TypeAdapter;Lcom/google/gson/internal/k;)V
+.method public constructor <init>(Lcom/google/gson/internal/bind/MapTypeAdapterFactory;Lcom/google/gson/v;Lcom/google/gson/v;Lcom/google/gson/internal/m;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/google/gson/Gson;",
-            "Ljava/lang/reflect/Type;",
-            "Lcom/google/gson/TypeAdapter<",
-            "TK;>;",
-            "Ljava/lang/reflect/Type;",
-            "Lcom/google/gson/TypeAdapter<",
-            "TV;>;",
-            "Lcom/google/gson/internal/k<",
-            "+",
-            "Ljava/util/Map<",
-            "TK;TV;>;>;)V"
-        }
-    .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->d:Lcom/google/gson/internal/bind/MapTypeAdapterFactory;
-
-    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance p1, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
-
-    invoke-direct {p1, p2, p4, p3}, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;-><init>(Lcom/google/gson/Gson;Lcom/google/gson/TypeAdapter;Ljava/lang/reflect/Type;)V
-
-    iput-object p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/TypeAdapter;
-
     .line 3
-    new-instance p1, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
-
-    invoke-direct {p1, p2, p6, p5}, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;-><init>(Lcom/google/gson/Gson;Lcom/google/gson/TypeAdapter;Ljava/lang/reflect/Type;)V
-
-    iput-object p1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/TypeAdapter;
-
     .line 4
-    iput-object p7, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->c:Lcom/google/gson/internal/k;
+    iput-object p2, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/v;
 
+    .line 5
+    .line 6
+    iput-object p3, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/v;
+
+    .line 7
+    .line 8
+    iput-object p4, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->c:Lcom/google/gson/internal/m;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ltg/a;)Ljava/lang/Object;
+.method public final b(Lys/a;)Ljava/lang/Object;
     .locals 6
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
-    invoke-virtual {p1}, Ltg/a;->L()I
-
-    move-result v0
-
-    const/16 v1, 0x9
-
-    if-ne v0, v1, :cond_0
+    invoke-virtual {p1}, Lys/a;->D0()I
 
     .line 2
-    invoke-virtual {p1}, Ltg/a;->u()V
-
-    const/4 p1, 0x0
-
-    goto/16 :goto_4
-
     .line 3
-    :cond_0
-    iget-object v2, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->c:Lcom/google/gson/internal/k;
-
-    invoke-interface {v2}, Lcom/google/gson/internal/k;->h()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Ljava/util/Map;
-
-    const/4 v3, 0x1
-
-    const-string v4, "duplicate key: "
-
-    if-ne v0, v3, :cond_3
-
     .line 4
-    invoke-virtual {p1}, Ltg/a;->a()V
-
-    .line 5
-    :goto_0
-    invoke-virtual {p1}, Ltg/a;->i()Z
-
     move-result v0
 
-    if-eqz v0, :cond_2
+    .line 5
+    const/16 v1, 0x9
 
     .line 6
-    invoke-virtual {p1}, Ltg/a;->a()V
-
     .line 7
-    iget-object v0, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/TypeAdapter;
-
-    invoke-virtual {v0, p1}, Lcom/google/gson/TypeAdapter;->b(Ltg/a;)Ljava/lang/Object;
-
-    move-result-object v0
+    if-ne v0, v1, :cond_0
 
     .line 8
-    iget-object v1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/TypeAdapter;
-
-    invoke-virtual {v1, p1}, Lcom/google/gson/TypeAdapter;->b(Ltg/a;)Ljava/lang/Object;
-
-    move-result-object v1
-
     .line 9
-    invoke-interface {v2, v0, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    if-nez v1, :cond_1
+    invoke-virtual {p1}, Lys/a;->n0()V
 
     .line 10
-    invoke-virtual {p1}, Ltg/a;->e()V
+    .line 11
+    .line 12
+    const/4 p1, 0x0
 
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    iget-object v2, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->c:Lcom/google/gson/internal/m;
+
+    .line 15
+    .line 16
+    invoke-interface {v2}, Lcom/google/gson/internal/m;->c()Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v2
+
+    .line 20
+    check-cast v2, Ljava/util/Map;
+
+    .line 21
+    .line 22
+    const/4 v3, 0x1
+
+    .line 23
+    const-string v4, "duplicate key: "
+
+    .line 24
+    .line 25
+    if-ne v0, v3, :cond_3
+
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Lys/a;->b()V
+
+    .line 28
+    .line 29
+    .line 30
+    :goto_0
+    invoke-virtual {p1}, Lys/a;->w()Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    if-eqz v0, :cond_2
+
+    .line 35
+    .line 36
+    invoke-virtual {p1}, Lys/a;->b()V
+
+    .line 37
+    .line 38
+    .line 39
+    iget-object v0, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/v;
+
+    .line 40
+    .line 41
+    check-cast v0, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
+
+    .line 42
+    .line 43
+    iget-object v0, v0, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;->b:Lcom/google/gson/v;
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, p1}, Lcom/google/gson/v;->b(Lys/a;)Ljava/lang/Object;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v0
+
+    .line 49
+    iget-object v1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/v;
+
+    .line 50
+    .line 51
+    check-cast v1, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
+
+    .line 52
+    .line 53
+    iget-object v1, v1, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;->b:Lcom/google/gson/v;
+
+    .line 54
+    .line 55
+    invoke-virtual {v1, p1}, Lcom/google/gson/v;->b(Lys/a;)Ljava/lang/Object;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v1
+
+    .line 59
+    invoke-interface {v2, v0, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v1
+
+    .line 63
+    if-nez v1, :cond_1
+
+    .line 64
+    .line 65
+    invoke-virtual {p1}, Lys/a;->j()V
+
+    .line 66
+    .line 67
+    .line 68
     goto :goto_0
 
-    .line 11
+    .line 69
     :cond_1
     new-instance p1, Lcom/google/gson/JsonSyntaxException;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    .line 70
+    .line 71
+    invoke-static {v0, v4}, Lcom/google/crypto/tink/shaded/protobuf/q0;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
+    .line 72
+    .line 73
+    .line 74
     move-result-object v0
 
-    invoke-direct {p1, v0}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/String;)V
+    .line 75
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
+    .line 76
+    .line 77
+    .line 78
     throw p1
 
-    .line 12
+    .line 79
     :cond_2
-    invoke-virtual {p1}, Ltg/a;->e()V
+    invoke-virtual {p1}, Lys/a;->j()V
 
-    goto/16 :goto_3
+    .line 80
+    .line 81
+    .line 82
+    return-object v2
 
-    .line 13
+    .line 83
     :cond_3
-    invoke-virtual {p1}, Ltg/a;->b()V
+    invoke-virtual {p1}, Lys/a;->c()V
 
-    .line 14
+    .line 84
+    .line 85
+    .line 86
     :goto_1
-    invoke-virtual {p1}, Ltg/a;->i()Z
+    invoke-virtual {p1}, Lys/a;->w()Z
 
+    .line 87
+    .line 88
+    .line 89
     move-result v0
 
+    .line 90
     if-eqz v0, :cond_a
 
-    .line 15
-    sget-object v0, Landroidx/activity/result/c;->a:Ltg/a$a;
+    .line 91
+    .line 92
+    sget-object v0, Lnb/c;->v:Lnb/c;
 
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 93
+    .line 94
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 16
-    instance-of v0, p1, Lcom/google/gson/internal/bind/a;
+    .line 95
+    .line 96
+    .line 97
+    instance-of v0, p1, Lcom/google/gson/internal/bind/d;
 
+    .line 98
+    .line 99
     if-eqz v0, :cond_4
 
-    .line 17
+    .line 100
+    .line 101
     move-object v0, p1
 
-    check-cast v0, Lcom/google/gson/internal/bind/a;
+    .line 102
+    check-cast v0, Lcom/google/gson/internal/bind/d;
 
+    .line 103
+    .line 104
     const/4 v3, 0x5
 
-    .line 18
-    invoke-virtual {v0, v3}, Lcom/google/gson/internal/bind/a;->h0(I)V
+    .line 105
+    invoke-virtual {v0, v3}, Lcom/google/gson/internal/bind/d;->Q0(I)V
 
-    .line 19
-    invoke-virtual {v0}, Lcom/google/gson/internal/bind/a;->l0()Ljava/lang/Object;
+    .line 106
+    .line 107
+    .line 108
+    invoke-virtual {v0}, Lcom/google/gson/internal/bind/d;->U0()Ljava/lang/Object;
 
+    .line 109
+    .line 110
+    .line 111
     move-result-object v3
 
+    .line 112
     check-cast v3, Ljava/util/Iterator;
 
-    .line 20
+    .line 113
+    .line 114
     invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 115
+    .line 116
+    .line 117
     move-result-object v3
 
+    .line 118
     check-cast v3, Ljava/util/Map$Entry;
 
-    .line 21
+    .line 119
+    .line 120
     invoke-interface {v3}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
+    .line 121
+    .line 122
+    .line 123
     move-result-object v5
 
-    invoke-virtual {v0, v5}, Lcom/google/gson/internal/bind/a;->o0(Ljava/lang/Object;)V
+    .line 124
+    invoke-virtual {v0, v5}, Lcom/google/gson/internal/bind/d;->W0(Ljava/lang/Object;)V
 
-    .line 22
-    new-instance v5, Lcom/google/gson/k;
+    .line 125
+    .line 126
+    .line 127
+    new-instance v5, Lcom/google/gson/p;
 
+    .line 128
+    .line 129
     invoke-interface {v3}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
+    .line 130
+    .line 131
+    .line 132
     move-result-object v3
 
+    .line 133
     check-cast v3, Ljava/lang/String;
 
-    invoke-direct {v5, v3}, Lcom/google/gson/k;-><init>(Ljava/lang/String;)V
+    .line 134
+    .line 135
+    invoke-direct {v5, v3}, Lcom/google/gson/p;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v5}, Lcom/google/gson/internal/bind/a;->o0(Ljava/lang/Object;)V
+    .line 136
+    .line 137
+    .line 138
+    invoke-virtual {v0, v5}, Lcom/google/gson/internal/bind/d;->W0(Ljava/lang/Object;)V
 
+    .line 139
+    .line 140
+    .line 141
     goto :goto_2
 
-    .line 23
+    .line 142
     :cond_4
-    iget v0, p1, Ltg/a;->w:I
+    iget v0, p1, Lys/a;->y:I
 
+    .line 143
+    .line 144
     if-nez v0, :cond_5
 
-    .line 24
-    invoke-virtual {p1}, Ltg/a;->d()I
+    .line 145
+    .line 146
+    invoke-virtual {p1}, Lys/a;->i()I
 
+    .line 147
+    .line 148
+    .line 149
     move-result v0
 
+    .line 150
     :cond_5
     const/16 v3, 0xd
 
+    .line 151
+    .line 152
     if-ne v0, v3, :cond_6
 
-    .line 25
-    iput v1, p1, Ltg/a;->w:I
+    .line 153
+    .line 154
+    iput v1, p1, Lys/a;->y:I
 
+    .line 155
+    .line 156
     goto :goto_2
 
+    .line 157
     :cond_6
     const/16 v3, 0xc
 
+    .line 158
+    .line 159
     if-ne v0, v3, :cond_7
 
+    .line 160
+    .line 161
     const/16 v0, 0x8
 
-    .line 26
-    iput v0, p1, Ltg/a;->w:I
+    .line 162
+    .line 163
+    iput v0, p1, Lys/a;->y:I
 
+    .line 164
+    .line 165
     goto :goto_2
 
+    .line 166
     :cond_7
     const/16 v3, 0xe
 
+    .line 167
+    .line 168
     if-ne v0, v3, :cond_9
 
+    .line 169
+    .line 170
     const/16 v0, 0xa
 
-    .line 27
-    iput v0, p1, Ltg/a;->w:I
+    .line 171
+    .line 172
+    iput v0, p1, Lys/a;->y:I
 
-    .line 28
+    .line 173
+    .line 174
     :goto_2
-    iget-object v0, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/TypeAdapter;
+    iget-object v0, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/v;
 
-    invoke-virtual {v0, p1}, Lcom/google/gson/TypeAdapter;->b(Ltg/a;)Ljava/lang/Object;
+    .line 175
+    .line 176
+    check-cast v0, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
 
+    .line 177
+    .line 178
+    iget-object v0, v0, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;->b:Lcom/google/gson/v;
+
+    .line 179
+    .line 180
+    invoke-virtual {v0, p1}, Lcom/google/gson/v;->b(Lys/a;)Ljava/lang/Object;
+
+    .line 181
+    .line 182
+    .line 183
     move-result-object v0
 
-    .line 29
-    iget-object v3, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/TypeAdapter;
+    .line 184
+    iget-object v3, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/v;
 
-    invoke-virtual {v3, p1}, Lcom/google/gson/TypeAdapter;->b(Ltg/a;)Ljava/lang/Object;
+    .line 185
+    .line 186
+    check-cast v3, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;
 
+    .line 187
+    .line 188
+    iget-object v3, v3, Lcom/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper;->b:Lcom/google/gson/v;
+
+    .line 189
+    .line 190
+    invoke-virtual {v3, p1}, Lcom/google/gson/v;->b(Lys/a;)Ljava/lang/Object;
+
+    .line 191
+    .line 192
+    .line 193
     move-result-object v3
 
-    .line 30
+    .line 194
     invoke-interface {v2, v0, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 195
+    .line 196
+    .line 197
     move-result-object v3
 
+    .line 198
     if-nez v3, :cond_8
 
+    .line 199
+    .line 200
     goto :goto_1
 
-    .line 31
+    .line 201
     :cond_8
     new-instance p1, Lcom/google/gson/JsonSyntaxException;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    .line 202
+    .line 203
+    invoke-static {v0, v4}, Lcom/google/crypto/tink/shaded/protobuf/q0;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
+    .line 204
+    .line 205
+    .line 206
     move-result-object v0
 
-    invoke-direct {p1, v0}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/String;)V
+    .line 207
+    invoke-direct {p1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
+    .line 208
+    .line 209
+    .line 210
     throw p1
 
-    .line 32
+    .line 211
     :cond_9
-    new-instance v0, Ljava/lang/IllegalStateException;
+    const-string v0, "a name"
 
-    const-string v1, "Expected a name but was "
+    .line 212
+    .line 213
+    invoke-virtual {p1, v0}, Lys/a;->P0(Ljava/lang/String;)Ljava/lang/IllegalStateException;
 
-    .line 33
-    invoke-static {v1}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    .line 34
-    invoke-virtual {p1}, Ltg/a;->L()I
-
-    move-result v2
-
-    invoke-static {v2}, Landroidx/lifecycle/j;->d(I)Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ltg/a;->l()Ljava/lang/String;
-
+    .line 214
+    .line 215
+    .line 216
     move-result-object p1
 
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 217
+    throw p1
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {v0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    .line 35
+    .line 218
     :cond_a
-    invoke-virtual {p1}, Ltg/a;->f()V
+    invoke-virtual {p1}, Lys/a;->k()V
 
-    :goto_3
-    move-object p1, v2
-
-    :goto_4
-    return-object p1
+    .line 219
+    .line 220
+    .line 221
+    return-object v2
 .end method
 
-.method public final c(Ltg/b;Ljava/lang/Object;)V
-    .locals 8
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final c(Lys/b;Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
     check-cast p2, Ljava/util/Map;
 
+    .line 2
+    .line 3
     if-nez p2, :cond_0
 
-    .line 2
-    invoke-virtual {p1}, Ltg/b;->i()Ltg/b;
-
-    goto/16 :goto_7
-
-    .line 3
-    :cond_0
-    iget-object v0, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->d:Lcom/google/gson/internal/bind/MapTypeAdapterFactory;
-
-    iget-boolean v0, v0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory;->q:Z
-
-    if-nez v0, :cond_2
-
     .line 4
-    invoke-virtual {p1}, Ltg/b;->c()Ltg/b;
-
     .line 5
+    invoke-virtual {p1}, Lys/b;->u()Lys/b;
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    invoke-virtual {p1}, Lys/b;->e()V
+
+    .line 10
+    .line 11
+    .line 12
     invoke-interface {p2}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
+    .line 13
+    .line 14
+    .line 15
     move-result-object p2
 
+    .line 16
     invoke-interface {p2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
+    .line 17
+    .line 18
+    .line 19
     move-result-object p2
 
+    .line 20
     :goto_0
     invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 21
+    .line 22
+    .line 23
     move-result v0
 
+    .line 24
     if-eqz v0, :cond_1
 
-    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/Map$Entry;
-
-    .line 6
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, Ltg/b;->g(Ljava/lang/String;)Ltg/b;
-
-    .line 7
-    iget-object v1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/TypeAdapter;
-
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v0
-
-    invoke-virtual {v1, p1, v0}, Lcom/google/gson/TypeAdapter;->c(Ltg/b;Ljava/lang/Object;)V
-
-    goto :goto_0
-
-    .line 8
-    :cond_1
-    invoke-virtual {p1}, Ltg/b;->f()Ltg/b;
-
-    goto/16 :goto_7
-
-    .line 9
-    :cond_2
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-interface {p2}, Ljava/util/Map;->size()I
-
-    move-result v1
-
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 10
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-interface {p2}, Ljava/util/Map;->size()I
-
-    move-result v2
-
-    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 11
-    invoke-interface {p2}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object p2
-
-    invoke-interface {p2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object p2
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    :goto_1
-    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_6
-
-    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Ljava/util/Map$Entry;
-
-    .line 12
-    iget-object v5, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->a:Lcom/google/gson/TypeAdapter;
-
-    invoke-interface {v4}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v6
-
-    invoke-static {v5}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 13
-    :try_start_0
-    new-instance v7, Lcom/google/gson/internal/bind/b;
-
-    invoke-direct {v7}, Lcom/google/gson/internal/bind/b;-><init>()V
-
-    .line 14
-    invoke-virtual {v5, v7, v6}, Lcom/google/gson/TypeAdapter;->c(Ltg/b;Ljava/lang/Object;)V
-
-    .line 15
-    iget-object v5, v7, Lcom/google/gson/internal/bind/b;->A:Ljava/util/ArrayList;
-
-    invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_5
-
-    .line 16
-    iget-object v5, v7, Lcom/google/gson/internal/bind/b;->C:Lcom/google/gson/h;
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 17
-    invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 18
-    invoke-interface {v4}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 19
-    invoke-static {v5}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 20
-    instance-of v4, v5, Lcom/google/gson/f;
-
-    if-nez v4, :cond_4
-
-    .line 21
-    instance-of v4, v5, Lcom/google/gson/j;
-
-    if-eqz v4, :cond_3
-
-    goto :goto_2
-
-    :cond_3
-    const/4 v4, 0x0
-
-    goto :goto_3
-
-    :cond_4
-    :goto_2
-    const/4 v4, 0x1
-
-    :goto_3
-    or-int/2addr v3, v4
-
-    goto :goto_1
-
-    .line 22
-    :cond_5
-    :try_start_1
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v0, "Expected one JSON element but was "
-
-    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v0, v7, Lcom/google/gson/internal/bind/b;->A:Ljava/util/ArrayList;
-
-    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-    :try_end_1
-    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
-
-    :catch_0
-    move-exception p1
-
-    .line 23
-    new-instance p2, Lcom/google/gson/JsonIOException;
-
-    invoke-direct {p2, p1}, Lcom/google/gson/JsonIOException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p2
-
-    :cond_6
-    if-eqz v3, :cond_8
-
-    .line 24
-    invoke-virtual {p1}, Ltg/b;->b()Ltg/b;
-
     .line 25
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result p2
-
-    :goto_4
-    if-ge v2, p2, :cond_7
-
     .line 26
-    invoke-virtual {p1}, Ltg/b;->b()Ltg/b;
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 27
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lcom/google/gson/h;
-
-    invoke-static {v3, p1}, Lcom/google/gson/internal/l;->a(Lcom/google/gson/h;Ltg/b;)V
-
     .line 28
-    iget-object v3, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/TypeAdapter;
-
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-virtual {v3, p1, v4}, Lcom/google/gson/TypeAdapter;->c(Ltg/b;Ljava/lang/Object;)V
-
     .line 29
-    invoke-virtual {p1}, Ltg/b;->e()Ltg/b;
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_4
+    move-result-object v0
 
     .line 30
-    :cond_7
-    invoke-virtual {p1}, Ltg/b;->e()Ltg/b;
-
-    goto :goto_7
+    check-cast v0, Ljava/util/Map$Entry;
 
     .line 31
-    :cond_8
-    invoke-virtual {p1}, Ltg/b;->c()Ltg/b;
-
     .line 32
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result p2
-
-    :goto_5
-    if-ge v2, p2, :cond_e
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     .line 33
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lcom/google/gson/h;
-
     .line 34
-    invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 35
-    instance-of v4, v3, Lcom/google/gson/k;
-
-    if-eqz v4, :cond_c
+    move-result-object v1
 
     .line 36
-    invoke-virtual {v3}, Lcom/google/gson/h;->f()Lcom/google/gson/k;
-
-    move-result-object v3
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 37
-    iget-object v4, v3, Lcom/google/gson/k;->a:Ljava/io/Serializable;
-
-    instance-of v5, v4, Ljava/lang/Number;
-
-    if-eqz v5, :cond_9
-
     .line 38
-    invoke-virtual {v3}, Lcom/google/gson/k;->n()Ljava/lang/Number;
-
-    move-result-object v3
-
-    invoke-static {v3}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto :goto_6
-
     .line 39
-    :cond_9
-    instance-of v5, v4, Ljava/lang/Boolean;
-
-    if-eqz v5, :cond_a
+    move-result-object v1
 
     .line 40
-    invoke-virtual {v3}, Lcom/google/gson/k;->k()Z
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Boolean;->toString(Z)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto :goto_6
+    invoke-virtual {p1, v1}, Lys/b;->m(Ljava/lang/String;)V
 
     .line 41
-    :cond_a
-    instance-of v4, v4, Ljava/lang/String;
-
-    if-eqz v4, :cond_b
-
     .line 42
-    invoke-virtual {v3}, Lcom/google/gson/k;->q()Ljava/lang/String;
-
-    move-result-object v3
-
-    goto :goto_6
-
     .line 43
-    :cond_b
-    new-instance p1, Ljava/lang/AssertionError;
-
-    invoke-direct {p1}, Ljava/lang/AssertionError;-><init>()V
-
-    throw p1
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 44
-    :cond_c
-    instance-of v3, v3, Lcom/google/gson/i;
-
-    if-eqz v3, :cond_d
-
-    const-string v3, "null"
-
     .line 45
-    :goto_6
-    invoke-virtual {p1, v3}, Ltg/b;->g(Ljava/lang/String;)Ltg/b;
-
     .line 46
-    iget-object v3, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/TypeAdapter;
-
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-virtual {v3, p1, v4}, Lcom/google/gson/TypeAdapter;->c(Ltg/b;Ljava/lang/Object;)V
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_5
+    move-result-object v0
 
     .line 47
-    :cond_d
-    new-instance p1, Ljava/lang/AssertionError;
-
-    invoke-direct {p1}, Ljava/lang/AssertionError;-><init>()V
-
-    throw p1
+    iget-object v1, p0, Lcom/google/gson/internal/bind/MapTypeAdapterFactory$Adapter;->b:Lcom/google/gson/v;
 
     .line 48
-    :cond_e
-    invoke-virtual {p1}, Ltg/b;->f()Ltg/b;
+    .line 49
+    invoke-virtual {v1, p1, v0}, Lcom/google/gson/v;->c(Lys/b;Ljava/lang/Object;)V
 
-    :goto_7
+    .line 50
+    .line 51
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_1
+    invoke-virtual {p1}, Lys/b;->k()V
+
+    .line 54
+    .line 55
+    .line 56
     return-void
 .end method

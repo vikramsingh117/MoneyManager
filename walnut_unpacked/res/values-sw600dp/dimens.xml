@@ -18,6 +18,9 @@
     <dimen name="design_tab_scrollable_min_width">160.0dp</dimen>
     <dimen name="mtrl_bottomappbar_height">64.0dp</dimen>
     <dimen name="mtrl_toolbar_default_height">64.0dp</dimen>
+    <dimen name="txt_size_inapp_footer_button">16.0sp</dimen>
+    <dimen name="txt_size_inapp_footer_message">14.0sp</dimen>
+    <dimen name="txt_size_inapp_footer_title">18.0sp</dimen>
     <dimen name="txt_size_inapp_half_message">16.0sp</dimen>
     <dimen name="txt_size_inapp_half_title">21.0sp</dimen>
     <dimen name="txt_size_inapp_title">22.0sp</dimen>

@@ -1,140 +1,387 @@
-.class public final synthetic Landroidx/lifecycle/r;
-.super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Landroidx/lifecycle/w;
+.class public final enum Landroidx/lifecycle/r;
+.super Ljava/lang/Enum;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final synthetic p:Landroidx/lifecycle/s;
+# static fields
+.field private static final synthetic $ENTRIES:Lgu/a;
 
-.field public final synthetic q:Lkj/f1;
+.field private static final synthetic $VALUES:[Landroidx/lifecycle/r;
+
+.field public static final Companion:Landroidx/lifecycle/p;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field public static final enum ON_ANY:Landroidx/lifecycle/r;
+
+.field public static final enum ON_CREATE:Landroidx/lifecycle/r;
+
+.field public static final enum ON_DESTROY:Landroidx/lifecycle/r;
+
+.field public static final enum ON_PAUSE:Landroidx/lifecycle/r;
+
+.field public static final enum ON_RESUME:Landroidx/lifecycle/r;
+
+.field public static final enum ON_START:Landroidx/lifecycle/r;
+
+.field public static final enum ON_STOP:Landroidx/lifecycle/r;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/lifecycle/s;Lkj/f1;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 9
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    new-instance v0, Landroidx/lifecycle/r;
 
-    iput-object p1, p0, Landroidx/lifecycle/r;->p:Landroidx/lifecycle/s;
+    .line 2
+    .line 3
+    const-string v1, "ON_CREATE"
 
-    iput-object p2, p0, Landroidx/lifecycle/r;->q:Lkj/f1;
+    .line 4
+    .line 5
+    const/4 v2, 0x0
 
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Landroidx/lifecycle/r;->ON_CREATE:Landroidx/lifecycle/r;
+
+    .line 10
+    .line 11
+    new-instance v1, Landroidx/lifecycle/r;
+
+    .line 12
+    .line 13
+    const-string v2, "ON_START"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Landroidx/lifecycle/r;->ON_START:Landroidx/lifecycle/r;
+
+    .line 20
+    .line 21
+    new-instance v2, Landroidx/lifecycle/r;
+
+    .line 22
+    .line 23
+    const-string v3, "ON_RESUME"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Landroidx/lifecycle/r;->ON_RESUME:Landroidx/lifecycle/r;
+
+    .line 30
+    .line 31
+    new-instance v3, Landroidx/lifecycle/r;
+
+    .line 32
+    .line 33
+    const-string v4, "ON_PAUSE"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Landroidx/lifecycle/r;->ON_PAUSE:Landroidx/lifecycle/r;
+
+    .line 40
+    .line 41
+    new-instance v4, Landroidx/lifecycle/r;
+
+    .line 42
+    .line 43
+    const-string v5, "ON_STOP"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Landroidx/lifecycle/r;->ON_STOP:Landroidx/lifecycle/r;
+
+    .line 50
+    .line 51
+    new-instance v5, Landroidx/lifecycle/r;
+
+    .line 52
+    .line 53
+    const-string v6, "ON_DESTROY"
+
+    .line 54
+    .line 55
+    const/4 v7, 0x5
+
+    .line 56
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 57
+    .line 58
+    .line 59
+    sput-object v5, Landroidx/lifecycle/r;->ON_DESTROY:Landroidx/lifecycle/r;
+
+    .line 60
+    .line 61
+    new-instance v6, Landroidx/lifecycle/r;
+
+    .line 62
+    .line 63
+    const-string v7, "ON_ANY"
+
+    .line 64
+    .line 65
+    const/4 v8, 0x6
+
+    .line 66
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 67
+    .line 68
+    .line 69
+    sput-object v6, Landroidx/lifecycle/r;->ON_ANY:Landroidx/lifecycle/r;
+
+    .line 70
+    .line 71
+    filled-new-array/range {v0 .. v6}, [Landroidx/lifecycle/r;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    sput-object v0, Landroidx/lifecycle/r;->$VALUES:[Landroidx/lifecycle/r;
+
+    .line 76
+    .line 77
+    invoke-static {v0}, Lyp/b;->v([Ljava/lang/Enum;)Lgu/b;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v0
+
+    .line 81
+    sput-object v0, Landroidx/lifecycle/r;->$ENTRIES:Lgu/a;
+
+    .line 82
+    .line 83
+    new-instance v0, Landroidx/lifecycle/p;
+
+    .line 84
+    .line 85
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 86
+    .line 87
+    .line 88
+    sput-object v0, Landroidx/lifecycle/r;->Companion:Landroidx/lifecycle/p;
+
+    .line 89
+    .line 90
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Landroidx/lifecycle/r;
+    .locals 1
+
+    .line 1
+    const-class v0, Landroidx/lifecycle/r;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroidx/lifecycle/r;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Landroidx/lifecycle/r;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroidx/lifecycle/r;->$VALUES:[Landroidx/lifecycle/r;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Landroidx/lifecycle/r;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final d(Landroidx/lifecycle/y;Landroidx/lifecycle/q$b;)V
+.method public final a()Landroidx/lifecycle/s;
     .locals 3
 
-    iget-object p2, p0, Landroidx/lifecycle/r;->p:Landroidx/lifecycle/s;
-
-    iget-object v0, p0, Landroidx/lifecycle/r;->q:Lkj/f1;
-
-    const-string v1, "this$0"
-
     .line 1
-    invoke-static {p2, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v1, "$parentJob"
-
-    invoke-static {v0, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    sget-object v0, Landroidx/lifecycle/q;->a:[I
 
     .line 2
-    invoke-interface {p1}, Landroidx/lifecycle/y;->c()Landroidx/lifecycle/q;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroidx/lifecycle/q;->b()Landroidx/lifecycle/q$c;
-
-    move-result-object v1
-
-    sget-object v2, Landroidx/lifecycle/q$c;->p:Landroidx/lifecycle/q$c;
-
-    if-ne v1, v2, :cond_0
-
-    const/4 p1, 0x0
-
     .line 3
-    invoke-interface {v0, p1}, Lkj/f1;->c(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
     .line 4
-    invoke-virtual {p2}, Landroidx/lifecycle/s;->a()V
-
-    goto :goto_0
-
     .line 5
-    :cond_0
-    invoke-interface {p1}, Landroidx/lifecycle/y;->c()Landroidx/lifecycle/q;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Landroidx/lifecycle/q;->b()Landroidx/lifecycle/q$c;
-
-    move-result-object p1
-
-    iget-object v0, p2, Landroidx/lifecycle/s;->b:Landroidx/lifecycle/q$c;
-
-    invoke-virtual {p1, v0}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
-
-    move-result p1
-
-    const/4 v0, 0x1
-
-    if-gez p1, :cond_1
-
     .line 6
-    iget-object p1, p2, Landroidx/lifecycle/s;->c:Landroidx/lifecycle/l;
+    move-result v1
 
     .line 7
-    iput-boolean v0, p1, Landroidx/lifecycle/l;->a:Z
-
-    goto :goto_0
+    aget v0, v0, v1
 
     .line 8
-    :cond_1
-    iget-object p1, p2, Landroidx/lifecycle/s;->c:Landroidx/lifecycle/l;
-
     .line 9
-    iget-boolean p2, p1, Landroidx/lifecycle/l;->a:Z
-
-    if-nez p2, :cond_2
-
-    goto :goto_0
+    packed-switch v0, :pswitch_data_0
 
     .line 10
-    :cond_2
-    iget-boolean p2, p1, Landroidx/lifecycle/l;->b:Z
-
-    xor-int/2addr p2, v0
-
-    if-eqz p2, :cond_3
-
-    const/4 p2, 0x0
-
     .line 11
-    iput-boolean p2, p1, Landroidx/lifecycle/l;->a:Z
-
     .line 12
-    invoke-virtual {p1}, Landroidx/lifecycle/l;->b()V
-
-    :goto_0
-    return-void
+    new-instance v0, Lkotlin/NoWhenBranchMatchedException;
 
     .line 13
-    :cond_3
-    new-instance p1, Ljava/lang/IllegalStateException;
+    .line 14
+    invoke-direct {v0}, Lkotlin/NoWhenBranchMatchedException;-><init>()V
 
-    const-string p2, "Cannot resume a finished dispatcher"
+    .line 15
+    .line 16
+    .line 17
+    throw v0
 
-    invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    .line 18
+    :pswitch_0
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    move-result-object p2
+    .line 19
+    .line 20
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    .line 21
+    .line 22
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    throw p1
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v2, " has no target state"
+
+    .line 29
+    .line 30
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v1
+
+    .line 37
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    throw v0
+
+    .line 41
+    :pswitch_1
+    sget-object v0, Landroidx/lifecycle/s;->d:Landroidx/lifecycle/s;
+
+    .line 42
+    .line 43
+    return-object v0
+
+    .line 44
+    :pswitch_2
+    sget-object v0, Landroidx/lifecycle/s;->w:Landroidx/lifecycle/s;
+
+    .line 45
+    .line 46
+    return-object v0
+
+    .line 47
+    :pswitch_3
+    sget-object v0, Landroidx/lifecycle/s;->v:Landroidx/lifecycle/s;
+
+    .line 48
+    .line 49
+    return-object v0
+
+    .line 50
+    :pswitch_4
+    sget-object v0, Landroidx/lifecycle/s;->i:Landroidx/lifecycle/s;
+
+    .line 51
+    .line 52
+    return-object v0
+
+    .line 53
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_4
+        :pswitch_4
+        :pswitch_3
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

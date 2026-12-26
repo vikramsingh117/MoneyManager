@@ -1,77 +1,99 @@
-.class public final Ln2/a;
-.super Ljava/lang/Object;
-.source "CircleShape.java"
+.class public final synthetic Ln2/a;
+.super Lou/j;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ln2/b;
+.implements Lkotlin/jvm/functions/Function2;
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Lm2/l;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lm2/l<",
-            "Landroid/graphics/PointF;",
-            "Landroid/graphics/PointF;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final c:Lm2/e;
-
-.field public final d:Z
-
-.field public final e:Z
+# static fields
+.field public static final A:Ln2/a;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lm2/l;Lm2/e;ZZ)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "Lm2/l<",
-            "Landroid/graphics/PointF;",
-            "Landroid/graphics/PointF;",
-            ">;",
-            "Lm2/e;",
-            "ZZ)V"
-        }
-    .end annotation
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ln2/a;
 
     .line 2
-    iput-object p1, p0, Ln2/a;->a:Ljava/lang/String;
-
     .line 3
-    iput-object p2, p0, Ln2/a;->b:Lm2/l;
+    const-string v4, "min(II)I"
 
     .line 4
-    iput-object p3, p0, Ln2/a;->c:Lm2/e;
-
     .line 5
-    iput-boolean p4, p0, Ln2/a;->d:Z
+    const/4 v5, 0x1
 
     .line 6
-    iput-boolean p5, p0, Ln2/a;->e:Z
+    const/4 v1, 0x2
 
+    .line 7
+    const-class v2, Lqu/a;
+
+    .line 8
+    .line 9
+    const-string v3, "min"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lou/j;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Ln2/a;->A:Ln2/a;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lg2/d0;Lo2/b;)Li2/c;
-    .locals 1
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    new-instance v0, Li2/f;
+    .line 1
+    check-cast p1, Ljava/lang/Number;
 
-    invoke-direct {v0, p1, p2, p0}, Li2/f;-><init>(Lg2/d0;Lo2/b;Ln2/a;)V
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
-    return-object v0
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    check-cast p2, Ljava/lang/Number;
+
+    .line 8
+    .line 9
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p2
+
+    .line 13
+    invoke-static {p1, p2}, Ljava/lang/Math;->min(II)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    return-object p1
 .end method

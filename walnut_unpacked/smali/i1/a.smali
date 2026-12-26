@@ -1,254 +1,177 @@
-.class public final Li1/a;
+.class public abstract Li1/a;
 .super Ljava/lang/Object;
-.source "FrameworkSQLiteDatabase.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lh1/b;
-
-
-# static fields
-.field public static final q:[Ljava/lang/String;
+.implements Ljava/util/ListIterator;
+.implements Lpu/a;
 
 
 # instance fields
-.field public final p:Landroid/database/sqlite/SQLiteDatabase;
+.field public d:I
+
+.field public e:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/String;
-
-    sput-object v0, Li1/a;->q:[Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/database/sqlite/SQLiteDatabase;)V
+.method public constructor <init>(II)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
+    .line 3
+    .line 4
+    iput p1, p0, Li1/a;->d:I
 
+    .line 5
+    .line 6
+    iput p2, p0, Li1/a;->e:I
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final B0()V
+.method public add(Ljava/lang/Object;)V
     .locals 1
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->setTransactionSuccessful()V
-
-    return-void
-.end method
-
-.method public final C0(Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/database/SQLException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0, p1, p2}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final D()Ljava/util/List;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/List<",
-            "Landroid/util/Pair<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;>;"
-        }
-    .end annotation
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->getAttachedDbs()Ljava/util/List;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final E0()V
-    .locals 1
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->beginTransactionNonExclusive()V
-
-    return-void
-.end method
-
-.method public final I(Ljava/lang/String;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/database/SQLException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0, p1}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final O0(Ljava/lang/String;)Landroid/database/Cursor;
-    .locals 1
-
-    new-instance v0, Lh1/a;
-
-    invoke-direct {v0, p1}, Lh1/a;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, v0}, Li1/a;->W(Lh1/e;)Landroid/database/Cursor;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final S(Ljava/lang/String;)Lh1/f;
-    .locals 2
-
-    new-instance v0, Li1/e;
-
-    iget-object v1, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v1, p1}, Landroid/database/sqlite/SQLiteDatabase;->compileStatement(Ljava/lang/String;)Landroid/database/sqlite/SQLiteStatement;
-
-    move-result-object p1
-
-    invoke-direct {v0, p1}, Li1/e;-><init>(Landroid/database/sqlite/SQLiteStatement;)V
-
-    return-object v0
-.end method
-
-.method public final W(Lh1/e;)Landroid/database/Cursor;
-    .locals 4
 
     .line 1
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    new-instance v1, Li1/a$a;
-
-    invoke-direct {v1, p1}, Li1/a$a;-><init>(Lh1/e;)V
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
 
     .line 2
-    invoke-interface {p1}, Lh1/e;->a()Ljava/lang/String;
-
-    move-result-object p1
-
-    sget-object v2, Li1/a;->q:[Ljava/lang/String;
-
-    const/4 v3, 0x0
-
     .line 3
-    invoke-virtual {v0, v1, p1, v2, v3}, Landroid/database/sqlite/SQLiteDatabase;->rawQueryWithFactory(Landroid/database/sqlite/SQLiteDatabase$CursorFactory;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    const-string v0, "Operation is not supported for read-only collection"
 
-    move-result-object p1
+    .line 4
+    .line 5
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
-    return-object p1
+    .line 6
+    .line 7
+    .line 8
+    throw p1
 .end method
 
-.method public final a()Ljava/lang/String;
-    .locals 1
+.method public final hasNext()Z
+    .locals 2
 
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
+    .line 1
+    iget v0, p0, Li1/a;->d:I
 
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->getPath()Ljava/lang/String;
+    .line 2
+    .line 3
+    iget v1, p0, Li1/a;->e:I
 
-    move-result-object v0
+    .line 4
+    .line 5
+    if-ge v0, v1, :cond_0
 
-    return-object v0
-.end method
+    .line 6
+    .line 7
+    const/4 v0, 0x1
 
-.method public final close()V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+    .line 8
+    return v0
 
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
 
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteClosable;->close()V
-
-    return-void
-.end method
-
-.method public final i0()Z
-    .locals 1
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->inTransaction()Z
-
-    move-result v0
-
+    .line 10
     return v0
 .end method
 
-.method public final isOpen()Z
+.method public final hasPrevious()Z
     .locals 1
 
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
+    .line 1
+    iget v0, p0, Li1/a;->d:I
 
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->isOpen()Z
+    .line 2
+    .line 3
+    if-lez v0, :cond_0
 
-    move-result v0
+    .line 4
+    .line 5
+    const/4 v0, 0x1
 
+    .line 6
+    return v0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
     return v0
 .end method
 
-.method public final x()V
+.method public final nextIndex()I
     .locals 1
 
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
+    .line 1
+    iget v0, p0, Li1/a;->d:I
 
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
-
-    return-void
-.end method
-
-.method public final x0()Z
-    .locals 1
-
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
-
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->isWriteAheadLoggingEnabled()Z
-
-    move-result v0
-
+    .line 2
+    .line 3
     return v0
 .end method
 
-.method public final y()V
+.method public final previousIndex()I
     .locals 1
 
-    iget-object v0, p0, Li1/a;->p:Landroid/database/sqlite/SQLiteDatabase;
+    .line 1
+    iget v0, p0, Li1/a;->d:I
 
-    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->beginTransaction()V
+    .line 2
+    .line 3
+    add-int/lit8 v0, v0, -0x1
 
-    return-void
+    .line 4
+    .line 5
+    return v0
+.end method
+
+.method public remove()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v1, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw v0
+.end method
+
+.method public set(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p1
 .end method

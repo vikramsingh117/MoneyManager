@@ -1,46 +1,17 @@
-.class public final synthetic Lhg/c;
+.class public final Lhg/c;
 .super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic p:Lcom/google/firebase/perf/session/gauges/GaugeManager;
+.field public a:Landroid/widget/ImageView;
 
-.field public final synthetic q:Ljava/lang/String;
+.field public b:Landroid/widget/TextView;
 
-.field public final synthetic r:Lkg/d;
+.field public c:Landroid/widget/TextView;
 
+.field public d:Landroid/view/View;
 
-# direct methods
-.method public synthetic constructor <init>(Lcom/google/firebase/perf/session/gauges/GaugeManager;Ljava/lang/String;Lkg/d;)V
-    .locals 0
+.field public e:Landroid/widget/CheckBox;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lhg/c;->p:Lcom/google/firebase/perf/session/gauges/GaugeManager;
-
-    iput-object p2, p0, Lhg/c;->q:Ljava/lang/String;
-
-    iput-object p3, p0, Lhg/c;->r:Lkg/d;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 3
-
-    iget-object v0, p0, Lhg/c;->p:Lcom/google/firebase/perf/session/gauges/GaugeManager;
-
-    iget-object v1, p0, Lhg/c;->q:Ljava/lang/String;
-
-    iget-object v2, p0, Lhg/c;->r:Lkg/d;
-
-    invoke-static {v0, v1, v2}, Lcom/google/firebase/perf/session/gauges/GaugeManager;->c(Lcom/google/firebase/perf/session/gauges/GaugeManager;Ljava/lang/String;Lkg/d;)V
-
-    return-void
-.end method
+.field public f:Lcom/daamitt/walnut/app/components/Account;

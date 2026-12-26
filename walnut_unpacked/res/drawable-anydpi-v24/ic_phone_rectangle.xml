@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<vector android:height="199.0dp" android:width="100.0dp" android:viewportWidth="100.0" android:viewportHeight="199.0"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
-    <path android:fillColor="#31a166" android:pathData="M12.393,0L86.749,0A12.393,12.393 0,0 1,99.142 12.393L99.142,185.627A12.393,12.393 0,0 1,86.749 198.02L12.393,198.02A12.393,12.393 0,0 1,0 185.627L0,12.393A12.393,12.393 0,0 1,12.393 0z" android:fillAlpha="0.6" />
-    <path android:fillColor="@drawable/$ic_phone_rectangle__0" android:pathData="M12.393,0L86.749,0A12.393,12.393 0,0 1,99.142 12.393L99.142,185.627A12.393,12.393 0,0 1,86.749 198.02L12.393,198.02A12.393,12.393 0,0 1,0 185.627L0,12.393A12.393,12.393 0,0 1,12.393 0z" />
-    <path android:fillColor="#00000000" android:pathData="M12.393,0.387L86.749,0.387A12.005,12.005 0,0 1,98.755 12.393L98.755,185.627A12.005,12.005 0,0 1,86.749 197.632L12.393,197.632A12.005,12.005 0,0 1,0.387 185.627L0.387,12.393A12.005,12.005 0,0 1,12.393 0.387z" android:strokeColor="#ffffff" android:strokeWidth="0.774548" android:strokeAlpha="0.32" />
-</vector>

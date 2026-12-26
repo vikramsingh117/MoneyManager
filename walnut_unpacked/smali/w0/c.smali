@@ -1,253 +1,343 @@
-.class public abstract Lw0/c;
+.class public final Lw0/c;
 .super Ljava/lang/Object;
-.source "ModernAsyncTask.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lw0/c$d;,
-        Lw0/c$f;,
-        Lw0/c$e;
-    }
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<Params:",
-        "Ljava/lang/Object;",
-        "Progress:",
-        "Ljava/lang/Object;",
-        "Result:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
-
-
-# static fields
-.field public static final u:Lw0/c$a;
-
-.field public static final v:Ljava/util/concurrent/LinkedBlockingQueue;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/BlockingQueue<",
-            "Ljava/lang/Runnable;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final w:Ljava/util/concurrent/ThreadPoolExecutor;
-
-.field public static x:Lw0/c$e;
+# interfaces
+.implements Lw0/f;
 
 
 # instance fields
-.field public final p:Lw0/c$b;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lw0/c$f<",
-            "TParams;TResult;>;"
-        }
-    .end annotation
-.end field
+.field public final a:Lm1/c;
 
-.field public final q:Lw0/c$c;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/FutureTask<",
-            "TResult;>;"
-        }
-    .end annotation
-.end field
+.field public final b:La0/r1;
 
-.field public volatile r:I
-
-.field public final s:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-.field public final t:Ljava/util/concurrent/atomic/AtomicBoolean;
+.field public final c:Le1/w0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
-
-    .line 1
-    new-instance v7, Lw0/c$a;
-
-    invoke-direct {v7}, Lw0/c$a;-><init>()V
-
-    sput-object v7, Lw0/c;->u:Lw0/c$a;
-
-    .line 2
-    new-instance v6, Ljava/util/concurrent/LinkedBlockingQueue;
-
-    const/16 v0, 0xa
-
-    invoke-direct {v6, v0}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>(I)V
-
-    sput-object v6, Lw0/c;->v:Ljava/util/concurrent/LinkedBlockingQueue;
-
-    .line 3
-    new-instance v8, Ljava/util/concurrent/ThreadPoolExecutor;
-
-    sget-object v5, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
-
-    const/4 v1, 0x5
-
-    const/16 v2, 0x80
-
-    const-wide/16 v3, 0x1
-
-    move-object v0, v8
-
-    invoke-direct/range {v0 .. v7}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
-
-    sput-object v8, Lw0/c;->w:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(Lm1/c;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x1
-
     .line 2
-    iput v0, p0, Lw0/c;->r:I
-
     .line 3
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>()V
-
-    iput-object v0, p0, Lw0/c;->s:Ljava/util/concurrent/atomic/AtomicBoolean;
-
     .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>()V
-
-    iput-object v0, p0, Lw0/c;->t:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iput-object p1, p0, Lw0/c;->a:Lm1/c;
 
     .line 5
-    new-instance v0, Lw0/c$b;
-
-    invoke-direct {v0, p0}, Lw0/c$b;-><init>(Lw0/c;)V
-
-    iput-object v0, p0, Lw0/c;->p:Lw0/c$b;
-
     .line 6
-    new-instance v1, Lw0/c$c;
+    new-instance p1, La0/r1;
 
-    invoke-direct {v1, p0, v0}, Lw0/c$c;-><init>(Lw0/c;Ljava/util/concurrent/Callable;)V
+    .line 7
+    .line 8
+    invoke-direct {p1}, La0/r1;-><init>()V
 
-    iput-object v1, p0, Lw0/c;->q:Lw0/c$c;
+    .line 9
+    .line 10
+    .line 11
+    iput-object p1, p0, Lw0/c;->b:La0/r1;
 
+    .line 12
+    .line 13
+    const/4 p1, 0x0
+
+    .line 14
+    invoke-static {p1}, Landroidx/compose/runtime/d;->h(Ljava/lang/Object;)Le1/w0;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    iput-object p1, p0, Lw0/c;->c:Le1/w0;
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public varargs abstract a([Ljava/lang/Object;)V
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "([TParams;)TResult;"
-        }
-    .end annotation
-.end method
-
-.method public b()V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TResult;)V"
-        }
-    .end annotation
-
-    return-void
-.end method
-
-.method public c(Ljava/lang/Object;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TResult;)V"
-        }
-    .end annotation
-
-    return-void
-.end method
-
-.method public final d(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 5
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TResult;)TResult;"
-        }
-    .end annotation
+.method public final a(Lw0/e;Lfu/i;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    const-class v0, Lw0/c;
-
-    monitor-enter v0
+    new-instance v0, Lw0/b;
 
     .line 2
-    :try_start_0
-    sget-object v1, Lw0/c;->x:Lw0/c$e;
-
-    if-nez v1, :cond_0
-
     .line 3
-    new-instance v1, Lw0/c$e;
-
-    invoke-direct {v1}, Lw0/c$e;-><init>()V
-
-    sput-object v1, Lw0/c;->x:Lw0/c$e;
+    invoke-direct {v0, p1}, Lw0/b;-><init>(Lw0/e;)V
 
     .line 4
-    :cond_0
-    sget-object v1, Lw0/c;->x:Lw0/c$e;
-
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 5
-    new-instance v0, Lw0/c$d;
-
-    const/4 v2, 0x1
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    const/4 v4, 0x0
-
-    aput-object p1, v3, v4
-
-    invoke-direct {v0, p0, v3}, Lw0/c$d;-><init>(Lw0/c;[Ljava/lang/Object;)V
-
-    invoke-virtual {v1, v2, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    move-result-object v0
-
     .line 6
-    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
-
-    return-object p1
-
-    :catchall_0
-    move-exception p1
+    new-instance p1, Lb1/i;
 
     .line 7
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 8
+    const/4 v1, 0x0
 
-    throw p1
+    .line 9
+    const/16 v2, 0x9
+
+    .line 10
+    .line 11
+    invoke-direct {p1, p0, v0, v1, v2}, Lb1/i;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object v0, p0, Lw0/c;->b:La0/r1;
+
+    .line 15
+    .line 16
+    invoke-static {v0, p1, p2}, La0/r1;->b(La0/r1;Lkotlin/jvm/functions/Function1;Lfu/i;)Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    sget-object p2, Leu/a;->d:Leu/a;
+
+    .line 21
+    .line 22
+    if-ne p1, p2, :cond_0
+
+    .line 23
+    .line 24
+    return-object p1
+
+    .line 25
+    :cond_0
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 26
+    .line 27
+    return-object p1
+.end method
+
+.method public final b(Lkotlin/jvm/functions/Function0;Le1/p;I)V
+    .locals 7
+
+    .line 1
+    const v0, 0x2b25d11e
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p2, v0}, Le1/p;->Y(I)Le1/p;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {p2, p0}, Le1/p;->f(Ljava/lang/Object;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    const/16 v0, 0x20
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/16 v0, 0x10
+
+    .line 17
+    .line 18
+    :goto_0
+    or-int/2addr v0, p3
+
+    .line 19
+    and-int/lit8 v1, v0, 0x13
+
+    .line 20
+    .line 21
+    const/16 v2, 0x12
+
+    .line 22
+    .line 23
+    const/4 v3, 0x1
+
+    .line 24
+    if-eq v1, v2, :cond_1
+
+    .line 25
+    .line 26
+    move v1, v3
+
+    .line 27
+    goto :goto_1
+
+    .line 28
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 29
+    :goto_1
+    and-int/2addr v0, v3
+
+    .line 30
+    invoke-virtual {p2, v0, v1}, Le1/p;->O(IZ)Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    if-eqz v0, :cond_3
+
+    .line 35
+    .line 36
+    iget-object v0, p0, Lw0/c;->c:Le1/w0;
+
+    .line 37
+    .line 38
+    check-cast v0, Le1/d2;
+
+    .line 39
+    .line 40
+    invoke-virtual {v0}, Le1/d2;->getValue()Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
+
+    .line 44
+    move-object v2, v0
+
+    .line 45
+    check-cast v2, Lw0/b;
+
+    .line 46
+    .line 47
+    if-nez v2, :cond_2
+
+    .line 48
+    .line 49
+    invoke-virtual {p2}, Le1/p;->s()Le1/i1;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p2
+
+    .line 53
+    if-eqz p2, :cond_4
+
+    .line 54
+    .line 55
+    new-instance v0, Lw0/a;
+
+    .line 56
+    .line 57
+    const/4 v1, 0x0
+
+    .line 58
+    invoke-direct {v0, p0, p1, p3, v1}, Lw0/a;-><init>(Lw0/c;Lkotlin/jvm/functions/Function0;II)V
+
+    .line 59
+    .line 60
+    .line 61
+    iput-object v0, p2, Le1/i1;->d:Lkotlin/jvm/functions/Function2;
+
+    .line 62
+    .line 63
+    return-void
+
+    .line 64
+    :cond_2
+    iget-object v3, v2, Lw0/b;->a:Lw0/e;
+
+    .line 65
+    .line 66
+    const/16 v0, 0x180
+
+    .line 67
+    .line 68
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object v6
+
+    .line 72
+    iget-object v1, p0, Lw0/c;->a:Lm1/c;
+
+    .line 73
+    .line 74
+    move-object v4, p1
+
+    .line 75
+    move-object v5, p2
+
+    .line 76
+    invoke-virtual/range {v1 .. v6}, Lm1/c;->h(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 77
+    .line 78
+    .line 79
+    goto :goto_2
+
+    .line 80
+    :cond_3
+    move-object v4, p1
+
+    .line 81
+    move-object v5, p2
+
+    .line 82
+    invoke-virtual {v5}, Le1/p;->R()V
+
+    .line 83
+    .line 84
+    .line 85
+    :goto_2
+    invoke-virtual {v5}, Le1/p;->s()Le1/i1;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object p1
+
+    .line 89
+    if-eqz p1, :cond_4
+
+    .line 90
+    .line 91
+    new-instance p2, Lw0/a;
+
+    .line 92
+    .line 93
+    const/4 v0, 0x1
+
+    .line 94
+    invoke-direct {p2, p0, v4, p3, v0}, Lw0/a;-><init>(Lw0/c;Lkotlin/jvm/functions/Function0;II)V
+
+    .line 95
+    .line 96
+    .line 97
+    iput-object p2, p1, Le1/i1;->d:Lkotlin/jvm/functions/Function2;
+
+    .line 98
+    .line 99
+    :cond_4
+    return-void
 .end method

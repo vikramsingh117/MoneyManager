@@ -1,84 +1,124 @@
 .class public final Lq2/q;
-.super Ljava/lang/Object;
-.source "GradientStrokeParser.java"
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
 
 
-# static fields
-.field public static final a:Lr2/c$a;
+# instance fields
+.field public final synthetic d:I
 
-.field public static final b:Lr2/c$a;
-
-.field public static final c:Lr2/c$a;
+.field public final synthetic e:Lv1/d;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 12
-
-    const-string v0, "nm"
-
-    const-string v1, "g"
-
-    const-string v2, "o"
-
-    const-string v3, "t"
-
-    const-string v4, "s"
-
-    const-string v5, "e"
-
-    const-string v6, "w"
-
-    const-string v7, "lc"
-
-    const-string v8, "lj"
-
-    const-string v9, "ml"
-
-    const-string v10, "hd"
-
-    const-string v11, "d"
+.method public synthetic constructor <init>(Lv1/d;I)V
+    .locals 0
 
     .line 1
-    filled-new-array/range {v0 .. v11}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/q;->a:Lr2/c$a;
-
-    const-string v0, "p"
-
-    const-string v1, "k"
+    iput p2, p0, Lq2/q;->d:I
 
     .line 2
-    filled-new-array {v0, v1}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
-
-    move-result-object v0
-
-    sput-object v0, Lq2/q;->b:Lr2/c$a;
-
-    const-string v0, "n"
-
-    const-string v1, "v"
-
     .line 3
-    filled-new-array {v0, v1}, [Ljava/lang/String;
+    iput-object p1, p0, Lq2/q;->e:Lv1/d;
 
-    move-result-object v0
+    .line 4
+    .line 5
+    const/4 p1, 0x1
 
-    invoke-static {v0}, Lr2/c$a;->a([Ljava/lang/String;)Lr2/c$a;
+    .line 6
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
 
-    move-result-object v0
-
-    sput-object v0, Lq2/q;->c:Lr2/c$a;
-
+    .line 7
+    .line 8
+    .line 9
     return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lq2/q;->d:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Lv1/u;
+
+    .line 7
+    .line 8
+    iget-object v0, p0, Lq2/q;->e:Lv1/d;
+
+    .line 9
+    .line 10
+    iget v0, v0, Lv1/d;->a:I
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, v0}, Lv1/u;->T0(I)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    return-object p1
+
+    .line 21
+    :pswitch_0
+    check-cast p1, Lv1/u;
+
+    .line 22
+    .line 23
+    iget-object v0, p0, Lq2/q;->e:Lv1/d;
+
+    .line 24
+    .line 25
+    iget v0, v0, Lv1/d;->a:I
+
+    .line 26
+    .line 27
+    invoke-virtual {p1, v0}, Lv1/u;->T0(I)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p1
+
+    .line 31
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p1
+
+    .line 35
+    return-object p1
+
+    .line 36
+    nop
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

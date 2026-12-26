@@ -1,6 +1,6 @@
 .class public Lcom/android/installreferrer/api/ReferrerDetails;
 .super Ljava/lang/Object;
-.source "ReferrerDetails.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
@@ -27,10 +27,16 @@
 .method public constructor <init>(Landroid/os/Bundle;)V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     iput-object p1, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 5
+    .line 6
     return-void
 .end method
 
@@ -39,97 +45,160 @@
 .method public getGooglePlayInstantParam()Z
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "google_play_instant"
 
-    invoke-virtual {v0, v1}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
+    .line 4
+    .line 5
+    invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;)Z
 
+    .line 6
+    .line 7
+    .line 8
     move-result v0
 
+    .line 9
     return v0
 .end method
 
 .method public getInstallBeginTimestampSeconds()J
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "install_begin_timestamp_seconds"
 
+    .line 4
+    .line 5
     invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getLong(Ljava/lang/String;)J
 
+    .line 6
+    .line 7
+    .line 8
     move-result-wide v0
 
+    .line 9
     return-wide v0
 .end method
 
 .method public getInstallBeginTimestampServerSeconds()J
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "install_begin_timestamp_server_seconds"
 
+    .line 4
+    .line 5
     invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getLong(Ljava/lang/String;)J
 
+    .line 6
+    .line 7
+    .line 8
     move-result-wide v0
 
+    .line 9
     return-wide v0
 .end method
 
 .method public getInstallReferrer()Ljava/lang/String;
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "install_referrer"
 
+    .line 4
+    .line 5
     invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
+    .line 9
     return-object v0
 .end method
 
 .method public getInstallVersion()Ljava/lang/String;
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "install_version"
 
+    .line 4
+    .line 5
     invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
+    .line 9
     return-object v0
 .end method
 
 .method public getReferrerClickTimestampSeconds()J
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "referrer_click_timestamp_seconds"
 
+    .line 4
+    .line 5
     invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getLong(Ljava/lang/String;)J
 
+    .line 6
+    .line 7
+    .line 8
     move-result-wide v0
 
+    .line 9
     return-wide v0
 .end method
 
 .method public getReferrerClickTimestampServerSeconds()J
     .locals 2
 
+    .line 1
     iget-object v0, p0, Lcom/android/installreferrer/api/ReferrerDetails;->mOriginalBundle:Landroid/os/Bundle;
 
+    .line 2
+    .line 3
     const-string v1, "referrer_click_timestamp_server_seconds"
 
+    .line 4
+    .line 5
     invoke-virtual {v0, v1}, Landroid/os/BaseBundle;->getLong(Ljava/lang/String;)J
 
+    .line 6
+    .line 7
+    .line 8
     move-result-wide v0
 
+    .line 9
     return-wide v0
 .end method

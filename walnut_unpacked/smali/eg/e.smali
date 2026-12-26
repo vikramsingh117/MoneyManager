@@ -1,254 +1,259 @@
-.class public abstract Leg/e;
+.class public final synthetic Leg/e;
 .super Ljava/lang/Object;
-.source "PerfMetricValidator.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Z
+
+.field public final synthetic i:Ljava/lang/Object;
+
+.field public final synthetic v:Ljava/lang/Object;
+
+.field public final synthetic w:Ljava/lang/Object;
+
+.field public final synthetic x:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Lcom/daamitt/walnut/app/groups/txnsplit/TxnSplitDetailsActivity;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;ZI)V
     .locals 0
+
+    .line 1
+    const/4 p6, 0x1
+
+    iput p6, p0, Leg/e;->d:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    iput-object p1, p0, Leg/e;->i:Ljava/lang/Object;
+
+    iput-object p2, p0, Leg/e;->v:Ljava/lang/Object;
+
+    iput-object p3, p0, Leg/e;->w:Ljava/lang/Object;
+
+    iput-object p4, p0, Leg/e;->x:Ljava/lang/Object;
+
+    iput-boolean p5, p0, Leg/e;->e:Z
+
     return-void
 .end method
 
-.method public static b(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 4
-
-    if-eqz p0, :cond_4
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    if-eqz p1, :cond_3
+.method public synthetic constructor <init>(ZLcg/b;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;I)V
+    .locals 0
 
     .line 2
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    const/4 p6, 0x0
 
-    move-result v0
+    iput p6, p0, Leg/e;->d:I
 
-    if-eqz v0, :cond_3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    iput-boolean p1, p0, Leg/e;->e:Z
 
-    move-result v0
+    iput-object p2, p0, Leg/e;->i:Ljava/lang/Object;
 
-    const/4 v1, 0x0
+    iput-object p3, p0, Leg/e;->v:Ljava/lang/Object;
 
-    const/4 v2, 0x1
+    iput-object p4, p0, Leg/e;->w:Ljava/lang/Object;
 
-    const/16 v3, 0x28
-
-    if-gt v0, v3, :cond_2
-
-    .line 4
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result p1
-
-    const/16 v0, 0x64
-
-    if-gt p1, v0, :cond_1
-
-    const-string p1, "^(?!(firebase_|google_|ga_))[A-Za-z][A-Za-z_0-9]*"
-
-    .line 5
-    invoke-virtual {p0, p1}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
+    iput-object p5, p0, Leg/e;->x:Ljava/lang/Object;
 
     return-void
-
-    .line 6
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-string p1, "Attribute key must start with letter, must only contain alphanumeric characters and underscore and must not start with \"firebase_\", \"google_\" and \"ga_"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    .line 7
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    sget-object p1, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    .line 8
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v0
-
-    aput-object v0, v2, v1
-
-    const-string v0, "Attribute value length must not exceed %d characters"
-
-    .line 9
-    invoke-static {p1, v0, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    .line 10
-    :cond_2
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    sget-object p1, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    new-array v0, v2, [Ljava/lang/Object;
-
-    .line 11
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    aput-object v2, v0, v1
-
-    const-string v1, "Attribute key length must not exceed %d characters"
-
-    .line 12
-    invoke-static {p1, v1, v0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    .line 13
-    :cond_3
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-string p1, "Attribute value must not be null or empty"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    .line 14
-    :cond_4
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-string p1, "Attribute key must not be null or empty"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public static c(Ljava/lang/String;)Ljava/lang/String;
-    .locals 5
-
-    if-nez p0, :cond_0
-
-    const-string p0, "Metric name must not be null"
-
-    return-object p0
-
-    .line 1
-    :cond_0
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    const/16 v2, 0x64
-
-    if-le v0, v2, :cond_1
-
-    .line 2
-    sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    const/4 v0, 0x1
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    .line 3
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    aput-object v2, v0, v1
-
-    const-string v1, "Metric name must not exceed %d characters"
-
-    .line 4
-    invoke-static {p0, v1, v0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_1
-    const-string v0, "_"
-
-    .line 5
-    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v0
-
-    const/4 v2, 0x0
-
-    if-eqz v0, :cond_4
-
-    const/4 v0, 0x6
-
-    .line 6
-    invoke-static {v0}, Lm/g;->c(I)[I
-
-    move-result-object v0
-
-    .line 7
-    array-length v3, v0
-
-    :goto_0
-    if-ge v1, v3, :cond_3
-
-    aget v4, v0, v1
-
-    .line 8
-    invoke-static {v4}, Landroidx/activity/result/d;->a(I)Ljava/lang/String;
-
-    move-result-object v4
-
-    .line 9
-    invoke-virtual {v4, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_2
-
-    return-object v2
-
-    :cond_2
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_3
-    const-string p0, "Metric name must not start with \'_\'"
-
-    return-object p0
-
-    :cond_4
-    return-object v2
 .end method
 
 
 # virtual methods
-.method public abstract a()Z
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 13
+
+    .line 1
+    iget v0, p0, Leg/e;->d:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Leg/e;->x:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Leg/e;->w:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    iget-object v3, p0, Leg/e;->v:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    iget-object v4, p0, Leg/e;->i:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    packed-switch v0, :pswitch_data_0
+
+    .line 12
+    .line 13
+    .line 14
+    move-object v5, v4
+
+    .line 15
+    check-cast v5, Lcom/daamitt/walnut/app/groups/txnsplit/TxnSplitDetailsActivity;
+
+    .line 16
+    .line 17
+    move-object v6, v3
+
+    .line 18
+    check-cast v6, Ljava/lang/String;
+
+    .line 19
+    .line 20
+    move-object v7, v2
+
+    .line 21
+    check-cast v7, Landroid/graphics/drawable/Drawable;
+
+    .line 22
+    .line 23
+    move-object v8, v1
+
+    .line 24
+    check-cast v8, Ljava/lang/String;
+
+    .line 25
+    .line 26
+    move-object v10, p1
+
+    .line 27
+    check-cast v10, Le1/p;
+
+    .line 28
+    .line 29
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 30
+    .line 31
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 32
+    .line 33
+    .line 34
+    sget p1, Lcom/daamitt/walnut/app/groups/txnsplit/TxnSplitDetailsActivity;->X:I
+
+    .line 35
+    .line 36
+    const/16 p1, 0xc01
+
+    .line 37
+    .line 38
+    invoke-static {p1}, Le1/b;->u(I)I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v11
+
+    .line 42
+    iget-boolean v9, p0, Leg/e;->e:Z
+
+    .line 43
+    .line 44
+    invoke-virtual/range {v5 .. v11}, Lcom/daamitt/walnut/app/groups/txnsplit/TxnSplitDetailsActivity;->H(Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;ZLe1/p;I)V
+
+    .line 45
+    .line 46
+    .line 47
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 48
+    .line 49
+    return-object p1
+
+    .line 50
+    :pswitch_0
+    check-cast v4, Lcg/b;
+
+    .line 51
+    .line 52
+    check-cast v3, Lkotlin/jvm/functions/Function1;
+
+    .line 53
+    .line 54
+    check-cast v2, Lkotlin/jvm/functions/Function1;
+
+    .line 55
+    .line 56
+    check-cast v1, Lkotlin/jvm/functions/Function1;
+
+    .line 57
+    .line 58
+    move-object v5, p1
+
+    .line 59
+    check-cast v5, Le1/p;
+
+    .line 60
+    .line 61
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 62
+    .line 63
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 64
+    .line 65
+    .line 66
+    const/4 p1, 0x7
+
+    .line 67
+    invoke-static {p1}, Le1/b;->u(I)I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v6
+
+    .line 71
+    iget-boolean v0, p0, Leg/e;->e:Z
+
+    .line 72
+    .line 73
+    move-object v12, v4
+
+    .line 74
+    move-object v4, v1
+
+    .line 75
+    move-object v1, v12
+
+    .line 76
+    move-object v12, v3
+
+    .line 77
+    move-object v3, v2
+
+    .line 78
+    move-object v2, v12
+
+    .line 79
+    invoke-static/range {v0 .. v6}, Ll4/d;->c(ZLcg/b;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Le1/p;I)V
+
+    .line 80
+    .line 81
+    .line 82
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 83
+    .line 84
+    return-object p1
+
+    .line 85
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,261 +1,162 @@
 .class public final Lcg/a;
-.super Ljava/lang/Object;
-.source "AndroidLogger.java"
-
-
-# static fields
-.field public static volatile c:Lcg/a;
+.super Lcg/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Lcg/b;
+.field public final b:Ljava/lang/String;
 
-.field public b:Z
+.field public final c:Ljava/lang/String;
+
+.field public final d:Z
+
+.field public final e:Z
+
+.field public final f:Ljava/lang/String;
+
+.field public final g:Z
+
+.field public final h:Z
+
+.field public final i:Z
+
+.field public final j:Ljava/lang/String;
+
+.field public final k:Ljava/lang/String;
+
+.field public final l:Landroid/graphics/drawable/Drawable;
+
+.field public final m:I
+
+.field public final n:Z
+
+.field public final o:Z
+
+.field public final p:Z
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;ZZLjava/lang/String;ZZZLjava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;IZZZ)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/4 v0, 0x0
+    const-string v0, "pan"
 
     .line 2
-    iput-boolean v0, p0, Lcg/a;->b:Z
-
     .line 3
-    const-class v0, Lcg/b;
-
-    monitor-enter v0
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    :try_start_0
-    sget-object v1, Lcg/b;->p:Lcg/b;
-
-    if-nez v1, :cond_0
-
     .line 5
-    new-instance v1, Lcg/b;
-
-    invoke-direct {v1}, Lcg/b;-><init>()V
-
-    sput-object v1, Lcg/b;->p:Lcg/b;
-
     .line 6
-    :cond_0
-    sget-object v1, Lcg/b;->p:Lcg/b;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit v0
+    const-string v0, "spendsTotal"
 
     .line 7
-    iput-object v1, p0, Lcg/a;->a:Lcg/b;
-
-    return-void
-
-    :catchall_0
-    move-exception v1
-
     .line 8
-    monitor-exit v0
-
-    throw v1
-.end method
-
-.method public static d()Lcg/a;
-    .locals 2
-
-    .line 1
-    sget-object v0, Lcg/a;->c:Lcg/a;
-
-    if-nez v0, :cond_1
-
-    .line 2
-    const-class v0, Lcg/a;
-
-    monitor-enter v0
-
-    .line 3
-    :try_start_0
-    sget-object v1, Lcg/a;->c:Lcg/a;
-
-    if-nez v1, :cond_0
-
-    .line 4
-    new-instance v1, Lcg/a;
-
-    invoke-direct {v1}, Lcg/a;-><init>()V
-
-    sput-object v1, Lcg/a;->c:Lcg/a;
-
-    .line 5
-    :cond_0
-    monitor-exit v0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v1
-
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw v1
-
-    .line 6
-    :cond_1
-    :goto_0
-    sget-object v0, Lcg/a;->c:Lcg/a;
-
-    return-object v0
-.end method
-
-
-# virtual methods
-.method public final a()V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lcg/a;->b:Z
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, p0, Lcg/a;->a:Lcg/b;
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_0
-    return-void
-.end method
-
-.method public final varargs b(Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lcg/a;->b:Z
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, p0, Lcg/a;->a:Lcg/b;
-
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    invoke-static {v1, p1, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_0
-    return-void
-.end method
-
-.method public final varargs c(Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lcg/a;->b:Z
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, p0, Lcg/a;->a:Lcg/b;
-
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    invoke-static {v1, p1, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string p2, "FirebasePerformance"
-
-    .line 3
-    invoke-static {p2, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_0
-    return-void
-.end method
-
-.method public final varargs e(Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lcg/a;->b:Z
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, p0, Lcg/a;->a:Lcg/b;
-
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    invoke-static {v1, p1, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string p2, "FirebasePerformance"
-
-    .line 3
-    invoke-static {p2, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_0
-    return-void
-.end method
-
-.method public final f(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lcg/a;->b:Z
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, p0, Lcg/a;->a:Lcg/b;
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v0, "FirebasePerformance"
-
-    .line 3
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_0
-    return-void
-.end method
-
-.method public final varargs g(Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lcg/a;->b:Z
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, p0, Lcg/a;->a:Lcg/b;
-
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    invoke-static {v1, p1, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string p2, "FirebasePerformance"
-
-    .line 3
-    invoke-static {p2, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_0
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    const-string v0, "balanceDate"
+
+    .line 12
+    .line 13
+    invoke-static {p6, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "balance"
+
+    .line 17
+    .line 18
+    invoke-static {p10, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const-string v0, "accountName"
+
+    .line 22
+    .line 23
+    invoke-static {p11, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-direct/range {p0 .. p1}, Lcg/c;-><init>(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    iput-object p2, p0, Lcg/a;->b:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    iput-object p3, p0, Lcg/a;->c:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    iput-boolean p4, p0, Lcg/a;->d:Z
+
+    .line 34
+    .line 35
+    iput-boolean p5, p0, Lcg/a;->e:Z
+
+    .line 36
+    .line 37
+    iput-object p6, p0, Lcg/a;->f:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    iput-boolean p7, p0, Lcg/a;->g:Z
+
+    .line 40
+    .line 41
+    iput-boolean p8, p0, Lcg/a;->h:Z
+
+    .line 42
+    .line 43
+    iput-boolean p9, p0, Lcg/a;->i:Z
+
+    .line 44
+    .line 45
+    iput-object p10, p0, Lcg/a;->j:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    iput-object p11, p0, Lcg/a;->k:Ljava/lang/String;
+
+    .line 48
+    .line 49
+    iput-object p12, p0, Lcg/a;->l:Landroid/graphics/drawable/Drawable;
+
+    .line 50
+    .line 51
+    iput p13, p0, Lcg/a;->m:I
+
+    .line 52
+    .line 53
+    iput-boolean p14, p0, Lcg/a;->n:Z
+
+    .line 54
+    .line 55
+    move/from16 p1, p15
+
+    .line 56
+    .line 57
+    iput-boolean p1, p0, Lcg/a;->o:Z
+
+    .line 58
+    .line 59
+    move/from16 p1, p16
+
+    .line 60
+    .line 61
+    iput-boolean p1, p0, Lcg/a;->p:Z
+
+    .line 62
+    .line 63
     return-void
 .end method

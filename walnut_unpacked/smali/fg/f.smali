@@ -1,151 +1,44 @@
 .class public final Lfg/f;
-.super Ljava/lang/Object;
-.source "InstrumentApacheHttpResponseHandler.java"
-
-# interfaces
-.implements Lorg/apache/http/client/ResponseHandler;
+.super Lxq/t1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "Lorg/apache/http/client/ResponseHandler<",
-        "TT;>;"
-    }
-.end annotation
+# static fields
+.field public static final h:Lfg/f;
 
-
-# instance fields
-.field public final a:Lorg/apache/http/client/ResponseHandler;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lorg/apache/http/client/ResponseHandler<",
-            "+TT;>;"
-        }
-    .end annotation
-.end field
-
-.field public final b:Lcom/google/firebase/perf/util/Timer;
-
-.field public final c:Ldg/b;
+.field public static final i:Lfg/f;
 
 
 # direct methods
-.method public constructor <init>(Lorg/apache/http/client/ResponseHandler;Lcom/google/firebase/perf/util/Timer;Ldg/b;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lorg/apache/http/client/ResponseHandler<",
-            "+TT;>;",
-            "Lcom/google/firebase/perf/util/Timer;",
-            "Ldg/b;",
-            ")V"
-        }
-    .end annotation
+.method static synthetic constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lfg/f;
 
     .line 2
-    iput-object p1, p0, Lfg/f;->a:Lorg/apache/http/client/ResponseHandler;
-
     .line 3
-    iput-object p2, p0, Lfg/f;->b:Lcom/google/firebase/perf/util/Timer;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    iput-object p3, p0, Lfg/f;->c:Ldg/b;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final handleResponse(Lorg/apache/http/HttpResponse;)Ljava/lang/Object;
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lorg/apache/http/HttpResponse;",
-            ")TT;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lfg/f;->c:Ldg/b;
-
-    iget-object v1, p0, Lfg/f;->b:Lcom/google/firebase/perf/util/Timer;
-
-    invoke-virtual {v1}, Lcom/google/firebase/perf/util/Timer;->b()J
-
-    move-result-wide v1
-
-    invoke-virtual {v0, v1, v2}, Ldg/b;->j(J)Ldg/b;
-
-    .line 2
-    iget-object v0, p0, Lfg/f;->c:Ldg/b;
-
-    invoke-interface {p1}, Lorg/apache/http/HttpResponse;->getStatusLine()Lorg/apache/http/StatusLine;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Lorg/apache/http/StatusLine;->getStatusCode()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ldg/b;->d(I)Ldg/b;
-
-    .line 3
-    invoke-static {p1}, Lfg/h;->a(Lorg/apache/http/HttpMessage;)Ljava/lang/Long;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    .line 4
-    iget-object v1, p0, Lfg/f;->c:Ldg/b;
-
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide v2
-
-    invoke-virtual {v1, v2, v3}, Ldg/b;->i(J)Ldg/b;
-
     .line 5
-    :cond_0
-    invoke-static {p1}, Lfg/h;->b(Lorg/apache/http/HttpResponse;)Ljava/lang/String;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
-
     .line 6
-    iget-object v1, p0, Lfg/f;->c:Ldg/b;
-
-    invoke-virtual {v1, v0}, Ldg/b;->h(Ljava/lang/String;)Ldg/b;
+    sput-object v0, Lfg/f;->h:Lfg/f;
 
     .line 7
-    :cond_1
-    iget-object v0, p0, Lfg/f;->c:Ldg/b;
-
-    invoke-virtual {v0}, Ldg/b;->b()Lkg/h;
-
     .line 8
-    iget-object v0, p0, Lfg/f;->a:Lorg/apache/http/client/ResponseHandler;
+    new-instance v0, Lfg/f;
 
-    invoke-interface {v0, p1}, Lorg/apache/http/client/ResponseHandler;->handleResponse(Lorg/apache/http/HttpResponse;)Ljava/lang/Object;
+    .line 9
+    .line 10
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object p1
+    .line 11
+    .line 12
+    .line 13
+    sput-object v0, Lfg/f;->i:Lfg/f;
 
-    return-object p1
+    .line 14
+    .line 15
+    return-void
 .end method

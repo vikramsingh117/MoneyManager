@@ -1,16 +1,8 @@
-.class public final Ld4/e;
+.class public interface abstract Ld4/e;
 .super Ljava/lang/Object;
-.source "SimpleBitmapProvider.java"
-
-# interfaces
-.implements Ld4/a$a;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
+# virtual methods
+.method public abstract a(Ld4/e;)V
 .end method

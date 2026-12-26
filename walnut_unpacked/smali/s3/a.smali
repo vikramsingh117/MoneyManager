@@ -1,90 +1,119 @@
-.class public abstract Ls3/a;
-.super Ljava/lang/Object;
-.source "BaseTarget.java"
+.class public final Ls3/a;
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Ls3/i;
+.implements Lkotlin/jvm/functions/Function0;
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<Z:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;",
-        "Ls3/i<",
-        "TZ;>;"
-    }
-.end annotation
+# static fields
+.field public static final e:Ls3/a;
 
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
+.field public static final i:Ls3/a;
 
 
 # instance fields
-.field public p:Lr3/c;
+.field public final synthetic d:I
 
 
 # direct methods
-.method public constructor <init>()V
+.method static synthetic constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Ls3/a;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-direct {v0, v1, v2}, Ls3/a;-><init>(II)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Ls3/a;->e:Ls3/a;
+
+    .line 9
+    .line 10
+    new-instance v0, Ls3/a;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x1
+
+    .line 13
+    invoke-direct {v0, v1, v2}, Ls3/a;-><init>(II)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, Ls3/a;->i:Ls3/a;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public synthetic constructor <init>(II)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    iput p2, p0, Ls3/a;->d:I
 
+    .line 2
+    .line 3
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public a()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public b()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public d(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public e(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public g()Lr3/c;
+.method public final invoke()Ljava/lang/Object;
     .locals 1
 
-    iget-object v0, p0, Ls3/a;->p:Lr3/c;
+    .line 1
+    iget v0, p0, Ls3/a;->d:I
 
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
     return-object v0
-.end method
 
-.method public h(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
+    .line 11
+    :pswitch_0
+    const-string v0, "DEFAULT_TEST_TAG"
 
-    return-void
-.end method
+    .line 12
+    .line 13
+    return-object v0
 
-.method public j(Lr3/c;)V
-    .locals 0
+    .line 14
+    nop
 
-    iput-object p1, p0, Ls3/a;->p:Lr3/c;
-
-    return-void
-.end method
-
-.method public final k()V
-    .locals 0
-
-    return-void
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

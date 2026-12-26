@@ -1,147 +1,161 @@
-.class public final Lv1/b;
-.super Ljava/lang/Object;
-.source "SystemAlarmScheduler.java"
-
-# interfaces
-.implements Lt1/e;
+.class public final enum Lv1/b;
+.super Ljava/lang/Enum;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final q:Ljava/lang/String;
+.field public static final enum d:Lv1/b;
 
+.field public static final enum e:Lv1/b;
 
-# instance fields
-.field public final p:Landroid/content/Context;
+.field public static final enum i:Lv1/b;
+
+.field public static final synthetic v:[Lv1/b;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    const-string v0, "SystemAlarmScheduler"
-
-    invoke-static {v0}, Ls1/h;->e(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, Lv1/b;->q:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lv1/b;
 
     .line 2
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lv1/b;->p:Landroid/content/Context;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b(Ljava/lang/String;)V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lv1/b;->p:Landroid/content/Context;
-
-    sget-object v1, Landroidx/work/impl/background/systemalarm/a;->s:Ljava/lang/String;
-
-    .line 2
-    new-instance v1, Landroid/content/Intent;
-
-    const-class v2, Landroidx/work/impl/background/systemalarm/SystemAlarmService;
-
-    invoke-direct {v1, v0, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    const-string v0, "ACTION_STOP_WORK"
-
     .line 3
-    invoke-virtual {v1, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    const-string v0, "KEY_WORKSPEC_ID"
+    const-string v1, "None"
 
     .line 4
-    invoke-virtual {v1, v0, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
-
     .line 5
-    iget-object p1, p0, Lv1/b;->p:Landroid/content/Context;
-
-    invoke-virtual {p1, v1}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
-
-    return-void
-.end method
-
-.method public final varargs d([Lb2/o;)V
-    .locals 7
-
-    .line 1
-    array-length v0, p1
-
-    const/4 v1, 0x0
-
     const/4 v2, 0x0
 
-    :goto_0
-    if-ge v2, v0, :cond_0
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    aget-object v3, p1, v2
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lv1/b;->d:Lv1/b;
 
-    .line 2
-    invoke-static {}, Ls1/h;->c()Ls1/h;
+    .line 10
+    .line 11
+    new-instance v1, Lv1/b;
 
-    move-result-object v4
+    .line 12
+    .line 13
+    const-string v2, "Cancelled"
 
-    const/4 v5, 0x1
+    .line 14
+    .line 15
+    const/4 v3, 0x1
 
-    new-array v5, v5, [Ljava/lang/Object;
+    .line 16
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iget-object v6, v3, Lb2/o;->a:Ljava/lang/String;
+    .line 17
+    .line 18
+    .line 19
+    sput-object v1, Lv1/b;->e:Lv1/b;
 
-    aput-object v6, v5, v1
+    .line 20
+    .line 21
+    new-instance v2, Lv1/b;
 
-    const-string v6, "Scheduling work with workSpecId %s"
+    .line 22
+    .line 23
+    const-string v3, "Redirected"
 
-    invoke-static {v6, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    .line 24
+    .line 25
+    const/4 v4, 0x2
 
-    new-array v5, v1, [Ljava/lang/Throwable;
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    invoke-virtual {v4, v5}, Ls1/h;->a([Ljava/lang/Throwable;)V
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lv1/b;->i:Lv1/b;
 
-    .line 3
-    iget-object v4, p0, Lv1/b;->p:Landroid/content/Context;
+    .line 30
+    .line 31
+    new-instance v3, Lv1/b;
 
-    iget-object v3, v3, Lb2/o;->a:Ljava/lang/String;
+    .line 32
+    .line 33
+    const-string v4, "RedirectCancelled"
 
-    invoke-static {v4, v3}, Landroidx/work/impl/background/systemalarm/a;->d(Landroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+    .line 34
+    .line 35
+    const/4 v5, 0x3
 
-    move-result-object v3
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 4
-    iget-object v4, p0, Lv1/b;->p:Landroid/content/Context;
+    .line 37
+    .line 38
+    .line 39
+    filled-new-array {v0, v1, v2, v3}, [Lv1/b;
 
-    invoke-virtual {v4, v3}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
 
-    add-int/lit8 v2, v2, 0x1
+    .line 43
+    sput-object v0, Lv1/b;->v:[Lv1/b;
 
-    goto :goto_0
+    .line 44
+    .line 45
+    invoke-static {v0}, Lyp/b;->v([Ljava/lang/Enum;)Lgu/b;
 
-    :cond_0
+    .line 46
+    .line 47
+    .line 48
     return-void
 .end method
 
-.method public final f()Z
+.method public static valueOf(Ljava/lang/String;)Lv1/b;
     .locals 1
 
-    const/4 v0, 0x1
+    .line 1
+    const-class v0, Lv1/b;
 
-    return v0
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lv1/b;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lv1/b;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lv1/b;->v:[Lv1/b;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lv1/b;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

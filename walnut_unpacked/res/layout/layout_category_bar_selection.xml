@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:orientation="vertical" android:id="@id/LMSContainer" android:background="@color/home_layout_top" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <com.github.mikephil.charting.charts.BarChart android:id="@id/LBSBarChart" android:layout_width="match_parent" android:layout_height="match_parent" />
-    <ImageView android:layout_gravity="right|top" android:id="@id/LBSClose" android:visibility="gone" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/ic_action_cancel_round" android:scaleType="center" />
-</FrameLayout>

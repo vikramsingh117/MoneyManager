@@ -1,521 +1,185 @@
-.class public final Landroidx/lifecycle/t0;
-.super Landroidx/lifecycle/y0$d;
-.source "SavedStateViewModelFactory.kt"
-
-# interfaces
-.implements Landroidx/lifecycle/y0$b;
-
-
-# instance fields
-.field public a:Landroid/app/Application;
-
-.field public final b:Landroidx/lifecycle/y0$a;
-
-.field public c:Landroid/os/Bundle;
-
-.field public d:Landroidx/lifecycle/q;
-
-.field public e:Lf1/b;
+.class public abstract Landroidx/lifecycle/t0;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Application;Lf1/d;Landroid/os/Bundle;)V
+.method public static a(Landroid/app/Activity;Landroidx/lifecycle/r;)V
     .locals 1
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "LambdaLast"
-        }
-    .end annotation
-
-    const-string v0, "owner"
-
-    invoke-static {p2, v0}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-direct {p0}, Landroidx/lifecycle/y0$d;-><init>()V
+    const-string v0, "activity"
 
     .line 2
-    invoke-interface {p2}, Lf1/d;->f()Lf1/b;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/lifecycle/t0;->e:Lf1/b;
-
     .line 3
-    invoke-interface {p2}, Landroidx/lifecycle/y;->c()Landroidx/lifecycle/q;
-
-    move-result-object p2
-
-    iput-object p2, p0, Landroidx/lifecycle/t0;->d:Landroidx/lifecycle/q;
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    iput-object p3, p0, Landroidx/lifecycle/t0;->c:Landroid/os/Bundle;
-
     .line 5
-    iput-object p1, p0, Landroidx/lifecycle/t0;->a:Landroid/app/Application;
-
-    if-eqz p1, :cond_1
-
     .line 6
-    sget-object p2, Landroidx/lifecycle/y0$a;->e:Landroidx/lifecycle/y0$a;
-
-    if-nez p2, :cond_0
+    const-string v0, "event"
 
     .line 7
-    new-instance p2, Landroidx/lifecycle/y0$a;
-
-    invoke-direct {p2, p1}, Landroidx/lifecycle/y0$a;-><init>(Landroid/app/Application;)V
-
     .line 8
-    sput-object p2, Landroidx/lifecycle/y0$a;->e:Landroidx/lifecycle/y0$a;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    :cond_0
-    sget-object p1, Landroidx/lifecycle/y0$a;->e:Landroidx/lifecycle/y0$a;
-
     .line 10
-    invoke-static {p1}, Lq6/a;->e(Ljava/lang/Object;)V
-
-    goto :goto_0
-
     .line 11
-    :cond_1
-    new-instance p1, Landroidx/lifecycle/y0$a;
-
-    invoke-direct {p1}, Landroidx/lifecycle/y0$a;-><init>()V
+    instance-of v0, p0, Landroidx/lifecycle/a0;
 
     .line 12
-    :goto_0
-    iput-object p1, p0, Landroidx/lifecycle/t0;->b:Landroidx/lifecycle/y0$a;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Class;)Landroidx/lifecycle/w0;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Landroidx/lifecycle/w0;",
-            ">(",
-            "Ljava/lang/Class<",
-            "TT;>;)TT;"
-        }
-    .end annotation
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    invoke-virtual {p0, v0, p1}, Landroidx/lifecycle/t0;->d(Ljava/lang/String;Ljava/lang/Class;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    return-object p1
-
-    .line 3
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const-string v0, "Local and anonymous classes can not be ViewModels"
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-.end method
-
-.method public final b(Ljava/lang/Class;Lu0/a;)Landroidx/lifecycle/w0;
-    .locals 5
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Landroidx/lifecycle/w0;",
-            ">(",
-            "Ljava/lang/Class<",
-            "TT;>;",
-            "Lu0/a;",
-            ")TT;"
-        }
-    .end annotation
-
-    .line 1
-    sget-object v0, Landroidx/lifecycle/y0$c$a$a;->a:Landroidx/lifecycle/y0$c$a$a;
-
-    move-object v1, p2
-
-    check-cast v1, Lu0/c;
-
-    .line 2
-    iget-object v2, v1, Lu0/a;->a:Ljava/util/LinkedHashMap;
-
-    .line 3
-    invoke-virtual {v2, v0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    .line 4
-    check-cast v0, Ljava/lang/String;
-
-    if-eqz v0, :cond_5
-
-    .line 5
-    sget-object v2, Landroidx/lifecycle/q0;->a:Landroidx/lifecycle/q0$b;
-
-    .line 6
-    iget-object v3, v1, Lu0/a;->a:Ljava/util/LinkedHashMap;
-
-    .line 7
-    invoke-virtual {v3, v2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_3
-
-    .line 8
-    sget-object v2, Landroidx/lifecycle/q0;->b:Landroidx/lifecycle/q0$c;
-
-    .line 9
-    iget-object v3, v1, Lu0/a;->a:Ljava/util/LinkedHashMap;
-
-    .line 10
-    invoke-virtual {v3, v2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_3
-
-    .line 11
-    sget-object v0, Landroidx/lifecycle/y0$a$a$a;->a:Landroidx/lifecycle/y0$a$a$a;
-
-    .line 12
-    iget-object v1, v1, Lu0/a;->a:Ljava/util/LinkedHashMap;
-
     .line 13
-    invoke-virtual {v1, v0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
+    if-eqz v0, :cond_0
 
     .line 14
-    check-cast v0, Landroid/app/Application;
-
-    const-class v1, Landroidx/lifecycle/b;
-
     .line 15
-    invoke-virtual {v1, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    if-eqz v0, :cond_0
+    check-cast p0, Landroidx/lifecycle/a0;
 
     .line 16
-    sget-object v2, Landroidx/lifecycle/u0;->a:Ljava/util/List;
-
     .line 17
-    invoke-static {p1, v2}, Landroidx/lifecycle/u0;->a(Ljava/lang/Class;Ljava/util/List;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v2
-
-    goto :goto_0
+    invoke-interface {p0}, Landroidx/lifecycle/a0;->s()Lan/y1;
 
     .line 18
-    :cond_0
-    sget-object v2, Landroidx/lifecycle/u0;->b:Ljava/util/List;
-
     .line 19
-    invoke-static {p1, v2}, Landroidx/lifecycle/u0;->a(Ljava/lang/Class;Ljava/util/List;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v2
-
-    :goto_0
-    if-nez v2, :cond_1
-
     .line 20
-    iget-object v0, p0, Landroidx/lifecycle/t0;->b:Landroidx/lifecycle/y0$a;
-
-    invoke-virtual {v0, p1, p2}, Landroidx/lifecycle/y0$a;->b(Ljava/lang/Class;Lu0/a;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    return-object p1
-
-    :cond_1
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    if-eqz v1, :cond_2
-
-    if-eqz v0, :cond_2
-
-    const/4 v1, 0x2
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    aput-object v0, v1, v3
+    move-result-object p0
 
     .line 21
-    invoke-static {p2}, Landroidx/lifecycle/q0;->a(Lu0/a;)Landroidx/lifecycle/p0;
-
-    move-result-object p2
-
-    aput-object p2, v1, v4
-
-    invoke-static {p1, v2, v1}, Landroidx/lifecycle/u0;->b(Ljava/lang/Class;Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    goto :goto_1
-
-    :cond_2
-    new-array v0, v4, [Ljava/lang/Object;
+    instance-of v0, p0, Landroidx/lifecycle/c0;
 
     .line 22
-    invoke-static {p2}, Landroidx/lifecycle/q0;->a(Lu0/a;)Landroidx/lifecycle/p0;
-
-    move-result-object p2
-
-    aput-object p2, v0, v3
-
-    invoke-static {p1, v2, v0}, Landroidx/lifecycle/u0;->b(Ljava/lang/Class;Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    goto :goto_1
-
     .line 23
-    :cond_3
-    iget-object p2, p0, Landroidx/lifecycle/t0;->d:Landroidx/lifecycle/q;
-
-    if-eqz p2, :cond_4
+    if-eqz v0, :cond_0
 
     .line 24
-    invoke-virtual {p0, v0, p1}, Landroidx/lifecycle/t0;->d(Ljava/lang/String;Ljava/lang/Class;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    :goto_1
-    return-object p1
-
     .line 25
-    :cond_4
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string p2, "SAVED_STATE_REGISTRY_OWNER_KEY andVIEW_MODEL_STORE_OWNER_KEY must be provided in the creation extras tosuccessfully create a ViewModel."
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
+    check-cast p0, Landroidx/lifecycle/c0;
 
     .line 26
-    :cond_5
-    new-instance p1, Ljava/lang/IllegalStateException;
+    .line 27
+    invoke-virtual {p0, p1}, Landroidx/lifecycle/c0;->H(Landroidx/lifecycle/r;)V
 
-    const-string p2, "VIEW_MODEL_KEY must always be provided by ViewModelProvider"
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-.end method
-
-.method public final c(Landroidx/lifecycle/w0;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Landroidx/lifecycle/t0;->d:Landroidx/lifecycle/q;
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v1, p0, Landroidx/lifecycle/t0;->e:Lf1/b;
-
-    .line 3
-    invoke-static {p1, v1, v0}, Landroidx/lifecycle/LegacySavedStateHandleController;->a(Landroidx/lifecycle/w0;Lf1/b;Landroidx/lifecycle/q;)V
-
+    .line 28
+    .line 29
+    .line 30
     :cond_0
     return-void
 .end method
 
-.method public final d(Ljava/lang/String;Ljava/lang/Class;)Landroidx/lifecycle/w0;
-    .locals 6
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Landroidx/lifecycle/w0;",
-            ">(",
-            "Ljava/lang/String;",
-            "Ljava/lang/Class<",
-            "TT;>;)TT;"
-        }
-    .end annotation
+.method public static b(Landroid/app/Activity;)V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/t0;->d:Landroidx/lifecycle/q;
-
-    if-eqz v0, :cond_5
+    const-string v0, "activity"
 
     .line 2
-    const-class v0, Landroidx/lifecycle/b;
-
     .line 3
-    invoke-virtual {v0, p2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    iget-object v1, p0, Landroidx/lifecycle/t0;->a:Landroid/app/Application;
-
-    if-eqz v1, :cond_0
-
     .line 5
-    sget-object v1, Landroidx/lifecycle/u0;->a:Ljava/util/List;
-
     .line 6
-    invoke-static {p2, v1}, Landroidx/lifecycle/u0;->a(Ljava/lang/Class;Ljava/util/List;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v1
-
-    goto :goto_0
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 7
-    :cond_0
-    sget-object v1, Landroidx/lifecycle/u0;->b:Ljava/util/List;
-
     .line 8
-    invoke-static {p2, v1}, Landroidx/lifecycle/u0;->a(Ljava/lang/Class;Ljava/util/List;)Ljava/lang/reflect/Constructor;
-
-    move-result-object v1
-
-    :goto_0
-    if-nez v1, :cond_3
+    const/16 v2, 0x1d
 
     .line 9
-    iget-object p1, p0, Landroidx/lifecycle/t0;->a:Landroid/app/Application;
-
-    if-eqz p1, :cond_1
-
-    iget-object p1, p0, Landroidx/lifecycle/t0;->b:Landroidx/lifecycle/y0$a;
-
-    invoke-virtual {p1, p2}, Landroidx/lifecycle/y0$a;->a(Ljava/lang/Class;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    goto :goto_1
-
     .line 10
-    :cond_1
-    sget-object p1, Landroidx/lifecycle/y0$c;->b:Landroidx/lifecycle/y0$c;
-
-    if-nez p1, :cond_2
+    if-lt v1, v2, :cond_0
 
     .line 11
-    new-instance p1, Landroidx/lifecycle/y0$c;
-
-    invoke-direct {p1}, Landroidx/lifecycle/y0$c;-><init>()V
-
     .line 12
-    sput-object p1, Landroidx/lifecycle/y0$c;->b:Landroidx/lifecycle/y0$c;
+    sget-object v1, Landroidx/lifecycle/v0$a;->Companion:Landroidx/lifecycle/u0;
 
     .line 13
-    :cond_2
-    sget-object p1, Landroidx/lifecycle/y0$c;->b:Landroidx/lifecycle/y0$c;
-
     .line 14
-    invoke-static {p1}, Lq6/a;->e(Ljava/lang/Object;)V
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 15
-    invoke-virtual {p1, p2}, Landroidx/lifecycle/y0$c;->a(Ljava/lang/Class;)Landroidx/lifecycle/w0;
-
-    move-result-object p1
-
-    :goto_1
-    return-object p1
-
     .line 16
-    :cond_3
-    iget-object v2, p0, Landroidx/lifecycle/t0;->e:Lf1/b;
-
-    iget-object v3, p0, Landroidx/lifecycle/t0;->d:Landroidx/lifecycle/q;
-
-    iget-object v4, p0, Landroidx/lifecycle/t0;->c:Landroid/os/Bundle;
-
     .line 17
-    invoke-static {v2, v3, p1, v4}, Landroidx/lifecycle/LegacySavedStateHandleController;->b(Lf1/b;Landroidx/lifecycle/q;Ljava/lang/String;Landroid/os/Bundle;)Landroidx/lifecycle/SavedStateHandleController;
-
-    move-result-object p1
-
-    const-string v2, "controller.handle"
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    if-eqz v0, :cond_4
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
-    iget-object v0, p0, Landroidx/lifecycle/t0;->a:Landroid/app/Application;
-
-    if-eqz v0, :cond_4
-
-    const/4 v5, 0x2
-
-    new-array v5, v5, [Ljava/lang/Object;
-
-    aput-object v0, v5, v3
-
     .line 19
-    iget-object v0, p1, Landroidx/lifecycle/SavedStateHandleController;->r:Landroidx/lifecycle/p0;
-
     .line 20
-    invoke-static {v0, v2}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
-
-    aput-object v0, v5, v4
-
-    invoke-static {p2, v1, v5}, Landroidx/lifecycle/u0;->b(Ljava/lang/Class;Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)Landroidx/lifecycle/w0;
-
-    move-result-object p2
-
-    goto :goto_2
-
-    :cond_4
-    new-array v0, v4, [Ljava/lang/Object;
+    new-instance v0, Landroidx/lifecycle/v0$a;
 
     .line 21
-    iget-object v4, p1, Landroidx/lifecycle/SavedStateHandleController;->r:Landroidx/lifecycle/p0;
-
     .line 22
-    invoke-static {v4, v2}, Lq6/a;->g(Ljava/lang/Object;Ljava/lang/String;)V
-
-    aput-object v4, v0, v3
-
-    invoke-static {p2, v1, v0}, Landroidx/lifecycle/u0;->b(Ljava/lang/Class;Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)Landroidx/lifecycle/w0;
-
-    move-result-object p2
-
-    :goto_2
-    const-string v0, "androidx.lifecycle.savedstate.vm.tag"
+    invoke-direct {v0}, Landroidx/lifecycle/v0$a;-><init>()V
 
     .line 23
-    invoke-virtual {p2, v0, p1}, Landroidx/lifecycle/w0;->c(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-object p2
-
     .line 24
-    :cond_5
-    new-instance p1, Ljava/lang/UnsupportedOperationException;
+    .line 25
+    invoke-static {p0, v0}, La2/h;->h(Landroid/app/Activity;Landroidx/lifecycle/v0$a;)V
 
-    const-string p2, "SavedStateViewModelFactory constructed with empty constructor supports only calls to create(modelClass: Class<T>, extras: CreationExtras)."
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    invoke-virtual {p0}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
 
-    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
 
-    throw p1
+    .line 32
+    const-string v0, "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag"
+
+    .line 33
+    .line 34
+    invoke-virtual {p0, v0}, Landroid/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroid/app/Fragment;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v1
+
+    .line 38
+    if-nez v1, :cond_1
+
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Landroid/app/FragmentManager;->beginTransaction()Landroid/app/FragmentTransaction;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v1
+
+    .line 44
+    new-instance v2, Landroidx/lifecycle/v0;
+
+    .line 45
+    .line 46
+    invoke-direct {v2}, Landroidx/lifecycle/v0;-><init>()V
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v1, v2, v0}, Landroid/app/FragmentTransaction;->add(Landroid/app/Fragment;Ljava/lang/String;)Landroid/app/FragmentTransaction;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    invoke-virtual {v0}, Landroid/app/FragmentTransaction;->commit()I
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-virtual {p0}, Landroid/app/FragmentManager;->executePendingTransactions()Z
+
+    .line 57
+    .line 58
+    .line 59
+    :cond_1
+    return-void
 .end method

@@ -1,432 +1,306 @@
 .class public final Lw1/a;
 .super Ljava/lang/Object;
-.source "SystemJobInfoConverter.java"
-
-
-# static fields
-.field public static final b:Ljava/lang/String;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Landroid/content/ComponentName;
+.field public a:F
+
+.field public b:F
+
+.field public c:F
+
+.field public d:F
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method public constructor <init>()V
     .locals 1
-
-    const-string v0, "SystemJobInfoConverter"
-
-    invoke-static {v0}, Ls1/h;->e(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, Lw1/a;->b:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p1
-
     .line 3
-    new-instance v0, Landroid/content/ComponentName;
+    .line 4
+    const/4 v0, 0x0
 
-    const-class v1, Landroidx/work/impl/background/systemjob/SystemJobService;
+    .line 5
+    iput v0, p0, Lw1/a;->a:F
 
-    invoke-direct {v0, p1, v1}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    .line 6
+    .line 7
+    iput v0, p0, Lw1/a;->b:F
 
-    iput-object v0, p0, Lw1/a;->a:Landroid/content/ComponentName;
+    .line 8
+    .line 9
+    iput v0, p0, Lw1/a;->c:F
 
+    .line 10
+    .line 11
+    iput v0, p0, Lw1/a;->d:F
+
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lb2/o;I)Landroid/app/job/JobInfo;
-    .locals 13
+.method public final a(FFFF)V
+    .locals 1
 
     .line 1
-    iget-object v0, p1, Lb2/o;->j:Ls1/b;
+    iget v0, p0, Lw1/a;->a:F
 
     .line 2
-    new-instance v1, Landroid/os/PersistableBundle;
-
-    invoke-direct {v1}, Landroid/os/PersistableBundle;-><init>()V
-
     .line 3
-    iget-object v2, p1, Lb2/o;->a:Ljava/lang/String;
-
-    const-string v3, "EXTRA_WORK_SPEC_ID"
-
-    invoke-virtual {v1, v3, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Ljava/lang/Math;->max(FF)F
 
     .line 4
-    invoke-virtual {p1}, Lb2/o;->c()Z
-
-    move-result v2
-
-    const-string v3, "EXTRA_IS_PERIODIC"
-
-    invoke-virtual {v1, v3, v2}, Landroid/os/PersistableBundle;->putBoolean(Ljava/lang/String;Z)V
-
     .line 5
-    new-instance v2, Landroid/app/job/JobInfo$Builder;
-
-    iget-object v3, p0, Lw1/a;->a:Landroid/content/ComponentName;
-
-    invoke-direct {v2, p2, v3}, Landroid/app/job/JobInfo$Builder;-><init>(ILandroid/content/ComponentName;)V
-
     .line 6
-    iget-boolean p2, v0, Ls1/b;->b:Z
+    move-result p1
 
     .line 7
-    invoke-virtual {v2, p2}, Landroid/app/job/JobInfo$Builder;->setRequiresCharging(Z)Landroid/app/job/JobInfo$Builder;
-
-    move-result-object p2
+    iput p1, p0, Lw1/a;->a:F
 
     .line 8
-    iget-boolean v2, v0, Ls1/b;->c:Z
-
     .line 9
-    invoke-virtual {p2, v2}, Landroid/app/job/JobInfo$Builder;->setRequiresDeviceIdle(Z)Landroid/app/job/JobInfo$Builder;
-
-    move-result-object p2
+    iget p1, p0, Lw1/a;->b:F
 
     .line 10
-    invoke-virtual {p2, v1}, Landroid/app/job/JobInfo$Builder;->setExtras(Landroid/os/PersistableBundle;)Landroid/app/job/JobInfo$Builder;
-
-    move-result-object p2
-
     .line 11
-    iget-object v1, v0, Ls1/b;->a:Ls1/i;
+    invoke-static {p2, p1}, Ljava/lang/Math;->max(FF)F
 
     .line 12
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/4 v3, 0x2
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x1
-
-    const/16 v6, 0x1e
-
-    const/16 v7, 0x1a
-
-    const/16 v8, 0x18
-
-    if-lt v2, v6, :cond_0
-
-    sget-object v6, Ls1/i;->u:Ls1/i;
-
-    if-ne v1, v6, :cond_0
-
     .line 13
-    new-instance v1, Landroid/net/NetworkRequest$Builder;
-
-    invoke-direct {v1}, Landroid/net/NetworkRequest$Builder;-><init>()V
-
-    const/16 v6, 0x19
-
     .line 14
-    invoke-virtual {v1, v6}, Landroid/net/NetworkRequest$Builder;->addCapability(I)Landroid/net/NetworkRequest$Builder;
-
-    move-result-object v1
+    move-result p1
 
     .line 15
-    invoke-virtual {v1}, Landroid/net/NetworkRequest$Builder;->build()Landroid/net/NetworkRequest;
-
-    move-result-object v1
+    iput p1, p0, Lw1/a;->b:F
 
     .line 16
-    invoke-virtual {p2, v1}, Landroid/app/job/JobInfo$Builder;->setRequiredNetwork(Landroid/net/NetworkRequest;)Landroid/app/job/JobInfo$Builder;
-
-    goto :goto_3
-
     .line 17
-    :cond_0
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    move-result v6
-
-    const/4 v9, 0x4
-
-    const/4 v10, 0x3
-
-    if-eqz v6, :cond_6
-
-    if-eq v6, v5, :cond_5
-
-    if-eq v6, v3, :cond_4
-
-    if-eq v6, v10, :cond_2
-
-    if-eq v6, v9, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    if-lt v2, v7, :cond_3
-
-    goto :goto_2
-
-    :cond_2
-    if-lt v2, v8, :cond_3
-
-    const/4 v9, 0x3
-
-    goto :goto_2
+    iget p1, p0, Lw1/a;->c:F
 
     .line 18
-    :cond_3
-    :goto_0
-    invoke-static {}, Ls1/h;->c()Ls1/h;
-
-    move-result-object v6
-
-    new-array v9, v5, [Ljava/lang/Object;
-
-    aput-object v1, v9, v4
-
-    const-string v1, "API version too low. Cannot convert network type value %s"
-
-    invoke-static {v1, v9}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    new-array v1, v4, [Ljava/lang/Throwable;
-
-    invoke-virtual {v6, v1}, Ls1/h;->a([Ljava/lang/Throwable;)V
-
-    goto :goto_1
-
-    :cond_4
-    const/4 v9, 0x2
-
-    goto :goto_2
-
-    :cond_5
-    :goto_1
-    const/4 v9, 0x1
-
-    goto :goto_2
-
-    :cond_6
-    const/4 v9, 0x0
-
     .line 19
-    :goto_2
-    invoke-virtual {p2, v9}, Landroid/app/job/JobInfo$Builder;->setRequiredNetworkType(I)Landroid/app/job/JobInfo$Builder;
+    invoke-static {p3, p1}, Ljava/lang/Math;->min(FF)F
 
     .line 20
-    :goto_3
-    iget-boolean v1, v0, Ls1/b;->c:Z
-
-    if-nez v1, :cond_8
-
     .line 21
-    iget v1, p1, Lb2/o;->l:I
-
-    if-ne v1, v3, :cond_7
-
-    const/4 v1, 0x0
-
-    goto :goto_4
-
-    :cond_7
-    const/4 v1, 0x1
-
     .line 22
-    :goto_4
-    iget-wide v9, p1, Lb2/o;->m:J
-
-    invoke-virtual {p2, v9, v10, v1}, Landroid/app/job/JobInfo$Builder;->setBackoffCriteria(JI)Landroid/app/job/JobInfo$Builder;
+    move-result p1
 
     .line 23
-    :cond_8
-    invoke-virtual {p1}, Lb2/o;->a()J
-
-    move-result-wide v9
+    iput p1, p0, Lw1/a;->c:F
 
     .line 24
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v11
-
-    sub-long/2addr v9, v11
-
-    const-wide/16 v11, 0x0
-
     .line 25
-    invoke-static {v9, v10, v11, v12}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v9
-
-    const/16 v1, 0x1c
-
-    if-gt v2, v1, :cond_9
+    iget p1, p0, Lw1/a;->d:F
 
     .line 26
-    invoke-virtual {p2, v9, v10}, Landroid/app/job/JobInfo$Builder;->setMinimumLatency(J)Landroid/app/job/JobInfo$Builder;
-
-    goto :goto_5
-
-    :cond_9
-    cmp-long v1, v9, v11
-
-    if-lez v1, :cond_a
-
     .line 27
-    invoke-virtual {p2, v9, v10}, Landroid/app/job/JobInfo$Builder;->setMinimumLatency(J)Landroid/app/job/JobInfo$Builder;
-
-    goto :goto_5
+    invoke-static {p4, p1}, Ljava/lang/Math;->min(FF)F
 
     .line 28
-    :cond_a
-    iget-boolean v1, p1, Lb2/o;->q:Z
-
-    if-nez v1, :cond_b
-
     .line 29
-    invoke-virtual {p2, v5}, Landroid/app/job/JobInfo$Builder;->setImportantWhileForeground(Z)Landroid/app/job/JobInfo$Builder;
-
-    :cond_b
-    :goto_5
-    if-lt v2, v8, :cond_d
-
     .line 30
-    invoke-virtual {v0}, Ls1/b;->a()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_d
+    move-result p1
 
     .line 31
-    iget-object v1, v0, Ls1/b;->h:Ls1/c;
+    iput p1, p0, Lw1/a;->d:F
 
     .line 32
-    iget-object v1, v1, Ls1/c;->a:Ljava/util/HashSet;
-
     .line 33
-    invoke-virtual {v1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
+    return-void
+.end method
 
+.method public final b()Z
+    .locals 5
+
+    .line 1
+    iget v0, p0, Lw1/a;->a:F
+
+    .line 2
+    .line 3
+    iget v1, p0, Lw1/a;->c:F
+
+    .line 4
+    .line 5
+    cmpl-float v0, v0, v1
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    const/4 v2, 0x1
+
+    .line 9
+    if-ltz v0, :cond_0
+
+    .line 10
+    .line 11
+    move v0, v2
+
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_0
+    move v0, v1
+
+    .line 14
+    :goto_0
+    iget v3, p0, Lw1/a;->b:F
+
+    .line 15
+    .line 16
+    iget v4, p0, Lw1/a;->d:F
+
+    .line 17
+    .line 18
+    cmpl-float v3, v3, v4
+
+    .line 19
+    .line 20
+    if-ltz v3, :cond_1
+
+    .line 21
+    .line 22
+    move v1, v2
+
+    .line 23
+    :cond_1
+    or-int/2addr v0, v1
+
+    .line 24
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "MutableRect("
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lw1/a;->a:F
+
+    .line 9
+    .line 10
+    invoke-static {v1}, Lw7/f;->n0(F)Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
     move-result-object v1
 
-    :goto_6
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result v2
+    .line 15
+    .line 16
+    .line 17
+    const-string v1, ", "
 
-    if-eqz v2, :cond_c
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    .line 20
+    .line 21
+    .line 22
+    iget v2, p0, Lw1/a;->b:F
 
+    .line 23
+    .line 24
+    invoke-static {v2}, Lw7/f;->n0(F)Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
     move-result-object v2
 
-    check-cast v2, Ls1/c$a;
+    .line 28
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 32
+    .line 33
     .line 34
-    iget-boolean v3, v2, Ls1/c$a;->b:Z
+    iget v2, p0, Lw1/a;->c:F
 
     .line 35
-    new-instance v6, Landroid/app/job/JobInfo$TriggerContentUri;
-
     .line 36
-    iget-object v2, v2, Ls1/c$a;->a:Landroid/net/Uri;
+    invoke-static {v2}, Lw7/f;->n0(F)Ljava/lang/String;
 
     .line 37
-    invoke-direct {v6, v2, v3}, Landroid/app/job/JobInfo$TriggerContentUri;-><init>(Landroid/net/Uri;I)V
-
     .line 38
-    invoke-virtual {p2, v6}, Landroid/app/job/JobInfo$Builder;->addTriggerContentUri(Landroid/app/job/JobInfo$TriggerContentUri;)Landroid/app/job/JobInfo$Builder;
-
-    goto :goto_6
-
     .line 39
-    :cond_c
-    iget-wide v1, v0, Ls1/b;->f:J
+    move-result-object v2
 
     .line 40
-    invoke-virtual {p2, v1, v2}, Landroid/app/job/JobInfo$Builder;->setTriggerContentUpdateDelay(J)Landroid/app/job/JobInfo$Builder;
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 41
-    iget-wide v1, v0, Ls1/b;->g:J
-
     .line 42
-    invoke-virtual {p2, v1, v2}, Landroid/app/job/JobInfo$Builder;->setTriggerContentMaxDelay(J)Landroid/app/job/JobInfo$Builder;
-
     .line 43
-    :cond_d
-    invoke-virtual {p2, v4}, Landroid/app/job/JobInfo$Builder;->setPersisted(Z)Landroid/app/job/JobInfo$Builder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 44
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    if-lt v1, v7, :cond_e
-
     .line 45
-    iget-boolean v1, v0, Ls1/b;->d:Z
-
     .line 46
-    invoke-virtual {p2, v1}, Landroid/app/job/JobInfo$Builder;->setRequiresBatteryNotLow(Z)Landroid/app/job/JobInfo$Builder;
+    iget v1, p0, Lw1/a;->d:F
 
     .line 47
-    iget-boolean v0, v0, Ls1/b;->e:Z
-
     .line 48
-    invoke-virtual {p2, v0}, Landroid/app/job/JobInfo$Builder;->setRequiresStorageNotLow(Z)Landroid/app/job/JobInfo$Builder;
+    invoke-static {v1}, Lw7/f;->n0(F)Ljava/lang/String;
 
     .line 49
-    :cond_e
-    iget v0, p1, Lb2/o;->k:I
-
-    if-lez v0, :cond_f
-
-    const/4 v0, 0x1
-
-    goto :goto_7
-
-    :cond_f
-    const/4 v0, 0x0
-
-    :goto_7
-    cmp-long v1, v9, v11
-
-    if-lez v1, :cond_10
-
-    const/4 v4, 0x1
-
     .line 50
-    :cond_10
-    invoke-static {}, Lc0/a;->a()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_11
-
-    iget-boolean p1, p1, Lb2/o;->q:Z
-
-    if-eqz p1, :cond_11
-
-    if-nez v0, :cond_11
-
-    if-nez v4, :cond_11
-
     .line 51
-    invoke-virtual {p2, v5}, Landroid/app/job/JobInfo$Builder;->setExpedited(Z)Landroid/app/job/JobInfo$Builder;
+    move-result-object v1
 
     .line 52
-    :cond_11
-    invoke-virtual {p2}, Landroid/app/job/JobInfo$Builder;->build()Landroid/app/job/JobInfo;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    .line 53
+    .line 54
+    .line 55
+    const/16 v1, 0x29
 
-    return-object p1
+    .line 56
+    .line 57
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 58
+    .line 59
+    .line 60
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object v0
+
+    .line 64
+    return-object v0
 .end method

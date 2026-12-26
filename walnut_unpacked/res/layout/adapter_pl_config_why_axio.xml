@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cvWhyAxio" android:background="@drawable/rounded_corner_16r" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:backgroundTint="@color/pfm_category_background_color">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lvWhyAxioHeader" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginVertical="16.0dp" app:layout_constraintTop_toTopOf="parent">
+            <TextView android:textColor="@color/purple_pastel" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/why" style="@style/TextStyle_Bold_14_Publica" />
+            <ImageView android:id="@id/imvAxioLogo" android:layout_width="48.0dp" android:layout_height="12.0dp" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvWhyAxioList" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/lvWhyAxioHeader" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/dividerWhyAxio" android:background="@drawable/divider_1px_grey" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="24.0dp" android:backgroundTint="@color/profile_border" />
+    <TextView android:textColor="@color/primary_text_color" android:id="@id/tvFooterLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" app:layout_constraintEnd_toEndOf="parent" style="@style/TextStyle_Regular_12_Inter" />
+    <View android:id="@id/dividerFooter" android:background="@drawable/divider_1px_grey" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="24.0dp" android:backgroundTint="@color/profile_border" app:layout_constraintTop_toBottomOf="@id/tvFooterLabel" />
+</LinearLayout>

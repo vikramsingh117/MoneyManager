@@ -1,246 +1,179 @@
-.class public Lz0/a;
+.class public abstract Lz0/a;
 .super Ljava/lang/Object;
-.source "RemoteMediatorAccessor.kt"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public a:Ljava/lang/Object;
+# static fields
+.field public static final a:J
 
-.field public b:Ljava/lang/Object;
-
-.field public c:Ljava/lang/Object;
+.field public static final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ls8/i;)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    new-instance v0, Landroid/graphics/Matrix;
-
-    invoke-direct {v0}, Landroid/graphics/Matrix;-><init>()V
-
-    iput-object v0, p0, Lz0/a;->a:Ljava/lang/Object;
-
-    .line 3
-    new-instance v0, Landroid/graphics/Matrix;
-
-    invoke-direct {v0}, Landroid/graphics/Matrix;-><init>()V
-
-    iput-object v0, p0, Lz0/a;->b:Ljava/lang/Object;
-
-    .line 4
-    iput-object p1, p0, Lz0/a;->c:Ljava/lang/Object;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(FF)Ls8/e;
-    .locals 3
-
-    const/4 v0, 0x2
-
-    new-array v0, v0, [F
-
-    const/4 v1, 0x0
-
-    aput p1, v0, v1
-
-    const/4 p1, 0x1
-
-    aput p2, v0, p1
-
-    .line 1
-    invoke-virtual {p0, v0}, Lz0/a;->b([F)V
-
-    aget p2, v0, v1
-
-    float-to-double v1, p2
-
-    aget p1, v0, p1
-
-    float-to-double p1, p1
-
-    .line 2
-    new-instance v0, Ls8/e;
-
-    invoke-direct {v0, v1, v2, p1, p2}, Ls8/e;-><init>(DD)V
-
-    return-object v0
-.end method
-
-.method public final b([F)V
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    new-instance v0, Landroid/graphics/Matrix;
-
-    invoke-direct {v0}, Landroid/graphics/Matrix;-><init>()V
+    const/high16 v0, 0x7fc00000    # Float.NaN
 
     .line 2
-    iget-object v1, p0, Lz0/a;->b:Ljava/lang/Object;
-
-    check-cast v1, Landroid/graphics/Matrix;
-
-    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->invert(Landroid/graphics/Matrix;)Z
-
     .line 3
-    invoke-virtual {v0, p1}, Landroid/graphics/Matrix;->mapPoints([F)V
+    invoke-static {v0, v0}, Lz0/a;->a(FF)J
 
     .line 4
-    iget-object v1, p0, Lz0/a;->c:Ljava/lang/Object;
-
-    check-cast v1, Ls8/i;
-
     .line 5
-    iget-object v1, v1, Ls8/i;->a:Landroid/graphics/Matrix;
-
     .line 6
-    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->invert(Landroid/graphics/Matrix;)Z
+    move-result-wide v0
 
     .line 7
-    invoke-virtual {v0, p1}, Landroid/graphics/Matrix;->mapPoints([F)V
+    sput-wide v0, Lz0/a;->a:J
 
     .line 8
-    iget-object v1, p0, Lz0/a;->a:Ljava/lang/Object;
-
-    check-cast v1, Landroid/graphics/Matrix;
-
-    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->invert(Landroid/graphics/Matrix;)Z
-
     .line 9
-    invoke-virtual {v0, p1}, Landroid/graphics/Matrix;->mapPoints([F)V
-
     return-void
 .end method
 
-.method public final c([F)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lz0/a;->a:Ljava/lang/Object;
-
-    check-cast v0, Landroid/graphics/Matrix;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/Matrix;->mapPoints([F)V
-
-    .line 2
-    iget-object v0, p0, Lz0/a;->c:Ljava/lang/Object;
-
-    check-cast v0, Ls8/i;
-
-    .line 3
-    iget-object v0, v0, Ls8/i;->a:Landroid/graphics/Matrix;
-
-    .line 4
-    invoke-virtual {v0, p1}, Landroid/graphics/Matrix;->mapPoints([F)V
-
-    .line 5
-    iget-object v0, p0, Lz0/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Landroid/graphics/Matrix;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/Matrix;->mapPoints([F)V
-
-    return-void
-.end method
-
-.method public d()V
+.method public static a(FF)J
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lz0/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Landroid/graphics/Matrix;
-
-    invoke-virtual {v0}, Landroid/graphics/Matrix;->reset()V
+    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
 
     .line 2
-    iget-object v0, p0, Lz0/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Landroid/graphics/Matrix;
-
-    iget-object v1, p0, Lz0/a;->c:Ljava/lang/Object;
-
-    check-cast v1, Ls8/i;
-
     .line 3
-    iget-object v2, v1, Ls8/i;->b:Landroid/graphics/RectF;
-
-    iget v2, v2, Landroid/graphics/RectF;->left:F
-
     .line 4
-    iget v3, v1, Ls8/i;->d:F
+    move-result p0
 
     .line 5
-    invoke-virtual {v1}, Ls8/i;->j()F
-
-    move-result v1
-
-    sub-float/2addr v3, v1
+    int-to-long v0, p0
 
     .line 6
-    invoke-virtual {v0, v2, v3}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
 
-    return-void
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
+
+    .line 10
+    int-to-long p0, p0
+
+    .line 11
+    const/16 v2, 0x20
+
+    .line 12
+    .line 13
+    shl-long/2addr v0, v2
+
+    .line 14
+    const-wide v2, 0xffffffffL
+
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    and-long/2addr p0, v2
+
+    .line 20
+    or-long/2addr p0, v0
+
+    .line 21
+    return-wide p0
 .end method
 
-.method public final e(FFFF)V
-    .locals 1
+.method public static b(J)Ljava/lang/String;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lz0/a;->c:Ljava/lang/Object;
-
-    check-cast v0, Ls8/i;
-
-    invoke-virtual {v0}, Ls8/i;->b()F
-
-    move-result v0
-
-    div-float/2addr v0, p2
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
-    iget-object p2, p0, Lz0/a;->c:Ljava/lang/Object;
-
-    check-cast p2, Ls8/i;
-
-    invoke-virtual {p2}, Ls8/i;->a()F
-
-    move-result p2
-
-    div-float/2addr p2, p3
-
     .line 3
-    iget-object p3, p0, Lz0/a;->a:Ljava/lang/Object;
-
-    check-cast p3, Landroid/graphics/Matrix;
-
-    invoke-virtual {p3}, Landroid/graphics/Matrix;->reset()V
+    const-string v1, "InlineDensity(density="
 
     .line 4
-    iget-object p3, p0, Lz0/a;->a:Ljava/lang/Object;
-
-    check-cast p3, Landroid/graphics/Matrix;
-
-    neg-float p1, p1
-
-    neg-float p4, p4
-
-    invoke-virtual {p3, p1, p4}, Landroid/graphics/Matrix;->postTranslate(FF)Z
-
     .line 5
-    iget-object p1, p0, Lz0/a;->a:Ljava/lang/Object;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    check-cast p1, Landroid/graphics/Matrix;
+    .line 6
+    .line 7
+    .line 8
+    const/16 v1, 0x20
 
-    neg-float p2, p2
+    .line 9
+    .line 10
+    shr-long v1, p0, v1
 
-    invoke-virtual {p1, v0, p2}, Landroid/graphics/Matrix;->postScale(FF)Z
+    .line 11
+    .line 12
+    long-to-int v1, v1
 
-    return-void
+    .line 13
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    const-string v1, ", fontScale="
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    const-wide v1, 0xffffffffL
+
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    and-long/2addr p0, v1
+
+    .line 31
+    long-to-int p0, p0
+
+    .line 32
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p0
+
+    .line 36
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    .line 39
+    const/16 p0, 0x29
+
+    .line 40
+    .line 41
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p0
+
+    .line 48
+    return-object p0
 .end method

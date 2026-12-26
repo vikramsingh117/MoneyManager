@@ -1,132 +1,317 @@
-.class public final Lc/m;
+.class public final synthetic Lc/m;
 .super Ljava/lang/Object;
-.source "AppCompatDelegateImpl.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic p:Lc/j;
+.field public final synthetic d:I
+
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic i:I
+
+.field public final synthetic v:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lc/j;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;ILjava/lang/Object;I)V
     .locals 0
 
-    iput-object p1, p0, Lc/m;->p:Lc/j;
+    .line 1
+    iput p4, p0, Lc/m;->d:I
 
+    .line 2
+    .line 3
+    iput-object p1, p0, Lc/m;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    iput p2, p0, Lc/m;->i:I
+
+    .line 6
+    .line 7
+    iput-object p3, p0, Lc/m;->v:Ljava/lang/Object;
+
+    .line 8
+    .line 9
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lc/m;->p:Lc/j;
-
-    iget-object v1, v0, Lc/j;->F:Landroid/widget/PopupWindow;
-
-    iget-object v0, v0, Lc/j;->E:Landroidx/appcompat/widget/ActionBarContextView;
-
-    const/16 v2, 0x37
-
-    const/4 v3, 0x0
-
-    invoke-virtual {v1, v0, v2, v3, v3}, Landroid/widget/PopupWindow;->showAtLocation(Landroid/view/View;III)V
+    iget v0, p0, Lc/m;->d:I
 
     .line 2
-    iget-object v0, p0, Lc/m;->p:Lc/j;
-
-    invoke-virtual {v0}, Lc/j;->J()V
-
     .line 3
-    iget-object v0, p0, Lc/m;->p:Lc/j;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    iget-boolean v1, v0, Lc/j;->I:Z
-
-    if-eqz v1, :cond_0
-
-    iget-object v0, v0, Lc/j;->J:Landroid/view/ViewGroup;
-
-    if-eqz v0, :cond_0
-
-    sget-object v1, Lh0/z;->a:Ljava/util/WeakHashMap;
-
     .line 5
-    invoke-static {v0}, Lh0/z$f;->c(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    if-eqz v0, :cond_1
-
     .line 6
-    iget-object v0, p0, Lc/m;->p:Lc/j;
-
-    iget-object v0, v0, Lc/j;->E:Landroidx/appcompat/widget/ActionBarContextView;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v2}, Landroid/view/View;->setAlpha(F)V
+    iget-object v0, p0, Lc/m;->e:Ljava/lang/Object;
 
     .line 7
-    iget-object v0, p0, Lc/m;->p:Lc/j;
-
-    iget-object v2, v0, Lc/j;->E:Landroidx/appcompat/widget/ActionBarContextView;
-
-    invoke-static {v2}, Lh0/z;->b(Landroid/view/View;)Lh0/f0;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v1}, Lh0/f0;->a(F)Lh0/f0;
-
-    iput-object v2, v0, Lc/j;->H:Lh0/f0;
-
     .line 8
-    iget-object v0, p0, Lc/m;->p:Lc/j;
-
-    iget-object v0, v0, Lc/j;->H:Lh0/f0;
-
-    new-instance v1, Lc/m$a;
-
-    invoke-direct {v1, p0}, Lc/m$a;-><init>(Lc/m;)V
-
-    invoke-virtual {v0, v1}, Lh0/f0;->d(Lh0/g0;)Lh0/f0;
-
-    goto :goto_1
+    check-cast v0, Lc0/w0;
 
     .line 9
-    :cond_1
-    iget-object v0, p0, Lc/m;->p:Lc/j;
-
-    iget-object v0, v0, Lc/j;->E:Landroidx/appcompat/widget/ActionBarContextView;
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
-
     .line 10
-    iget-object v0, p0, Lc/m;->p:Lc/j;
+    iget-object v0, v0, Lc0/w0;->c:Ljava/lang/Object;
 
-    iget-object v0, v0, Lc/j;->E:Landroidx/appcompat/widget/ActionBarContextView;
+    .line 11
+    .line 12
+    check-cast v0, Lk6/b;
 
-    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
+    .line 13
+    .line 14
+    iget v1, p0, Lc/m;->i:I
 
+    .line 15
+    .line 16
+    iget-object v2, p0, Lc/m;->v:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    invoke-interface {v0, v1, v2}, Lk6/b;->g(ILjava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    :pswitch_0
+    iget-object v0, p0, Lc/m;->e:Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    check-cast v0, Lc/n;
+
+    .line 25
+    .line 26
+    iget-object v1, p0, Lc/m;->v:Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    check-cast v1, Landroid/content/IntentSender$SendIntentException;
+
+    .line 29
+    .line 30
+    new-instance v2, Landroid/content/Intent;
+
+    .line 31
+    .line 32
+    invoke-direct {v2}, Landroid/content/Intent;-><init>()V
+
+    .line 33
+    .line 34
+    .line 35
+    const-string v3, "androidx.activity.result.contract.action.INTENT_SENDER_REQUEST"
+
+    .line 36
+    .line 37
+    invoke-virtual {v2, v3}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v2
+
+    .line 41
+    const-string v3, "androidx.activity.result.contract.extra.SEND_INTENT_EXCEPTION"
+
+    .line 42
+    .line 43
+    invoke-virtual {v2, v3, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/io/Serializable;)Landroid/content/Intent;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v1
+
+    .line 47
+    iget v2, p0, Lc/m;->i:I
+
+    .line 48
+    .line 49
+    const/4 v3, 0x0
+
+    .line 50
+    invoke-virtual {v0, v2, v3, v1}, Lc/n;->a(IILandroid/content/Intent;)Z
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
+
+    .line 54
+    :pswitch_1
+    iget-object v0, p0, Lc/m;->e:Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    check-cast v0, Lc/n;
+
+    .line 57
+    .line 58
+    iget-object v1, p0, Lc/m;->v:Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    check-cast v1, Lql/h;
+
+    .line 61
+    .line 62
+    iget-object v1, v1, Lql/h;->d:Ljava/lang/Object;
+
+    .line 63
+    .line 64
+    check-cast v1, Ljava/io/Serializable;
+
+    .line 65
+    .line 66
+    iget-object v2, v0, Lc/n;->a:Ljava/util/LinkedHashMap;
+
+    .line 67
+    .line 68
+    iget v3, p0, Lc/m;->i:I
+
+    .line 69
+    .line 70
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v3
+
+    .line 74
+    invoke-virtual {v2, v3}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v2
+
+    .line 78
+    check-cast v2, Ljava/lang/String;
+
+    .line 79
+    .line 80
+    if-nez v2, :cond_0
+
+    .line 81
+    .line 82
+    goto :goto_1
+
+    .line 83
+    :cond_0
+    iget-object v3, v0, Lc/n;->e:Ljava/util/LinkedHashMap;
+
+    .line 84
+    .line 85
+    invoke-virtual {v3, v2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v3
+
+    .line 89
+    check-cast v3, Lf/e;
+
+    .line 90
+    .line 91
+    if-eqz v3, :cond_1
+
+    .line 92
+    .line 93
+    iget-object v4, v3, Lf/e;->a:Lf/a;
+
+    .line 94
+    .line 95
+    goto :goto_0
+
+    .line 96
+    :cond_1
+    const/4 v4, 0x0
+
+    .line 97
+    :goto_0
+    if-nez v4, :cond_2
+
+    .line 98
+    .line 99
+    iget-object v3, v0, Lc/n;->g:Landroid/os/Bundle;
+
+    .line 100
+    .line 101
+    invoke-virtual {v3, v2}, Landroid/os/Bundle;->remove(Ljava/lang/String;)V
+
+    .line 102
+    .line 103
+    .line 104
+    iget-object v0, v0, Lc/n;->f:Ljava/util/LinkedHashMap;
+
+    .line 105
+    .line 106
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 107
+    .line 108
+    .line 109
+    goto :goto_1
+
+    .line 110
+    :cond_2
+    iget-object v3, v3, Lf/e;->a:Lf/a;
+
+    .line 111
+    .line 112
+    iget-object v0, v0, Lc/n;->d:Ljava/util/ArrayList;
+
+    .line 113
+    .line 114
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v0
+
+    .line 118
+    if-eqz v0, :cond_3
+
+    .line 119
+    .line 120
+    invoke-interface {v3, v1}, Lf/a;->b(Ljava/lang/Object;)V
+
+    .line 121
+    .line 122
+    .line 123
+    :cond_3
     :goto_1
     return-void
+
+    .line 124
+    nop
+
+    .line 125
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

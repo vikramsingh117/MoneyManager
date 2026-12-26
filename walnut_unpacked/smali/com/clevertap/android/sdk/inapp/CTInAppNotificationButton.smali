@@ -1,9 +1,14 @@
-.class public Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;
+.class public final Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;
 .super Ljava/lang/Object;
-.source "CTInAppNotificationButton.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Landroid/os/Parcelable;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+.end annotation
 
 
 # static fields
@@ -15,527 +20,621 @@
             ">;"
         }
     .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
 .end field
 
 
 # instance fields
-.field public p:Ljava/lang/String;
+.field public final d:Ljava/lang/String;
 
-.field public q:Ljava/lang/String;
+.field public final e:Ljava/lang/String;
 
-.field public r:Ljava/lang/String;
+.field public final i:Ljava/lang/String;
 
-.field public s:Ljava/lang/String;
+.field public final v:Ljava/lang/String;
 
-.field public t:Ljava/lang/String;
+.field public final w:Ljava/lang/String;
 
-.field public u:Lorg/json/JSONObject;
-
-.field public v:Ljava/util/HashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/HashMap<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public w:Ljava/lang/String;
-
-.field public x:Ljava/lang/String;
+.field public final x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton$a;
-
-    invoke-direct {v0}, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton$a;-><init>()V
-
-    sput-object v0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lfs/a;
 
+    .line 2
+    .line 3
+    const/16 v1, 0x9
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lfs/a;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 .method public constructor <init>(Landroid/os/Parcel;)V
     .locals 3
 
-    .line 2
+    .line 8
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 3
+    .line 9
     invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, ""
+
+    if-nez v0, :cond_0
+
+    move-object v0, v1
+
+    :cond_0
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->d:Ljava/lang/String;
+
+    .line 10
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    const-string v0, "#0000FF"
+
+    :cond_1
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
+
+    .line 11
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, "#FFFFFF"
+
+    if-nez v0, :cond_2
+
+    move-object v0, v2
+
+    :cond_2
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->e:Ljava/lang/String;
+
+    .line 12
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    move-object v2, v0
+
+    :goto_0
+    iput-object v2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->i:Ljava/lang/String;
+
+    .line 13
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-nez v0, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    move-object v1, v0
+
+    :goto_1
+    iput-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/lang/String;
+
+    .line 14
+    const-class v0, Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    iput-object p1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/json/JSONObject;)V
+    .locals 2
+
+    const-string v0, "jsonObject"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    const-string v0, "text"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->d:Ljava/lang/String;
+
+    .line 3
+    const-string v0, "color"
+
+    const-string v1, "#0000FF"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
 
     .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    const-string v0, "bg"
+
+    const-string v1, "#FFFFFF"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Ljava/lang/String;
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->e:Ljava/lang/String;
 
     .line 5
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    const-string v0, "border"
+
+    invoke-virtual {p1, v0, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->q:Ljava/lang/String;
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->i:Ljava/lang/String;
 
     .line 6
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    const-string v0, "radius"
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->p:Ljava/lang/String;
+    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/lang/String;
 
     .line 7
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    sget-object v0, Lcom/clevertap/android/sdk/inapp/CTInAppAction;->CREATOR:Lnb/a;
 
-    move-result-object v0
+    const-string v1, "actions"
 
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->r:Ljava/lang/String;
-
-    .line 8
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->s:Ljava/lang/String;
-
-    const/4 v0, 0x0
-
-    .line 9
-    :try_start_0
-    invoke-virtual {p1}, Landroid/os/Parcel;->readByte()B
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    move-object v1, v0
-
-    goto :goto_0
-
-    :cond_0
-    new-instance v1, Lorg/json/JSONObject;
-
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-
-    :goto_0
-    iput-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->u:Lorg/json/JSONObject;
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_1
-
-    :catch_0
-    move-exception v1
-
-    .line 10
-    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
-
-    .line 11
-    :goto_1
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v1
-
-    iput-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->t:Ljava/lang/String;
-
-    .line 12
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->readHashMap(Ljava/lang/ClassLoader;)Ljava/util/HashMap;
+    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/util/HashMap;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1}, Lnb/a;->a(Lorg/json/JSONObject;)Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lorg/json/JSONObject;)Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;
-    .locals 9
-
-    const-string v0, "android"
-
-    const-string v1, "actions"
-
-    const-string v2, "radius"
-
-    const-string v3, "border"
-
-    const-string v4, "bg"
-
-    const-string v5, "color"
-
-    const-string v6, "text"
-
-    .line 1
-    :try_start_0
-    iput-object p1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->u:Lorg/json/JSONObject;
-
-    .line 2
-    invoke-virtual {p1, v6}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v7
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-
-    const-string v8, ""
-
-    if-eqz v7, :cond_0
-
-    :try_start_1
-    invoke-virtual {p1, v6}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v6
-
-    goto :goto_0
-
-    :cond_0
-    move-object v6, v8
-
-    :goto_0
-    iput-object v6, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
-
-    .line 3
-    invoke-virtual {p1, v5}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_1
-
-    invoke-virtual {p1, v5}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v5
-
-    goto :goto_1
-
-    :cond_1
-    const-string v5, "#0000FF"
-
-    .line 4
-    :goto_1
-    iput-object v5, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Ljava/lang/String;
-
-    .line 5
-    invoke-virtual {p1, v4}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v5
-    :try_end_1
-    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
-
-    const-string v6, "#FFFFFF"
-
-    if-eqz v5, :cond_2
-
-    :try_start_2
-    invoke-virtual {p1, v4}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    goto :goto_2
-
-    :cond_2
-    move-object v4, v6
-
-    .line 6
-    :goto_2
-    iput-object v4, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->q:Ljava/lang/String;
-
-    .line 7
-    invoke-virtual {p1, v3}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_3
-
-    invoke-virtual {p1, v3}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v6
-
-    .line 8
-    :cond_3
-    iput-object v6, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->r:Ljava/lang/String;
-
-    .line 9
-    invoke-virtual {p1, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_4
-
-    invoke-virtual {p1, v2}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v2
-
-    goto :goto_3
-
-    :cond_4
-    move-object v2, v8
-
-    .line 10
-    :goto_3
-    iput-object v2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->s:Ljava/lang/String;
-
-    .line 11
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_5
-
-    .line 12
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object p1
-
-    goto :goto_4
-
-    :cond_5
-    const/4 p1, 0x0
-
-    :goto_4
-    if-eqz p1, :cond_7
-
-    .line 13
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_6
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    .line 14
-    :cond_6
-    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_7
-
-    .line 15
-    iput-object v8, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->p:Ljava/lang/String;
-    :try_end_2
-    .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_0
-
-    :cond_7
-    const-string v0, "kv"
-
-    if-eqz p1, :cond_8
-
-    :try_start_3
-    const-string v1, "type"
-
-    .line 16
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_8
-
-    .line 17
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_8
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_8
-
-    const/4 v1, 0x1
-
-    goto :goto_5
-
-    :cond_8
-    const/4 v1, 0x0
-
-    :goto_5
-    if-eqz v1, :cond_b
-
-    .line 18
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_b
-
-    .line 19
-    invoke-virtual {p1}, Lorg/json/JSONObject;->keys()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_b
-
-    .line 20
-    :cond_9
-    :goto_6
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_b
-
-    .line 21
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/String;
-
-    .line 22
-    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v2
-
-    .line 23
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_9
-
-    .line 24
-    iget-object v3, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/util/HashMap;
-
-    if-nez v3, :cond_a
-
-    .line 25
-    new-instance v3, Ljava/util/HashMap;
-
-    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
-
-    iput-object v3, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/util/HashMap;
-
-    .line 26
-    :cond_a
-    iget-object v3, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/util/HashMap;
-
-    invoke-virtual {v3, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_3
-    .catch Lorg/json/JSONException; {:try_start_3 .. :try_end_3} :catch_0
-
-    goto :goto_6
-
-    :catch_0
-    const-string p1, "Invalid JSON"
-
-    .line 27
-    iput-object p1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->t:Ljava/lang/String;
-
-    :cond_b
-    return-object p0
-.end method
-
 .method public final describeContents()I
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
+    return v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    if-eqz p1, :cond_1
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 13
+    :goto_0
+    const-class v2, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    if-nez v1, :cond_2
+
+    .line 21
+    .line 22
+    return v2
+
+    .line 23
+    :cond_2
+    const-string v1, "null cannot be cast to non-null type com.clevertap.android.sdk.inapp.CTInAppNotificationButton"
+
+    .line 24
+    .line 25
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/Intrinsics;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    check-cast p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;
+
+    .line 29
+    .line 30
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->e:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    iget-object v3, p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->e:Ljava/lang/String;
+
+    .line 33
+    .line 34
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v1
+
+    .line 38
+    if-nez v1, :cond_3
+
+    .line 39
+    .line 40
+    return v2
+
+    .line 41
+    :cond_3
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->i:Ljava/lang/String;
+
+    .line 42
+    .line 43
+    iget-object v3, p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->i:Ljava/lang/String;
+
+    .line 44
+    .line 45
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    if-nez v1, :cond_4
+
+    .line 50
+    .line 51
+    return v2
+
+    .line 52
+    :cond_4
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/lang/String;
+
+    .line 53
+    .line 54
+    iget-object v3, p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/lang/String;
+
+    .line 55
+    .line 56
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v1
+
+    .line 60
+    if-nez v1, :cond_5
+
+    .line 61
+    .line 62
+    return v2
+
+    .line 63
+    :cond_5
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->d:Ljava/lang/String;
+
+    .line 64
+    .line 65
+    iget-object v3, p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->d:Ljava/lang/String;
+
+    .line 66
+    .line 67
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    if-nez v1, :cond_6
+
+    .line 72
+    .line 73
+    return v2
+
+    .line 74
+    :cond_6
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
+
+    .line 75
+    .line 76
+    iget-object v3, p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
+
+    .line 77
+    .line 78
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v1
+
+    .line 82
+    if-nez v1, :cond_7
+
+    .line 83
+    .line 84
+    return v2
+
+    .line 85
+    :cond_7
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    .line 86
+    .line 87
+    iget-object p1, p1, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    .line 88
+    .line 89
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 90
+    .line 91
+    .line 92
+    move-result p1
+
+    .line 93
+    if-nez p1, :cond_8
+
+    .line 94
+    .line 95
+    return v2
+
+    .line 96
+    :cond_8
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->e:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-object v2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->i:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    invoke-static {v2, v0, v1}, Lx/v;->g(Ljava/lang/String;II)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget-object v2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    invoke-static {v2, v0, v1}, Lx/v;->g(Ljava/lang/String;II)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget-object v2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->d:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    invoke-static {v2, v0, v1}, Lx/v;->g(Ljava/lang/String;II)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    iget-object v2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    invoke-static {v2, v0, v1}, Lx/v;->g(Ljava/lang/String;II)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget-object v1, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    .line 35
+    .line 36
+    if-eqz v1, :cond_0
+
+    .line 37
+    .line 38
+    invoke-virtual {v1}, Lcom/clevertap/android/sdk/inapp/CTInAppAction;->hashCode()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v1
+
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 44
+    :goto_0
+    add-int/2addr v0, v1
+
+    .line 45
     return v0
 .end method
 
 .method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
+    .locals 1
 
     .line 1
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    const-string v0, "dest"
 
     .line 2
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 3
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->q:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->p:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 5
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->r:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 6
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->s:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->d:Ljava/lang/String;
 
     .line 7
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->u:Lorg/json/JSONObject;
-
-    if-nez p2, :cond_0
-
-    const/4 p2, 0x0
-
     .line 8
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p2, 0x1
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 9
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
-
     .line 10
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->u:Lorg/json/JSONObject;
-
-    invoke-virtual {p2}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
     .line 11
-    :goto_0
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->t:Ljava/lang/String;
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->w:Ljava/lang/String;
 
     .line 12
-    iget-object p2, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/util/HashMap;
+    .line 13
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeMap(Ljava/util/Map;)V
+    .line 14
+    .line 15
+    .line 16
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->e:Ljava/lang/String;
 
+    .line 17
+    .line 18
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->i:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->v:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v0, p0, Lcom/clevertap/android/sdk/inapp/CTInAppNotificationButton;->x:Lcom/clevertap/android/sdk/inapp/CTInAppAction;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+
+    .line 34
+    .line 35
+    .line 36
     return-void
 .end method

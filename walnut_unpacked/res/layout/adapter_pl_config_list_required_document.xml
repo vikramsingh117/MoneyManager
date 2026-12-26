@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/primary_text_color" android:id="@id/tvTitle" android:padding="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" style="@style/TextStyle_Bold_14_Inter" />
+    <TextView android:textColor="@color/secondary_text_color" android:id="@id/tvSubTitle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginStart="24.0dp" style="@style/TextStyle_Regular_12_Inter" />
+    <TextView android:textColor="@color/primary_text_color" android:id="@id/tvInfo" android:padding="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:lineSpacingExtra="4.0dp" android:layout_marginStart="24.0dp" style="@style/TextStyle_Regular_12_Inter" />
+</LinearLayout>

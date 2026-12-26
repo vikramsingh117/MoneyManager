@@ -1,62 +1,155 @@
-.class public final Le2/b;
+.class public abstract Le2/b;
 .super Ljava/lang/Object;
-.source "WorkManagerTaskExecutor.java"
-
-# interfaces
-.implements Le2/a;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# instance fields
-.field public final a:Lc2/i;
+# static fields
+.field public static final a:[I
 
-.field public final b:Landroid/os/Handler;
+.field public static final b:[I
 
-.field public final c:Le2/b$a;
+.field public static final c:[I
+
+.field public static final d:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/Executor;)V
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v0, 0x9
 
     .line 2
-    new-instance v0, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v1
-
-    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    iput-object v0, p0, Le2/b;->b:Landroid/os/Handler;
-
     .line 3
-    new-instance v0, Le2/b$a;
-
-    invoke-direct {v0, p0}, Le2/b$a;-><init>(Le2/b;)V
-
-    iput-object v0, p0, Le2/b;->c:Le2/b$a;
+    new-array v0, v0, [I
 
     .line 4
-    new-instance v0, Lc2/i;
+    .line 5
+    fill-array-data v0, :array_0
 
-    invoke-direct {v0, p1}, Lc2/i;-><init>(Ljava/util/concurrent/Executor;)V
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Le2/b;->a:[I
 
-    iput-object v0, p0, Le2/b;->a:Lc2/i;
+    .line 9
+    .line 10
+    const/16 v0, 0x8
 
+    .line 11
+    .line 12
+    new-array v0, v0, [I
+
+    .line 13
+    .line 14
+    fill-array-data v0, :array_1
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Le2/b;->b:[I
+
+    .line 18
+    .line 19
+    const/16 v0, 0xe
+
+    .line 20
+    .line 21
+    new-array v0, v0, [I
+
+    .line 22
+    .line 23
+    fill-array-data v0, :array_2
+
+    .line 24
+    .line 25
+    .line 26
+    sput-object v0, Le2/b;->c:[I
+
+    .line 27
+    .line 28
+    const v0, 0x1010003
+
+    .line 29
+    .line 30
+    .line 31
+    const v1, 0x1010405
+
+    .line 32
+    .line 33
+    .line 34
+    filled-new-array {v0, v1}, [I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    sput-object v0, Le2/b;->d:[I
+
+    .line 39
+    .line 40
     return-void
-.end method
 
+    .line 41
+    :array_0
+    .array-data 4
+        0x1010003
+        0x1010121
+        0x1010155
+        0x1010159
+        0x101031f
+        0x10103ea
+        0x10103fb
+        0x1010402
+        0x1010403
+    .end array-data
 
-# virtual methods
-.method public final a(Ljava/lang/Runnable;)V
-    .locals 1
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    :array_1
+    .array-data 4
+        0x1010003
+        0x10101b5
+        0x10101b6
+        0x1010324
+        0x1010325
+        0x1010326
+        0x101045a
+        0x101045b
+    .end array-data
 
-    iget-object v0, p0, Le2/b;->a:Lc2/i;
-
-    invoke-virtual {v0, p1}, Lc2/i;->execute(Ljava/lang/Runnable;)V
-
-    return-void
+    :array_2
+    .array-data 4
+        0x1010003
+        0x1010404
+        0x1010405
+        0x1010406
+        0x1010407
+        0x1010408
+        0x1010409
+        0x101040a
+        0x101040b
+        0x101040c
+        0x101040d
+        0x10104cb
+        0x10104cc
+        0x101051e
+    .end array-data
 .end method

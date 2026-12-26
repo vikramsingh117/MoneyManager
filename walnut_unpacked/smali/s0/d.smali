@@ -1,112 +1,111 @@
-.class public abstract Ls0/d;
-.super Ljava/lang/Object;
-.source "LookupTableInterpolator.java"
-
-# interfaces
-.implements Landroid/view/animation/Interpolator;
+.class public final Ls0/d;
+.super Ls0/b;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:[F
+.field public final b:Ljava/lang/String;
 
-.field public final b:F
+.field public final c:I
+
+.field public final d:Lkotlin/jvm/functions/Function1;
 
 
 # direct methods
-.method public constructor <init>([F)V
-    .locals 1
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/String;ILkotlin/jvm/functions/Function1;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Ls0/b;-><init>(Ljava/lang/Object;)V
 
     .line 2
-    iput-object p1, p0, Ls0/d;->a:[F
-
     .line 3
-    array-length p1, p1
+    .line 4
+    iput-object p2, p0, Ls0/d;->b:Ljava/lang/String;
 
-    add-int/lit8 p1, p1, -0x1
+    .line 5
+    .line 6
+    iput p3, p0, Ls0/d;->c:I
 
-    int-to-float p1, p1
+    .line 7
+    .line 8
+    iput-object p4, p0, Ls0/d;->d:Lkotlin/jvm/functions/Function1;
 
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    div-float/2addr v0, p1
-
-    iput v0, p0, Ls0/d;->b:F
-
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 4
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    cmpl-float v1, p1, v0
-
-    if-ltz v1, :cond_0
-
-    return v0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    cmpg-float v1, p1, v0
-
-    if-gtz v1, :cond_1
-
-    return v0
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    :cond_1
-    iget-object v0, p0, Ls0/d;->a:[F
-
-    array-length v1, v0
-
-    add-int/lit8 v1, v1, -0x1
-
-    int-to-float v1, v1
-
-    mul-float v1, v1, p1
-
-    float-to-int v1, v1
-
-    array-length v0, v0
-
-    add-int/lit8 v0, v0, -0x2
-
-    invoke-static {v1, v0}, Ljava/lang/Math;->min(II)I
-
-    move-result v0
-
-    int-to-float v1, v0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
-    iget v2, p0, Ls0/d;->b:F
-
-    mul-float v1, v1, v2
-
-    sub-float/2addr p1, v1
-
-    div-float/2addr p1, v2
-
     .line 3
-    iget-object v1, p0, Ls0/d;->a:[F
+    const-string v1, "TextContextMenuItem(key="
 
-    aget v2, v1, v0
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    add-int/lit8 v3, v0, 0x1
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Ls0/b;->a:Ljava/lang/Object;
 
-    aget v3, v1, v3
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    aget v0, v1, v0
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", label=\""
 
-    invoke-static {v3, v0, p1, v2}, Landroidx/activity/k;->b(FFFF)F
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result p1
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Ls0/d;->b:Ljava/lang/String;
 
-    return p1
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, "\", leadingIcon="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget v1, p0, Ls0/d;->c:I
+
+    .line 29
+    .line 30
+    const/16 v2, 0x29
+
+    .line 31
+    .line 32
+    invoke-static {v0, v1, v2}, Lcom/google/crypto/tink/shaded/protobuf/q0;->l(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    return-object v0
 .end method

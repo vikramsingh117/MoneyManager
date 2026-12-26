@@ -1,50 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  xmlns:android="http://schemas.android.com/apk/res/android">
     <TextView android:textSize="@dimen/LargeText" android:textColor="@color/primary_text_color" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="@string/lets_get_started" />
     <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_light_color" android:id="@id/tvSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="@dimen/padding" android:layout_marginRight="8.0dp" android:text="@string/axio_needs_access_contacts_location_sms" />
-    <ScrollView android:scrollbarAlwaysDrawVerticalTrack="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:fadeScrollbars="false">
-        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
-            <LinearLayout android:orientation="vertical" android:id="@id/llSmsContainer" android:paddingLeft="8.0dp" android:paddingTop="@dimen/half_padding" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding">
-                <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sms" />
-                <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/half_padding" android:paddingBottom="@dimen/half_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <ImageView android:layout_gravity="center_vertical" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_action_sms_2" android:scaleType="fitXY" android:tint="@color/appprimary" />
-                    <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_light_color" android:id="@id/tvSmsPermissionDetail" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="@string/splash_sms_access" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
-                </LinearLayout>
-                <LinearLayout android:orientation="horizontal" android:id="@id/llAutoBackupCheckbox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
-                    <androidx.appcompat.widget.AppCompatCheckBox android:textSize="@dimen/SmallText" android:id="@id/cbAutoBackup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" app:buttonTint="@color/appprimary" />
-                    <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/primary_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="@string/backup_restore" android:includeFontPadding="false" android:layout_marginStart="16.0dp" />
-                </LinearLayout>
-                <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:id="@id/tvBackupRestoreMsg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="48.0dp" android:layout_marginTop="-6.0dp" android:text="@string/splash_backup_restore" android:layout_marginStart="48.0dp" />
-                <View android:background="@color/darkgray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/padding" />
-            </LinearLayout>
-            <LinearLayout android:orientation="vertical" android:id="@id/llContactsContainer" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding">
-                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contacts" />
-                    <TextView android:textSize="10.0sp" android:textColor="@color/secondary_text_color" android:id="@id/tvContactsOptional" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="@string/optional" />
-                </LinearLayout>
-                <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/half_padding" android:paddingBottom="@dimen/half_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <ImageView android:layout_gravity="center_vertical" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_action_contacts_2" android:scaleType="fitXY" android:tint="@color/appprimary" />
-                    <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_light_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="@string/splash_contact_access" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
-                </LinearLayout>
-                <View android:background="@color/darkgray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/padding" />
-            </LinearLayout>
-            <LinearLayout android:orientation="vertical" android:id="@id/llLocationContainer" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding">
-                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/location" />
-                    <TextView android:textSize="10.0sp" android:textColor="@color/secondary_text_color" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="@string/optional" />
-                </LinearLayout>
-                <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/half_padding" android:paddingBottom="@dimen/half_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <ImageView android:layout_gravity="center|top" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="16.0dp" android:src="@drawable/ic_action_location_2" android:scaleType="fitXY" android:tint="@color/appprimary" />
-                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
-                        <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_light_color" android:id="@id/tvLocationTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginStart="16.0dp" />
-                        <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_color" android:id="@id/tvLocationAccessInfo" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginStart="16.0dp" />
-                    </LinearLayout>
-                </LinearLayout>
-                <View android:background="@color/darkgray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/padding" />
-            </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/llContactsContainer" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/SmallText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contacts" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/secondary_text_color" android:id="@id/tvContactsOptional" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="@string/optional" />
         </LinearLayout>
-    </ScrollView>
+        <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/half_padding" android:paddingBottom="@dimen/half_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_action_contacts_2" android:scaleType="fitXY" android:tint="@color/appprimary" />
+            <TextView android:textSize="@dimen/MedText" android:textColor="@color/secondary_text_light_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="@string/splash_contact_access" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+        </LinearLayout>
+        <View android:background="@color/darkgray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/padding" />
+    </LinearLayout>
     <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:layout_gravity="center_vertical" android:id="@id/tvConsentText" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding" />
     <LinearLayout android:layout_gravity="end" android:orientation="horizontal" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/half_padding">
         <Button android:id="@id/btnExit" android:text="@string/cancel" style="@style/Walnut.simpleButtonStyle" />

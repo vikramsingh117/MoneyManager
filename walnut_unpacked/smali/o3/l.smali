@@ -1,282 +1,207 @@
 .class public final Lo3/l;
-.super Landroid/app/Fragment;
-.source "RequestManagerFragment.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lo3/l$a;
-    }
-.end annotation
-
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final p:Lo3/a;
-
-.field public final q:Lo3/l$a;
-
-.field public final r:Ljava/util/HashSet;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Set<",
-            "Lo3/l;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public s:Lcom/bumptech/glide/l;
-
-.field public t:Lo3/l;
-
-.field public u:Landroid/app/Fragment;
+.field public final a:J
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(J)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lo3/a;
-
-    invoke-direct {v0}, Lo3/a;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-direct {p0}, Landroid/app/Fragment;-><init>()V
-
     .line 3
-    new-instance v1, Lo3/l$a;
-
-    invoke-direct {v1, p0}, Lo3/l$a;-><init>(Lo3/l;)V
-
-    iput-object v1, p0, Lo3/l;->q:Lo3/l$a;
-
     .line 4
-    new-instance v1, Ljava/util/HashSet;
-
-    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
-
-    iput-object v1, p0, Lo3/l;->r:Ljava/util/HashSet;
+    iput-wide p1, p0, Lo3/l;->a:J
 
     .line 5
-    iput-object v0, p0, Lo3/l;->p:Lo3/a;
-
+    .line 6
     return-void
+.end method
+
+.method public static final a(JJ)Z
+    .locals 0
+
+    .line 1
+    cmp-long p0, p0, p2
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x1
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+.end method
+
+.method public static b(J)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    const/16 v1, 0x20
+
+    .line 7
+    .line 8
+    shr-long v1, p0, v1
+
+    .line 9
+    .line 10
+    long-to-int v1, v1
+
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    const-string v1, " x "
+
+    .line 15
+    .line 16
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    const-wide v1, 0xffffffffL
+
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    and-long/2addr p0, v1
+
+    .line 25
+    long-to-int p0, p0
+
+    .line 26
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/app/Activity;)V
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lo3/l;->b()V
+    instance-of v0, p1, Lo3/l;
 
     .line 2
-    invoke-static {p1}, Lcom/bumptech/glide/c;->b(Landroid/content/Context;)Lcom/bumptech/glide/c;
-
-    move-result-object v0
-
     .line 3
-    iget-object v0, v0, Lcom/bumptech/glide/c;->u:Lo3/m;
+    if-nez v0, :cond_0
 
     .line 4
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 5
-    invoke-virtual {p1}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Lo3/m;->e(Landroid/app/FragmentManager;)Lo3/l;
-
-    move-result-object p1
+    goto :goto_0
 
     .line 6
-    iput-object p1, p0, Lo3/l;->t:Lo3/l;
+    :cond_0
+    check-cast p1, Lo3/l;
 
     .line 7
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_0
-
     .line 8
-    iget-object p1, p0, Lo3/l;->t:Lo3/l;
+    iget-wide v0, p1, Lo3/l;->a:J
 
     .line 9
-    iget-object p1, p1, Lo3/l;->r:Ljava/util/HashSet;
+    .line 10
+    iget-wide v2, p0, Lo3/l;->a:J
 
-    invoke-virtual {p1, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    .line 11
+    .line 12
+    cmp-long p1, v2, v0
 
-    :cond_0
-    return-void
+    .line 13
+    .line 14
+    if-eqz p1, :cond_1
+
+    .line 15
+    .line 16
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 17
+    return p1
+
+    .line 18
+    :cond_1
+    const/4 p1, 0x1
+
+    .line 19
+    return p1
 .end method
 
-.method public final b()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lo3/l;->t:Lo3/l;
-
-    if-eqz v0, :cond_0
-
-    .line 2
-    iget-object v0, v0, Lo3/l;->r:Ljava/util/HashSet;
-
-    invoke-virtual {v0, p0}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
-
-    const/4 v0, 0x0
-
-    .line 3
-    iput-object v0, p0, Lo3/l;->t:Lo3/l;
-
-    :cond_0
-    return-void
-.end method
-
-.method public final onAttach(Landroid/app/Activity;)V
+.method public final hashCode()I
     .locals 2
 
     .line 1
-    invoke-super {p0, p1}, Landroid/app/Fragment;->onAttach(Landroid/app/Activity;)V
+    iget-wide v0, p0, Lo3/l;->a:J
 
     .line 2
-    :try_start_0
-    invoke-virtual {p0, p1}, Lo3/l;->a(Landroid/app/Activity;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p1
-
-    const/4 v0, 0x5
-
-    const-string v1, "RMFragment"
-
     .line 3
-    invoke-static {v1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const-string v0, "Unable to register fragment with root"
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
 
     .line 4
-    invoke-static {v1, v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    .line 5
+    .line 6
+    move-result v0
 
-    :cond_0
-    :goto_0
-    return-void
-.end method
-
-.method public final onDestroy()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onDestroy()V
-
-    .line 2
-    iget-object v0, p0, Lo3/l;->p:Lo3/a;
-
-    invoke-virtual {v0}, Lo3/a;->c()V
-
-    .line 3
-    invoke-virtual {p0}, Lo3/l;->b()V
-
-    return-void
-.end method
-
-.method public final onDetach()V
-    .locals 0
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onDetach()V
-
-    .line 2
-    invoke-virtual {p0}, Lo3/l;->b()V
-
-    return-void
-.end method
-
-.method public final onStart()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onStart()V
-
-    .line 2
-    iget-object v0, p0, Lo3/l;->p:Lo3/a;
-
-    invoke-virtual {v0}, Lo3/a;->d()V
-
-    return-void
-.end method
-
-.method public final onStop()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/app/Fragment;->onStop()V
-
-    .line 2
-    iget-object v0, p0, Lo3/l;->p:Lo3/a;
-
-    invoke-virtual {v0}, Lo3/a;->e()V
-
-    return-void
+    .line 7
+    return v0
 .end method
 
 .method public final toString()Ljava/lang/String;
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-super {p0}, Landroid/app/Fragment;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "{parent="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-wide v0, p0, Lo3/l;->a:J
 
     .line 2
-    invoke-virtual {p0}, Landroid/app/Fragment;->getParentFragment()Landroid/app/Fragment;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    goto :goto_0
-
     .line 3
-    :cond_0
-    iget-object v1, p0, Lo3/l;->u:Landroid/app/Fragment;
+    invoke-static {v0, v1}, Lo3/l;->b(J)Ljava/lang/String;
 
     .line 4
-    :goto_0
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, "}"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
+    .line 5
+    .line 6
     move-result-object v0
 
+    .line 7
     return-object v0
 .end method

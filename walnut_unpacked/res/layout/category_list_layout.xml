@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<HorizontalScrollView android:id="@id/LSTVCategoryHSV" android:background="@color/screen_background_primary" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/LSTVCategoryLL" android:paddingLeft="@dimen/category_dialog_padding" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
-</HorizontalScrollView>

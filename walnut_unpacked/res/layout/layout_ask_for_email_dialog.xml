@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/LAFEDTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/axio_needs_your_email_data" />
-    <TextView android:textSize="@dimen/MedText" android:textColor="@color/primary_text_color" android:id="@id/LAFEDSelectedEmail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
-    <TextView android:textSize="@dimen/SmallestText" android:textColor="@color/secondary_text_color" android:id="@id/LAFEDSubTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/axio_does_not_rread_emails" />
-</LinearLayout>

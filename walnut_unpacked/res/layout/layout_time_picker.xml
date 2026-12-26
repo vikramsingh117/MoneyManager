@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.daamitt.walnut.app.customviews.BottomSheetTitle android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/summary_pref_daily_summary_time_title" />
+    <TimePicker android:id="@id/timePicker" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:layout_marginVertical="8.0dp" />
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginEnd="16.0dp">
+        <com.daamitt.walnut.app.customviews.AxioButton android:id="@id/done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/done" app:buttonType="Primary" app:imageVisible="false" />
+    </LinearLayout>
+</LinearLayout>

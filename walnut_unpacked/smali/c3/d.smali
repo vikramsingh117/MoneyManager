@@ -1,58 +1,17 @@
-.class public Lc3/d;
+.class public interface abstract Lc3/d;
 .super Ljava/lang/Object;
-.source "BitmapPoolAdapter.java"
-
-# interfaces
-.implements Lc3/c;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 0
-
-    return-void
+.method public abstract b(I)I
 .end method
 
-.method public final b()V
-    .locals 0
-
-    return-void
+.method public abstract d(I)I
 .end method
 
-.method public final c(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-    .locals 0
-
-    invoke-static {p1, p2, p3}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    move-result-object p1
-
-    return-object p1
+.method public abstract f(I)I
 .end method
 
-.method public final d(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-    .locals 0
-
-    invoke-static {p1, p2, p3}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public e(Landroid/graphics/Bitmap;)V
-    .locals 0
-
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->recycle()V
-
-    return-void
+.method public abstract i(I)I
 .end method

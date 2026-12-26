@@ -1,75 +1,31 @@
-.class public final synthetic Ln2/p;
+.class public final Ln2/p;
 .super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# instance fields
+.field public final a:Lkotlin/jvm/functions/Function2;
+
+.field public final synthetic b:I
 
 
 # direct methods
-.method public static final a(I)Landroid/graphics/Paint$Join;
-    .locals 2
-
-    const/4 v0, 0x0
-
-    if-eqz p0, :cond_3
-
-    add-int/lit8 p0, p0, -0x1
-
-    if-eqz p0, :cond_2
-
-    const/4 v1, 0x1
-
-    if-eq p0, v1, :cond_1
-
-    const/4 v1, 0x2
-
-    if-eq p0, v1, :cond_0
-
-    return-object v0
+.method public constructor <init>(ILkotlin/jvm/functions/Function2;)V
+    .locals 0
 
     .line 1
-    :cond_0
-    sget-object p0, Landroid/graphics/Paint$Join;->BEVEL:Landroid/graphics/Paint$Join;
-
-    return-object p0
+    iput p1, p0, Ln2/p;->b:I
 
     .line 2
-    :cond_1
-    sget-object p0, Landroid/graphics/Paint$Join;->ROUND:Landroid/graphics/Paint$Join;
-
-    return-object p0
-
     .line 3
-    :cond_2
-    sget-object p0, Landroid/graphics/Paint$Join;->MITER:Landroid/graphics/Paint$Join;
-
-    return-object p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    :cond_3
-    throw v0
-.end method
+    .line 5
+    .line 6
+    iput-object p2, p0, Ln2/p;->a:Lkotlin/jvm/functions/Function2;
 
-.method public static b(Ljava/lang/Double;Landroid/content/SharedPreferences;Ljava/lang/String;)D
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Double;->doubleValue()D
-
-    move-result-wide v0
-
-    .line 2
-    invoke-static {v0, v1}, Ljava/lang/Double;->doubleToRawLongBits(D)J
-
-    move-result-wide v0
-
-    .line 3
-    invoke-interface {p1, p2, v0, v1}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
-    move-result-wide p0
-
-    .line 4
-    invoke-static {p0, p1}, Ljava/lang/Double;->longBitsToDouble(J)D
-
-    move-result-wide p0
-
-    return-wide p0
+    .line 7
+    .line 8
+    return-void
 .end method

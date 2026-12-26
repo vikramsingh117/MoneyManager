@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
     <string-array name="bill_type">
         <item>Bill</item>
         <item>Phone bill</item>
@@ -7,34 +11,6 @@
         <item>Rent</item>
         <item>Salary</item>
         <item>Money Transfer</item>
-    </string-array>
-    <string-array name="categories">
-        <item>@string/cat_food</item>
-        <item>@string/cat_groceries</item>
-        <item>@string/cat_shopping</item>
-        <item>@string/cat_travel</item>
-        <item>@string/cat_fuel</item>
-        <item>@string/cat_entertainment</item>
-        <item>@string/cat_bills</item>
-        <item>@string/cat_health</item>
-        <item>@string/cat_other</item>
-        <item>@string/cat_transfer</item>
-        <item>@string/cat_emi</item>
-        <item>@string/cat_investment</item>
-    </string-array>
-    <string-array name="category_names">
-        <item>@string/cat_name_food</item>
-        <item>@string/cat_name_groceries</item>
-        <item>@string/cat_name_shopping</item>
-        <item>@string/cat_name_travel</item>
-        <item>@string/cat_name_fuel</item>
-        <item>@string/cat_name_entertainment</item>
-        <item>@string/cat_name_bills</item>
-        <item>@string/cat_name_health</item>
-        <item>@string/cat_name_other</item>
-        <item>@string/cat_name_transfer</item>
-        <item>@string/cat_name_emi</item>
-        <item>@string/cat_name_investment</item>
     </string-array>
     <array name="com_google_android_gms_fonts_certs">
         <item>@array/com_google_android_gms_fonts_certs_dev</item>
@@ -46,17 +22,13 @@
     <string-array name="com_google_android_gms_fonts_certs_prod">
         <item>MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd9jMIhF1Ylmn/Tgt9r45jk14alMIGmBgNVHSMEgZ4wgZuAFMd9jMIhF1Ylmn/Tgt9r45jk14aloXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt0lLO74UwLDYKqs6Tm8/yzKkEu116FmH4rkaymUIE0P9KaMftGlMexFlaYjzmB2OxZyl6euNXEsQH8gjwyxCUKRJNexBiGcCEyj6z+a1fuHHvkiaai+KL8W1EyNmgjmyy8AW7P+LLlkR+ho5zEHatRbM/YAnqGcFh5iZBqpknHf1SKMXFh4dd239FJ1jWYfbMDMy3NS5CTMQ2XFI1MvcyUTdZPErjQfTbQe3aDQsQcafEQPD+nqActifKZ0Np0IS9L9kR/wbNvyz6ENwPiTrjV2KRkEjH78ZMcUQXg0L3BYHJ3lc69Vs5Ddf9uUGGMYldX3WfMBEmh/9iFBDAaTCK</item>
     </string-array>
-    <string-array name="crypto_fingerprint_fallback_prefixes">
-        <item>SM-G95</item>
-        <item>SM-G96</item>
-        <item>SM-G97</item>
-        <item>SM-N95</item>
-        <item>SM-N96</item>
-        <item>SM-N97</item>
-        <item>SM-A20</item>
-    </string-array>
+    <array name="crypto_fingerprint_fallback_prefixes" />
     <string-array name="crypto_fingerprint_fallback_vendors">
         <item>samsung</item>
+    </string-array>
+    <string-array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
     </string-array>
     <string-array name="entertainment_cat_map">
         <item>movie_rental</item>
@@ -95,21 +67,37 @@
         <item>museum</item>
     </string-array>
     <string-array name="hide_fingerprint_instantly_prefixes">
-        <item>SM-G97</item>
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
         <item>SC-03L</item>
         <item>SC-04L</item>
         <item>SC-05L</item>
+        <item>SC-01M</item>
         <item>SCV41</item>
         <item>SCV42</item>
-        <item>SM-N97</item>
-        <item>SC-01M</item>
         <item>SCV45</item>
     </string-array>
-    <string-array name="payee_type_array">
-        <item>Select recipient…</item>
-        <item>Add new Bank</item>
-        <item>Add new BHIM UPI ID</item>
-        <item>Select existing recipient</item>
+    <string-array name="months_shorts">
+        <item>JAN</item>
+        <item>FEB</item>
+        <item>MAR</item>
+        <item>APR</item>
+        <item>MAY</item>
+        <item>JUN</item>
+        <item>JUL</item>
+        <item>AUG</item>
+        <item>SEP</item>
+        <item>OCT</item>
+        <item>NOV</item>
+        <item>DEC</item>
     </string-array>
     <string-array name="photo_selection_array">
         <item>Choose option</item>
@@ -140,10 +128,11 @@
     </string-array>
     <array name="preloaded_fonts">
         <item>@font/inter</item>
+        <item>@font/inter_bold</item>
     </array>
     <string-array name="recurring_txn_selection_array">
         <item>Choose option</item>
-        <item>Set Reminder</item>
+        <item>Set reminder</item>
         <item>Not recurring</item>
     </string-array>
     <string-array name="repeat_alarm_array">
@@ -151,7 +140,7 @@
         <item>Monthly</item>
         <item>Quarterly</item>
         <item>Every 6 months</item>
-        <item>Every Year</item>
+        <item>Every year</item>
     </string-array>
     <string-array name="shopping_cat_map">
         <item>store</item>
@@ -195,5 +184,13 @@
         <item>car_repair</item>
         <item>car_wash</item>
         <item>parking</item>
+    </string-array>
+    <string-array name="trends_empty_months">
+        <item>"Feb'23"</item>
+        <item>"Mar'23"</item>
+        <item>"Apr'23"</item>
+        <item>"May'23"</item>
+        <item>"Jun'23"</item>
+        <item>"Jul'23"</item>
     </string-array>
 </resources>

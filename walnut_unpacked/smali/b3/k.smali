@@ -1,755 +1,3386 @@
 .class public final Lb3/k;
-.super Ljava/lang/Object;
-.source "DecodePath.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lb3/k$a;
-    }
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<DataType:",
-        "Ljava/lang/Object;",
-        "ResourceType:",
-        "Ljava/lang/Object;",
-        "Transcode:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
+.super Landroid/graphics/Canvas;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Ljava/lang/Class;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/Class<",
-            "TDataType;>;"
-        }
-    .end annotation
-.end field
-
-.field public final b:Ljava/util/List;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "+",
-            "Lz2/i<",
-            "TDataType;TResourceType;>;>;"
-        }
-    .end annotation
-.end field
-
-.field public final c:Ln3/d;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ln3/d<",
-            "TResourceType;TTranscode;>;"
-        }
-    .end annotation
-.end field
-
-.field public final d:Lg0/d;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lg0/d<",
-            "Ljava/util/List<",
-            "Ljava/lang/Throwable;",
-            ">;>;"
-        }
-    .end annotation
-.end field
-
-.field public final e:Ljava/lang/String;
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Class;Ljava/util/List;Ln3/d;Lg0/d;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "TDataType;>;",
-            "Ljava/lang/Class<",
-            "TResourceType;>;",
-            "Ljava/lang/Class<",
-            "TTranscode;>;",
-            "Ljava/util/List<",
-            "+",
-            "Lz2/i<",
-            "TDataType;TResourceType;>;>;",
-            "Ln3/d<",
-            "TResourceType;TTranscode;>;",
-            "Lg0/d<",
-            "Ljava/util/List<",
-            "Ljava/lang/Throwable;",
-            ">;>;)V"
-        }
-    .end annotation
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    iput-object p1, p0, Lb3/k;->a:Ljava/lang/Class;
-
-    .line 3
-    iput-object p4, p0, Lb3/k;->b:Ljava/util/List;
-
-    .line 4
-    iput-object p5, p0, Lb3/k;->c:Ln3/d;
-
-    .line 5
-    iput-object p6, p0, Lb3/k;->d:Lg0/d;
-
-    const-string p4, "Failed DecodePath{"
-
-    .line 6
-    invoke-static {p4}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p4
-
-    .line 7
-    invoke-virtual {p1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, "->"
-
-    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 8
-    invoke-virtual {p2}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {p4, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 9
-    invoke-virtual {p3}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, "}"
-
-    invoke-virtual {p4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lb3/k;->e:Ljava/lang/String;
-
-    return-void
-.end method
+.field public a:Landroid/graphics/Canvas;
 
 
 # virtual methods
-.method public final a(Lcom/bumptech/glide/load/data/e;IILz2/g;Lb3/k$a;)Lb3/v;
-    .locals 10
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/bumptech/glide/load/data/e<",
-            "TDataType;>;II",
-            "Lz2/g;",
-            "Lb3/k$a<",
-            "TResourceType;>;)",
-            "Lb3/v<",
-            "TTranscode;>;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Lcom/bumptech/glide/load/engine/GlideException;
-        }
-    .end annotation
+.method public final clipOutPath(Landroid/graphics/Path;)Z
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lb3/k;->d:Lg0/d;
-
-    invoke-interface {v0}, Lg0/d;->b()Ljava/lang/Object;
-
-    move-result-object v0
-
-    const-string v1, "Argument must not be null"
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
 
     .line 2
-    invoke-static {v0, v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
-
     .line 3
-    check-cast v0, Ljava/util/List;
-
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move v4, p2
-
-    move v5, p3
-
-    move-object v6, p4
-
-    move-object v7, v0
+    if-eqz v0, :cond_0
 
     .line 4
-    :try_start_0
-    invoke-virtual/range {v2 .. v7}, Lb3/k;->b(Lcom/bumptech/glide/load/data/e;IILz2/g;Ljava/util/List;)Lb3/v;
-
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 5
-    iget-object p2, p0, Lb3/k;->d:Lg0/d;
-
-    invoke-interface {p2, v0}, Lg0/d;->a(Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, La1/u;->z(Landroid/graphics/Canvas;Landroid/graphics/Path;)Z
 
     .line 6
-    check-cast p5, Lb3/j$b;
-
     .line 7
-    iget-object p2, p5, Lb3/j$b;->b:Lb3/j;
-
-    iget-object p3, p5, Lb3/j$b;->a:Lz2/a;
-
-    invoke-static {p2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 8
-    invoke-interface {p1}, Lb3/v;->get()Ljava/lang/Object;
-
-    move-result-object p5
-
-    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v7
+    move-result p1
 
     .line 9
-    sget-object p5, Lz2/a;->s:Lz2/a;
-
-    const/4 v0, 0x0
-
-    if-eq p3, p5, :cond_0
+    return p1
 
     .line 10
-    iget-object p5, p2, Lb3/j;->p:Lb3/i;
-
-    invoke-virtual {p5, v7}, Lb3/i;->f(Ljava/lang/Class;)Lz2/k;
-
-    move-result-object p5
+    :cond_0
+    const-string p1, "nativeCanvas"
 
     .line 11
-    iget-object v1, p2, Lb3/j;->w:Lcom/bumptech/glide/h;
-
-    iget v2, p2, Lb3/j;->A:I
-
-    iget v3, p2, Lb3/j;->B:I
-
-    invoke-interface {p5, v1, p1, v2, v3}, Lz2/k;->a(Landroid/content/Context;Lb3/v;II)Lb3/v;
-
-    move-result-object v1
-
-    move-object v6, p5
-
-    move-object p5, v1
-
-    goto :goto_0
-
-    :cond_0
-    move-object p5, p1
-
-    move-object v6, v0
-
     .line 12
-    :goto_0
-    invoke-virtual {p1, p5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
 
     .line 13
-    invoke-interface {p1}, Lb3/v;->d()V
-
     .line 14
-    :cond_1
-    iget-object p1, p2, Lb3/j;->p:Lb3/i;
-
     .line 15
-    iget-object p1, p1, Lb3/i;->c:Lcom/bumptech/glide/h;
-
-    .line 16
-    iget-object p1, p1, Lcom/bumptech/glide/h;->b:Lcom/bumptech/glide/Registry;
-
-    .line 17
-    iget-object p1, p1, Lcom/bumptech/glide/Registry;->d:Lq3/d;
-
-    invoke-interface {p5}, Lb3/v;->c()Ljava/lang/Class;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, Lq3/d;->a(Ljava/lang/Class;)Lz2/j;
-
-    move-result-object p1
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-eqz p1, :cond_2
-
-    const/4 p1, 0x1
-
-    goto :goto_1
-
-    :cond_2
     const/4 p1, 0x0
 
-    :goto_1
-    if-eqz p1, :cond_4
-
-    .line 18
-    iget-object p1, p2, Lb3/j;->p:Lb3/i;
-
-    .line 19
-    iget-object p1, p1, Lb3/i;->c:Lcom/bumptech/glide/h;
-
-    .line 20
-    iget-object p1, p1, Lcom/bumptech/glide/h;->b:Lcom/bumptech/glide/Registry;
-
-    .line 21
-    iget-object p1, p1, Lcom/bumptech/glide/Registry;->d:Lq3/d;
-
-    invoke-interface {p5}, Lb3/v;->c()Ljava/lang/Class;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Lq3/d;->a(Ljava/lang/Class;)Lz2/j;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_3
-
-    .line 22
-    iget-object p1, p2, Lb3/j;->D:Lz2/g;
-
-    invoke-interface {v0, p1}, Lz2/j;->a(Lz2/g;)Lz2/c;
-
-    move-result-object p1
-
-    goto :goto_2
-
-    .line 23
-    :cond_3
-    new-instance p1, Lcom/bumptech/glide/Registry$NoResultEncoderAvailableException;
-
-    invoke-interface {p5}, Lb3/v;->c()Ljava/lang/Class;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Lcom/bumptech/glide/Registry$NoResultEncoderAvailableException;-><init>(Ljava/lang/Class;)V
-
-    throw p1
-
-    .line 24
-    :cond_4
-    sget-object p1, Lz2/c;->r:Lz2/c;
-
-    :goto_2
-    move-object v9, v0
-
-    .line 25
-    iget-object v0, p2, Lb3/j;->p:Lb3/i;
-
-    iget-object v3, p2, Lb3/j;->M:Lz2/e;
-
-    .line 26
-    invoke-virtual {v0}, Lb3/i;->c()Ljava/util/List;
-
-    move-result-object v0
-
-    .line 27
-    check-cast v0, Ljava/util/ArrayList;
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
-
-    const/4 v5, 0x0
-
-    :goto_3
-    if-ge v5, v4, :cond_6
-
-    .line 28
-    invoke-interface {v0, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v8
-
-    check-cast v8, Lf3/n$a;
-
-    .line 29
-    iget-object v8, v8, Lf3/n$a;->a:Lz2/e;
-
-    invoke-interface {v8, v3}, Lz2/e;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_5
-
-    const/4 v1, 0x1
-
-    goto :goto_4
-
-    :cond_5
-    add-int/lit8 v5, v5, 0x1
-
-    goto :goto_3
-
-    :cond_6
-    :goto_4
-    xor-int/lit8 v0, v1, 0x1
-
-    .line 30
-    iget-object v1, p2, Lb3/j;->C:Lb3/l;
-
-    invoke-virtual {v1, v0, p3, p1}, Lb3/l;->d(ZLz2/a;Lz2/c;)Z
-
-    move-result p3
-
-    if-eqz p3, :cond_a
-
-    if-eqz v9, :cond_9
-
-    .line 31
-    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
-
-    move-result p3
-
-    if-eqz p3, :cond_8
-
-    if-ne p3, v2, :cond_7
-
-    .line 32
-    new-instance p1, Lb3/x;
-
-    iget-object p3, p2, Lb3/j;->p:Lb3/i;
-
-    .line 33
-    iget-object p3, p3, Lb3/i;->c:Lcom/bumptech/glide/h;
-
-    .line 34
-    iget-object v1, p3, Lcom/bumptech/glide/h;->a:Lc3/b;
-
-    .line 35
-    iget-object v2, p2, Lb3/j;->M:Lz2/e;
-
-    iget-object v3, p2, Lb3/j;->x:Lz2/e;
-
-    iget v4, p2, Lb3/j;->A:I
-
-    iget v5, p2, Lb3/j;->B:I
-
-    iget-object v8, p2, Lb3/j;->D:Lz2/g;
-
-    move-object v0, p1
-
-    invoke-direct/range {v0 .. v8}, Lb3/x;-><init>(Lc3/b;Lz2/e;Lz2/e;IILz2/k;Ljava/lang/Class;Lz2/g;)V
-
-    goto :goto_5
-
-    .line 36
-    :cond_7
-    new-instance p2, Ljava/lang/IllegalArgumentException;
-
-    new-instance p3, Ljava/lang/StringBuilder;
-
-    invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string p4, "Unknown strategy: "
-
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p2, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p2
-
-    .line 37
-    :cond_8
-    new-instance p1, Lb3/f;
-
-    iget-object p3, p2, Lb3/j;->M:Lz2/e;
-
-    iget-object v0, p2, Lb3/j;->x:Lz2/e;
-
-    invoke-direct {p1, p3, v0}, Lb3/f;-><init>(Lz2/e;Lz2/e;)V
-
-    .line 38
-    :goto_5
-    invoke-static {p5}, Lb3/u;->b(Lb3/v;)Lb3/u;
-
-    move-result-object p5
-
-    .line 39
-    iget-object p2, p2, Lb3/j;->u:Lb3/j$c;
-
-    .line 40
-    iput-object p1, p2, Lb3/j$c;->a:Lz2/e;
-
-    .line 41
-    iput-object v9, p2, Lb3/j$c;->b:Lz2/j;
-
-    .line 42
-    iput-object p5, p2, Lb3/j$c;->c:Lb3/u;
-
-    goto :goto_6
-
-    .line 43
-    :cond_9
-    new-instance p1, Lcom/bumptech/glide/Registry$NoResultEncoderAvailableException;
-
-    invoke-interface {p5}, Lb3/v;->get()Ljava/lang/Object;
-
-    move-result-object p2
-
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Lcom/bumptech/glide/Registry$NoResultEncoderAvailableException;-><init>(Ljava/lang/Class;)V
-
-    throw p1
-
-    .line 44
-    :cond_a
-    :goto_6
-    iget-object p1, p0, Lb3/k;->c:Ln3/d;
-
-    invoke-interface {p1, p5, p4}, Ln3/d;->a(Lb3/v;Lz2/g;)Lb3/v;
-
-    move-result-object p1
-
-    return-object p1
-
-    :catchall_0
-    move-exception p1
-
-    .line 45
-    iget-object p2, p0, Lb3/k;->d:Lg0/d;
-
-    invoke-interface {p2, v0}, Lg0/d;->a(Ljava/lang/Object;)Z
-
+    .line 16
     throw p1
 .end method
 
-.method public final b(Lcom/bumptech/glide/load/data/e;IILz2/g;Ljava/util/List;)Lb3/v;
-    .locals 8
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/bumptech/glide/load/data/e<",
-            "TDataType;>;II",
-            "Lz2/g;",
-            "Ljava/util/List<",
-            "Ljava/lang/Throwable;",
-            ">;)",
-            "Lb3/v<",
-            "TResourceType;>;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Lcom/bumptech/glide/load/engine/GlideException;
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lb3/k;->b:Ljava/util/List;
-
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x0
-
-    :goto_0
-    if-ge v2, v0, :cond_3
-
-    .line 2
-    iget-object v3, p0, Lb3/k;->b:Ljava/util/List;
-
-    invoke-interface {v3, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lz2/i;
-
-    .line 3
-    :try_start_0
-    invoke-interface {p1}, Lcom/bumptech/glide/load/data/e;->a()Ljava/lang/Object;
-
-    move-result-object v4
-
-    .line 4
-    invoke-interface {v3, v4, p4}, Lz2/i;->a(Ljava/lang/Object;Lz2/g;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_1
-
-    .line 5
-    invoke-interface {p1}, Lcom/bumptech/glide/load/data/e;->a()Ljava/lang/Object;
-
-    move-result-object v4
-
-    .line 6
-    invoke-interface {v3, v4, p2, p3, p4}, Lz2/i;->b(Ljava/lang/Object;IILz2/g;)Lb3/v;
-
-    move-result-object v1
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_2
-
-    :catch_0
-    move-exception v4
-
-    goto :goto_1
-
-    :catch_1
-    move-exception v4
-
-    goto :goto_1
-
-    :catch_2
-    move-exception v4
-
-    :goto_1
-    const/4 v5, 0x2
-
-    const-string v6, "DecodePath"
+.method public final clipOutRect(FFFF)Z
+    .locals 1
 
     .line 7
-    invoke-static {v6, v5}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
 
-    move-result v5
-
-    if-eqz v5, :cond_0
+    if-eqz v0, :cond_0
 
     .line 8
-    new-instance v5, Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, p2, p3, p4}, La1/u;->x(Landroid/graphics/Canvas;FFFF)Z
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    move-result p1
 
-    const-string v7, "Failed to decode data for "
-
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v6, v3, v4}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    return p1
 
     .line 9
     :cond_0
-    invoke-interface {p5, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    const-string p1, "nativeCanvas"
 
-    :cond_1
-    :goto_2
-    if-eqz v1, :cond_2
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
 
-    goto :goto_3
-
-    :cond_2
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_3
-    :goto_3
-    if-eqz v1, :cond_4
-
-    return-object v1
-
-    .line 10
-    :cond_4
-    new-instance p1, Lcom/bumptech/glide/load/engine/GlideException;
-
-    iget-object p2, p0, Lb3/k;->e:Ljava/lang/String;
-
-    new-instance p3, Ljava/util/ArrayList;
-
-    invoke-direct {p3, p5}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
-    invoke-direct {p1, p2, p3}, Lcom/bumptech/glide/load/engine/GlideException;-><init>(Ljava/lang/String;Ljava/util/List;)V
+    const/4 p1, 0x0
 
     throw p1
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final clipOutRect(IIII)Z
+    .locals 1
 
-    const-string v0, "DecodePath{ dataClass="
+    .line 10
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 11
+    invoke-static {v0, p1, p2, p3, p4}, La1/u;->y(Landroid/graphics/Canvas;IIII)Z
+
+    move-result p1
+
+    return p1
+
+    .line 12
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipOutRect(Landroid/graphics/Rect;)Z
+    .locals 1
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 5
+    invoke-static {v0, p1}, La1/u;->A(Landroid/graphics/Canvas;Landroid/graphics/Rect;)Z
+
+    move-result p1
+
+    return p1
+
+    .line 6
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipOutRect(Landroid/graphics/RectF;)Z
+    .locals 1
 
     .line 1
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
 
-    move-result-object v0
+    if-eqz v0, :cond_0
 
     .line 2
-    iget-object v1, p0, Lb3/k;->a:Ljava/lang/Class;
+    invoke-static {v0, p1}, La1/u;->B(Landroid/graphics/Canvas;Landroid/graphics/RectF;)Z
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result p1
 
-    const-string v1, ", decoders="
+    return p1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 3
+    :cond_0
+    const-string p1, "nativeCanvas"
 
-    iget-object v1, p0, Lb3/k;->b:Ljava/util/List;
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const/4 p1, 0x0
 
-    const-string v1, ", transcoder="
+    throw p1
+.end method
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final clipPath(Landroid/graphics/Path;)Z
+    .locals 1
 
-    iget-object v1, p0, Lb3/k;->c:Ln3/d;
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-eqz v0, :cond_0
 
-    const/16 v1, 0x7d
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    move-result p1
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    return p1
 
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipPath(Landroid/graphics/Path;Landroid/graphics/Region$Op;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;Landroid/graphics/Region$Op;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(FFFF)Z
+    .locals 1
+
+    .line 6
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->clipRect(FFFF)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(FFFFLandroid/graphics/Region$Op;)Z
+    .locals 6
+
+    .line 5
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->clipRect(FFFFLandroid/graphics/Region$Op;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(IIII)Z
+    .locals 1
+
+    .line 7
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->clipRect(IIII)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(Landroid/graphics/Rect;)Z
+    .locals 1
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->clipRect(Landroid/graphics/Rect;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(Landroid/graphics/Rect;Landroid/graphics/Region$Op;)Z
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->clipRect(Landroid/graphics/Rect;Landroid/graphics/Region$Op;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(Landroid/graphics/RectF;)Z
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->clipRect(Landroid/graphics/RectF;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final clipRect(Landroid/graphics/RectF;Landroid/graphics/Region$Op;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->clipRect(Landroid/graphics/RectF;Landroid/graphics/Region$Op;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final concat(Landroid/graphics/Matrix;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final disableZ()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Lx1/a;->m(Landroid/graphics/Canvas;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    throw v0
+.end method
+
+.method public final drawARGB(IIII)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawARGB(IIII)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawArc(FFFFFFZLandroid/graphics/Paint;)V
+    .locals 9
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move v6, p6
+
+    move/from16 v7, p7
+
+    move-object/from16 v8, p8
+
+    invoke-virtual/range {v0 .. v8}, Landroid/graphics/Canvas;->drawArc(FFFFFFZLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 6
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmap([IIIFFIIZLandroid/graphics/Paint;)V
+    .locals 10
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    move/from16 v8, p8
+
+    move-object/from16 v9, p9
+
+    invoke-virtual/range {v0 .. v9}, Landroid/graphics/Canvas;->drawBitmap([IIIFFIIZLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmap([IIIIIIIZLandroid/graphics/Paint;)V
+    .locals 10
+
+    .line 5
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    move/from16 v8, p8
+
+    move-object/from16 v9, p9
+
+    invoke-virtual/range {v0 .. v9}, Landroid/graphics/Canvas;->drawBitmap([IIIIIIIZLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawBitmapMesh(Landroid/graphics/Bitmap;II[FI[IILandroid/graphics/Paint;)V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    move-object v1, p1
+
+    .line 6
+    move v2, p2
+
+    .line 7
+    move v3, p3
+
+    .line 8
+    move-object v4, p4
+
+    .line 9
+    move v5, p5
+
+    .line 10
+    move-object v6, p6
+
+    .line 11
+    move/from16 v7, p7
+
+    .line 12
+    .line 13
+    move-object/from16 v8, p8
+
+    .line 14
+    .line 15
+    invoke-virtual/range {v0 .. v8}, Landroid/graphics/Canvas;->drawBitmapMesh(Landroid/graphics/Bitmap;II[FI[IILandroid/graphics/Paint;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 20
+    .line 21
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 p1, 0x0
+
+    .line 25
+    throw p1
+.end method
+
+.method public final drawCircle(FFFLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawColor(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->drawColor(I)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawColor(ILandroid/graphics/BlendMode;)V
+    .locals 1
+
+    .line 6
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 7
+    invoke-static {v0, p1, p2}, La2/h;->j(Landroid/graphics/Canvas;ILandroid/graphics/BlendMode;)V
+
+    return-void
+
+    .line 8
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawColor(ILandroid/graphics/PorterDuff$Mode;)V
+    .locals 1
+
+    .line 5
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawColor(ILandroid/graphics/PorterDuff$Mode;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawColor(J)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    invoke-static {v0, p1, p2}, La2/h;->k(Landroid/graphics/Canvas;J)V
+
+    return-void
+
+    .line 4
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawColor(JLandroid/graphics/BlendMode;)V
+    .locals 1
+
+    .line 9
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 10
+    invoke-static {v0, p1, p2, p3}, La2/h;->l(Landroid/graphics/Canvas;JLandroid/graphics/BlendMode;)V
+
+    return-void
+
+    .line 11
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawDoubleRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move-object v4, p4
+
+    move v5, p5
+
+    move v6, p6
+
+    move-object v7, p7
+
+    .line 2
+    invoke-static/range {v0 .. v7}, La2/h;->m(Landroid/graphics/Canvas;Landroid/graphics/RectF;FFLandroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    return-void
+
+    .line 3
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawDoubleRoundRect(Landroid/graphics/RectF;[FLandroid/graphics/RectF;[FLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    .line 5
+    invoke-static/range {v0 .. v5}, La2/h;->n(Landroid/graphics/Canvas;Landroid/graphics/RectF;[FLandroid/graphics/RectF;[FLandroid/graphics/Paint;)V
+
+    return-void
+
+    .line 6
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawGlyphs([II[FIILandroid/graphics/fonts/Font;Landroid/graphics/Paint;)V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    move-object v1, p1
+
+    .line 6
+    move v2, p2
+
+    .line 7
+    move-object v3, p3
+
+    .line 8
+    move v4, p4
+
+    .line 9
+    move v5, p5
+
+    .line 10
+    move-object v6, p6
+
+    .line 11
+    move-object v7, p7
+
+    .line 12
+    invoke-static/range {v0 .. v7}, La1/y;->v(Landroid/graphics/Canvas;[II[FIILandroid/graphics/fonts/Font;Landroid/graphics/Paint;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 17
+    .line 18
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const/4 p1, 0x0
+
+    .line 22
+    throw p1
+.end method
+
+.method public final drawLine(FFFFLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    move v1, p1
+
+    .line 6
+    move v2, p2
+
+    .line 7
+    move v3, p3
+
+    .line 8
+    move v4, p4
+
+    .line 9
+    move-object v5, p5
+
+    .line 10
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 15
+    .line 16
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 p1, 0x0
+
+    .line 20
+    throw p1
+.end method
+
+.method public final drawLines([FIILandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawLines([FIILandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawLines([FLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawLines([FLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawOval(FFFFLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawOval(FFFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawOval(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawOval(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPaint(Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->drawPaint(Landroid/graphics/Paint;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawPatch(Landroid/graphics/NinePatch;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-static {v0, p1, p2, p3}, La1/y;->t(Landroid/graphics/Canvas;Landroid/graphics/NinePatch;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    return-void
+
+    .line 3
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPatch(Landroid/graphics/NinePatch;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 5
+    invoke-static {v0, p1, p2, p3}, La1/y;->u(Landroid/graphics/Canvas;Landroid/graphics/NinePatch;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    return-void
+
+    .line 6
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawPicture(Landroid/graphics/Picture;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->drawPicture(Landroid/graphics/Picture;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPicture(Landroid/graphics/Picture;Landroid/graphics/Rect;)V
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawPicture(Landroid/graphics/Picture;Landroid/graphics/Rect;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPicture(Landroid/graphics/Picture;Landroid/graphics/RectF;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawPicture(Landroid/graphics/Picture;Landroid/graphics/RectF;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPoint(FFLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3}, Landroid/graphics/Canvas;->drawPoint(FFLandroid/graphics/Paint;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawPoints([FIILandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawPoints([FIILandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPoints([FLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawPoints([FLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPosText(Ljava/lang/String;[FLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3}, Landroid/graphics/Canvas;->drawPosText(Ljava/lang/String;[FLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawPosText([CII[FLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawPosText([CII[FLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawRGB(III)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3}, Landroid/graphics/Canvas;->drawRGB(III)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawRect(FFFFLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawRenderNode(Landroid/graphics/RenderNode;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-static {v0, p1}, La0/i2;->c(Landroid/graphics/Canvas;Landroid/graphics/RenderNode;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    .locals 8
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move v6, p6
+
+    move-object v7, p7
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
+    .locals 7
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move-object v6, p6
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/CharSequence;IIFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawText(Ljava/lang/String;IIFFLandroid/graphics/Paint;)V
+    .locals 7
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move-object v6, p6
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;IIFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawText([CIIFFLandroid/graphics/Paint;)V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move-object v6, p6
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->drawText([CIIFFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawTextOnPath(Ljava/lang/String;Landroid/graphics/Path;FFLandroid/graphics/Paint;)V
+    .locals 6
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawTextOnPath(Ljava/lang/String;Landroid/graphics/Path;FFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawTextOnPath([CIILandroid/graphics/Path;FFLandroid/graphics/Paint;)V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move-object v4, p4
+
+    move v5, p5
+
+    move v6, p6
+
+    move-object v7, p7
+
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawTextOnPath([CIILandroid/graphics/Path;FFLandroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawTextRun(Landroid/graphics/text/MeasuredText;IIIIFFZLandroid/graphics/Paint;)V
+    .locals 10
+
+    .line 7
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    move/from16 v8, p8
+
+    move-object/from16 v9, p9
+
+    .line 8
+    invoke-static/range {v0 .. v9}, La2/h;->o(Landroid/graphics/Canvas;Landroid/graphics/text/MeasuredText;IIIIFFZLandroid/graphics/Paint;)V
+
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawTextRun(Ljava/lang/CharSequence;IIIIFFZLandroid/graphics/Paint;)V
+    .locals 10
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    move/from16 v8, p8
+
+    move-object/from16 v9, p9
+
+    .line 5
+    invoke-virtual/range {v0 .. v9}, Landroid/graphics/Canvas;->drawTextRun(Ljava/lang/CharSequence;IIIIFFZLandroid/graphics/Paint;)V
+
+    return-void
+
+    .line 6
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawTextRun([CIIIIFFZLandroid/graphics/Paint;)V
+    .locals 10
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    move/from16 v8, p8
+
+    move-object/from16 v9, p9
+
+    .line 2
+    invoke-virtual/range {v0 .. v9}, Landroid/graphics/Canvas;->drawTextRun([CIIIIFFZLandroid/graphics/Paint;)V
+
+    return-void
+
+    .line 3
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final drawVertices(Landroid/graphics/Canvas$VertexMode;I[FI[FI[II[SIILandroid/graphics/Paint;)V
+    .locals 13
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    move-object v1, p1
+
+    .line 6
+    move v2, p2
+
+    .line 7
+    move-object/from16 v3, p3
+
+    .line 8
+    .line 9
+    move/from16 v4, p4
+
+    .line 10
+    .line 11
+    move-object/from16 v5, p5
+
+    .line 12
+    .line 13
+    move/from16 v6, p6
+
+    .line 14
+    .line 15
+    move-object/from16 v7, p7
+
+    .line 16
+    .line 17
+    move/from16 v8, p8
+
+    .line 18
+    .line 19
+    move-object/from16 v9, p9
+
+    .line 20
+    .line 21
+    move/from16 v10, p10
+
+    .line 22
+    .line 23
+    move/from16 v11, p11
+
+    .line 24
+    .line 25
+    move-object/from16 v12, p12
+
+    .line 26
+    .line 27
+    invoke-virtual/range {v0 .. v12}, Landroid/graphics/Canvas;->drawVertices(Landroid/graphics/Canvas$VertexMode;I[FI[FI[II[SIILandroid/graphics/Paint;)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-void
+
+    .line 31
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 32
+    .line 33
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    const/4 p1, 0x0
+
+    .line 37
+    throw p1
+.end method
+
+.method public final enableZ()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Lx1/a;->h(Landroid/graphics/Canvas;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    throw v0
+.end method
+
+.method public final getClipBounds(Landroid/graphics/Rect;)Z
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->getClipBounds(Landroid/graphics/Rect;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    const v2, 0x7fffffff
+
+    .line 16
+    .line 17
+    .line 18
+    const/4 v3, 0x0
+
+    .line 19
+    invoke-virtual {p1, v3, v3, v1, v2}, Landroid/graphics/Rect;->set(IIII)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return v0
+
+    .line 23
+    :cond_1
+    const-string p1, "nativeCanvas"
+
+    .line 24
+    .line 25
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    const/4 p1, 0x0
+
+    .line 29
+    throw p1
+.end method
+
+.method public final getDensity()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getDensity()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final getDrawFilter()Landroid/graphics/DrawFilter;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getDrawFilter()Landroid/graphics/DrawFilter;
+
+    .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
+    .line 9
     return-object v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final getHeight()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getHeight()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final getMatrix(Landroid/graphics/Matrix;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->getMatrix(Landroid/graphics/Matrix;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final getMaximumBitmapHeight()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getMaximumBitmapHeight()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final getMaximumBitmapWidth()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getMaximumBitmapWidth()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final getSaveCount()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getSaveCount()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final getWidth()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->getWidth()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final isOpaque()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->isOpaque()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final quickReject(FFFF)Z
+    .locals 1
+
+    .line 10
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 11
+    invoke-static {v0, p1, p2, p3, p4}, La2/l;->q(Landroid/graphics/Canvas;FFFF)Z
+
+    move-result p1
+
+    return p1
+
+    .line 12
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final quickReject(FFFFLandroid/graphics/Canvas$EdgeType;)Z
+    .locals 6
+
+    .line 9
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->quickReject(FFFFLandroid/graphics/Canvas$EdgeType;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final quickReject(Landroid/graphics/Path;)Z
+    .locals 1
+
+    .line 6
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 7
+    invoke-static {v0, p1}, La2/l;->r(Landroid/graphics/Canvas;Landroid/graphics/Path;)Z
+
+    move-result p1
+
+    return p1
+
+    .line 8
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final quickReject(Landroid/graphics/Path;Landroid/graphics/Canvas$EdgeType;)Z
+    .locals 1
+
+    .line 5
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->quickReject(Landroid/graphics/Path;Landroid/graphics/Canvas$EdgeType;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final quickReject(Landroid/graphics/RectF;)Z
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    invoke-static {v0, p1}, La2/l;->s(Landroid/graphics/Canvas;Landroid/graphics/RectF;)Z
+
+    move-result p1
+
+    return p1
+
+    .line 4
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final quickReject(Landroid/graphics/RectF;Landroid/graphics/Canvas$EdgeType;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->quickReject(Landroid/graphics/RectF;Landroid/graphics/Canvas$EdgeType;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final restore()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->restore()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    throw v0
+.end method
+
+.method public final restoreToCount(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final rotate(F)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->rotate(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final save()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->save()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const-string v0, "nativeCanvas"
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    throw v0
+.end method
+
+.method public final saveLayer(FFFFLandroid/graphics/Paint;)I
+    .locals 6
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayer(FFFFLandroid/graphics/Paint;I)I
+    .locals 7
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move v6, p6
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayer(Landroid/graphics/RectF;Landroid/graphics/Paint;)I
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->saveLayer(Landroid/graphics/RectF;Landroid/graphics/Paint;)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayer(Landroid/graphics/RectF;Landroid/graphics/Paint;I)I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3}, Landroid/graphics/Canvas;->saveLayer(Landroid/graphics/RectF;Landroid/graphics/Paint;I)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayerAlpha(FFFFI)I
+    .locals 6
+
+    .line 4
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->saveLayerAlpha(FFFFI)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayerAlpha(FFFFII)I
+    .locals 7
+
+    .line 3
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move v6, p6
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->saveLayerAlpha(FFFFII)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayerAlpha(Landroid/graphics/RectF;I)I
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->saveLayerAlpha(Landroid/graphics/RectF;I)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final saveLayerAlpha(Landroid/graphics/RectF;II)I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1, p2, p3}, Landroid/graphics/Canvas;->saveLayerAlpha(Landroid/graphics/RectF;II)I
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public final scale(FF)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->scale(FF)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final setBitmap(Landroid/graphics/Bitmap;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->setBitmap(Landroid/graphics/Bitmap;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final setDensity(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->setDensity(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final setDrawFilter(Landroid/graphics/DrawFilter;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->setDrawFilter(Landroid/graphics/DrawFilter;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final setMatrix(Landroid/graphics/Matrix;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->setMatrix(Landroid/graphics/Matrix;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final skew(FF)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->skew(FF)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
+.end method
+
+.method public final translate(FF)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lb3/k;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const-string p1, "nativeCanvas"
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->j(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p1, 0x0
+
+    .line 15
+    throw p1
 .end method

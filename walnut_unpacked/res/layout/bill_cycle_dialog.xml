@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:padding="8.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/textBillingCycleDialog" android:paddingLeft="10.0dp" android:paddingTop="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/set_billing_cycle_day" style="@style/TextStyle_Regular_20_Inter" />
-    <TextView android:textColor="@color/secondary_text_color" android:gravity="center" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/msg_cycle_date" style="@style/TextStyle_Regular_12_Inter" />
-    <View android:background="@color/darkgray" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginBottom="5.0dp" />
-    <com.daamitt.walnut.app.customviews.StrippedCalendarView android:id="@id/BCDCalendarView" android:layout_width="match_parent" android:layout_height="match_parent" />
-    <TextView android:textAppearance="?android:textAppearanceSmall" android:textStyle="italic" android:gravity="center_horizontal" android:id="@id/textBillingCycleTip" android:padding="10.0dp" android:paddingLeft="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/msg_set_guess" />
-</LinearLayout>

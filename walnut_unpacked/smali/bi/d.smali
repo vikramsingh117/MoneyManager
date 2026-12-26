@@ -1,94 +1,103 @@
-.class public final Lbi/d;
-.super Lbi/a;
-.source "FlowableOnBackpressureDrop.java"
-
-# interfaces
-.implements Lvh/f;
+.class public abstract Lbi/d;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lbi/d$a;
-    }
-.end annotation
+# static fields
+.field public static final a:Lm1/c;
 
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Lbi/a<",
-        "TT;TT;>;",
-        "Lvh/f<",
-        "TT;>;"
-    }
-.end annotation
+.field public static final synthetic b:I
 
-
-# instance fields
-.field public final r:Lbi/d;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lvh/f<",
-            "-TT;>;"
-        }
-    .end annotation
-.end field
+.field public static final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>(Lrh/g;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lrh/g<",
-            "TT;>;)V"
-        }
-    .end annotation
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0, p1}, Lbi/a;-><init>(Lrh/g;)V
+    new-instance v0, Lag/a;
 
     .line 2
-    iput-object p0, p0, Lbi/d;->r:Lbi/d;
+    .line 3
+    const/4 v1, 0x2
 
+    .line 4
+    invoke-direct {v0, v1}, Lag/a;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    new-instance v1, Lm1/c;
+
+    .line 8
+    .line 9
+    const v2, 0x6eff62f
+
+    .line 10
+    .line 11
+    .line 12
+    const/4 v3, 0x0
+
+    .line 13
+    invoke-direct {v1, v2, v0, v3}, Lm1/c;-><init>(ILjava/lang/Object;Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v1, Lbi/d;->a:Lm1/c;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
+.method public static a(Landroid/content/Context;J)Landroid/content/Intent;
+    .locals 2
 
-# virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TT;)V"
-        }
-    .end annotation
+    .line 1
+    const-string v0, "context"
 
-    return-void
-.end method
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-.method public final c(Lrk/b;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lrk/b<",
-            "-TT;>;)V"
-        }
-    .end annotation
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Landroid/content/Intent;
 
-    iget-object v0, p0, Lbi/a;->q:Lrh/g;
+    .line 7
+    .line 8
+    const-class v1, Lcom/daamitt/walnut/app/pfm/ui/summary/weeklysummary/SummaryActivity;
 
-    new-instance v1, Lbi/d$a;
+    .line 9
+    .line 10
+    invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    iget-object v2, p0, Lbi/d;->r:Lbi/d;
+    .line 11
+    .line 12
+    .line 13
+    const-string p0, "summaryType"
 
-    invoke-direct {v1, p1, v2}, Lbi/d$a;-><init>(Lrk/b;Lvh/f;)V
+    .line 14
+    .line 15
+    const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lrh/g;->b(Lrh/h;)V
+    .line 16
+    invoke-virtual {v0, p0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    return-void
+    .line 17
+    .line 18
+    .line 19
+    const-string p0, "summaryStartTime"
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, p0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;J)Landroid/content/Intent;
+
+    .line 22
+    .line 23
+    .line 24
+    return-object v0
 .end method

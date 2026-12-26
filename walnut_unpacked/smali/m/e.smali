@@ -1,690 +1,313 @@
 .class public final Lm/e;
-.super Lm/b;
-.source "PriorityGoalRow.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lm/e$b;
-    }
-.end annotation
+.super Landroid/view/ActionMode;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public f:[Lm/h;
+.field public final a:Landroid/content/Context;
 
-.field public g:[Lm/h;
-
-.field public h:I
-
-.field public i:Lm/e$b;
+.field public final b:Lm/a;
 
 
 # direct methods
-.method public constructor <init>(Lz1/g;)V
-    .locals 1
+.method public constructor <init>(Landroid/content/Context;Lm/a;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lm/b;-><init>(Lz1/g;)V
-
-    const/16 p1, 0x80
-
-    new-array v0, p1, [Lm/h;
+    invoke-direct {p0}, Landroid/view/ActionMode;-><init>()V
 
     .line 2
-    iput-object v0, p0, Lm/e;->f:[Lm/h;
-
-    new-array p1, p1, [Lm/h;
-
     .line 3
-    iput-object p1, p0, Lm/e;->g:[Lm/h;
-
-    const/4 p1, 0x0
-
     .line 4
-    iput p1, p0, Lm/e;->h:I
+    iput-object p1, p0, Lm/e;->a:Landroid/content/Context;
 
     .line 5
-    new-instance p1, Lm/e$b;
+    .line 6
+    iput-object p2, p0, Lm/e;->b:Lm/a;
 
-    invoke-direct {p1, p0}, Lm/e$b;-><init>(Lm/e;)V
-
-    iput-object p1, p0, Lm/e;->i:Lm/e$b;
-
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a([Z)Lm/h;
-    .locals 11
-
-    const/4 v0, 0x0
-
-    const/4 v1, -0x1
-
-    const/4 v2, 0x0
-
-    const/4 v3, -0x1
-
-    .line 1
-    :goto_0
-    iget v4, p0, Lm/e;->h:I
-
-    if-ge v2, v4, :cond_8
-
-    .line 2
-    iget-object v4, p0, Lm/e;->f:[Lm/h;
-
-    aget-object v5, v4, v2
-
-    .line 3
-    iget v6, v5, Lm/h;->q:I
-
-    aget-boolean v6, p1, v6
-
-    if-eqz v6, :cond_0
-
-    goto :goto_7
-
-    .line 4
-    :cond_0
-    iget-object v6, p0, Lm/e;->i:Lm/e$b;
-
-    .line 5
-    iput-object v5, v6, Lm/e$b;->a:Lm/h;
-
-    const/16 v5, 0x8
-
-    const/4 v7, 0x1
-
-    if-ne v3, v1, :cond_4
-
-    :goto_1
-    if-ltz v5, :cond_3
-
-    .line 6
-    iget-object v4, v6, Lm/e$b;->a:Lm/h;
-
-    iget-object v4, v4, Lm/h;->w:[F
-
-    aget v4, v4, v5
-
-    const/4 v8, 0x0
-
-    cmpl-float v9, v4, v8
-
-    if-lez v9, :cond_1
-
-    goto :goto_2
-
-    :cond_1
-    cmpg-float v4, v4, v8
-
-    if-gez v4, :cond_2
-
-    goto :goto_3
-
-    :cond_2
-    add-int/lit8 v5, v5, -0x1
-
-    goto :goto_1
-
-    :cond_3
-    :goto_2
-    const/4 v7, 0x0
-
-    :goto_3
-    if-eqz v7, :cond_7
-
-    goto :goto_6
-
-    .line 7
-    :cond_4
-    aget-object v4, v4, v3
-
-    :goto_4
-    if-ltz v5, :cond_6
-
-    .line 8
-    iget-object v8, v4, Lm/h;->w:[F
-
-    aget v8, v8, v5
-
-    .line 9
-    iget-object v9, v6, Lm/e$b;->a:Lm/h;
-
-    iget-object v9, v9, Lm/h;->w:[F
-
-    aget v9, v9, v5
-
-    cmpl-float v10, v9, v8
-
-    if-nez v10, :cond_5
-
-    add-int/lit8 v5, v5, -0x1
-
-    goto :goto_4
-
-    :cond_5
-    cmpg-float v4, v9, v8
-
-    if-gez v4, :cond_6
-
-    goto :goto_5
-
-    :cond_6
-    const/4 v7, 0x0
-
-    :goto_5
-    if-eqz v7, :cond_7
-
-    :goto_6
-    move v3, v2
-
-    :cond_7
-    :goto_7
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_8
-    if-ne v3, v1, :cond_9
-
-    const/4 p1, 0x0
-
-    return-object p1
-
-    .line 10
-    :cond_9
-    iget-object p1, p0, Lm/e;->f:[Lm/h;
-
-    aget-object p1, p1, v3
-
-    return-object p1
-.end method
-
-.method public final g()Z
+.method public final finish()V
     .locals 1
 
-    iget v0, p0, Lm/e;->h:I
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    if-nez v0, :cond_0
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lm/a;->a()V
 
-    const/4 v0, 0x1
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    goto :goto_0
+.method public final getCustomView()Landroid/view/View;
+    .locals 1
 
-    :cond_0
-    const/4 v0, 0x0
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    :goto_0
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lm/a;->b()Landroid/view/View;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getMenu()Landroid/view/Menu;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ln/z;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lm/e;->b:Lm/a;
+
+    .line 4
+    .line 5
+    invoke-virtual {v1}, Lm/a;->c()Ln/k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    iget-object v2, p0, Lm/e;->a:Landroid/content/Context;
+
+    .line 10
+    .line 11
+    invoke-direct {v0, v2, v1}, Ln/z;-><init>(Landroid/content/Context;Ln/k;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object v0
+.end method
+
+.method public final getMenuInflater()Landroid/view/MenuInflater;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lm/a;->d()Landroid/view/MenuInflater;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getSubtitle()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lm/a;->e()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getTag()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lm/a;->d:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    return-object v0
+.end method
+
+.method public final getTitle()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lm/a;->f()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getTitleOptionalHint()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
+    .line 3
+    iget-boolean v0, v0, Lm/a;->e:Z
+
+    .line 4
+    .line 5
     return v0
 .end method
 
-.method public final k(Lm/c;Lm/b;Z)V
-    .locals 17
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p2
+.method public final invalidate()V
+    .locals 1
 
     .line 1
-    iget-object v2, v1, Lm/b;->a:Lm/h;
-
-    if-nez v2, :cond_0
-
-    return-void
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
     .line 2
-    :cond_0
-    iget-object v3, v1, Lm/b;->d:Lm/b$a;
-
     .line 3
-    invoke-interface {v3}, Lm/b$a;->e()I
-
-    move-result v4
-
-    const/4 v6, 0x0
-
-    :goto_0
-    if-ge v6, v4, :cond_9
+    invoke-virtual {v0}, Lm/a;->g()V
 
     .line 4
-    invoke-interface {v3, v6}, Lm/b$a;->g(I)Lm/h;
-
-    move-result-object v7
-
     .line 5
-    invoke-interface {v3, v6}, Lm/b$a;->a(I)F
-
-    move-result v8
-
     .line 6
-    iget-object v9, v0, Lm/e;->i:Lm/e$b;
+    return-void
+.end method
+
+.method public final isTitleOptional()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lm/a;->i()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
     .line 7
-    iput-object v7, v9, Lm/e$b;->a:Lm/h;
+    return v0
+.end method
 
-    .line 8
-    iget-boolean v10, v7, Lm/h;->p:Z
+.method public final setCustomView(Landroid/view/View;)V
+    .locals 1
 
-    const v11, 0x38d1b717    # 1.0E-4f
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    const/16 v12, 0x9
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lm/a;->j(Landroid/view/View;)V
 
-    const/4 v13, 0x0
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    const/4 v14, 0x1
+.method public final setSubtitle(I)V
+    .locals 1
 
-    if-eqz v10, :cond_4
+    .line 2
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    const/4 v10, 0x0
-
-    :goto_1
-    if-ge v10, v12, :cond_2
-
-    .line 9
-    iget-object v15, v9, Lm/e$b;->a:Lm/h;
-
-    iget-object v15, v15, Lm/h;->w:[F
-
-    aget v16, v15, v10
-
-    iget-object v5, v2, Lm/h;->w:[F
-
-    aget v5, v5, v10
-
-    mul-float v5, v5, v8
-
-    add-float v5, v5, v16
-
-    aput v5, v15, v10
-
-    .line 10
-    aget v5, v15, v10
-
-    .line 11
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
-
-    move-result v5
-
-    cmpg-float v5, v5, v11
-
-    if-gez v5, :cond_1
-
-    .line 12
-    iget-object v5, v9, Lm/e$b;->a:Lm/h;
-
-    iget-object v5, v5, Lm/h;->w:[F
-
-    aput v13, v5, v10
-
-    goto :goto_2
-
-    :cond_1
-    const/4 v14, 0x0
-
-    :goto_2
-    add-int/lit8 v10, v10, 0x1
-
-    goto :goto_1
-
-    :cond_2
-    if-eqz v14, :cond_3
-
-    .line 13
-    iget-object v5, v9, Lm/e$b;->b:Lm/e;
-
-    iget-object v9, v9, Lm/e$b;->a:Lm/h;
-
-    .line 14
-    invoke-virtual {v5, v9}, Lm/e;->m(Lm/h;)V
-
-    :cond_3
-    const/4 v14, 0x0
-
-    goto :goto_5
-
-    :cond_4
-    const/4 v5, 0x0
-
-    :goto_3
-    if-ge v5, v12, :cond_7
-
-    .line 15
-    iget-object v10, v2, Lm/h;->w:[F
-
-    aget v10, v10, v5
-
-    cmpl-float v15, v10, v13
-
-    if-eqz v15, :cond_6
-
-    mul-float v10, v10, v8
-
-    .line 16
-    invoke-static {v10}, Ljava/lang/Math;->abs(F)F
-
-    move-result v15
-
-    cmpg-float v15, v15, v11
-
-    if-gez v15, :cond_5
-
-    const/4 v10, 0x0
-
-    .line 17
-    :cond_5
-    iget-object v15, v9, Lm/e$b;->a:Lm/h;
-
-    iget-object v15, v15, Lm/h;->w:[F
-
-    aput v10, v15, v5
-
-    goto :goto_4
-
-    .line 18
-    :cond_6
-    iget-object v10, v9, Lm/e$b;->a:Lm/h;
-
-    iget-object v10, v10, Lm/h;->w:[F
-
-    aput v13, v10, v5
-
-    :goto_4
-    add-int/lit8 v5, v5, 0x1
-
-    goto :goto_3
-
-    :cond_7
-    :goto_5
-    if-eqz v14, :cond_8
-
-    .line 19
-    invoke-virtual {v0, v7}, Lm/e;->l(Lm/h;)V
-
-    .line 20
-    :cond_8
-    iget v5, v0, Lm/b;->b:F
-
-    iget v7, v1, Lm/b;->b:F
-
-    mul-float v7, v7, v8
-
-    add-float/2addr v7, v5
-
-    iput v7, v0, Lm/b;->b:F
-
-    add-int/lit8 v6, v6, 0x1
-
-    goto/16 :goto_0
-
-    .line 21
-    :cond_9
-    invoke-virtual {v0, v2}, Lm/e;->m(Lm/h;)V
+    invoke-virtual {v0, p1}, Lm/a;->k(I)V
 
     return-void
 .end method
 
-.method public final l(Lm/h;)V
-    .locals 5
+.method public final setSubtitle(Ljava/lang/CharSequence;)V
+    .locals 1
 
     .line 1
-    iget v0, p0, Lm/e;->h:I
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    const/4 v1, 0x1
-
-    add-int/2addr v0, v1
-
-    iget-object v2, p0, Lm/e;->f:[Lm/h;
-
-    array-length v3, v2
-
-    if-le v0, v3, :cond_0
-
-    .line 2
-    array-length v0, v2
-
-    mul-int/lit8 v0, v0, 0x2
-
-    invoke-static {v2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lm/h;
-
-    iput-object v0, p0, Lm/e;->f:[Lm/h;
-
-    .line 3
-    array-length v2, v0
-
-    mul-int/lit8 v2, v2, 0x2
-
-    invoke-static {v0, v2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lm/h;
-
-    iput-object v0, p0, Lm/e;->g:[Lm/h;
-
-    .line 4
-    :cond_0
-    iget-object v0, p0, Lm/e;->f:[Lm/h;
-
-    iget v2, p0, Lm/e;->h:I
-
-    aput-object p1, v0, v2
-
-    add-int/2addr v2, v1
-
-    .line 5
-    iput v2, p0, Lm/e;->h:I
-
-    if-le v2, v1, :cond_2
-
-    sub-int/2addr v2, v1
-
-    .line 6
-    aget-object v0, v0, v2
-
-    iget v0, v0, Lm/h;->q:I
-
-    iget v2, p1, Lm/h;->q:I
-
-    if-le v0, v2, :cond_2
-
-    const/4 v0, 0x0
-
-    const/4 v2, 0x0
-
-    .line 7
-    :goto_0
-    iget v3, p0, Lm/e;->h:I
-
-    if-ge v2, v3, :cond_1
-
-    .line 8
-    iget-object v3, p0, Lm/e;->g:[Lm/h;
-
-    iget-object v4, p0, Lm/e;->f:[Lm/h;
-
-    aget-object v4, v4, v2
-
-    aput-object v4, v3, v2
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    .line 9
-    :cond_1
-    iget-object v2, p0, Lm/e;->g:[Lm/h;
-
-    new-instance v4, Lm/e$a;
-
-    invoke-direct {v4}, Lm/e$a;-><init>()V
-
-    invoke-static {v2, v0, v3, v4}, Ljava/util/Arrays;->sort([Ljava/lang/Object;IILjava/util/Comparator;)V
-
-    .line 10
-    :goto_1
-    iget v2, p0, Lm/e;->h:I
-
-    if-ge v0, v2, :cond_2
-
-    .line 11
-    iget-object v2, p0, Lm/e;->f:[Lm/h;
-
-    iget-object v3, p0, Lm/e;->g:[Lm/h;
-
-    aget-object v3, v3, v0
-
-    aput-object v3, v2, v0
-
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_1
-
-    .line 12
-    :cond_2
-    iput-boolean v1, p1, Lm/h;->p:Z
-
-    .line 13
-    invoke-virtual {p1, p0}, Lm/h;->f(Lm/b;)V
+    invoke-virtual {v0, p1}, Lm/a;->l(Ljava/lang/CharSequence;)V
 
     return-void
 .end method
 
-.method public final m(Lm/h;)V
-    .locals 5
-
-    const/4 v0, 0x0
-
-    const/4 v1, 0x0
+.method public final setTag(Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    :goto_0
-    iget v2, p0, Lm/e;->h:I
-
-    if-ge v1, v2, :cond_2
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
     .line 2
-    iget-object v2, p0, Lm/e;->f:[Lm/h;
-
-    aget-object v2, v2, v1
-
-    if-ne v2, p1, :cond_1
-
     .line 3
-    :goto_1
-    iget v2, p0, Lm/e;->h:I
-
-    add-int/lit8 v3, v2, -0x1
-
-    if-ge v1, v3, :cond_0
+    iput-object p1, v0, Lm/a;->d:Ljava/lang/Object;
 
     .line 4
-    iget-object v2, p0, Lm/e;->f:[Lm/h;
-
-    add-int/lit8 v3, v1, 0x1
-
-    aget-object v4, v2, v3
-
-    aput-object v4, v2, v1
-
-    move v1, v3
-
-    goto :goto_1
-
-    :cond_0
-    add-int/lit8 v2, v2, -0x1
-
     .line 5
-    iput v2, p0, Lm/e;->h:I
-
-    .line 6
-    iput-boolean v0, p1, Lm/h;->p:Z
-
-    return-void
-
-    :cond_1
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_2
     return-void
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 4
-
-    const-string v0, ""
-
-    const-string v1, " goal -> ("
-
-    .line 1
-    invoke-static {v0, v1}, Lm/f;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
+.method public final setTitle(I)V
+    .locals 1
 
     .line 2
-    iget v1, p0, Lm/b;->b:F
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Lm/a;->m(I)V
 
-    const-string v1, ") : "
+    return-void
+.end method
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final setTitle(Ljava/lang/CharSequence;)V
+    .locals 1
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
 
-    move-result-object v0
+    invoke-virtual {v0, p1}, Lm/a;->n(Ljava/lang/CharSequence;)V
 
-    const/4 v1, 0x0
+    return-void
+.end method
 
+.method public final setTitleOptionalHint(Z)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->b:Lm/a;
+
+    .line 2
     .line 3
-    :goto_0
-    iget v2, p0, Lm/e;->h:I
-
-    if-ge v1, v2, :cond_0
+    invoke-virtual {v0, p1}, Lm/a;->o(Z)V
 
     .line 4
-    iget-object v2, p0, Lm/e;->f:[Lm/h;
-
-    aget-object v2, v2, v1
-
     .line 5
-    iget-object v3, p0, Lm/e;->i:Lm/e$b;
-
     .line 6
-    iput-object v2, v3, Lm/e$b;->a:Lm/h;
-
-    .line 7
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    .line 8
-    iget-object v2, p0, Lm/e;->i:Lm/e$b;
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v2, " "
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    return-object v0
+    return-void
 .end method

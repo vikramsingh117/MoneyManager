@@ -1,33 +1,21 @@
-.class public Landroidx/room/MultiInstanceInvalidationService;
+.class public final Landroidx/room/MultiInstanceInvalidationService;
 .super Landroid/app/Service;
-.source "MultiInstanceInvalidationService.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+.end annotation
 
 
 # instance fields
-.field public p:I
+.field public d:I
 
-.field public final q:Ljava/util/HashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/HashMap<",
-            "Ljava/lang/Integer;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final e:Ljava/util/LinkedHashMap;
 
-.field public final r:Landroidx/room/MultiInstanceInvalidationService$a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/RemoteCallbackList<",
-            "Lc1/v;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final i:Ln6/j;
 
-.field public final s:Landroidx/room/MultiInstanceInvalidationService$b;
+.field public final v:Ln6/i;
 
 
 # direct methods
@@ -37,41 +25,69 @@
     .line 1
     invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
-    const/4 v0, 0x0
-
     .line 2
-    iput v0, p0, Landroidx/room/MultiInstanceInvalidationService;->p:I
-
     .line 3
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->q:Ljava/util/HashMap;
-
     .line 4
-    new-instance v0, Landroidx/room/MultiInstanceInvalidationService$a;
-
-    invoke-direct {v0, p0}, Landroidx/room/MultiInstanceInvalidationService$a;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
-
-    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->r:Landroidx/room/MultiInstanceInvalidationService$a;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
     .line 5
-    new-instance v0, Landroidx/room/MultiInstanceInvalidationService$b;
+    .line 6
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    invoke-direct {v0, p0}, Landroidx/room/MultiInstanceInvalidationService$b;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->s:Landroidx/room/MultiInstanceInvalidationService$b;
+    .line 10
+    .line 11
+    new-instance v0, Ln6/j;
 
+    .line 12
+    .line 13
+    invoke-direct {v0, p0}, Ln6/j;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->i:Ln6/j;
+
+    .line 17
+    .line 18
+    new-instance v0, Ln6/i;
+
+    .line 19
+    .line 20
+    invoke-direct {v0, p0}, Ln6/i;-><init>(Landroidx/room/MultiInstanceInvalidationService;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Landroidx/room/MultiInstanceInvalidationService;->v:Ln6/i;
+
+    .line 24
+    .line 25
     return-void
 .end method
 
 
 # virtual methods
 .method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
-    .locals 0
+    .locals 1
 
-    iget-object p1, p0, Landroidx/room/MultiInstanceInvalidationService;->s:Landroidx/room/MultiInstanceInvalidationService$b;
+    .line 1
+    const-string v0, "intent"
 
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Landroidx/room/MultiInstanceInvalidationService;->v:Ln6/i;
+
+    .line 7
+    .line 8
     return-object p1
 .end method

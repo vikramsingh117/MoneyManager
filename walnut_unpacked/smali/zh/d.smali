@@ -1,158 +1,132 @@
-.class public abstract Lzh/d;
-.super Ljava/util/concurrent/CountDownLatch;
-.source "BlockingBaseObserver.java"
-
-# interfaces
-.implements Lrh/t;
-.implements Luh/b;
+.class public final Lzh/d;
+.super Lzj/p;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/util/concurrent/CountDownLatch;",
-        "Lrh/t<",
-        "TT;>;",
-        "Luh/b;"
+        "Lzj/p;"
     }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
 .end annotation
 
 
 # instance fields
-.field public p:Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "TT;"
-        }
-    .end annotation
-.end field
-
-.field public q:Ljava/lang/Throwable;
-
-.field public r:Luh/b;
-
-.field public volatile s:Z
+.field public final g:J
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    invoke-direct {p0, v0}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 5
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()TT;"
-        }
-    .end annotation
+.method public constructor <init>(Landroid/app/Application;Ltf/t1;Landroidx/lifecycle/w0;)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->getCount()J
-
-    move-result-wide v0
-
-    const-wide/16 v2, 0x0
-
-    cmp-long v4, v0, v2
-
-    if-eqz v4, :cond_0
+    const-string v0, "app"
 
     .line 2
-    :try_start_0
-    invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->await()V
-    :try_end_0
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
     .line 3
-    invoke-virtual {p0}, Lzh/d;->dispose()V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    invoke-static {v0}, Lji/f;->d(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
-
-    move-result-object v0
-
-    throw v0
-
     .line 5
-    :cond_0
-    :goto_0
-    iget-object v0, p0, Lzh/d;->q:Ljava/lang/Throwable;
-
-    if-nez v0, :cond_1
-
     .line 6
-    iget-object v0, p0, Lzh/d;->p:Ljava/lang/Object;
-
-    return-object v0
+    const-string v0, "smsRepository"
 
     .line 7
-    :cond_1
-    invoke-static {v0}, Lji/f;->d(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object v0
+    .line 9
+    .line 10
+    .line 11
+    const-string v0, "savedStateHandle"
 
-    throw v0
-.end method
+    .line 12
+    .line 13
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-.method public final dispose()V
-    .locals 1
+    .line 14
+    .line 15
+    .line 16
+    invoke-direct {p0, p1}, Lzj/p;-><init>(Landroid/app/Application;)V
 
-    const/4 v0, 0x1
+    .line 17
+    .line 18
+    .line 19
+    const-string p1, "smsId"
 
-    .line 1
-    iput-boolean v0, p0, Lzh/d;->s:Z
+    .line 20
+    .line 21
+    invoke-virtual {p3, p1}, Landroidx/lifecycle/w0;->a(Ljava/lang/String;)Ljava/lang/Object;
 
-    .line 2
-    iget-object v0, p0, Lzh/d;->r:Luh/b;
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p1
 
-    if-eqz v0, :cond_0
+    .line 25
+    check-cast p1, Ljava/lang/Long;
 
-    .line 3
-    invoke-interface {v0}, Luh/b;->dispose()V
+    .line 26
+    .line 27
+    if-eqz p1, :cond_0
 
+    .line 28
+    .line 29
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-wide v0
+
+    .line 33
+    goto :goto_0
+
+    .line 34
     :cond_0
-    return-void
-.end method
+    const-wide/16 v0, -0x1
 
-.method public final onComplete()V
-    .locals 0
+    .line 35
+    .line 36
+    :goto_0
+    iput-wide v0, p0, Lzh/d;->g:J
 
-    invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+    .line 37
+    .line 38
+    invoke-static {p0}, Landroidx/lifecycle/a1;->j(Landroidx/lifecycle/g1;)Lz5/a;
 
-    return-void
-.end method
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
 
-.method public final onSubscribe(Luh/b;)V
-    .locals 1
+    .line 42
+    new-instance p3, Lw9/a;
 
-    .line 1
-    iput-object p1, p0, Lzh/d;->r:Luh/b;
+    .line 43
+    .line 44
+    const/16 v0, 0xb
 
-    .line 2
-    iget-boolean v0, p0, Lzh/d;->s:Z
+    .line 45
+    .line 46
+    const/4 v1, 0x0
 
-    if-eqz v0, :cond_0
+    .line 47
+    invoke-direct {p3, p0, p2, v1, v0}, Lw9/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lkotlin/coroutines/Continuation;I)V
 
-    .line 3
-    invoke-interface {p1}, Luh/b;->dispose()V
+    .line 48
+    .line 49
+    .line 50
+    const/4 p2, 0x3
 
-    :cond_0
+    .line 51
+    invoke-static {p1, v1, v1, p3, p2}, Lyu/b0;->y(Lyu/y;Lkotlin/coroutines/CoroutineContext;Lyu/z;Lkotlin/jvm/functions/Function2;I)Lyu/r1;
+
+    .line 52
+    .line 53
+    .line 54
     return-void
 .end method

@@ -1,82 +1,83 @@
 .class public final Lq/a;
-.super Ljava/lang/Object;
-.source "Debug.java"
+.super Lq/f;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation build Landroid/annotation/SuppressLint;
-    value = {
-        "LogConditional"
-    }
-.end annotation
+# instance fields
+.field public final w:Ljava/util/HashMap;
 
 
 # direct methods
-.method public static a(Landroid/content/Context;I)Ljava/lang/String;
+.method public constructor <init>()V
     .locals 1
 
-    const/4 v0, -0x1
-
-    if-eq p1, v0, :cond_0
-
     .line 1
-    :try_start_0
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_0
-    const-string p0, "UNKNOWN"
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p0
-
-    :catch_0
-    const-string p0, "?"
+    invoke-direct {p0}, Lq/f;-><init>()V
 
     .line 2
-    invoke-static {p0, p1}, Landroidx/appcompat/widget/i;->b(Ljava/lang/String;I)Ljava/lang/String;
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/HashMap;
 
-    move-result-object p0
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    return-object p0
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lq/a;->w:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    return-void
 .end method
 
-.method public static b(Landroid/view/View;)Ljava/lang/String;
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)Lq/c;
     .locals 1
 
     .line 1
-    :try_start_0
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
+    iget-object v0, p0, Lq/a;->w:Ljava/util/HashMap;
 
     .line 2
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    .line 3
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    check-cast p1, Lq/c;
+
+    .line 8
+    .line 9
+    return-object p1
+.end method
+
+.method public final d(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    invoke-super {p0, p1}, Lq/f;->d(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
-    invoke-virtual {p0}, Landroid/view/View;->getId()I
+    .line 5
+    iget-object v1, p0, Lq/a;->w:Ljava/util/HashMap;
 
-    move-result p0
+    .line 6
+    .line 7
+    invoke-virtual {v1, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
-
-    move-result-object p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p0
-
-    :catch_0
-    const-string p0, "UNKNOWN"
-
-    return-object p0
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
 .end method

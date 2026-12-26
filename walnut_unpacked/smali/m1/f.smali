@@ -1,121 +1,128 @@
 .class public final Lm1/f;
 .super Ljava/lang/Object;
-.source "TransitionValuesMaps.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Lzc/w;
+.implements Le1/o1;
 
 
 # instance fields
-.field public final p:Ljava/lang/Object;
+.field public final d:Ljava/util/Set;
 
-.field public final q:Ljava/lang/Object;
-
-.field public final r:Ljava/lang/Object;
-
-.field public final s:Ljava/lang/Object;
+.field public final e:Lg1/e;
 
 
 # direct methods
-.method public synthetic constructor <init>()V
+.method public constructor <init>(Ljava/util/Set;)V
     .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Ll/a;
-
-    invoke-direct {v0}, Ll/a;-><init>()V
-
-    iput-object v0, p0, Lm1/f;->p:Ljava/lang/Object;
-
     .line 3
-    new-instance v0, Landroid/util/SparseArray;
-
-    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
-
-    iput-object v0, p0, Lm1/f;->r:Ljava/lang/Object;
-
     .line 4
-    new-instance v0, Ll/d;
-
-    invoke-direct {v0}, Ll/d;-><init>()V
-
-    iput-object v0, p0, Lm1/f;->s:Ljava/lang/Object;
+    iput-object p1, p0, Lm1/f;->d:Ljava/util/Set;
 
     .line 5
-    new-instance v0, Ll/a;
+    .line 6
+    new-instance p1, Lg1/e;
 
-    invoke-direct {v0}, Ll/a;-><init>()V
+    .line 7
+    .line 8
+    const/16 v0, 0x10
 
-    iput-object v0, p0, Lm1/f;->q:Ljava/lang/Object;
+    .line 9
+    .line 10
+    new-array v0, v0, [Le1/p1;
 
-    return-void
-.end method
+    .line 11
+    .line 12
+    invoke-direct {p1, v0}, Lg1/e;-><init>([Ljava/lang/Object;)V
 
-.method public synthetic constructor <init>(Lzc/w;Lzc/w;Lzc/w;Lzc/w;)V
-    .locals 0
+    .line 13
+    .line 14
+    .line 15
+    iput-object p1, p0, Lm1/f;->e:Lg1/e;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lm1/f;->p:Ljava/lang/Object;
-
-    iput-object p2, p0, Lm1/f;->q:Ljava/lang/Object;
-
-    iput-object p3, p0, Lm1/f;->r:Ljava/lang/Object;
-
-    iput-object p4, p0, Lm1/f;->s:Ljava/lang/Object;
-
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic zza()Ljava/lang/Object;
+.method public final a()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final d()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final e()V
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lm1/f;->p:Ljava/lang/Object;
-
-    check-cast v0, Lzc/w;
-
-    invoke-interface {v0}, Lzc/w;->zza()Ljava/lang/Object;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lm1/f;->q:Ljava/lang/Object;
-
-    check-cast v1, Lzc/w;
-
-    invoke-static {v1}, Lzc/v;->a(Lzc/w;)Lzc/t;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lm1/f;->r:Ljava/lang/Object;
-
-    check-cast v2, Lzc/w;
-
-    invoke-interface {v2}, Lzc/w;->zza()Ljava/lang/Object;
-
-    move-result-object v2
-
-    iget-object v3, p0, Lm1/f;->s:Ljava/lang/Object;
-
-    check-cast v3, Lzc/w;
-
-    invoke-static {v3}, Lzc/v;->a(Lzc/w;)Lzc/t;
-
-    move-result-object v3
+    iget-object v0, p0, Lm1/f;->e:Lg1/e;
 
     .line 2
-    new-instance v4, Luc/c1;
+    .line 3
+    iget-object v1, v0, Lg1/e;->d:[Ljava/lang/Object;
 
-    check-cast v0, Luc/w;
+    .line 4
+    .line 5
+    iget v0, v0, Lg1/e;->i:I
 
-    check-cast v2, Luc/t0;
+    .line 6
+    .line 7
+    const/4 v2, 0x0
 
-    invoke-direct {v4, v0, v1, v2, v3}, Luc/c1;-><init>(Luc/w;Lzc/t;Luc/t0;Lzc/t;)V
+    .line 8
+    :goto_0
+    if-ge v2, v0, :cond_0
 
-    return-object v4
+    .line 9
+    .line 10
+    aget-object v3, v1, v2
+
+    .line 11
+    .line 12
+    check-cast v3, Le1/p1;
+
+    .line 13
+    .line 14
+    iget-object v3, v3, Le1/p1;->a:Le1/o1;
+
+    .line 15
+    .line 16
+    iget-object v4, p0, Lm1/f;->d:Ljava/util/Set;
+
+    .line 17
+    .line 18
+    invoke-interface {v4, v3}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-interface {v3}, Le1/o1;->e()V
+
+    .line 22
+    .line 23
+    .line 24
+    add-int/lit8 v2, v2, 0x1
+
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_0
+    return-void
 .end method

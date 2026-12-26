@@ -1,108 +1,146 @@
 .class public Landroidx/work/impl/background/systemalarm/ConstraintProxyUpdateReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "ConstraintProxyUpdateReceiver.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final a:Ljava/lang/String;
+.field public static final synthetic a:I
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method static constructor <clinit>()V
     .locals 1
 
+    .line 1
     const-string v0, "ConstrntProxyUpdtRecvr"
 
-    invoke-static {v0}, Ls1/h;->e(Ljava/lang/String;)Ljava/lang/String;
+    .line 2
+    .line 3
+    invoke-static {v0}, Ln7/w;->e(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
-
-    sput-object v0, Landroidx/work/impl/background/systemalarm/ConstraintProxyUpdateReceiver;->a:Ljava/lang/String;
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 .method public constructor <init>()V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
 .method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
-    .locals 3
-
-    if-eqz p2, :cond_0
+    .locals 7
 
     .line 1
+    if-eqz p2, :cond_0
+
+    .line 2
+    .line 3
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
+    .line 7
     goto :goto_0
 
+    .line 8
     :cond_0
     const/4 v0, 0x0
 
+    .line 9
     :goto_0
     const-string v1, "androidx.work.impl.background.systemalarm.UpdateProxies"
 
-    .line 2
+    .line 10
+    .line 11
     invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
 
-    if-nez v1, :cond_1
+    .line 15
+    if-nez v0, :cond_1
 
-    .line 3
-    invoke-static {}, Ls1/h;->c()Ls1/h;
+    .line 16
+    .line 17
+    invoke-static {}, Ln7/w;->c()Ln7/w;
 
+    .line 18
+    .line 19
+    .line 20
     move-result-object p1
 
-    const/4 p2, 0x1
+    .line 21
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-array p2, p2, [Ljava/lang/Object;
+    .line 22
+    .line 23
+    .line 24
+    return-void
 
-    const/4 v1, 0x0
-
-    aput-object v0, p2, v1
-
-    const-string v0, "Ignoring unknown action %s"
-
-    invoke-static {v0, p2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    new-array p2, v1, [Ljava/lang/Throwable;
-
-    invoke-virtual {p1, p2}, Ls1/h;->a([Ljava/lang/Throwable;)V
-
-    goto :goto_1
-
-    .line 4
+    .line 25
     :cond_1
     invoke-virtual {p0}, Landroid/content/BroadcastReceiver;->goAsync()Landroid/content/BroadcastReceiver$PendingResult;
 
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v4
+
+    .line 29
+    invoke-static {p1}, Lo7/q;->Q(Landroid/content/Context;)Lo7/q;
+
+    .line 30
+    .line 31
+    .line 32
     move-result-object v0
 
-    .line 5
-    invoke-static {p1}, Lt1/k;->d(Landroid/content/Context;)Lt1/k;
+    .line 33
+    iget-object v6, v0, Lo7/q;->l:Ly7/a;
 
-    move-result-object v1
+    .line 34
+    .line 35
+    new-instance v0, Lan/s1;
 
-    .line 6
-    iget-object v1, v1, Lt1/k;->d:Le2/a;
+    .line 36
+    .line 37
+    const/16 v1, 0x10
 
-    .line 7
-    new-instance v2, Landroidx/work/impl/background/systemalarm/ConstraintProxyUpdateReceiver$a;
+    .line 38
+    .line 39
+    const/4 v5, 0x0
 
-    invoke-direct {v2, p2, p1, v0}, Landroidx/work/impl/background/systemalarm/ConstraintProxyUpdateReceiver$a;-><init>(Landroid/content/Intent;Landroid/content/Context;Landroid/content/BroadcastReceiver$PendingResult;)V
+    .line 40
+    move-object v3, p1
 
-    check-cast v1, Le2/b;
+    .line 41
+    move-object v2, p2
 
-    invoke-virtual {v1, v2}, Le2/b;->a(Ljava/lang/Runnable;)V
+    .line 42
+    invoke-direct/range {v0 .. v5}, Lan/s1;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Z)V
 
-    :goto_1
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {v6, v0}, Ly7/a;->a(Ljava/lang/Runnable;)V
+
+    .line 46
+    .line 47
+    .line 48
     return-void
 .end method

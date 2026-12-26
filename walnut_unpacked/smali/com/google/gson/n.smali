@@ -1,124 +1,61 @@
-.class public abstract enum Lcom/google/gson/n;
-.super Ljava/lang/Enum;
-.source "ToNumberPolicy.java"
-
-# interfaces
-.implements Lcom/google/gson/o;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "Lcom/google/gson/n;",
-        ">;",
-        "Lcom/google/gson/o;"
-    }
-.end annotation
+.class public final Lcom/google/gson/n;
+.super Lcom/google/gson/m;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # static fields
-.field public static final enum p:Lcom/google/gson/n$a;
-
-.field public static final enum q:Lcom/google/gson/n$b;
-
-.field public static final enum r:Lcom/google/gson/n$c;
-
-.field public static final enum s:Lcom/google/gson/n$d;
-
-.field public static final synthetic t:[Lcom/google/gson/n;
+.field public static final d:Lcom/google/gson/n;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 9
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    new-instance v0, Lcom/google/gson/n$a;
-
-    invoke-direct {v0}, Lcom/google/gson/n$a;-><init>()V
-
-    sput-object v0, Lcom/google/gson/n;->p:Lcom/google/gson/n$a;
+    new-instance v0, Lcom/google/gson/n;
 
     .line 2
-    new-instance v1, Lcom/google/gson/n$b;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v1}, Lcom/google/gson/n$b;-><init>()V
-
-    sput-object v1, Lcom/google/gson/n;->q:Lcom/google/gson/n$b;
-
     .line 3
-    new-instance v3, Lcom/google/gson/n$c;
-
-    const/4 v4, 0x2
-
-    invoke-direct {v3}, Lcom/google/gson/n$c;-><init>()V
-
-    sput-object v3, Lcom/google/gson/n;->r:Lcom/google/gson/n$c;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    new-instance v5, Lcom/google/gson/n$d;
-
-    const/4 v6, 0x3
-
-    invoke-direct {v5}, Lcom/google/gson/n$d;-><init>()V
-
-    sput-object v5, Lcom/google/gson/n;->s:Lcom/google/gson/n$d;
-
-    const/4 v7, 0x4
-
-    new-array v7, v7, [Lcom/google/gson/n;
-
-    const/4 v8, 0x0
-
-    aput-object v0, v7, v8
-
-    aput-object v1, v7, v2
-
-    aput-object v3, v7, v4
-
-    aput-object v5, v7, v6
-
     .line 5
-    sput-object v7, Lcom/google/gson/n;->t:[Lcom/google/gson/n;
+    .line 6
+    sput-object v0, Lcom/google/gson/n;->d:Lcom/google/gson/n;
 
+    .line 7
+    .line 8
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ILcom/google/gson/n$a;)V
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    .line 1
+    instance-of p1, p1, Lcom/google/gson/n;
 
-    return-void
+    .line 2
+    .line 3
+    return p1
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lcom/google/gson/n;
+.method public final hashCode()I
     .locals 1
 
+    .line 1
     const-class v0, Lcom/google/gson/n;
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
-    move-result-object p0
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    check-cast p0, Lcom/google/gson/n;
-
-    return-object p0
-.end method
-
-.method public static values()[Lcom/google/gson/n;
-    .locals 1
-
-    sget-object v0, Lcom/google/gson/n;->t:[Lcom/google/gson/n;
-
-    invoke-virtual {v0}, [Lcom/google/gson/n;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lcom/google/gson/n;
-
-    return-object v0
+    .line 7
+    return v0
 .end method

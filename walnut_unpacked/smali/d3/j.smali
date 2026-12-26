@@ -1,227 +1,73 @@
 .class public final Ld3/j;
-.super Ljava/lang/Object;
-.source "MemorySizeCalculator.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Ld3/j$b;,
-        Ld3/j$a;
-    }
-.end annotation
+.super Landroid/text/style/CharacterStyle;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
 .field public final a:I
 
-.field public final b:I
+.field public final b:F
 
-.field public final c:Landroid/content/Context;
+.field public final c:F
 
-.field public final d:I
+.field public final d:F
 
 
 # direct methods
-.method public constructor <init>(Ld3/j$a;)V
-    .locals 7
+.method public constructor <init>(FFFI)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/text/style/CharacterStyle;-><init>()V
 
     .line 2
-    iget-object v0, p1, Ld3/j$a;->a:Landroid/content/Context;
-
-    iput-object v0, p0, Ld3/j;->c:Landroid/content/Context;
-
     .line 3
-    iget-object v0, p1, Ld3/j$a;->b:Landroid/app/ActivityManager;
-
     .line 4
-    invoke-virtual {v0}, Landroid/app/ActivityManager;->isLowRamDevice()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/high16 v0, 0x200000
-
-    goto :goto_0
-
-    :cond_0
-    const/high16 v0, 0x400000
+    iput p4, p0, Ld3/j;->a:I
 
     .line 5
-    :goto_0
-    iput v0, p0, Ld3/j;->d:I
-
     .line 6
-    iget-object v1, p1, Ld3/j$a;->b:Landroid/app/ActivityManager;
-
-    const v2, 0x3ecccccd    # 0.4f
+    iput p1, p0, Ld3/j;->b:F
 
     .line 7
-    invoke-virtual {v1}, Landroid/app/ActivityManager;->getMemoryClass()I
-
-    move-result v3
-
-    mul-int/lit16 v3, v3, 0x400
-
-    mul-int/lit16 v3, v3, 0x400
-
     .line 8
-    invoke-virtual {v1}, Landroid/app/ActivityManager;->isLowRamDevice()Z
-
-    move-result v1
-
-    int-to-float v3, v3
-
-    if-eqz v1, :cond_1
-
-    const v2, 0x3ea8f5c3    # 0.33f
-
-    :cond_1
-    mul-float v3, v3, v2
+    iput p2, p0, Ld3/j;->c:F
 
     .line 9
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    move-result v1
-
     .line 10
-    iget-object v2, p1, Ld3/j$a;->c:Ld3/j$b;
+    iput p3, p0, Ld3/j;->d:F
 
     .line 11
-    iget-object v2, v2, Ld3/j$b;->a:Landroid/util/DisplayMetrics;
-
-    iget v3, v2, Landroid/util/DisplayMetrics;->widthPixels:I
-
     .line 12
-    iget v2, v2, Landroid/util/DisplayMetrics;->heightPixels:I
-
-    mul-int v3, v3, v2
-
-    mul-int/lit8 v3, v3, 0x4
-
-    int-to-float v2, v3
-
-    .line 13
-    iget v3, p1, Ld3/j$a;->d:F
-
-    mul-float v3, v3, v2
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    move-result v3
-
-    const/high16 v4, 0x40000000    # 2.0f
-
-    mul-float v2, v2, v4
-
-    .line 14
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    sub-int v5, v1, v0
-
-    add-int v6, v2, v3
-
-    if-gt v6, v5, :cond_2
-
-    .line 15
-    iput v2, p0, Ld3/j;->b:I
-
-    .line 16
-    iput v3, p0, Ld3/j;->a:I
-
-    goto :goto_1
-
-    :cond_2
-    int-to-float v2, v5
-
-    .line 17
-    iget v3, p1, Ld3/j$a;->d:F
-
-    add-float/2addr v3, v4
-
-    div-float/2addr v2, v3
-
-    mul-float v4, v4, v2
-
-    .line 18
-    invoke-static {v4}, Ljava/lang/Math;->round(F)I
-
-    move-result v3
-
-    iput v3, p0, Ld3/j;->b:I
-
-    .line 19
-    iget v3, p1, Ld3/j$a;->d:F
-
-    mul-float v2, v2, v3
-
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    iput v2, p0, Ld3/j;->a:I
-
-    :goto_1
-    const/4 v2, 0x3
-
-    const-string v3, "MemorySizeCalculator"
-
-    .line 20
-    invoke-static {v3, v2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_3
-
-    .line 21
-    iget v2, p0, Ld3/j;->b:I
-
-    .line 22
-    invoke-virtual {p0, v2}, Ld3/j;->a(I)Ljava/lang/String;
-
-    iget v2, p0, Ld3/j;->a:I
-
-    .line 23
-    invoke-virtual {p0, v2}, Ld3/j;->a(I)Ljava/lang/String;
-
-    .line 24
-    invoke-virtual {p0, v0}, Ld3/j;->a(I)Ljava/lang/String;
-
-    .line 25
-    invoke-virtual {p0, v1}, Ld3/j;->a(I)Ljava/lang/String;
-
-    iget-object v0, p1, Ld3/j$a;->b:Landroid/app/ActivityManager;
-
-    .line 26
-    invoke-virtual {v0}, Landroid/app/ActivityManager;->getMemoryClass()I
-
-    iget-object p1, p1, Ld3/j$a;->b:Landroid/app/ActivityManager;
-
-    .line 27
-    invoke-virtual {p1}, Landroid/app/ActivityManager;->isLowRamDevice()Z
-
-    :cond_3
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)Ljava/lang/String;
-    .locals 3
+.method public final updateDrawState(Landroid/text/TextPaint;)V
+    .locals 4
 
-    iget-object v0, p0, Ld3/j;->c:Landroid/content/Context;
+    .line 1
+    iget v0, p0, Ld3/j;->c:F
 
-    int-to-long v1, p1
+    .line 2
+    .line 3
+    iget v1, p0, Ld3/j;->a:I
 
-    invoke-static {v0, v1, v2}, Landroid/text/format/Formatter;->formatFileSize(Landroid/content/Context;J)Ljava/lang/String;
+    .line 4
+    .line 5
+    iget v2, p0, Ld3/j;->d:F
 
-    move-result-object p1
+    .line 6
+    .line 7
+    iget v3, p0, Ld3/j;->b:F
 
-    return-object p1
+    .line 8
+    .line 9
+    invoke-virtual {p1, v2, v3, v0, v1}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

@@ -1,219 +1,362 @@
 .class public final Lb3/c;
 .super Ljava/lang/Object;
-.source "ActiveResources.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lb3/c$a;
-    }
-.end annotation
+# interfaces
+.implements Ljava/text/CharacterIterator;
 
 
 # instance fields
-.field public final a:Z
+.field public final d:Ljava/lang/CharSequence;
 
-.field public final b:Ljava/util/HashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Map<",
-            "Lz2/e;",
-            "Lb3/c$a;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final e:I
 
-.field public final c:Ljava/lang/ref/ReferenceQueue;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/ReferenceQueue<",
-            "Lb3/q<",
-            "*>;>;"
-        }
-    .end annotation
-.end field
-
-.field public d:Lb3/q$a;
+.field public i:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(ILjava/lang/CharSequence;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lb3/a;
-
-    invoke-direct {v0}, Lb3/a;-><init>()V
-
-    .line 2
-    invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
-
-    move-result-object v0
-
-    .line 3
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
     .line 4
-    new-instance v1, Ljava/util/HashMap;
-
-    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
-
-    iput-object v1, p0, Lb3/c;->b:Ljava/util/HashMap;
+    iput-object p2, p0, Lb3/c;->d:Ljava/lang/CharSequence;
 
     .line 5
-    new-instance v1, Ljava/lang/ref/ReferenceQueue;
-
-    invoke-direct {v1}, Ljava/lang/ref/ReferenceQueue;-><init>()V
-
-    iput-object v1, p0, Lb3/c;->c:Ljava/lang/ref/ReferenceQueue;
-
-    const/4 v1, 0x0
-
     .line 6
-    iput-boolean v1, p0, Lb3/c;->a:Z
+    iput p1, p0, Lb3/c;->e:I
 
     .line 7
-    new-instance v1, Lb3/b;
+    .line 8
+    const/4 p1, 0x0
 
-    invoke-direct {v1, p0}, Lb3/b;-><init>(Lb3/c;)V
+    .line 9
+    iput p1, p0, Lb3/c;->i:I
 
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final declared-synchronized a(Lz2/e;Lb3/q;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lz2/e;",
-            "Lb3/q<",
-            "*>;)V"
-        }
-    .end annotation
-
-    monitor-enter p0
+.method public final clone()Ljava/lang/Object;
+    .locals 1
 
     .line 1
     :try_start_0
-    new-instance v0, Lb3/c$a;
-
-    iget-object v1, p0, Lb3/c;->c:Ljava/lang/ref/ReferenceQueue;
-
-    iget-boolean v2, p0, Lb3/c;->a:Z
-
-    invoke-direct {v0, p1, p2, v1, v2}, Lb3/c$a;-><init>(Lz2/e;Lb3/q;Ljava/lang/ref/ReferenceQueue;Z)V
+    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
     .line 2
-    iget-object p2, p0, Lb3/c;->b:Ljava/util/HashMap;
-
-    invoke-virtual {p2, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lb3/c$a;
-
-    if-eqz p1, :cond_0
-
-    const/4 p2, 0x0
-
     .line 3
-    iput-object p2, p1, Lb3/c$a;->c:Lb3/v;
-
     .line 4
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->clear()V
+    move-result-object v0
     :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 5
-    :cond_0
-    monitor-exit p0
-
-    return-void
-
-    :catchall_0
-    move-exception p1
-
-    monitor-exit p0
-
-    throw p1
-.end method
-
-.method public final b(Lb3/c$a;)V
-    .locals 7
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-object v0, p0, Lb3/c;->b:Ljava/util/HashMap;
-
-    iget-object v1, p1, Lb3/c$a;->a:Lz2/e;
-
-    invoke-virtual {v0, v1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 3
-    iget-boolean v0, p1, Lb3/c$a;->b:Z
-
-    if-eqz v0, :cond_1
-
-    iget-object v2, p1, Lb3/c$a;->c:Lb3/v;
-
-    if-nez v2, :cond_0
-
-    goto :goto_0
-
-    .line 4
-    :cond_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 5
-    new-instance v0, Lb3/q;
-
-    const/4 v3, 0x1
-
-    const/4 v4, 0x0
-
-    iget-object v5, p1, Lb3/c$a;->a:Lz2/e;
-
-    iget-object v6, p0, Lb3/c;->d:Lb3/q$a;
-
-    move-object v1, v0
-
-    invoke-direct/range {v1 .. v6}, Lb3/q;-><init>(Lb3/v;ZZLz2/e;Lb3/q$a;)V
+    return-object v0
 
     .line 6
-    iget-object v1, p0, Lb3/c;->d:Lb3/q$a;
-
-    iget-object p1, p1, Lb3/c$a;->a:Lz2/e;
-
-    invoke-interface {v1, p1, v0}, Lb3/q$a;->a(Lz2/e;Lb3/q;)V
-
-    return-void
+    :catch_0
+    new-instance v0, Ljava/lang/InternalError;
 
     .line 7
-    :cond_1
-    :goto_0
-    :try_start_1
-    monitor-exit p0
+    .line 8
+    invoke-direct {v0}, Ljava/lang/InternalError;-><init>()V
 
-    return-void
+    .line 9
+    .line 10
+    .line 11
+    throw v0
+.end method
 
-    :catchall_0
-    move-exception p1
+.method public final current()C
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lb3/c;->i:I
+
+    .line 2
+    .line 3
+    iget v1, p0, Lb3/c;->e:I
+
+    .line 4
+    .line 5
+    if-ne v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    const v0, 0xffff
 
     .line 8
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 9
+    .line 10
+    return v0
 
+    .line 11
+    :cond_0
+    iget-object v1, p0, Lb3/c;->d:Ljava/lang/CharSequence;
+
+    .line 12
+    .line 13
+    invoke-interface {v1, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    return v0
+.end method
+
+.method public final first()C
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lb3/c;->i:I
+
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lb3/c;->current()C
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    return v0
+.end method
+
+.method public final getBeginIndex()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final getEndIndex()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb3/c;->e:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final getIndex()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb3/c;->i:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final last()C
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lb3/c;->e:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iput v0, p0, Lb3/c;->i:I
+
+    .line 6
+    .line 7
+    const v0, 0xffff
+
+    .line 8
+    .line 9
+    .line 10
+    return v0
+
+    .line 11
+    :cond_0
+    add-int/lit8 v0, v0, -0x1
+
+    .line 12
+    .line 13
+    iput v0, p0, Lb3/c;->i:I
+
+    .line 14
+    .line 15
+    iget-object v1, p0, Lb3/c;->d:Ljava/lang/CharSequence;
+
+    .line 16
+    .line 17
+    invoke-interface {v1, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    return v0
+.end method
+
+.method public final next()C
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lb3/c;->i:I
+
+    .line 2
+    .line 3
+    add-int/lit8 v0, v0, 0x1
+
+    .line 4
+    .line 5
+    iput v0, p0, Lb3/c;->i:I
+
+    .line 6
+    .line 7
+    iget v1, p0, Lb3/c;->e:I
+
+    .line 8
+    .line 9
+    if-lt v0, v1, :cond_0
+
+    .line 10
+    .line 11
+    iput v1, p0, Lb3/c;->i:I
+
+    .line 12
+    .line 13
+    const v0, 0xffff
+
+    .line 14
+    .line 15
+    .line 16
+    return v0
+
+    .line 17
+    :cond_0
+    iget-object v1, p0, Lb3/c;->d:Ljava/lang/CharSequence;
+
+    .line 18
+    .line 19
+    invoke-interface {v1, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    return v0
+.end method
+
+.method public final previous()C
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lb3/c;->i:I
+
+    .line 2
+    .line 3
+    if-gtz v0, :cond_0
+
+    .line 4
+    .line 5
+    const v0, 0xffff
+
+    .line 6
+    .line 7
+    .line 8
+    return v0
+
+    .line 9
+    :cond_0
+    add-int/lit8 v0, v0, -0x1
+
+    .line 10
+    .line 11
+    iput v0, p0, Lb3/c;->i:I
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lb3/c;->d:Ljava/lang/CharSequence;
+
+    .line 14
+    .line 15
+    invoke-interface {v1, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    return v0
+.end method
+
+.method public final setIndex(I)C
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb3/c;->e:I
+
+    .line 2
+    .line 3
+    if-gt p1, v0, :cond_0
+
+    .line 4
+    .line 5
+    if-ltz p1, :cond_0
+
+    .line 6
+    .line 7
+    iput p1, p0, Lb3/c;->i:I
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lb3/c;->current()C
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    return p1
+
+    .line 14
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 15
+    .line 16
+    const-string v0, "invalid position"
+
+    .line 17
+    .line 18
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
     throw p1
 .end method

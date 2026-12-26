@@ -1,41 +1,139 @@
-.class public interface abstract Lr3/f;
-.super Ljava/lang/Object;
-.source "RequestListener.java"
+.class public final Lr3/f;
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<R:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
+# static fields
+.field public static final e:Lr3/f;
+
+.field public static final i:Lr3/f;
+
+.field public static final v:Lr3/f;
+
+
+# instance fields
+.field public final synthetic d:I
+
+
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lr3/f;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-direct {v0, v1, v2}, Lr3/f;-><init>(II)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lr3/f;->e:Lr3/f;
+
+    .line 9
+    .line 10
+    new-instance v0, Lr3/f;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x1
+
+    .line 13
+    invoke-direct {v0, v1, v2}, Lr3/f;-><init>(II)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, Lr3/f;->i:Lr3/f;
+
+    .line 17
+    .line 18
+    new-instance v0, Lr3/f;
+
+    .line 19
+    .line 20
+    const/4 v2, 0x2
+
+    .line 21
+    invoke-direct {v0, v1, v2}, Lr3/f;-><init>(II)V
+
+    .line 22
+    .line 23
+    .line 24
+    sput-object v0, Lr3/f;->v:Lr3/f;
+
+    .line 25
+    .line 26
+    return-void
+.end method
+
+.method public synthetic constructor <init>(II)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lr3/f;->d:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract onLoadFailed(Lcom/bumptech/glide/load/engine/GlideException;Ljava/lang/Object;Ls3/i;Z)Z
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/bumptech/glide/load/engine/GlideException;",
-            "Ljava/lang/Object;",
-            "Ls3/i<",
-            "TR;>;Z)Z"
-        }
-    .end annotation
-.end method
+.method public final bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
 
-.method public abstract onResourceReady(Ljava/lang/Object;Ljava/lang/Object;Ls3/i;Lz2/a;Z)Z
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TR;",
-            "Ljava/lang/Object;",
-            "Ls3/i<",
-            "TR;>;",
-            "Lz2/a;",
-            "Z)Z"
-        }
-    .end annotation
+    .line 1
+    iget v0, p0, Lr3/f;->d:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 7
+    .line 8
+    return-object v0
+
+    .line 9
+    :pswitch_0
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 10
+    .line 11
+    return-object v0
+
+    .line 12
+    :pswitch_1
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 13
+    .line 14
+    return-object v0
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

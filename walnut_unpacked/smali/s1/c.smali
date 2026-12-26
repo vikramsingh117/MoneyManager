@@ -1,112 +1,71 @@
 .class public final Ls1/c;
-.super Ljava/lang/Object;
-.source "ContentUriTriggers.java"
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Ls1/c$a;
-    }
-.end annotation
+.super Lfu/c;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Ljava/util/HashSet;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Set<",
-            "Ls1/c$a;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public d:Lav/b;
+
+.field public synthetic e:Ljava/lang/Object;
+
+.field public final synthetic i:Ls1/d;
+
+.field public v:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Ls1/d;Lfu/c;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ls1/c;->i:Ls1/d;
 
     .line 2
-    new-instance v0, Ljava/util/HashSet;
+    .line 3
+    invoke-direct {p0, p2}, Lfu/c;-><init>(Lkotlin/coroutines/Continuation;)V
 
-    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
-
-    iput-object v0, p0, Ls1/c;->a:Ljava/util/HashSet;
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()I
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-
-    iget-object v0, p0, Ls1/c;->a:Ljava/util/HashSet;
-
-    invoke-virtual {v0}, Ljava/util/HashSet;->size()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    if-ne p0, p1, :cond_0
-
-    const/4 p1, 0x1
-
-    return p1
-
-    :cond_0
-    if-eqz p1, :cond_2
 
     .line 1
-    const-class v0, Ls1/c;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v1
-
-    if-eq v0, v1, :cond_1
-
-    goto :goto_0
+    iput-object p1, p0, Ls1/c;->e:Ljava/lang/Object;
 
     .line 2
-    :cond_1
-    check-cast p1, Ls1/c;
-
     .line 3
-    iget-object v0, p0, Ls1/c;->a:Ljava/util/HashSet;
+    iget p1, p0, Ls1/c;->v:I
 
-    iget-object p1, p1, Ls1/c;->a:Ljava/util/HashSet;
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
-    invoke-interface {v0, p1}, Ljava/util/Set;->equals(Ljava/lang/Object;)Z
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
 
-    move-result p1
+    .line 8
+    iput p1, p0, Ls1/c;->v:I
 
-    return p1
+    .line 9
+    .line 10
+    iget-object p1, p0, Ls1/c;->i:Ls1/d;
 
-    :cond_2
-    :goto_0
-    const/4 p1, 0x0
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0}, Ls1/d;->a(Lfu/c;)Ljava/lang/Object;
 
-    return p1
-.end method
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
 
-.method public final hashCode()I
-    .locals 1
-
-    iget-object v0, p0, Ls1/c;->a:Ljava/util/HashSet;
-
-    invoke-interface {v0}, Ljava/util/Set;->hashCode()I
-
-    move-result v0
-
-    return v0
+    .line 16
+    return-object p1
 .end method

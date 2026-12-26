@@ -2,7 +2,7 @@
 <LinearLayout android:orientation="horizontal" android:background="@drawable/ripple_lighter_gray" android:paddingLeft="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="40.0dp"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
-        <ImageView android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/LLEPVEmiDone" android:background="@drawable/circle_loc_border" android:padding="3.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_action_done_dark" />
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/LLEPVEmiDone" android:background="@drawable/circle_loc_border" android:padding="3.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_action_done_dark" android:fontFamily="@font/inter_bold" />
         <View android:layout_gravity="center_horizontal" android:id="@id/LLEPVEmiConnector" android:background="@color/loc_accent" android:layout_width="1.0dp" android:layout_height="48.0dp" />
     </LinearLayout>
     <LinearLayout android:orientation="vertical" android:paddingLeft="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">

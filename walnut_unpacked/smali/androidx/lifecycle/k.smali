@@ -1,147 +1,184 @@
-.class public final synthetic Landroidx/lifecycle/k;
+.class public final Landroidx/lifecycle/k;
 .super Ljava/lang/Object;
-.source "R8$$SyntheticClass"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final synthetic p:I
+.field public a:Z
 
-.field public final synthetic q:Ljava/lang/Object;
+.field public b:Z
 
-.field public final synthetic r:Ljava/lang/Object;
+.field public c:Z
+
+.field public final d:Ljava/util/ArrayDeque;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;I)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
-    iput p3, p0, Landroidx/lifecycle/k;->p:I
-
-    iput-object p1, p0, Landroidx/lifecycle/k;->q:Ljava/lang/Object;
-
-    iput-object p2, p0, Landroidx/lifecycle/k;->r:Ljava/lang/Object;
-
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    iput-boolean v0, p0, Landroidx/lifecycle/k;->a:Z
+
+    .line 6
+    .line 7
+    new-instance v0, Ljava/util/ArrayDeque;
+
+    .line 8
+    .line 9
+    invoke-direct {v0}, Ljava/util/ArrayDeque;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v0, p0, Landroidx/lifecycle/k;->d:Ljava/util/ArrayDeque;
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 5
-
-    iget v0, p0, Landroidx/lifecycle/k;->p:I
-
-    const-string v1, "$tv"
-
-    const-string v2, "this$0"
-
-    packed-switch v0, :pswitch_data_0
-
-    goto :goto_0
-
-    :pswitch_0
-    iget-object v0, p0, Landroidx/lifecycle/k;->q:Ljava/lang/Object;
-
-    check-cast v0, Landroid/widget/TextView;
-
-    iget-object v3, p0, Landroidx/lifecycle/k;->r:Ljava/lang/Object;
-
-    check-cast v3, Lcom/daamitt/walnut/app/pfm/ShowTxnActivity;
-
-    sget-object v4, Lcom/daamitt/walnut/app/pfm/ShowTxnActivity;->t1:Lcom/daamitt/walnut/app/pfm/ShowTxnActivity$a;
+.method public final a()V
+    .locals 4
 
     .line 1
-    invoke-static {v0, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-static {v3, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v0, p0, Landroidx/lifecycle/k;->d:Ljava/util/ArrayDeque;
 
     .line 2
-    sget v1, Lcom/daamitt/walnut/app/pfm/R$drawable;->rounded_corner_cyan_color:I
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
-
     .line 3
-    invoke-virtual {v3}, Landroidx/appcompat/app/e;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    sget v2, Lcom/daamitt/walnut/app/pfm/R$color;->primary_button_text_color:I
-
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getColor(I)I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
-
-    return-void
+    iget-boolean v1, p0, Landroidx/lifecycle/k;->c:Z
 
     .line 4
-    :pswitch_1
-    iget-object v0, p0, Landroidx/lifecycle/k;->q:Ljava/lang/Object;
-
-    check-cast v0, Landroidx/lifecycle/l;
-
-    iget-object v1, p0, Landroidx/lifecycle/k;->r:Ljava/lang/Object;
-
-    check-cast v1, Ljava/lang/Runnable;
-
     .line 5
-    invoke-static {v0, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "$runnable"
-
-    invoke-static {v1, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    if-eqz v1, :cond_0
 
     .line 6
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/l;->c(Ljava/lang/Runnable;)V
-
-    return-void
-
     .line 7
-    :goto_0
-    iget-object v0, p0, Landroidx/lifecycle/k;->q:Ljava/lang/Object;
-
-    check-cast v0, Landroid/widget/TextView;
-
-    iget-object v3, p0, Landroidx/lifecycle/k;->r:Ljava/lang/Object;
-
-    check-cast v3, Lcom/daamitt/walnut/app/pfm/showcredittxnscreen/ShowCreditTxnActivity;
-
-    sget-object v4, Lcom/daamitt/walnut/app/pfm/showcredittxnscreen/ShowCreditTxnActivity;->g0:Lcom/daamitt/walnut/app/pfm/showcredittxnscreen/ShowCreditTxnActivity$a;
+    return-void
 
     .line 8
-    invoke-static {v0, v1}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-static {v3, v2}, Lq6/a;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    :cond_0
+    const/4 v1, 0x1
 
     .line 9
-    sget v1, Lcom/daamitt/walnut/app/pfm/R$drawable;->rounded_corner_cyan_color:I
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
+    const/4 v2, 0x0
 
     .line 10
-    invoke-virtual {v3}, Landroidx/appcompat/app/e;->getResources()Landroid/content/res/Resources;
+    :try_start_0
+    iput-boolean v1, p0, Landroidx/lifecycle/k;->c:Z
 
-    move-result-object v1
+    .line 11
+    .line 12
+    :cond_1
+    :goto_0
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->isEmpty()Z
 
-    sget v2, Lcom/daamitt/walnut/app/pfm/R$color;->primary_button_text_color:I
+    .line 13
+    .line 14
+    .line 15
+    move-result v3
 
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getColor(I)I
+    .line 16
+    if-nez v3, :cond_5
 
-    move-result v1
+    .line 17
+    .line 18
+    iget-boolean v3, p0, Landroidx/lifecycle/k;->b:Z
 
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+    .line 19
+    .line 20
+    if-nez v3, :cond_3
 
+    .line 21
+    .line 22
+    iget-boolean v3, p0, Landroidx/lifecycle/k;->a:Z
+
+    .line 23
+    .line 24
+    if-nez v3, :cond_2
+
+    .line 25
+    .line 26
+    goto :goto_1
+
+    .line 27
+    :cond_2
+    move v3, v2
+
+    .line 28
+    goto :goto_2
+
+    .line 29
+    :cond_3
+    :goto_1
+    move v3, v1
+
+    .line 30
+    :goto_2
+    if-nez v3, :cond_4
+
+    .line 31
+    .line 32
+    goto :goto_3
+
+    .line 33
+    :cond_4
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->poll()Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v3
+
+    .line 37
+    check-cast v3, Ljava/lang/Runnable;
+
+    .line 38
+    .line 39
+    if-eqz v3, :cond_1
+
+    .line 40
+    .line 41
+    invoke-interface {v3}, Ljava/lang/Runnable;->run()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 42
+    .line 43
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :catchall_0
+    move-exception v0
+
+    .line 46
+    goto :goto_4
+
+    .line 47
+    :cond_5
+    :goto_3
+    iput-boolean v2, p0, Landroidx/lifecycle/k;->c:Z
+
+    .line 48
+    .line 49
     return-void
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 50
+    :goto_4
+    iput-boolean v2, p0, Landroidx/lifecycle/k;->c:Z
+
+    .line 51
+    .line 52
+    throw v0
 .end method

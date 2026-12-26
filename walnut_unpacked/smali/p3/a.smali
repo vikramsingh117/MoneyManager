@@ -1,30 +1,11 @@
-.class public abstract Lp3/a;
-.super Lp3/d;
-.source "AppGlideModule.java"
-
-# interfaces
-.implements Lp3/b;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Lp3/d;-><init>()V
-
-    return-void
-.end method
+.class public interface abstract Lp3/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public a()V
-    .locals 0
-
-    return-void
+.method public abstract a(F)F
 .end method
 
-.method public c()V
-    .locals 0
-
-    return-void
+.method public abstract b(F)F
 .end method

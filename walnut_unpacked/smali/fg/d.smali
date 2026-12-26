@@ -1,1065 +1,241 @@
 .class public final Lfg/d;
-.super Ljavax/net/ssl/HttpsURLConnection;
-.source "InstrHttpsURLConnection.java"
+.super Lxq/t1;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public final a:Lfg/e;
+.field public final h:Lcg/c;
 
-.field public final b:Ljavax/net/ssl/HttpsURLConnection;
+.field public final i:Ljava/lang/Boolean;
 
 
 # direct methods
-.method public constructor <init>(Ljavax/net/ssl/HttpsURLConnection;Lcom/google/firebase/perf/util/Timer;Ldg/b;)V
+.method public constructor <init>(Lcg/c;Ljava/lang/Boolean;)V
     .locals 1
 
     .line 1
-    invoke-virtual {p1}, Ljava/net/URLConnection;->getURL()Ljava/net/URL;
-
-    move-result-object v0
-
-    invoke-direct {p0, v0}, Ljavax/net/ssl/HttpsURLConnection;-><init>(Ljava/net/URL;)V
+    const-string v0, "account"
 
     .line 2
-    iput-object p1, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
     .line 3
-    new-instance v0, Lfg/e;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v0, p1, p2, p3}, Lfg/e;-><init>(Ljava/net/HttpURLConnection;Lcom/google/firebase/perf/util/Timer;Ldg/b;)V
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, Lfg/d;->a:Lfg/e;
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Lfg/d;->h:Lcg/c;
 
+    .line 10
+    .line 11
+    iput-object p2, p0, Lfg/d;->i:Ljava/lang/Boolean;
+
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1, p2}, Ljava/net/URLConnection;->addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final connect()V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->a()V
-
-    return-void
-.end method
-
-.method public final disconnect()V
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->b()V
-
-    return-void
-.end method
-
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0, p1}, Lfg/e;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    return p1
-.end method
-
-.method public final getAllowUserInteraction()Z
-    .locals 1
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
+    const/4 v0, 0x1
 
     .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getAllowUserInteraction()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getCipherSuite()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getCipherSuite()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getConnectTimeout()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getConnectTimeout()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getContent()Ljava/lang/Object;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->c()Ljava/lang/Object;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getContent([Ljava/lang/Class;)Ljava/lang/Object;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    .line 2
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0, p1}, Lfg/e;->d([Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final getContentEncoding()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
+    if-ne p0, p1, :cond_0
 
     .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getContentEncoding()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getContentLength()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getContentLength()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getContentLengthLong()J
-    .locals 2
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->e()J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method public final getContentType()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getContentType()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getDate()J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getDate()J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method public final getDefaultUseCaches()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getDefaultUseCaches()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getDoInput()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getDoInput()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getDoOutput()Z
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->f()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getErrorStream()Ljava/io/InputStream;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->g()Ljava/io/InputStream;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getExpiration()J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getExpiration()J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method public final getHeaderField(I)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getHeaderField(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final getHeaderField(Ljava/lang/String;)Ljava/lang/String;
-    .locals 1
-
     .line 4
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
+    return v0
 
     .line 5
-    invoke-virtual {v0}, Lfg/e;->o()V
+    :cond_0
+    instance-of v1, p1, Lfg/d;
 
     .line 6
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
+    .line 7
+    const/4 v2, 0x0
 
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
+    .line 8
+    if-nez v1, :cond_1
 
-    move-result-object p1
+    .line 9
+    .line 10
+    return v2
 
-    return-object p1
-.end method
+    .line 11
+    :cond_1
+    check-cast p1, Lfg/d;
 
-.method public final getHeaderFieldDate(Ljava/lang/String;J)J
-    .locals 1
+    .line 12
+    .line 13
+    iget-object v1, p0, Lfg/d;->h:Lcg/c;
 
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
+    .line 14
+    .line 15
+    iget-object v3, p1, Lfg/d;->h:Lcg/c;
 
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
 
-    invoke-virtual {v0, p1, p2, p3}, Ljava/net/HttpURLConnection;->getHeaderFieldDate(Ljava/lang/String;J)J
+    .line 21
+    if-nez v1, :cond_2
 
-    move-result-wide p1
+    .line 22
+    .line 23
+    return v2
 
-    return-wide p1
-.end method
+    .line 24
+    :cond_2
+    iget-object v1, p0, Lfg/d;->i:Ljava/lang/Boolean;
 
-.method public final getHeaderFieldInt(Ljava/lang/String;I)I
-    .locals 1
+    .line 25
+    .line 26
+    iget-object p1, p1, Lfg/d;->i:Ljava/lang/Boolean;
 
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
+    .line 27
+    .line 28
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/Intrinsics;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1, p2}, Ljava/net/URLConnection;->getHeaderFieldInt(Ljava/lang/String;I)I
-
+    .line 29
+    .line 30
+    .line 31
     move-result p1
 
-    return p1
-.end method
-
-.method public final getHeaderFieldKey(I)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getHeaderFieldKey(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final getHeaderFieldLong(Ljava/lang/String;J)J
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0, p1, p2, p3}, Lfg/e;->h(Ljava/lang/String;J)J
-
-    move-result-wide p1
-
-    return-wide p1
-.end method
-
-.method public final getHeaderFields()Ljava/util/Map;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;>;"
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getHeaderFields()Ljava/util/Map;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getHostnameVerifier()Ljavax/net/ssl/HostnameVerifier;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getHostnameVerifier()Ljavax/net/ssl/HostnameVerifier;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getIfModifiedSince()J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getIfModifiedSince()J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method public final getInputStream()Ljava/io/InputStream;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->i()Ljava/io/InputStream;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getInstanceFollowRedirects()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getInstanceFollowRedirects()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getLastModified()J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    invoke-virtual {v0}, Lfg/e;->o()V
-
-    .line 3
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getLastModified()J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method public final getLocalCertificates()[Ljava/security/cert/Certificate;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getLocalCertificates()[Ljava/security/cert/Certificate;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getLocalPrincipal()Ljava/security/Principal;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getLocalPrincipal()Ljava/security/Principal;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getOutputStream()Ljava/io/OutputStream;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->j()Ljava/io/OutputStream;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getPeerPrincipal()Ljava/security/Principal;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljavax/net/ssl/SSLPeerUnverifiedException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getPeerPrincipal()Ljava/security/Principal;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getPermission()Ljava/security/Permission;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->k()Ljava/security/Permission;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getReadTimeout()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getReadTimeout()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getRequestMethod()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->l()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getRequestProperties()Ljava/util/Map;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;>;"
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getRequestProperties()Ljava/util/Map;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getRequestProperty(Ljava/lang/String;)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->getRequestProperty(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final getResponseCode()I
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->m()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final getResponseMessage()Ljava/lang/String;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->n()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getSSLSocketFactory()Ljavax/net/ssl/SSLSocketFactory;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getSSLSocketFactory()Ljavax/net/ssl/SSLSocketFactory;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getServerCertificates()[Ljava/security/cert/Certificate;
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljavax/net/ssl/SSLPeerUnverifiedException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0}, Ljavax/net/ssl/HttpsURLConnection;->getServerCertificates()[Ljava/security/cert/Certificate;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getURL()Ljava/net/URL;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getURL()Ljava/net/URL;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final getUseCaches()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0}, Ljava/net/URLConnection;->getUseCaches()Z
-
-    move-result v0
-
+    .line 32
+    if-nez p1, :cond_3
+
+    .line 33
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
     return v0
 .end method
 
 .method public final hashCode()I
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->hashCode()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public final setAllowUserInteraction(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setAllowUserInteraction(Z)V
-
-    return-void
-.end method
-
-.method public final setChunkedStreamingMode(I)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setChunkedStreamingMode(I)V
-
-    return-void
-.end method
-
-.method public final setConnectTimeout(I)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setConnectTimeout(I)V
-
-    return-void
-.end method
-
-.method public final setDefaultUseCaches(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setDefaultUseCaches(Z)V
-
-    return-void
-.end method
-
-.method public final setDoInput(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setDoInput(Z)V
-
-    return-void
-.end method
-
-.method public final setDoOutput(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setDoOutput(Z)V
-
-    return-void
-.end method
-
-.method public final setFixedLengthStreamingMode(I)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setFixedLengthStreamingMode(I)V
-
-    return-void
-.end method
-
-.method public final setFixedLengthStreamingMode(J)V
-    .locals 1
-
-    .line 3
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 4
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1, p2}, Ljava/net/HttpURLConnection;->setFixedLengthStreamingMode(J)V
-
-    return-void
-.end method
-
-.method public final setHostnameVerifier(Ljavax/net/ssl/HostnameVerifier;)V
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0, p1}, Ljavax/net/ssl/HttpsURLConnection;->setHostnameVerifier(Ljavax/net/ssl/HostnameVerifier;)V
-
-    return-void
-.end method
-
-.method public final setIfModifiedSince(J)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1, p2}, Ljava/net/URLConnection;->setIfModifiedSince(J)V
-
-    return-void
-.end method
-
-.method public final setInstanceFollowRedirects(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
-
-    return-void
-.end method
-
-.method public final setReadTimeout(I)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setReadTimeout(I)V
-
-    return-void
-.end method
-
-.method public final setRequestMethod(Ljava/lang/String;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/net/ProtocolException;
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v1, "User-Agent"
+    iget-object v0, p0, Lfg/d;->h:Lcg/c;
 
     .line 2
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
     .line 3
-    iget-object v1, v0, Lfg/e;->b:Ldg/b;
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
-    iput-object p2, v1, Ldg/b;->u:Ljava/lang/String;
-
     .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lfg/d;->i:Ljava/lang/Boolean;
+
+    .line 10
+    .line 11
+    if-nez v1, :cond_0
+
+    .line 12
+    .line 13
+    const/4 v1, 0x0
+
+    .line 14
+    goto :goto_0
+
+    .line 15
     :cond_0
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
 
-    invoke-virtual {v0, p1, p2}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
 
-    return-void
-.end method
+    .line 19
+    :goto_0
+    add-int/2addr v0, v1
 
-.method public final setSSLSocketFactory(Ljavax/net/ssl/SSLSocketFactory;)V
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->b:Ljavax/net/ssl/HttpsURLConnection;
-
-    invoke-virtual {v0, p1}, Ljavax/net/ssl/HttpsURLConnection;->setSSLSocketFactory(Ljavax/net/ssl/SSLSocketFactory;)V
-
-    return-void
-.end method
-
-.method public final setUseCaches(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
-
-    invoke-virtual {v0, p1}, Ljava/net/URLConnection;->setUseCaches(Z)V
-
-    return-void
+    .line 20
+    return v0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 1
-
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
-
-    invoke-virtual {v0}, Lfg/e;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public final usingProxy()Z
-    .locals 1
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lfg/d;->a:Lfg/e;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
-    iget-object v0, v0, Lfg/e;->a:Ljava/net/HttpURLConnection;
+    .line 3
+    const-string v1, "AccountClicked(account="
 
-    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->usingProxy()Z
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result v0
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lfg/d;->h:Lcg/c;
 
-    return v0
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", fromHome="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Lfg/d;->i:Ljava/lang/Boolean;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const/16 v1, 0x29
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    return-object v0
 .end method

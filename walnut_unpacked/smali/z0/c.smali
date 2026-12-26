@@ -1,78 +1,74 @@
-.class public final Lz0/c;
-.super Lvi/c;
-.source "AsyncPagingDataDiffer.kt"
+.class public abstract Lz0/c;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation runtime Lvi/e;
-    c = "androidx.paging.AsyncPagingDataDiffer$differBase$1"
-    f = "AsyncPagingDataDiffer.kt"
-    l = {
-        0x63
-    }
-    m = "presentNewList"
-.end annotation
+# static fields
+.field public static final a:Ljava/lang/String;
 
-
-# instance fields
-.field public synthetic p:Ljava/lang/Object;
-
-.field public q:I
-
-.field public final synthetic r:Lz0/e;
-
-.field public s:Lz0/e;
-
-.field public t:Lz0/n0;
-
-.field public u:Lz0/n0;
-
-.field public v:Laj/a;
-
-.field public w:I
+.field public static final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lz0/e;Lti/d;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    iput-object p1, p0, Lz0/c;->r:Lz0/e;
+    .line 1
+    const/16 v0, 0xa
 
-    invoke-direct {p0, p2}, Lvi/c;-><init>(Lti/d;)V
+    .line 2
+    .line 3
+    const-string v1, "H"
 
+    .line 4
+    .line 5
+    invoke-static {v0, v1}, Lkotlin/text/p;->l(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    sput-object v1, Lz0/c;->a:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    sput-object v0, Lz0/c;->b:Ljava/lang/String;
+
+    .line 30
+    .line 31
     return-void
-.end method
-
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
-
-    iput-object p1, p0, Lz0/c;->p:Ljava/lang/Object;
-
-    iget p1, p0, Lz0/c;->q:I
-
-    const/high16 v0, -0x80000000
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, Lz0/c;->q:I
-
-    iget-object v0, p0, Lz0/c;->r:Lz0/e;
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    move-object v5, p0
-
-    invoke-virtual/range {v0 .. v5}, Lz0/e;->c(Lz0/n0;Lz0/n0;ILaj/a;Lti/d;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    return-object p1
 .end method

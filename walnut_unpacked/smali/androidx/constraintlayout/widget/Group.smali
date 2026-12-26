@@ -1,57 +1,72 @@
 .class public Landroidx/constraintlayout/widget/Group;
-.super Landroidx/constraintlayout/widget/b;
-.source "Group.java"
+.super Lf4/b;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Landroidx/constraintlayout/widget/b;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .line 1
+    invoke-direct {p0, p1, p2}, Lf4/b;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+.method public final f(Landroidx/constraintlayout/widget/ConstraintLayout;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Landroidx/constraintlayout/widget/b;->g(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    .line 1
+    invoke-virtual {p0, p1}, Lf4/b;->e(Landroidx/constraintlayout/widget/ConstraintLayout;)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
-.method public final j(Landroid/util/AttributeSet;)V
-    .locals 0
-
-    invoke-super {p0, p1}, Landroidx/constraintlayout/widget/b;->j(Landroid/util/AttributeSet;)V
-
-    return-void
-.end method
-
-.method public final l()V
+.method public final j()V
     .locals 3
 
     .line 1
     invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
-    check-cast v0, Landroidx/constraintlayout/widget/ConstraintLayout$a;
+    .line 5
+    check-cast v0, Lf4/d;
 
-    .line 2
-    iget-object v1, v0, Landroidx/constraintlayout/widget/ConstraintLayout$a;->q0:Lo/d;
+    .line 6
+    .line 7
+    iget-object v1, v0, Lf4/d;->p0:Lc4/d;
 
+    .line 8
+    .line 9
     const/4 v2, 0x0
 
-    invoke-virtual {v1, v2}, Lo/d;->Q(I)V
+    .line 10
+    invoke-virtual {v1, v2}, Lc4/d;->S(I)V
 
-    .line 3
-    iget-object v0, v0, Landroidx/constraintlayout/widget/ConstraintLayout$a;->q0:Lo/d;
+    .line 11
+    .line 12
+    .line 13
+    iget-object v0, v0, Lf4/d;->p0:Lc4/d;
 
-    invoke-virtual {v0, v2}, Lo/d;->L(I)V
+    .line 14
+    .line 15
+    invoke-virtual {v0, v2}, Lc4/d;->N(I)V
 
+    .line 16
+    .line 17
+    .line 18
     return-void
 .end method
 
@@ -59,11 +74,16 @@
     .locals 0
 
     .line 1
-    invoke-super {p0}, Landroidx/constraintlayout/widget/b;->onAttachedToWindow()V
+    invoke-super {p0}, Lf4/b;->onAttachedToWindow()V
 
     .line 2
-    invoke-virtual {p0}, Landroidx/constraintlayout/widget/b;->f()V
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lf4/b;->d()V
 
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method
 
@@ -74,8 +94,13 @@
     invoke-super {p0, p1}, Landroid/view/View;->setElevation(F)V
 
     .line 2
-    invoke-virtual {p0}, Landroidx/constraintlayout/widget/b;->f()V
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lf4/b;->d()V
 
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method
 
@@ -86,7 +111,12 @@
     invoke-super {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     .line 2
-    invoke-virtual {p0}, Landroidx/constraintlayout/widget/b;->f()V
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lf4/b;->d()V
 
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method

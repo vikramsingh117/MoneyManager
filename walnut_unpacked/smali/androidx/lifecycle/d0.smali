@@ -1,13 +1,13 @@
-.class public Landroidx/lifecycle/d0;
+.class public abstract Landroidx/lifecycle/d0;
 .super Landroid/app/Service;
-.source "LifecycleService.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
-.implements Landroidx/lifecycle/y;
+.implements Landroidx/lifecycle/a0;
 
 
 # instance fields
-.field public final p:Landroidx/lifecycle/v0;
+.field public final d:Lw7/m;
 
 
 # direct methods
@@ -18,42 +18,60 @@
     invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
     .line 2
-    new-instance v0, Landroidx/lifecycle/v0;
+    .line 3
+    .line 4
+    new-instance v0, Lw7/m;
 
-    invoke-direct {v0, p0}, Landroidx/lifecycle/v0;-><init>(Landroidx/lifecycle/y;)V
+    .line 5
+    .line 6
+    invoke-direct {v0, p0}, Lw7/m;-><init>(Landroidx/lifecycle/d0;)V
 
-    iput-object v0, p0, Landroidx/lifecycle/d0;->p:Landroidx/lifecycle/v0;
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroidx/lifecycle/d0;->d:Lw7/m;
 
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()Landroidx/lifecycle/q;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Landroidx/lifecycle/d0;->p:Landroidx/lifecycle/v0;
-
-    .line 2
-    iget-object v0, v0, Landroidx/lifecycle/v0;->a:Landroidx/lifecycle/b0;
-
-    return-object v0
-.end method
-
 .method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
     .locals 1
 
     .line 1
-    iget-object p1, p0, Landroidx/lifecycle/d0;->p:Landroidx/lifecycle/v0;
+    const-string v0, "intent"
 
     .line 2
-    sget-object v0, Landroidx/lifecycle/q$b;->ON_START:Landroidx/lifecycle/q$b;
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Landroidx/lifecycle/v0;->a(Landroidx/lifecycle/q$b;)V
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Landroidx/lifecycle/d0;->d:Lw7/m;
 
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    sget-object v0, Landroidx/lifecycle/r;->ON_START:Landroidx/lifecycle/r;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, v0}, Lw7/m;->D(Landroidx/lifecycle/r;)V
+
+    .line 14
+    .line 15
+    .line 16
     const/4 p1, 0x0
 
+    .line 17
     return-object p1
 .end method
 
@@ -61,16 +79,29 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/d0;->p:Landroidx/lifecycle/v0;
+    iget-object v0, p0, Landroidx/lifecycle/d0;->d:Lw7/m;
 
     .line 2
-    sget-object v1, Landroidx/lifecycle/q$b;->ON_CREATE:Landroidx/lifecycle/q$b;
-
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/v0;->a(Landroidx/lifecycle/q$b;)V
-
     .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v1, Landroidx/lifecycle/r;->ON_CREATE:Landroidx/lifecycle/r;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Lw7/m;->D(Landroidx/lifecycle/r;)V
+
+    .line 9
+    .line 10
+    .line 11
     invoke-super {p0}, Landroid/app/Service;->onCreate()V
 
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
@@ -78,21 +109,38 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/d0;->p:Landroidx/lifecycle/v0;
+    iget-object v0, p0, Landroidx/lifecycle/d0;->d:Lw7/m;
 
     .line 2
-    sget-object v1, Landroidx/lifecycle/q$b;->ON_STOP:Landroidx/lifecycle/q$b;
-
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/v0;->a(Landroidx/lifecycle/q$b;)V
-
     .line 3
-    sget-object v1, Landroidx/lifecycle/q$b;->ON_DESTROY:Landroidx/lifecycle/q$b;
-
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/v0;->a(Landroidx/lifecycle/q$b;)V
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
+    .line 5
+    .line 6
+    sget-object v1, Landroidx/lifecycle/r;->ON_STOP:Landroidx/lifecycle/r;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Lw7/m;->D(Landroidx/lifecycle/r;)V
+
+    .line 9
+    .line 10
+    .line 11
+    sget-object v1, Landroidx/lifecycle/r;->ON_DESTROY:Landroidx/lifecycle/r;
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Lw7/m;->D(Landroidx/lifecycle/r;)V
+
+    .line 14
+    .line 15
+    .line 16
     invoke-super {p0}, Landroid/app/Service;->onDestroy()V
 
+    .line 17
+    .line 18
+    .line 19
     return-void
 .end method
 
@@ -100,25 +148,47 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/d0;->p:Landroidx/lifecycle/v0;
+    iget-object v0, p0, Landroidx/lifecycle/d0;->d:Lw7/m;
 
     .line 2
-    sget-object v1, Landroidx/lifecycle/q$b;->ON_START:Landroidx/lifecycle/q$b;
-
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/v0;->a(Landroidx/lifecycle/q$b;)V
-
     .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v1, Landroidx/lifecycle/r;->ON_START:Landroidx/lifecycle/r;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Lw7/m;->D(Landroidx/lifecycle/r;)V
+
+    .line 9
+    .line 10
+    .line 11
     invoke-super {p0, p1, p2}, Landroid/app/Service;->onStart(Landroid/content/Intent;I)V
 
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
-.method public onStartCommand(Landroid/content/Intent;II)I
-    .locals 0
+.method public final s()Lan/y1;
+    .locals 1
 
-    invoke-super {p0, p1, p2, p3}, Landroid/app/Service;->onStartCommand(Landroid/content/Intent;II)I
+    .line 1
+    iget-object v0, p0, Landroidx/lifecycle/d0;->d:Lw7/m;
 
-    move-result p1
+    .line 2
+    .line 3
+    iget-object v0, v0, Lw7/m;->e:Ljava/lang/Object;
 
-    return p1
+    .line 4
+    .line 5
+    check-cast v0, Landroidx/lifecycle/c0;
+
+    .line 6
+    .line 7
+    return-object v0
 .end method

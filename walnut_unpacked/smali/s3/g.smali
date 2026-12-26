@@ -1,111 +1,131 @@
-.class public abstract Ls3/g;
-.super Ls3/a;
-.source "SimpleTarget.java"
+.class public final Ls3/g;
+.super Lou/l;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<Z:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ls3/a<",
-        "TZ;>;"
-    }
-.end annotation
-
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
 
 
 # instance fields
-.field public final q:I
+.field public final synthetic d:Ls3/p;
 
-.field public final r:I
+.field public final synthetic e:Lkotlin/jvm/functions/Function0;
+
+.field public final synthetic i:Ls3/q;
+
+.field public final synthetic v:Lm1/c;
+
+.field public final synthetic w:I
+
+.field public final synthetic x:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Ls3/p;Lkotlin/jvm/functions/Function0;Ls3/q;Lm1/c;II)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ls3/a;-><init>()V
-
-    const/16 v0, 0x258
+    iput-object p1, p0, Ls3/g;->d:Ls3/p;
 
     .line 2
-    iput v0, p0, Ls3/g;->q:I
-
-    const/16 v0, 0x190
-
     .line 3
-    iput v0, p0, Ls3/g;->r:I
+    iput-object p2, p0, Ls3/g;->e:Lkotlin/jvm/functions/Function0;
 
+    .line 4
+    .line 5
+    iput-object p3, p0, Ls3/g;->i:Ls3/q;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Ls3/g;->v:Lm1/c;
+
+    .line 8
+    .line 9
+    iput p5, p0, Ls3/g;->w:I
+
+    .line 10
+    .line 11
+    iput p6, p0, Ls3/g;->x:I
+
+    .line 12
+    .line 13
+    const/4 p1, 0x2
+
+    .line 14
+    invoke-direct {p0, p1}, Lou/l;-><init>(I)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final c(Ls3/h;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final f(Ls3/h;)V
-    .locals 3
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    iget v0, p0, Ls3/g;->q:I
-
-    iget v1, p0, Ls3/g;->r:I
-
-    invoke-static {v0, v1}, Lv3/j;->j(II)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
+    move-object v4, p1
 
     .line 2
-    iget v0, p0, Ls3/g;->q:I
-
-    iget v1, p0, Ls3/g;->r:I
-
-    invoke-interface {p1, v0, v1}, Ls3/h;->c(II)V
-
-    return-void
+    check-cast v4, Le1/p;
 
     .line 3
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const-string v0, "Width and height must both be > 0 or Target#SIZE_ORIGINAL, but given width: "
-
     .line 4
-    invoke-static {v0}, Landroid/support/v4/media/c;->c(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
+    check-cast p2, Ljava/lang/Number;
 
     .line 5
-    iget v1, p0, Ls3/g;->q:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, " and height: "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v1, p0, Ls3/g;->r:I
-
-    const-string v2, ", either provide dimensions in the constructor or call override()"
-
     .line 6
-    invoke-static {v0, v1, v2}, Lmg/g;->b(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
     .line 7
-    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 8
+    .line 9
+    iget p1, p0, Ls3/g;->w:I
 
-    throw p1
+    .line 10
+    .line 11
+    or-int/lit8 p1, p1, 0x1
+
+    .line 12
+    .line 13
+    invoke-static {p1}, Le1/b;->u(I)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v5
+
+    .line 17
+    iget v6, p0, Ls3/g;->x:I
+
+    .line 18
+    .line 19
+    iget-object v0, p0, Ls3/g;->d:Ls3/p;
+
+    .line 20
+    .line 21
+    iget-object v1, p0, Ls3/g;->e:Lkotlin/jvm/functions/Function0;
+
+    .line 22
+    .line 23
+    iget-object v2, p0, Ls3/g;->i:Ls3/q;
+
+    .line 24
+    .line 25
+    iget-object v3, p0, Ls3/g;->v:Lm1/c;
+
+    .line 26
+    .line 27
+    invoke-static/range {v0 .. v6}, Ls3/i;->a(Ls3/p;Lkotlin/jvm/functions/Function0;Ls3/q;Lm1/c;Le1/p;II)V
+
+    .line 28
+    .line 29
+    .line 30
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    .line 31
+    .line 32
+    return-object p1
 .end method

@@ -6,11 +6,13 @@ imported_reports/
 walnut_unpacked/build/
 walnut_unpacked/dist/
 
-# Build & signing outputs
+# Build & signing outputs / source APKs
+walnut_merged.apk
 walnut_rebuilt.apk
 walnut_signed/
 custom_build/
 *.apk
+*.apkm
 *.idsig
 
 # OS / IDE junk

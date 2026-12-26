@@ -1,47 +1,31 @@
 .class public Lcom/clevertap/android/sdk/gif/GifImageView;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "GifImageView.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lcom/clevertap/android/sdk/gif/GifImageView$c;,
-        Lcom/clevertap/android/sdk/gif/GifImageView$d;,
-        Lcom/clevertap/android/sdk/gif/GifImageView$e;
-    }
-.end annotation
-
-
 # instance fields
 .field public A:Z
 
-.field public B:Landroid/graphics/Bitmap;
+.field public B:Z
 
-.field public final C:Lcom/clevertap/android/sdk/gif/GifImageView$a;
+.field public C:Landroid/graphics/Bitmap;
 
-.field public final D:Lcom/clevertap/android/sdk/gif/GifImageView$b;
+.field public final D:Lmb/d;
 
-.field public r:Z
+.field public final E:Lmb/d;
 
-.field public s:Lcom/clevertap/android/sdk/gif/GifImageView$c;
+.field public v:Z
 
-.field public t:Lcom/clevertap/android/sdk/gif/GifImageView$d;
+.field public w:Ljava/lang/Thread;
 
-.field public u:Ljava/lang/Thread;
+.field public x:J
 
-.field public v:Lcom/clevertap/android/sdk/gif/GifImageView$e;
+.field public y:Lmb/a;
 
-.field public w:J
-
-.field public x:Ld4/a;
-
-.field public final y:Landroid/os/Handler;
-
-.field public z:Z
+.field public final z:Landroid/os/Handler;
 
 
 # direct methods
@@ -51,89 +35,131 @@
     .line 1
     invoke-direct {p0, p1, p2}, Landroidx/appcompat/widget/AppCompatImageView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    const/4 p1, 0x0
-
     .line 2
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->s:Lcom/clevertap/android/sdk/gif/GifImageView$c;
-
     .line 3
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->t:Lcom/clevertap/android/sdk/gif/GifImageView$d;
-
     .line 4
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Lcom/clevertap/android/sdk/gif/GifImageView$e;
-
     const-wide/16 p1, -0x1
 
     .line 5
-    iput-wide p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:J
-
     .line 6
-    new-instance p1, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Landroid/os/Handler;
+    iput-wide p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:J
 
     .line 7
-    new-instance p1, Lcom/clevertap/android/sdk/gif/GifImageView$a;
-
-    invoke-direct {p1, p0}, Lcom/clevertap/android/sdk/gif/GifImageView$a;-><init>(Lcom/clevertap/android/sdk/gif/GifImageView;)V
-
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->C:Lcom/clevertap/android/sdk/gif/GifImageView$a;
-
     .line 8
-    new-instance p1, Lcom/clevertap/android/sdk/gif/GifImageView$b;
+    new-instance p1, Landroid/os/Handler;
 
-    invoke-direct {p1, p0}, Lcom/clevertap/android/sdk/gif/GifImageView$b;-><init>(Lcom/clevertap/android/sdk/gif/GifImageView;)V
+    .line 9
+    .line 10
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->D:Lcom/clevertap/android/sdk/gif/GifImageView$b;
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p2
 
+    .line 14
+    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Landroid/os/Handler;
+
+    .line 18
+    .line 19
+    new-instance p1, Lmb/d;
+
+    .line 20
+    .line 21
+    const/4 p2, 0x0
+
+    .line 22
+    invoke-direct {p1, p0, p2}, Lmb/d;-><init>(Lcom/clevertap/android/sdk/gif/GifImageView;I)V
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->D:Lmb/d;
+
+    .line 26
+    .line 27
+    new-instance p1, Lmb/d;
+
+    .line 28
+    .line 29
+    const/4 p2, 0x1
+
+    .line 30
+    invoke-direct {p1, p0, p2}, Lmb/d;-><init>(Lcom/clevertap/android/sdk/gif/GifImageView;I)V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->E:Lmb/d;
+
+    .line 34
+    .line 35
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()V
+.method public final a()V
     .locals 2
 
-    const/4 v0, 0x0
-
     .line 1
-    iput-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Z
-
-    const/4 v1, 0x1
+    const/4 v0, 0x0
 
     .line 2
-    iput-boolean v1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
+    iput-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
 
     .line 3
-    iput-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
-
     .line 4
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->u:Ljava/lang/Thread;
-
-    if-eqz v0, :cond_0
+    const/4 v1, 0x1
 
     .line 5
-    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
-
-    const/4 v0, 0x0
+    iput-boolean v1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->B:Z
 
     .line 6
-    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->u:Ljava/lang/Thread;
-
     .line 7
+    iput-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:Ljava/lang/Thread;
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
+
+    .line 14
+    .line 15
+    .line 16
+    const/4 v0, 0x0
+
+    .line 17
+    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:Ljava/lang/Thread;
+
+    .line 18
+    .line 19
     :cond_0
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Landroid/os/Handler;
 
-    iget-object v1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->C:Lcom/clevertap/android/sdk/gif/GifImageView$a;
+    .line 20
+    .line 21
+    iget-object v1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->D:Lmb/d;
 
+    .line 22
+    .line 23
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
+    .line 24
+    .line 25
+    .line 26
     return-void
 .end method
 
@@ -141,44 +167,58 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
-
-    if-nez v0, :cond_0
-
-    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Z
-
-    if-eqz v0, :cond_1
-
-    :cond_0
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->u:Ljava/lang/Thread;
-
-    if-nez v0, :cond_1
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v0, 0x0
-
-    :goto_0
-    if-eqz v0, :cond_2
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
 
     .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_1
+
+    .line 8
+    .line 9
+    :cond_0
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_1
+
+    .line 12
+    .line 13
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:Ljava/lang/Thread;
+
+    .line 14
+    .line 15
+    if-nez v0, :cond_1
+
+    .line 16
+    .line 17
     new-instance v0, Ljava/lang/Thread;
 
+    .line 18
+    .line 19
     invoke-direct {v0, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->u:Ljava/lang/Thread;
+    .line 20
+    .line 21
+    .line 22
+    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:Ljava/lang/Thread;
 
-    .line 3
+    .line 23
+    .line 24
     invoke-virtual {v0}, Ljava/lang/Thread;->start()V
 
-    :cond_2
+    .line 25
+    .line 26
+    .line 27
+    :cond_1
     return-void
 .end method
 
@@ -186,21 +226,29 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
     .line 2
-    iget-object v0, v0, Ld4/a;->g:Ld4/c;
+    .line 3
+    iget-object v0, v0, Lmb/a;->g:Lmb/c;
 
-    iget v0, v0, Ld4/c;->d:I
+    .line 4
+    .line 5
+    iget v0, v0, Lmb/c;->d:I
 
+    .line 6
+    .line 7
     return v0
 .end method
 
 .method public getFramesDisplayDuration()J
     .locals 2
 
-    iget-wide v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:J
+    .line 1
+    iget-wide v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:J
 
+    .line 2
+    .line 3
     return-wide v0
 .end method
 
@@ -208,13 +256,18 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
     .line 2
-    iget-object v0, v0, Ld4/a;->g:Ld4/c;
+    .line 3
+    iget-object v0, v0, Lmb/a;->g:Lmb/c;
 
-    iget v0, v0, Ld4/c;->i:I
+    .line 4
+    .line 5
+    iget v0, v0, Lmb/c;->i:I
 
+    .line 6
+    .line 7
     return v0
 .end method
 
@@ -222,29 +275,38 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
     .line 2
-    iget-object v0, v0, Ld4/a;->g:Ld4/c;
+    .line 3
+    iget-object v0, v0, Lmb/a;->g:Lmb/c;
 
-    iget v0, v0, Ld4/c;->l:I
+    .line 4
+    .line 5
+    iget v0, v0, Lmb/c;->l:I
 
+    .line 6
+    .line 7
     return v0
 .end method
 
-.method public getOnAnimationStop()Lcom/clevertap/android/sdk/gif/GifImageView$d;
+.method public getOnAnimationStop()Lmb/f;
     .locals 1
 
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->t:Lcom/clevertap/android/sdk/gif/GifImageView$d;
+    .line 1
+    const/4 v0, 0x0
 
+    .line 2
     return-object v0
 .end method
 
-.method public getOnFrameAvailable()Lcom/clevertap/android/sdk/gif/GifImageView$e;
+.method public getOnFrameAvailable()Lmb/g;
     .locals 1
 
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Lcom/clevertap/android/sdk/gif/GifImageView$e;
+    .line 1
+    const/4 v0, 0x0
 
+    .line 2
     return-object v0
 .end method
 
@@ -252,402 +314,527 @@
     .locals 0
 
     .line 1
-    invoke-super {p0}, Landroid/widget/ImageView;->onDetachedFromWindow()V
+    invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
     .line 2
-    invoke-virtual {p0}, Lcom/clevertap/android/sdk/gif/GifImageView;->c()V
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lcom/clevertap/android/sdk/gif/GifImageView;->a()V
 
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method
 
 .method public final run()V
-    .locals 10
+    .locals 11
 
     .line 1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->s:Lcom/clevertap/android/sdk/gif/GifImageView$c;
-
-    if-eqz v0, :cond_0
+    :cond_0
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
 
     .line 2
-    invoke-interface {v0}, Lcom/clevertap/android/sdk/gif/GifImageView$c;->b()V
-
     .line 3
-    :cond_0
-    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
-
-    if-nez v0, :cond_1
-
-    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Z
-
-    if-nez v0, :cond_1
-
-    goto/16 :goto_7
+    iget-object v1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Landroid/os/Handler;
 
     .line 4
-    :cond_1
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
-
     .line 5
-    iget-object v1, v0, Ld4/a;->g:Ld4/c;
-
-    iget v2, v1, Ld4/c;->d:I
-
-    const/4 v3, 0x1
-
-    const/4 v4, 0x0
-
-    const/4 v5, -0x1
-
-    if-gtz v2, :cond_2
-
-    goto :goto_0
+    if-nez v0, :cond_1
 
     .line 6
-    :cond_2
-    iget v6, v0, Ld4/a;->f:I
-
-    add-int/lit8 v7, v2, -0x1
-
-    if-ne v6, v7, :cond_3
-
     .line 7
-    iget v7, v0, Ld4/a;->i:I
-
-    add-int/2addr v7, v3
-
-    iput v7, v0, Ld4/a;->i:I
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
 
     .line 8
-    :cond_3
-    iget v1, v1, Ld4/c;->j:I
+    .line 9
+    if-nez v0, :cond_1
 
-    if-eq v1, v5, :cond_4
+    .line 10
+    .line 11
+    goto/16 :goto_7
 
-    iget v7, v0, Ld4/a;->i:I
+    .line 12
+    .line 13
+    :cond_1
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
-    if-le v7, v1, :cond_4
+    .line 14
+    .line 15
+    iget-object v2, v0, Lmb/a;->g:Lmb/c;
 
+    .line 16
+    .line 17
+    iget v3, v2, Lmb/c;->d:I
+
+    .line 18
+    .line 19
+    const/4 v4, -0x1
+
+    .line 20
+    const/4 v5, 0x0
+
+    .line 21
+    if-gtz v3, :cond_2
+
+    .line 22
+    .line 23
     :goto_0
-    const/4 v3, 0x0
+    move v8, v5
 
+    .line 24
     goto :goto_1
 
+    .line 25
+    :cond_2
+    iget v6, v0, Lmb/a;->f:I
+
+    .line 26
+    .line 27
+    add-int/lit8 v7, v3, -0x1
+
+    .line 28
+    .line 29
+    const/4 v8, 0x1
+
+    .line 30
+    if-ne v6, v7, :cond_3
+
+    .line 31
+    .line 32
+    iget v7, v0, Lmb/a;->i:I
+
+    .line 33
+    .line 34
+    add-int/2addr v7, v8
+
+    .line 35
+    iput v7, v0, Lmb/a;->i:I
+
+    .line 36
+    .line 37
+    :cond_3
+    iget v2, v2, Lmb/c;->j:I
+
+    .line 38
+    .line 39
+    if-eq v2, v4, :cond_4
+
+    .line 40
+    .line 41
+    iget v7, v0, Lmb/a;->i:I
+
+    .line 42
+    .line 43
+    if-le v7, v2, :cond_4
+
+    .line 44
+    .line 45
+    goto :goto_0
+
+    .line 46
     :cond_4
     add-int/lit8 v6, v6, 0x1
 
-    .line 9
-    rem-int/2addr v6, v2
+    .line 47
+    .line 48
+    rem-int/2addr v6, v3
 
-    iput v6, v0, Ld4/a;->f:I
+    .line 49
+    iput v6, v0, Lmb/a;->f:I
 
+    .line 50
+    .line 51
     :goto_1
-    const-wide/16 v0, 0x0
+    const-wide/16 v2, 0x0
 
-    .line 10
+    .line 52
+    .line 53
     :try_start_0
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
+    .line 54
+    .line 55
+    .line 56
     move-result-wide v6
 
-    .line 11
-    iget-object v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    .line 57
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
-    invoke-virtual {v2}, Ld4/a;->c()Landroid/graphics/Bitmap;
+    .line 58
+    .line 59
+    invoke-virtual {v0}, Lmb/a;->b()Landroid/graphics/Bitmap;
 
-    move-result-object v2
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
 
-    iput-object v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->B:Landroid/graphics/Bitmap;
+    .line 63
+    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->C:Landroid/graphics/Bitmap;
 
-    .line 12
-    iget-object v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Lcom/clevertap/android/sdk/gif/GifImageView$e;
-
-    if-eqz v2, :cond_5
-
-    .line 13
-    invoke-interface {v2}, Lcom/clevertap/android/sdk/gif/GifImageView$e;->a()Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    iput-object v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->B:Landroid/graphics/Bitmap;
-
-    .line 14
-    :cond_5
+    .line 64
+    .line 65
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v8
+    .line 66
+    .line 67
+    .line 68
+    move-result-wide v9
 
-    sub-long/2addr v8, v6
+    .line 69
+    sub-long/2addr v9, v6
 
+    .line 70
     const-wide/32 v6, 0xf4240
 
-    div-long/2addr v8, v6
+    .line 71
+    .line 72
+    .line 73
+    div-long/2addr v9, v6
     :try_end_0
-    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 15
+    .line 74
     :try_start_1
-    iget-object v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->E:Lmb/d;
 
-    iget-object v6, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->D:Lcom/clevertap/android/sdk/gif/GifImageView$b;
-
-    invoke-virtual {v2, v6}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    .line 75
+    .line 76
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
     :try_end_1
-    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_1 .. :try_end_1} :catch_0
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_1
 
+    .line 77
+    .line 78
+    .line 79
     goto :goto_2
 
+    .line 80
     :catch_0
-    nop
+    move-wide v9, v2
 
-    goto :goto_2
-
+    .line 81
     :catch_1
-    move-wide v8, v0
-
-    .line 16
     :goto_2
-    iput-boolean v4, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Z
+    iput-boolean v5, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
 
-    .line 17
-    iget-boolean v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
+    .line 82
+    .line 83
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
 
-    if-eqz v2, :cond_c
+    .line 84
+    .line 85
+    if-eqz v0, :cond_b
 
-    if-nez v3, :cond_6
+    .line 86
+    .line 87
+    if-nez v8, :cond_5
 
+    .line 88
+    .line 89
     goto :goto_6
 
-    .line 18
-    :cond_6
+    .line 90
+    :cond_5
     :try_start_2
-    iget-object v2, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
-    .line 19
-    iget-object v3, v2, Ld4/a;->g:Ld4/c;
+    .line 91
+    .line 92
+    iget-object v6, v0, Lmb/a;->g:Lmb/c;
 
-    iget v6, v3, Ld4/c;->d:I
+    .line 93
+    .line 94
+    iget v7, v6, Lmb/c;->d:I
 
-    if-lez v6, :cond_9
+    .line 95
+    .line 96
+    if-lez v7, :cond_7
 
-    iget v2, v2, Ld4/a;->f:I
+    .line 97
+    .line 98
+    iget v0, v0, Lmb/a;->f:I
 
-    if-gez v2, :cond_7
+    .line 99
+    .line 100
+    if-gez v0, :cond_6
 
+    .line 101
+    .line 102
     goto :goto_3
 
-    :cond_7
-    if-ltz v2, :cond_8
+    .line 103
+    :cond_6
+    if-ltz v0, :cond_8
 
-    if-ge v2, v6, :cond_8
+    .line 104
+    .line 105
+    if-ge v0, v7, :cond_8
 
-    .line 20
-    iget-object v3, v3, Ld4/c;->e:Ljava/util/ArrayList;
+    .line 106
+    .line 107
+    iget-object v4, v6, Lmb/c;->e:Ljava/util/ArrayList;
 
-    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    .line 108
+    .line 109
+    invoke-virtual {v4, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v0
 
-    check-cast v2, Ld4/b;
+    .line 113
+    check-cast v0, Lmb/b;
 
-    iget v2, v2, Ld4/b;->b:I
+    .line 114
+    .line 115
+    iget v4, v0, Lmb/b;->b:I
 
-    move v4, v2
-
-    goto :goto_3
-
-    :cond_8
-    const/4 v4, -0x1
-
-    :cond_9
-    :goto_3
-    int-to-long v2, v4
-
-    sub-long/2addr v2, v8
-
-    long-to-int v3, v2
-
-    if-lez v3, :cond_b
-
-    .line 21
-    iget-wide v4, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:J
-
-    cmp-long v2, v4, v0
-
-    if-lez v2, :cond_a
-
+    .line 116
+    .line 117
     goto :goto_4
 
-    :cond_a
-    int-to-long v4, v3
+    .line 118
+    :cond_7
+    :goto_3
+    move v4, v5
 
+    .line 119
+    :cond_8
     :goto_4
+    int-to-long v4, v4
+
+    .line 120
+    sub-long/2addr v4, v9
+
+    .line 121
+    long-to-int v0, v4
+
+    .line 122
+    if-lez v0, :cond_a
+
+    .line 123
+    .line 124
+    iget-wide v4, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:J
+
+    .line 125
+    .line 126
+    cmp-long v2, v4, v2
+
+    .line 127
+    .line 128
+    if-lez v2, :cond_9
+
+    .line 129
+    .line 130
+    goto :goto_5
+
+    .line 131
+    :cond_9
+    int-to-long v4, v0
+
+    .line 132
+    :goto_5
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_2
 
-    goto :goto_5
-
+    .line 133
+    .line 134
+    .line 135
     :catch_2
-    nop
+    :cond_a
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
 
-    .line 22
-    :cond_b
-    :goto_5
-    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
-
+    .line 136
+    .line 137
     if-nez v0, :cond_0
 
+    .line 138
+    .line 139
     goto :goto_7
 
-    .line 23
-    :cond_c
+    .line 140
+    :cond_b
     :goto_6
-    iput-boolean v4, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
+    iput-boolean v5, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
 
-    .line 24
+    .line 141
+    .line 142
     :goto_7
-    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
+    iget-boolean v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->B:Z
 
-    if-eqz v0, :cond_d
+    .line 143
+    .line 144
+    if-eqz v0, :cond_c
 
-    .line 25
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Landroid/os/Handler;
+    .line 145
+    .line 146
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->D:Lmb/d;
 
-    iget-object v1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->C:Lcom/clevertap/android/sdk/gif/GifImageView$a;
+    .line 147
+    .line 148
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    :cond_d
+    .line 149
+    .line 150
+    .line 151
+    :cond_c
     const/4 v0, 0x0
 
-    .line 26
-    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->u:Ljava/lang/Thread;
+    .line 152
+    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:Ljava/lang/Thread;
 
-    .line 27
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->t:Lcom/clevertap/android/sdk/gif/GifImageView$d;
-
-    if-eqz v0, :cond_e
-
-    .line 28
-    invoke-interface {v0}, Lcom/clevertap/android/sdk/gif/GifImageView$d;->a()V
-
-    :cond_e
+    .line 153
+    .line 154
     return-void
 .end method
 
 .method public setBytes([B)V
-    .locals 4
+    .locals 3
 
     .line 1
-    new-instance v0, Ld4/a;
-
-    invoke-direct {v0}, Ld4/a;-><init>()V
-
-    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    new-instance v0, Lmb/a;
 
     .line 2
+    .line 3
+    invoke-direct {v0}, Lmb/a;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
+
+    .line 7
+    .line 8
     :try_start_0
-    invoke-virtual {v0, p1}, Ld4/a;->d([B)I
+    invoke-virtual {v0, p1}, Lmb/a;->c([B)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3
-    iget-boolean p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->r:Z
+    .line 9
+    .line 10
+    .line 11
+    iget-boolean p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Z
 
+    .line 12
+    .line 13
     if-eqz p1, :cond_0
 
-    .line 4
+    .line 14
+    .line 15
     invoke-virtual {p0}, Lcom/clevertap/android/sdk/gif/GifImageView;->d()V
 
-    goto :goto_1
-
-    .line 5
-    :cond_0
-    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
-
-    .line 6
-    iget v1, v0, Ld4/a;->f:I
-
-    if-nez v1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    const/4 v1, -0x1
-
-    .line 7
-    iget-object v2, v0, Ld4/a;->g:Ld4/c;
-
-    iget v2, v2, Ld4/c;->d:I
-
-    const/4 v3, 0x1
-
-    if-lt v1, v2, :cond_2
-
-    const/4 v0, 0x0
-
-    goto :goto_0
-
-    .line 8
-    :cond_2
-    iput v1, v0, Ld4/a;->f:I
-
-    const/4 v0, 0x1
-
-    :goto_0
-    if-eqz v0, :cond_3
-
-    if-nez p1, :cond_3
-
-    .line 9
-    iput-boolean v3, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->z:Z
-
-    .line 10
-    invoke-virtual {p0}, Lcom/clevertap/android/sdk/gif/GifImageView;->d()V
-
-    :cond_3
-    :goto_1
+    .line 16
+    .line 17
+    .line 18
     return-void
 
+    .line 19
+    :cond_0
+    iget-object v0, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
+
+    .line 20
+    .line 21
+    iget v1, v0, Lmb/a;->f:I
+
+    .line 22
+    .line 23
+    if-nez v1, :cond_1
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_1
+    iget-object v1, v0, Lmb/a;->g:Lmb/c;
+
+    .line 27
+    .line 28
+    iget v1, v1, Lmb/c;->d:I
+
+    .line 29
+    .line 30
+    const/4 v2, -0x1
+
+    .line 31
+    if-lt v2, v1, :cond_2
+
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_2
+    iput v2, v0, Lmb/a;->f:I
+
+    .line 35
+    .line 36
+    if-nez p1, :cond_3
+
+    .line 37
+    .line 38
+    const/4 p1, 0x1
+
+    .line 39
+    iput-boolean p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->A:Z
+
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Lcom/clevertap/android/sdk/gif/GifImageView;->d()V
+
+    .line 42
+    .line 43
+    .line 44
+    :cond_3
+    :goto_0
+    return-void
+
+    .line 45
     :catch_0
     const/4 p1, 0x0
 
-    .line 11
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:Ld4/a;
+    .line 46
+    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->y:Lmb/a;
 
+    .line 47
+    .line 48
     return-void
 .end method
 
 .method public setFramesDisplayDuration(J)V
     .locals 0
 
-    iput-wide p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->w:J
+    .line 1
+    iput-wide p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->x:J
 
+    .line 2
+    .line 3
     return-void
 .end method
 
-.method public setOnAnimationStart(Lcom/clevertap/android/sdk/gif/GifImageView$c;)V
+.method public setOnAnimationStart(Lmb/e;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->s:Lcom/clevertap/android/sdk/gif/GifImageView$c;
-
+    .line 1
     return-void
 .end method
 
-.method public setOnAnimationStop(Lcom/clevertap/android/sdk/gif/GifImageView$d;)V
+.method public setOnAnimationStop(Lmb/f;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->t:Lcom/clevertap/android/sdk/gif/GifImageView$d;
-
+    .line 1
     return-void
 .end method
 
-.method public setOnFrameAvailable(Lcom/clevertap/android/sdk/gif/GifImageView$e;)V
+.method public setOnFrameAvailable(Lmb/g;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/clevertap/android/sdk/gif/GifImageView;->v:Lcom/clevertap/android/sdk/gif/GifImageView$e;
-
+    .line 1
     return-void
 .end method

@@ -1,154 +1,117 @@
 .class public final Ll1/a;
 .super Ljava/lang/Object;
-.source "Trace.java"
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# static fields
-.field public static a:J
-
-.field public static b:Ljava/lang/reflect/Method;
+# instance fields
+.field public a:I
 
 
-# direct methods
-.method public static a()Z
-    .locals 7
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NewApi"
-        }
-    .end annotation
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    :try_start_0
-    sget-object v0, Ll1/a;->b:Ljava/lang/reflect/Method;
-
-    if-nez v0, :cond_0
+    const/4 v0, 0x1
 
     .line 2
-    invoke-static {}, Landroid/os/Trace;->isEnabled()Z
-
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodError; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_0} :catch_0
-
-    return v0
-
-    :catch_0
-    :cond_0
-    const/4 v0, 0x0
+    if-ne p0, p1, :cond_0
 
     .line 3
-    :try_start_1
-    sget-object v1, Ll1/a;->b:Ljava/lang/reflect/Method;
-
-    const/4 v2, 0x1
-
-    const/4 v3, 0x0
-
-    if-nez v1, :cond_1
-
     .line 4
-    const-class v1, Landroid/os/Trace;
-
-    const-string v4, "TRACE_TAG_APP"
-
-    invoke-virtual {v1, v4}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v1
+    return v0
 
     .line 5
-    invoke-virtual {v1, v3}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
-
-    move-result-wide v4
-
-    sput-wide v4, Ll1/a;->a:J
+    :cond_0
+    instance-of v1, p1, Ll1/a;
 
     .line 6
-    const-class v1, Landroid/os/Trace;
-
-    const-string v4, "isTagEnabled"
-
-    new-array v5, v2, [Ljava/lang/Class;
-
-    sget-object v6, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
-    aput-object v6, v5, v0
-
     .line 7
-    invoke-virtual {v1, v4, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v1
-
-    sput-object v1, Ll1/a;->b:Ljava/lang/reflect/Method;
+    const/4 v2, 0x0
 
     .line 8
-    :cond_1
-    sget-object v1, Ll1/a;->b:Ljava/lang/reflect/Method;
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    sget-wide v4, Ll1/a;->a:J
-
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v4
-
-    aput-object v4, v2, v0
-
-    invoke-virtual {v1, v3, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Boolean;
-
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
-    goto :goto_0
-
-    :catch_1
-    move-exception v1
+    if-nez v1, :cond_1
 
     .line 9
-    instance-of v2, v1, Ljava/lang/reflect/InvocationTargetException;
-
-    if-eqz v2, :cond_3
-
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
-
-    move-result-object v0
+    return v2
 
     .line 11
-    instance-of v1, v0, Ljava/lang/RuntimeException;
-
-    if-eqz v1, :cond_2
+    :cond_1
+    check-cast p1, Ll1/a;
 
     .line 12
-    check-cast v0, Ljava/lang/RuntimeException;
-
-    throw v0
-
     .line 13
-    :cond_2
-    new-instance v1, Ljava/lang/RuntimeException;
-
-    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw v1
-
-    :cond_3
-    const-string v2, "Trace"
-
-    const-string v3, "Unable to call isTagEnabled via reflection"
+    iget v1, p0, Ll1/a;->a:I
 
     .line 14
-    invoke-static {v2, v3, v1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    .line 15
+    iget p1, p1, Ll1/a;->a:I
 
-    :goto_0
+    .line 16
+    .line 17
+    if-eq v1, p1, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
     return v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Ll1/a;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "DeltaCounter(count="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Ll1/a;->a:I
+
+    .line 9
+    .line 10
+    const/16 v2, 0x29
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lcom/google/crypto/tink/shaded/protobuf/q0;->l(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    return-object v0
 .end method

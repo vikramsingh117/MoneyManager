@@ -1,278 +1,274 @@
 .class public final Landroidx/lifecycle/m0;
-.super Lvi/i;
-.source "PausingDispatcher.kt"
-
-# interfaces
-.implements Laj/p;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lvi/i;",
-        "Laj/p<",
-        "Lkj/b0;",
-        "Lti/d<",
-        "Ljava/lang/Object;",
-        ">;",
-        "Ljava/lang/Object;",
-        ">;"
-    }
-.end annotation
-
-.annotation runtime Lvi/e;
-    c = "androidx.lifecycle.PausingDispatcherKt$whenStateAtLeast$2"
-    f = "PausingDispatcher.kt"
-    l = {
-        0xa2
-    }
-    m = "invokeSuspend"
-.end annotation
+.super Lyu/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # instance fields
-.field public q:I
-
-.field public synthetic r:Ljava/lang/Object;
-
-.field public final synthetic s:Landroidx/lifecycle/q;
-
-.field public final synthetic t:Landroidx/lifecycle/q$c;
-
-.field public final synthetic u:Laj/p;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Laj/p<",
-            "Lkj/b0;",
-            "Lti/d<",
-            "Ljava/lang/Object;",
-            ">;",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final i:Landroidx/lifecycle/k;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/q;Landroidx/lifecycle/q$c;Laj/p;Lti/d;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroidx/lifecycle/q;",
-            "Landroidx/lifecycle/q$c;",
-            "Laj/p<",
-            "-",
-            "Lkj/b0;",
-            "-",
-            "Lti/d<",
-            "Ljava/lang/Object;",
-            ">;+",
-            "Ljava/lang/Object;",
-            ">;",
-            "Lti/d<",
-            "-",
-            "Landroidx/lifecycle/m0;",
-            ">;)V"
-        }
-    .end annotation
+.method public constructor <init>()V
+    .locals 1
 
-    iput-object p1, p0, Landroidx/lifecycle/m0;->s:Landroidx/lifecycle/q;
+    .line 1
+    invoke-direct {p0}, Lyu/v;-><init>()V
 
-    iput-object p2, p0, Landroidx/lifecycle/m0;->t:Landroidx/lifecycle/q$c;
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Landroidx/lifecycle/k;
 
-    iput-object p3, p0, Landroidx/lifecycle/m0;->u:Laj/p;
+    .line 5
+    .line 6
+    invoke-direct {v0}, Landroidx/lifecycle/k;-><init>()V
 
-    const/4 p1, 0x2
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroidx/lifecycle/m0;->i:Landroidx/lifecycle/k;
 
-    invoke-direct {p0, p1, p4}, Lvi/i;-><init>(ILti/d;)V
-
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lti/d;)Lti/d;
+.method public final n0(Lkotlin/coroutines/CoroutineContext;Ljava/lang/Runnable;)V
     .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Object;",
-            "Lti/d<",
-            "*>;)",
-            "Lti/d<",
-            "Lqi/i;",
-            ">;"
-        }
-    .end annotation
-
-    new-instance v0, Landroidx/lifecycle/m0;
-
-    iget-object v1, p0, Landroidx/lifecycle/m0;->s:Landroidx/lifecycle/q;
-
-    iget-object v2, p0, Landroidx/lifecycle/m0;->t:Landroidx/lifecycle/q$c;
-
-    iget-object v3, p0, Landroidx/lifecycle/m0;->u:Laj/p;
-
-    invoke-direct {v0, v1, v2, v3, p2}, Landroidx/lifecycle/m0;-><init>(Landroidx/lifecycle/q;Landroidx/lifecycle/q$c;Laj/p;Lti/d;)V
-
-    iput-object p1, v0, Landroidx/lifecycle/m0;->r:Ljava/lang/Object;
-
-    return-object v0
-.end method
-
-.method public final i(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    check-cast p1, Lkj/b0;
-
-    check-cast p2, Lti/d;
-
-    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/m0;->create(Ljava/lang/Object;Lti/d;)Lti/d;
-
-    move-result-object p1
-
-    check-cast p1, Landroidx/lifecycle/m0;
-
-    sget-object p2, Lqi/i;->a:Lqi/i;
-
-    invoke-virtual {p1, p2}, Landroidx/lifecycle/m0;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
-
-    sget-object v0, Lui/a;->p:Lui/a;
 
     .line 1
-    iget v1, p0, Landroidx/lifecycle/m0;->q:I
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_1
-
-    if-ne v1, v2, :cond_0
-
-    iget-object v0, p0, Landroidx/lifecycle/m0;->r:Ljava/lang/Object;
-
-    check-cast v0, Landroidx/lifecycle/s;
-
-    :try_start_0
-    invoke-static {p1}, La1/e;->R(Ljava/lang/Object;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p1
-
-    goto :goto_1
+    const-string v0, "context"
 
     .line 2
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
     .line 3
-    :cond_1
-    invoke-static {p1}, La1/e;->R(Ljava/lang/Object;)V
-
-    iget-object p1, p0, Landroidx/lifecycle/m0;->r:Ljava/lang/Object;
-
-    check-cast p1, Lkj/b0;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    invoke-interface {p1}, Lkj/b0;->o()Lti/f;
-
-    move-result-object p1
-
-    sget v1, Lkj/f1;->c:I
-
-    sget-object v1, Lkj/f1$b;->p:Lkj/f1$b;
-
-    invoke-interface {p1, v1}, Lti/f;->b(Lti/f$b;)Lti/f$a;
-
-    move-result-object p1
-
-    check-cast p1, Lkj/f1;
-
-    if-eqz p1, :cond_3
-
     .line 5
-    new-instance v1, Landroidx/lifecycle/l0;
-
-    invoke-direct {v1}, Landroidx/lifecycle/l0;-><init>()V
-
     .line 6
-    new-instance v3, Landroidx/lifecycle/s;
-
-    iget-object v4, p0, Landroidx/lifecycle/m0;->s:Landroidx/lifecycle/q;
-
-    iget-object v5, p0, Landroidx/lifecycle/m0;->t:Landroidx/lifecycle/q$c;
-
-    iget-object v6, v1, Landroidx/lifecycle/l0;->r:Landroidx/lifecycle/l;
-
-    invoke-direct {v3, v4, v5, v6, p1}, Landroidx/lifecycle/s;-><init>(Landroidx/lifecycle/q;Landroidx/lifecycle/q$c;Landroidx/lifecycle/l;Lkj/f1;)V
+    const-string v1, "block"
 
     .line 7
-    :try_start_1
-    iget-object p1, p0, Landroidx/lifecycle/m0;->u:Laj/p;
-
-    iput-object v3, p0, Landroidx/lifecycle/m0;->r:Ljava/lang/Object;
-
-    iput v2, p0, Landroidx/lifecycle/m0;->q:I
-
-    invoke-static {v1, p1, p0}, Lcg/b;->f(Lti/f;Laj/p;Lti/d;)Ljava/lang/Object;
-
-    move-result-object p1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    if-ne p1, v0, :cond_2
-
-    return-object v0
-
-    :cond_2
-    move-object v0, v3
-
     .line 8
-    :goto_0
-    invoke-virtual {v0}, Landroidx/lifecycle/s;->a()V
-
-    return-object p1
-
-    :catchall_1
-    move-exception p1
-
-    move-object v0, v3
-
-    :goto_1
-    invoke-virtual {v0}, Landroidx/lifecycle/s;->a()V
-
-    throw p1
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    :cond_3
+    .line 10
+    .line 11
+    iget-object v1, p0, Landroidx/lifecycle/m0;->i:Landroidx/lifecycle/k;
+
+    .line 12
+    .line 13
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    const-string v0, "runnable"
+
+    .line 20
+    .line 21
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    sget-object v0, Lyu/l0;->a:Lfv/e;
+
+    .line 25
+    .line 26
+    sget-object v0, Ldv/n;->a:Lzu/a;
+
+    .line 27
+    .line 28
+    iget-object v0, v0, Lzu/a;->x:Lzu/a;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, p1}, Lzu/a;->u0(Lkotlin/coroutines/CoroutineContext;)Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v2
+
+    .line 34
+    if-nez v2, :cond_2
+
+    .line 35
+    .line 36
+    iget-boolean v2, v1, Landroidx/lifecycle/k;->b:Z
+
+    .line 37
+    .line 38
+    if-nez v2, :cond_2
+
+    .line 39
+    .line 40
+    iget-boolean v2, v1, Landroidx/lifecycle/k;->a:Z
+
+    .line 41
+    .line 42
+    if-nez v2, :cond_0
+
+    .line 43
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :cond_0
+    iget-object p1, v1, Landroidx/lifecycle/k;->d:Ljava/util/ArrayDeque;
+
+    .line 46
+    .line 47
+    invoke-virtual {p1, p2}, Ljava/util/ArrayDeque;->offer(Ljava/lang/Object;)Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result p1
+
+    .line 51
+    if-eqz p1, :cond_1
+
+    .line 52
+    .line 53
+    invoke-virtual {v1}, Landroidx/lifecycle/k;->a()V
+
+    .line 54
+    .line 55
+    .line 56
+    return-void
+
+    .line 57
+    :cond_1
     new-instance p1, Ljava/lang/IllegalStateException;
 
-    const-string v0, "when[State] methods should have a parent job"
+    .line 58
+    .line 59
+    const-string p2, "cannot enqueue any more runnables"
 
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    .line 60
+    .line 61
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    move-result-object v0
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
+    .line 62
+    .line 63
+    .line 64
     throw p1
+
+    .line 65
+    :cond_2
+    :goto_0
+    new-instance v2, Landroidx/lifecycle/j;
+
+    .line 66
+    .line 67
+    const/4 v3, 0x0
+
+    .line 68
+    invoke-direct {v2, v3, v1, p2}, Landroidx/lifecycle/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-virtual {v0, p1, v2}, Lzu/a;->n0(Lkotlin/coroutines/CoroutineContext;Ljava/lang/Runnable;)V
+
+    .line 72
+    .line 73
+    .line 74
+    return-void
+.end method
+
+.method public final u0(Lkotlin/coroutines/CoroutineContext;)Z
+    .locals 2
+
+    .line 1
+    const-string v0, "context"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, Lyu/l0;->a:Lfv/e;
+
+    .line 7
+    .line 8
+    sget-object v0, Ldv/n;->a:Lzu/a;
+
+    .line 9
+    .line 10
+    iget-object v0, v0, Lzu/a;->x:Lzu/a;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, p1}, Lzu/a;->u0(Lkotlin/coroutines/CoroutineContext;)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    const/4 v0, 0x1
+
+    .line 17
+    if-eqz p1, :cond_0
+
+    .line 18
+    .line 19
+    return v0
+
+    .line 20
+    :cond_0
+    iget-object p1, p0, Landroidx/lifecycle/m0;->i:Landroidx/lifecycle/k;
+
+    .line 21
+    .line 22
+    iget-boolean v1, p1, Landroidx/lifecycle/k;->b:Z
+
+    .line 23
+    .line 24
+    if-nez v1, :cond_2
+
+    .line 25
+    .line 26
+    iget-boolean p1, p1, Landroidx/lifecycle/k;->a:Z
+
+    .line 27
+    .line 28
+    if-nez p1, :cond_1
+
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 32
+    goto :goto_1
+
+    .line 33
+    :cond_2
+    :goto_0
+    move p1, v0
+
+    .line 34
+    :goto_1
+    xor-int/2addr p1, v0
+
+    .line 35
+    return p1
 .end method

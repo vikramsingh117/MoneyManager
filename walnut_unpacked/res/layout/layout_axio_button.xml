@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/llParent" android:background="@drawable/rounded_corner_46r" android:paddingLeft="16.0dp" android:paddingTop="8.0dp" android:paddingRight="16.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="36.0dp" android:paddingHorizontal="16.0dp" android:paddingVertical="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/imvTick" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_action_tick_dark" app:tint="@color/button_green_text_color" />
+    <TextView android:textColor="@color/button_green_text_color" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" style="@style/TextStyle_Bold_12_Inter" />
+</LinearLayout>

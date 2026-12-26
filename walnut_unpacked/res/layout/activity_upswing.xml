@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/upswing_activity_container_layout" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent" android:backgroundTint="@android:color/white"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/no_intenert_error_layout" android:visibility="gone" layout="@layout/web_error_layout" />
+</LinearLayout>

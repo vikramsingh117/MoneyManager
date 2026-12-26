@@ -1,163 +1,111 @@
 .class public final Lj2/b;
-.super Lj2/g;
-.source "ColorKeyframeAnimation.java"
+.super Ljava/lang/Object;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lj2/g<",
-        "Ljava/lang/Integer;",
-        ">;"
-    }
-.end annotation
+# instance fields
+.field public final a:J
+
+.field public final b:J
+
+.field public final c:J
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;)V
+.method public constructor <init>(JJJ)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Lt2/a<",
-            "Ljava/lang/Integer;",
-            ">;>;)V"
-        }
-    .end annotation
 
-    invoke-direct {p0, p1}, Lj2/g;-><init>(Ljava/util/List;)V
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    iput-wide p1, p0, Lj2/b;->a:J
+
+    .line 5
+    .line 6
+    iput-wide p3, p0, Lj2/b;->b:J
+
+    .line 7
+    .line 8
+    iput-wide p5, p0, Lj2/b;->c:J
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final g(Lt2/a;F)Ljava/lang/Object;
-    .locals 0
-
-    invoke-virtual {p0, p1, p2}, Lj2/b;->l(Lt2/a;F)I
-
-    move-result p1
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final l(Lt2/a;F)I
-    .locals 9
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lt2/a<",
-            "Ljava/lang/Integer;",
-            ">;F)I"
-        }
-    .end annotation
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    iget-object v0, p1, Lt2/a;->b:Ljava/lang/Object;
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, p1, Lt2/a;->c:Ljava/lang/Object;
-
-    if-eqz v0, :cond_1
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
-    iget-object v1, p0, Lj2/a;->e:Lt2/c;
-
-    if-eqz v1, :cond_0
-
     .line 3
-    iget v2, p1, Lt2/a;->g:F
-
-    iget-object v0, p1, Lt2/a;->h:Ljava/lang/Float;
-
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
-
-    move-result v3
-
-    iget-object v0, p1, Lt2/a;->b:Ljava/lang/Object;
-
-    move-object v4, v0
-
-    check-cast v4, Ljava/lang/Integer;
-
-    iget-object v0, p1, Lt2/a;->c:Ljava/lang/Object;
-
-    move-object v5, v0
-
-    check-cast v5, Ljava/lang/Integer;
+    const-string v1, "HistoricalChange(uptimeMillis="
 
     .line 4
-    invoke-virtual {p0}, Lj2/a;->e()F
-
-    move-result v7
-
     .line 5
-    iget v8, p0, Lj2/a;->d:F
-
-    move v6, p2
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
-    invoke-virtual/range {v1 .. v8}, Lt2/c;->b(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Integer;
-
-    if-eqz v0, :cond_0
-
     .line 7
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
-
-    move-result p1
-
-    return p1
-
-    :cond_0
-    const/4 v0, 0x0
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
     .line 8
-    invoke-static {p2, v0, v1}, Ls2/f;->b(FFF)F
-
-    move-result p2
-
-    iget-object v0, p1, Lt2/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/Integer;
-
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
-
-    move-result v0
-
-    iget-object p1, p1, Lt2/a;->c:Ljava/lang/Object;
-
-    check-cast p1, Ljava/lang/Integer;
-
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    move-result p1
-
-    invoke-static {p2, v0, p1}, Ltc/d;->u(FII)I
-
-    move-result p1
-
-    return p1
+    iget-wide v1, p0, Lj2/b;->a:J
 
     .line 9
-    :cond_1
-    new-instance p1, Ljava/lang/IllegalStateException;
+    .line 10
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string p2, "Missing values for keyframe."
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", position="
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    throw p1
+    .line 16
+    .line 17
+    .line 18
+    iget-wide v1, p0, Lj2/b;->b:J
+
+    .line 19
+    .line 20
+    invoke-static {v1, v2}, Lw1/b;->g(J)Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
+
+    .line 24
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    const/16 v1, 0x29
+
+    .line 28
+    .line 29
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    return-object v0
 .end method

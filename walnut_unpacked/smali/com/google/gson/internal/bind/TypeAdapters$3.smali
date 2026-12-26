@@ -1,23 +1,12 @@
 .class Lcom/google/gson/internal/bind/TypeAdapters$3;
-.super Lcom/google/gson/TypeAdapter;
-.source "TypeAdapters.java"
+.super Lcom/google/gson/v;
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/google/gson/internal/bind/TypeAdapters;
-.end annotation
-
-.annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x1
-    name = null
-.end annotation
-
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lcom/google/gson/TypeAdapter<",
-        "Ljava/lang/Boolean;",
-        ">;"
+        "Lcom/google/gson/v;"
     }
 .end annotation
 
@@ -26,84 +15,168 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ltg/a;)Ljava/lang/Object;
+.method public final b(Lys/a;)Ljava/lang/Object;
     .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
-    invoke-virtual {p1}, Ltg/a;->L()I
-
-    move-result v0
-
-    const/16 v1, 0x9
-
-    if-ne v0, v1, :cond_0
+    invoke-virtual {p1}, Lys/a;->D0()I
 
     .line 2
-    invoke-virtual {p1}, Ltg/a;->u()V
+    .line 3
+    .line 4
+    move-result v0
 
+    .line 5
+    const/16 v1, 0x9
+
+    .line 6
+    .line 7
+    if-ne v0, v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Lys/a;->n0()V
+
+    .line 10
+    .line 11
+    .line 12
     const/4 p1, 0x0
 
-    goto :goto_0
+    .line 13
+    return-object p1
 
+    .line 14
     :cond_0
     const/4 v1, 0x6
 
+    .line 15
     if-ne v0, v1, :cond_1
 
-    .line 3
-    invoke-virtual {p1}, Ltg/a;->B()Ljava/lang/String;
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Lys/a;->u0()Ljava/lang/String;
 
+    .line 18
+    .line 19
+    .line 20
     move-result-object p1
 
+    .line 21
     invoke-static {p1}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
 
+    .line 22
+    .line 23
+    .line 24
     move-result p1
 
+    .line 25
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
+    .line 26
+    .line 27
+    .line 28
     move-result-object p1
 
-    goto :goto_0
+    .line 29
+    return-object p1
 
-    .line 4
+    .line 30
     :cond_1
-    invoke-virtual {p1}, Ltg/a;->m()Z
+    invoke-virtual {p1}, Lys/a;->E()Z
 
+    .line 31
+    .line 32
+    .line 33
     move-result p1
 
+    .line 34
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
+    .line 35
+    .line 36
+    .line 37
     move-result-object p1
 
-    :goto_0
+    .line 38
     return-object p1
 .end method
 
-.method public final c(Ltg/b;Ljava/lang/Object;)V
+.method public final c(Lys/b;Ljava/lang/Object;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     .line 1
     check-cast p2, Ljava/lang/Boolean;
 
     .line 2
-    invoke-virtual {p1, p2}, Ltg/b;->r(Ljava/lang/Boolean;)Ltg/b;
+    .line 3
+    if-nez p2, :cond_0
 
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Lys/b;->u()Lys/b;
+
+    .line 6
+    .line 7
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_0
+    invoke-virtual {p1}, Lys/b;->h0()V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p1}, Lys/b;->b()V
+
+    .line 13
+    .line 14
+    .line 15
+    iget-object p1, p1, Lys/b;->d:Ljava/io/Writer;
+
+    .line 16
+    .line 17
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p2
+
+    .line 21
+    if-eqz p2, :cond_1
+
+    .line 22
+    .line 23
+    const-string p2, "true"
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_1
+    const-string p2, "false"
+
+    .line 27
+    .line 28
+    :goto_0
+    invoke-virtual {p1, p2}, Ljava/io/Writer;->write(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    :goto_1
     return-void
 .end method

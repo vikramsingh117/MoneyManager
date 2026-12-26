@@ -2,8 +2,8 @@
 <FrameLayout android:id="@id/header_frame_layout" android:layout_width="match_parent" android:layout_height="170.0dp"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <RelativeLayout android:id="@id/header_relative_layout" android:layout_width="match_parent" android:layout_height="match_parent">
-        <LinearLayout android:orientation="horizontal" android:id="@id/header_linear_layout_1" android:layout_width="match_parent" android:layout_height="118.0dp">
-            <ImageView android:id="@id/header_icon" android:layout_width="78.0dp" android:layout_height="78.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:scaleType="fitCenter" android:layout_marginStart="20.0dp" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/header_linear_layout_1" android:focusable="true" android:layout_width="match_parent" android:layout_height="118.0dp">
+            <ImageView android:id="@id/header_icon" android:focusable="true" android:layout_width="78.0dp" android:layout_height="78.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:scaleType="fitCenter" android:contentDescription="@string/ct_inapp_img" android:layout_marginStart="20.0dp" />
             <LinearLayout android:orientation="vertical" android:id="@id/header_linear_layout_2" android:layout_width="match_parent" android:layout_height="118.0dp">
                 <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/header_title" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" />
                 <TextView android:textSize="14.0sp" android:id="@id/header_message" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="4.0dp" android:maxLines="3" android:layout_marginStart="20.0dp" />

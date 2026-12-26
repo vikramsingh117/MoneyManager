@@ -1,26 +1,8 @@
-.class public interface abstract annotation Landroidx/lifecycle/k0;
+.class public interface abstract Landroidx/lifecycle/k0;
 .super Ljava/lang/Object;
-.source "OnLifecycleEvent.java"
-
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
-
-
-# annotations
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
-
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
-.end annotation
-
-.annotation runtime Ljava/lang/annotation/Target;
-    value = {
-        .enum Ljava/lang/annotation/ElementType;->METHOD:Ljava/lang/annotation/ElementType;
-    }
-.end annotation
+.source "r8-map-id-dd3d9df8a7939d7d91b6501e78004b634c17de55280dbf83d98bb52129eaabc3"
 
 
 # virtual methods
-.method public abstract value()Landroidx/lifecycle/q$b;
+.method public abstract a(Ljava/lang/Object;)V
 .end method
